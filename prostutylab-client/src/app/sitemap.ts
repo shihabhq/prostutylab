@@ -1,4 +1,6 @@
 import type { MetadataRoute } from "next";
+import { unstable_cache } from "next/cache";
+import { TAGS } from "@/shared/cache-tags";
 import { createPublicClient } from "@/lib/supabase/public";
 import { abs } from "@/lib/site";
 import { getQuestionCounts } from "@/lib/data";
@@ -17,7 +19,14 @@ const e = (path: string, lastModified?: string | null, changeFrequency: Entry["c
 });
 
 export default async function sitemap(props: { id: Promise<string> }): Promise<MetadataRoute.Sitemap> {
-  const kind = KINDS[Number(await props.id)];
+  const id = Number(await props.id);
+  return unstable_cache(() => build(id), ["sitemap", String(id)], {
+    tags: [TAGS.batches, TAGS.taxonomy, TAGS.exams, TAGS.posts, TAGS.prep, TAGS.questionBank], revalidate: 3600,
+  })();
+}
+
+async function build(id: number): Promise<MetadataRoute.Sitemap> {
+  const kind = KINDS[id];
   const sb = createPublicClient();
 
   switch (kind) {

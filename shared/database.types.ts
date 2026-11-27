@@ -812,10 +812,12 @@ export type Database = {
           created_at: string
           created_by: string | null
           description_html: string | null
+          description_json: Json | null
           duration_minutes: number
           ends_at: string
           id: string
           instructions_html: string | null
+          instructions_json: Json | null
           marks_per_question: number
           negative_marks_per_wrong: number
           pass_marks: number | null
@@ -836,10 +838,12 @@ export type Database = {
           created_at?: string
           created_by?: string | null
           description_html?: string | null
+          description_json?: Json | null
           duration_minutes?: number
           ends_at: string
           id?: string
           instructions_html?: string | null
+          instructions_json?: Json | null
           marks_per_question?: number
           negative_marks_per_wrong?: number
           pass_marks?: number | null
@@ -860,10 +864,12 @@ export type Database = {
           created_at?: string
           created_by?: string | null
           description_html?: string | null
+          description_json?: Json | null
           duration_minutes?: number
           ends_at?: string
           id?: string
           instructions_html?: string | null
+          instructions_json?: Json | null
           marks_per_question?: number
           negative_marks_per_wrong?: number
           pass_marks?: number | null
@@ -1317,6 +1323,7 @@ export type Database = {
           faq: Json
           id: string
           intro_html: string | null
+          intro_json: Json | null
           post_ids: string[]
           practice_set_ids: string[]
           seo_description: string | null
@@ -1333,6 +1340,7 @@ export type Database = {
           faq?: Json
           id?: string
           intro_html?: string | null
+          intro_json?: Json | null
           post_ids?: string[]
           practice_set_ids?: string[]
           seo_description?: string | null
@@ -1349,6 +1357,7 @@ export type Database = {
           faq?: Json
           id?: string
           intro_html?: string | null
+          intro_json?: Json | null
           post_ids?: string[]
           practice_set_ids?: string[]
           seo_description?: string | null
@@ -2035,10 +2044,12 @@ export type Database = {
           created_at: string | null
           created_by: string | null
           description_html: string | null
+          description_json: Json | null
           duration_minutes: number | null
           ends_at: string | null
           id: string | null
           instructions_html: string | null
+          instructions_json: Json | null
           marks_per_question: number | null
           negative_marks_per_wrong: number | null
           pass_marks: number | null
@@ -2061,10 +2072,12 @@ export type Database = {
           created_at?: string | null
           created_by?: string | null
           description_html?: string | null
+          description_json?: Json | null
           duration_minutes?: number | null
           ends_at?: string | null
           id?: string | null
           instructions_html?: string | null
+          instructions_json?: Json | null
           marks_per_question?: number | null
           negative_marks_per_wrong?: number | null
           pass_marks?: number | null
@@ -2087,10 +2100,12 @@ export type Database = {
           created_at?: string | null
           created_by?: string | null
           description_html?: string | null
+          description_json?: Json | null
           duration_minutes?: number | null
           ends_at?: string | null
           id?: string | null
           instructions_html?: string | null
+          instructions_json?: Json | null
           marks_per_question?: number | null
           negative_marks_per_wrong?: number | null
           pass_marks?: number | null
@@ -2352,6 +2367,112 @@ export type Database = {
         }
         Returns: string
       }
+      admin_attempt_sheet: { Args: { p_attempt_id: string }; Returns: Json }
+      admin_batch_students: {
+        Args: { p_batch_id: string }
+        Returns: {
+          email: string
+          enrollment_id: string
+          expires_at: string
+          full_name: string
+          institution: string
+          phone: string
+          source: Database["public"]["Enums"]["grant_source"]
+          starts_at: string
+          status: Database["public"]["Enums"]["grant_status"]
+          user_id: string
+        }[]
+      }
+      admin_bulk_grant: {
+        Args: { p_batch_id: string; p_emails: string[] }
+        Returns: Json
+      }
+      admin_bulk_question_action: {
+        Args: { p_action: string; p_ids: string[]; p_value?: Json }
+        Returns: number
+      }
+      admin_coverage: {
+        Args: never
+        Returns: {
+          approved: number
+          draft: number
+          id: string
+          level: string
+          needs_review: number
+          total: number
+        }[]
+      }
+      admin_exam_results: {
+        Args: { p_exam_id: string }
+        Returns: {
+          attempt_id: string
+          correct_count: number
+          email: string
+          full_name: string
+          institution: string
+          rank: number
+          score: number
+          skipped_count: number
+          started_at: string
+          status: Database["public"]["Enums"]["attempt_status"]
+          submitted_at: string
+          tab_switch_count: number
+          time_taken_seconds: number
+          total_marks: number
+          user_id: string
+          wrong_count: number
+        }[]
+      }
+      admin_get_user: { Args: { p_id: string }; Returns: Json }
+      admin_list_requests: {
+        Args: {
+          p_limit?: number
+          p_offset?: number
+          p_q?: string
+          p_status?: string
+        }
+        Returns: {
+          admin_note: string
+          code: string
+          created_at: string
+          email: string
+          full_name: string
+          handled_at: string
+          id: string
+          item_name: string
+          item_type: Database["public"]["Enums"]["purchase_item_type"]
+          phone: string
+          price: number
+          status: Database["public"]["Enums"]["purchase_status"]
+          total: number
+          user_bkash_trx_id: string
+          user_id: string
+          user_note: string
+          whatsapp: string
+        }[]
+      }
+      admin_list_users: {
+        Args: {
+          p_batch?: string
+          p_has_sub?: boolean
+          p_limit?: number
+          p_offset?: number
+          p_q?: string
+          p_role?: string
+        }
+        Returns: {
+          created_at: string
+          email: string
+          enrolled_count: number
+          full_name: string
+          has_sub: boolean
+          id: string
+          institution: string
+          phone: string
+          role: Database["public"]["Enums"]["user_role"]
+          total: number
+        }[]
+      }
       admin_update_user: {
         Args: {
           p_admin_note?: string
@@ -2502,6 +2623,16 @@ export type Database = {
       is_admin: { Args: never; Returns: boolean }
       is_staff: { Args: never; Returns: boolean }
       is_super_admin: { Args: never; Returns: boolean }
+      log_audit: {
+        Args: {
+          p_action: string
+          p_after?: Json
+          p_before?: Json
+          p_entity: string
+          p_type: string
+        }
+        Returns: undefined
+      }
       notify_user: {
         Args: {
           p_body: string
@@ -2563,6 +2694,10 @@ export type Database = {
         Returns: undefined
       }
       save_question: { Args: { p: Json }; Returns: Json }
+      schedule_email_cron: {
+        Args: { p_secret: string; p_url: string }
+        Returns: undefined
+      }
       search_catalog: { Args: { p_limit?: number; p_q: string }; Returns: Json }
       server_now: { Args: never; Returns: string }
       set_request_status: {

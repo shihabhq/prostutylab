@@ -7,13 +7,21 @@
     "sync-shared": "node scripts/sync-shared.mjs",
     "gen-types": "node scripts/gen-types.mjs",
     "migrate": "node scripts/migrate.mjs",
-    "seed": "node scripts/seed.mjs"
+    "seed": "node --import tsx scripts/seed.mjs",
+    "test": "vitest run",
+    "test:rls": "node scripts/test-rls.mjs",
+    "test:flows": "node scripts/test-flows.mjs",
+    "validate-questions": "node --import tsx scripts/validate-questions.mjs",
+    "configure-auth": "node scripts/configure-auth.mjs",
+    "make-admin": "node scripts/make-admin.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.119.2",
+    "katex": "^0.19.1",
     "nodemailer": "^10.6.1",
     "pg": "^8.23.1",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.5",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "harfbuzzjs": "^1.6.4",

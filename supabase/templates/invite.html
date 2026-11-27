@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>তোমাকে আমন্ত্রণ জানানো হয়েছে</title>
+</head>
+<body style="margin:0;padding:24px 0;background:#F6FBF8;font-family:'Hind Siliguri','Noto Sans Bengali','Segoe UI',Arial,sans-serif;color:#101828;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F6FBF8;">
+<tr><td align="center">
+<table role="presentation" width="560" cellpadding="0" cellspacing="0" style="max-width:560px;width:100%;background:#ffffff;border:1px solid #E4E7EC;border-radius:16px;overflow:hidden;">
+<tr><td style="background:#067647;padding:18px 24px;">
+<table role="presentation" cellpadding="0" cellspacing="0"><tr>
+<td style="padding-right:10px;"><img src="{{ .SiteURL }}/brand/icon-192.png" width="36" height="36" alt="" style="display:block;border-radius:8px;"></td>
+<td style="color:#ffffff;font-size:20px;font-weight:700;">ProstutyLab <span style="color:#A6F4C5;">· প্রস্তুতি ল্যাব</span></td>
+</tr></table>
+</td></tr>
+<tr><td style="padding:28px 24px 8px 24px;">
+<h1 style="margin:0 0 12px 0;font-size:22px;line-height:1.4;color:#101828;">তোমাকে আমন্ত্রণ জানানো হয়েছে</h1>
+<p style="margin:0 0 20px 0;font-size:16px;line-height:1.7;color:#101828;">ProstutyLab-এ যোগ দেওয়ার আমন্ত্রণ পেয়েছ। নিচের বোতামে ক্লিক করে পাসওয়ার্ড ঠিক করে নাও।</p>
+<a href="{{ if .RedirectTo }}{{ .RedirectTo }}{{ else }}{{ .SiteURL }}/auth/confirm{{ end }}?token_hash={{ .TokenHash }}&type=invite" style="display:inline-block;background:#067647;color:#ffffff;text-decoration:none;font-weight:600;font-size:16px;padding:12px 24px;border-radius:12px;">আমন্ত্রণ গ্রহণ করো</a>
+<p style="margin:20px 0 6px 0;font-size:13px;line-height:1.6;color:#475467;">বোতাম কাজ না করলে এই লিংকটি ব্রাউজারে কপি করে খোলো:</p>
+<p style="margin:0 0 16px 0;font-size:12px;line-height:1.5;color:#475467;word-break:break-all;">{{ if .RedirectTo }}{{ .RedirectTo }}{{ else }}{{ .SiteURL }}/auth/confirm{{ end }}?token_hash={{ .TokenHash }}&type=invite</p>
+</td></tr>
+<tr><td style="padding:12px 24px 24px 24px;border-top:1px solid #E4E7EC;">
+<p style="margin:0;font-size:13px;line-height:1.6;color:#475467;">আমন্ত্রণটি প্রত্যাশিত না হলে এই ইমেইল উপেক্ষা করো।</p>
+</td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>

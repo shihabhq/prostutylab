@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import path from "node:path";
 
 const supabaseHost = (() => {
   try { return new URL(process.env.NEXT_PUBLIC_SUPABASE_URL ?? "").hostname; } catch { return ""; }
@@ -7,6 +8,7 @@ const supabaseHost = (() => {
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   turbopack: {
+    root: path.resolve(process.cwd()),
     rules: {
       "*.css": { loaders: ["@tailwindcss/turbopack"], as: "*.css" },
     },
