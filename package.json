@@ -1,0 +1,23 @@
+{
+  "name": "prostutylab-scripts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync-env": "node scripts/sync-env.mjs",
+    "sync-shared": "node scripts/sync-shared.mjs",
+    "gen-types": "node scripts/gen-types.mjs",
+    "migrate": "node scripts/migrate.mjs",
+    "seed": "node scripts/seed.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.2",
+    "nodemailer": "^10.6.1",
+    "pg": "^8.23.1",
+    "sharp": "^0.35.5"
+  },
+  "devDependencies": {
+    "harfbuzzjs": "^1.6.4",
+    "tsx": "^4.23.15",
+    "vitest": "^5.1.2"
+  }
+}
