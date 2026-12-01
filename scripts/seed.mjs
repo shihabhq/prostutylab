@@ -79,37 +79,54 @@ try {
   const byKey = {};
   const letters = ["ক", "খ", "গ", "ঘ", "ঙ", "চ"];
   void letters;
-  for (const item of allQuestions) {
-    const [subject, chapter] = item.key.split("/");
-    const stem = markupToRich(item.stem);
-    const expl = markupToRich(item.explanation);
-    const seedKey = `${item.key}#${item.index}`;
-    const existing = await one("select id from public.questions where seed_key = $1", [seedKey]);
-    const vals = [subjId[subject], chId[`${subject}/${chapter}`], topicId[item.key], item.difficulty, stem.json, stem.html, stem.text,
-      expl.json, expl.html, expl.text, item.public, contentHash(stem.text), seedKey];
-    let id;
-    if (existing) {
-      id = existing.id;
-      await q(`update public.questions set subject_id=$1, chapter_id=$2, topic_id=$3, difficulty=$4::public.difficulty, stem_json=$5, stem_html=$6, stem_text=$7,
-               explanation_json=$8, explanation_html=$9, explanation_text=$10, is_public_sample=$11, content_hash=$12, source_kind='seed_ai' where id=$13`,
-        [...vals.slice(0, 12), id]);
-      await q("update public.question_options set is_correct=false where question_id=$1", [id]);
-    } else {
-      id = (await one(`insert into public.questions(subject_id,chapter_id,topic_id,difficulty,stem_json,stem_html,stem_text,explanation_json,explanation_html,explanation_text,
-               is_public_sample,content_hash,seed_key,source_kind,review_status)
-               values ($1,$2,$3,$4::public.difficulty,$5,$6,$7,$8,$9,$10,$11,$12,$13,'seed_ai','needs_review') returning id`, vals)).id;
-    }
-    for (let i = 0; i < item.options.length; i++) {
-      const o = markupToRich(item.options[i]);
-      await q(`insert into public.question_options(question_id,position,content_json,content_html,content_text,is_correct)
-               values ($1,$2,$3,$4,$5,$6)
-               on conflict (question_id,position) do update set content_json=excluded.content_json, content_html=excluded.content_html, content_text=excluded.content_text`,
-        [id, i + 1, o.json, o.html, o.text, false]);
-    }
-    await q("update public.question_options set is_correct = true where question_id=$1 and position=$2", [id, item.correct + 1]);
-    (byKey[item.key] ??= []).push(id);
-    (qIds[subject] ??= []).push(id);
-    bump("questions");
+  // Batched: 4 round trips per 60 questions instead of ~8 per question.
+  const CHUNK = 60;
+  for (let start = 0; start < allQuestions.length; start += CHUNK) {
+    const chunk = allQuestions.slice(start, start + CHUNK);
+    const params = [];
+    const rows = chunk.map((item) => {
+      const [subject, chapter] = item.key.split("/");
+      const stem = markupToRich(item.stem);
+      const expl = markupToRich(item.explanation);
+      const base = params.length;
+      params.push(subjId[subject], chId[`${subject}/${chapter}`], topicId[item.key], item.difficulty, stem.json, stem.html, stem.text,
+        expl.json, expl.html, expl.text, item.public, contentHash(stem.text), `${item.key}#${item.index}`);
+      return `(${Array.from({ length: 13 }, (_, i) => `$${base + i + 1}`).join(",").replace(`$${base + 4}`, `$${base + 4}::public.difficulty`)},'seed_ai','needs_review')`;
+    });
+    const res = await q(
+      `insert into public.questions(subject_id,chapter_id,topic_id,difficulty,stem_json,stem_html,stem_text,explanation_json,explanation_html,explanation_text,
+         is_public_sample,content_hash,seed_key,source_kind,review_status)
+       values ${rows.join(",")}
+       on conflict (seed_key) do update set subject_id=excluded.subject_id, chapter_id=excluded.chapter_id, topic_id=excluded.topic_id, difficulty=excluded.difficulty,
+         stem_json=excluded.stem_json, stem_html=excluded.stem_html, stem_text=excluded.stem_text, explanation_json=excluded.explanation_json,
+         explanation_html=excluded.explanation_html, explanation_text=excluded.explanation_text, is_public_sample=excluded.is_public_sample,
+         content_hash=excluded.content_hash, source_kind='seed_ai'
+       returning id, seed_key`, params);
+    const idBySeed = new Map(res.rows.map((r) => [r.seed_key, r.id]));
+    const ids = chunk.map((item) => idBySeed.get(`${item.key}#${item.index}`));
+
+    await q("update public.question_options set is_correct=false where question_id = any($1::uuid[]) and is_correct", [ids]);
+    const op = [];
+    const orows = [];
+    chunk.forEach((item, ci) => item.options.forEach((text, i) => {
+      const o = markupToRich(text);
+      const b = op.length;
+      op.push(ids[ci], i + 1, o.json, o.html, o.text);
+      orows.push(`($${b + 1},$${b + 2},$${b + 3},$${b + 4},$${b + 5})`);
+    }));
+    await q(
+      `insert into public.question_options(question_id,position,content_json,content_html,content_text)
+       values ${orows.join(",")}
+       on conflict (question_id,position) do update set content_json=excluded.content_json, content_html=excluded.content_html, content_text=excluded.content_text`, op);
+    await q(
+      `update public.question_options o set is_correct = true from unnest($1::uuid[], $2::int[]) as t(qid,pos) where o.question_id = t.qid and o.position = t.pos`,
+      [ids, chunk.map((item) => item.correct + 1)]);
+    chunk.forEach((item, ci) => {
+      const subject = item.key.split("/")[0];
+      (byKey[item.key] ??= []).push(ids[ci]);
+      (qIds[subject] ??= []).push(ids[ci]);
+      bump("questions");
+    });
   }
 
   // ---- instructor ----
@@ -217,7 +234,9 @@ try {
     const sSlug = `${subject}-${slug}-practice`;
     if (freeSlugs.has(sSlug)) continue;
     const subjName = subjects.find((s) => s.slug === subject).name_bn;
-    await upsertSet({ slug: sSlug, title: `${subjName}: ${name_bn} — অনুশীলন সেট`, kind: "chapter", access: "subscription", status: "published", selection: "fixed",
+    await upsertSet({ slug: sSlug, title: `${subjName}: ${name_bn} — অনুশীলন সেট`, kind: "chapter", access: "subscription", status: "published",
+      // big chapters draw 20 random questions per attempt; small ones are a fixed list
+      selection: ids.length > 30 ? "random_from_scope" : "fixed", count: ids.length > 30 ? 20 : undefined,
       subject: subjId[subject], chapter: chId[`${subject}/${slug}`], ids });
   }
   for (const b of batches) {

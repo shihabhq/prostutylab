@@ -1,23 +1,36 @@
+import { markupToRich, contentHash } from "../../shared/rich.ts";
 import { physics, chemistry, biology } from "./questions-science.mjs";
 import { higherMath, english, gk } from "./questions-math-lang-gk.mjs";
+import { physicsGenerated } from "./gen/physics.mjs";
+import { chemistryGenerated } from "./gen/chemistry.mjs";
+import { mathGenerated } from "./gen/math.mjs";
 
-const groups = [physics, chemistry, higherMath, biology, english, gk];
+// Hand-written groups come before generated ones for the same key, so existing question indexes (seed keys) never shift.
+const groups = [physics, physicsGenerated, chemistry, chemistryGenerated, higherMath, mathGenerated, biology, english, gk];
 const DIFF = { e: "easy", m: "medium", h: "hard" };
 
 /** Flattened list: { key, index, stem, options, correct, explanation, public, difficulty } */
 let counter = 0;
+const seq = {};
 /** Rotate options so the stored position of the correct answer is spread evenly (students still get per-attempt shuffling). */
-function balance(options, correct) {
+function balance(options, correct, id) {
   const n = options.length;
-  const target = counter++ % n;
+  let h = 2166136261;
+  for (const ch of id) h = Math.imul(h ^ ch.charCodeAt(0), 16777619);
+  const target = (h >>> 0) % n; // stable per question, so re-seeding never reshuffles existing questions
   const shift = (target - correct + n) % n;
   return { options: options.map((_, i) => options[(i - shift + n) % n]), correct: target };
 }
 
+const seenStems = new Set();
+const norm = (s) => contentHash(markupToRich(s).text);
+
 export const allQuestions = groups.flatMap((g) =>
   Object.entries(g).flatMap(([key, items]) =>
-    items.map(([stem, opts, corr, explanation, flags = ""], index) => {
-      const { options, correct } = balance(opts, corr);
+    items.filter(([stem]) => { const k = norm(stem); if (seenStems.has(k)) return false; seenStems.add(k); return true; }) // first occurrence wins
+    .map(([stem, opts, corr, explanation, flags = ""]) => {
+      const index = (seq[key] = (seq[key] ?? -1) + 1);
+      const { options, correct } = balance(opts, corr, `${key}#${index}`);
       return {
       key, index, stem, options, correct, explanation,
       public: flags.includes("P"),
