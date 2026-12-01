@@ -36,6 +36,12 @@ export function PricingModal({ open, onClose, ctx }: { open: boolean; onClose: (
   function submit() {
     if (!choice) return;
     setError(null);
+    if (choice.type === "plan") {
+      // Subscription: no request form, just open WhatsApp with a ready message
+      window.open(waLink(ctx.whatsapp, bn.pricing.waSubText(choice.name, formatPrice(choice.price))), "_blank", "noopener,noreferrer");
+      onClose();
+      return;
+    }
     start(async () => {
       const res = await createPurchaseRequest({
         item_type: choice.type,

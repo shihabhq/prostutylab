@@ -4,9 +4,12 @@ import { higherMath, english, gk } from "./questions-math-lang-gk.mjs";
 import { physicsGenerated } from "./gen/physics.mjs";
 import { chemistryGenerated } from "./gen/chemistry.mjs";
 import { mathGenerated } from "./gen/math.mjs";
+import { biologyMore, humanPhysiology, ecologyMicro } from "./questions-biology-more.mjs";
+import { englishGenerated } from "./gen/english.mjs";
+import { gkGenerated } from "./gen/gk.mjs";
 
 // Hand-written groups come before generated ones for the same key, so existing question indexes (seed keys) never shift.
-const groups = [physics, physicsGenerated, chemistry, chemistryGenerated, higherMath, mathGenerated, biology, english, gk];
+const groups = [physics, physicsGenerated, chemistry, chemistryGenerated, higherMath, mathGenerated, biology, biologyMore, humanPhysiology, ecologyMicro, english, englishGenerated, gk, gkGenerated];
 const DIFF = { e: "easy", m: "medium", h: "hard" };
 
 /** Flattened list: { key, index, stem, options, correct, explanation, public, difficulty } */

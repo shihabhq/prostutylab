@@ -41,8 +41,8 @@ Last updated at the end of the first full build. Legend: ✅ done and verified �
 - [x] Worker route tested (auth, claim, failure handling). A real delivery to an inbox was not sent from this session
 
 ## Phase 8: Content and assets ⚠️
-- [x] Taxonomy (10 subjects, 39 chapters, 38 topics with questions), **180** original questions (all `seed_ai` / `needs_review`; 21% public samples; correct-option positions balanced), 7 batches, 7 scheduled exams, 45 practice sets, 4 guides, 2 prep hubs, plan, settings. Validator: `npm run validate-questions`
-- [ ] ⚠️ The spec asked for 250–300 questions. 180 were written because accuracy mattered more than volume; more can be added through the admin bulk import
+- [x] Taxonomy (10 subjects, 46 chapters, 50 topics, all with questions), **1,670** original questions (all `seed_ai` / `needs_review`; correct-option positions balanced): Physics ~392, Chemistry ~291, Higher Math ~309, Biology, English, GK. Most numeric questions are computed in code (`supabase/seed/gen/*`); the rest are hand-written. 7 batches, 7 scheduled exams, 53 practice sets, 4 guides, 2 prep hubs, plan, settings. Validator: `npm run validate-questions`
+- [ ] Question bank still needs staff review (`needs_review`) and more volume per subject; use admin bulk import or add generators. Buying a subscription now opens WhatsApp directly (no popup); batches still use the purchase-request modal. Admin → Settings must have the WhatsApp number set.
 - [ ] ⚠️ Image generation: the Gemini key is valid but the free tier returns a quota error for image models. Banners use the SVG pattern; prompts are in `docs/image-prompts.md`
 
 ## Phase 9: Quality ⚠️

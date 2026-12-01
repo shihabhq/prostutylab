@@ -163,6 +163,7 @@ export const bn = {
     batchVsSub: "ব্যাচ বনাম সাবস্ক্রিপশন",
     batchPoints: ["একটি নির্দিষ্ট ব্যাচের সব পরীক্ষা ও অনুশীলন সেট", "ব্যাচের WhatsApp কমিউনিটি", "ফলাফল, র‍্যাঙ্ক ও মেধাতালিকা"],
     subPoints: ["সব ব্যাচ ও সব কুইজ", "কাস্টম কুইজ বিল্ডার", "মেয়াদ বাড়ালে আগের মেয়াদের পর থেকে যোগ হয়"],
+    waSubText: (item: string, price: string) => `আসসালামু আলাইকুম, আমি ProstutyLab-এ "${item}" (${price}) কিনতে চাই।`,
     waText: (item: string, price: string, code: string) =>
       `আসসালামু আলাইকুম, আমি ProstutyLab-এ "${item}" (${price}) কিনতে চাই। রিকোয়েস্ট কোড: ${code}`,
   },

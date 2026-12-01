@@ -1,10 +1,10 @@
 import { bn } from "@/i18n/bn";
 import { getBatches, getPlans, getSettings } from "@/lib/data";
 import { buildMetadata, breadcrumbLd, faqLd } from "@/lib/seo";
-import { getPricingContext } from "@/lib/pricing";
 import { Breadcrumbs, Card, Container, Section } from "@/components/ui/primitives";
-import { BuyButton } from "@/components/purchase/buy-button";
-import { LinkButton } from "@/components/ui/button";
+import { MessageCircle } from "lucide-react";
+import { waLink } from "@/lib/site";
+import { LinkButton, buttonStyles } from "@/components/ui/button";
 import { JsonLd } from "@/components/json-ld";
 import { FAQ } from "@/content/faq";
 import { formatNumber, formatPrice } from "@/shared/format";
@@ -17,7 +17,7 @@ export const metadata = buildMetadata({
 });
 
 export default async function PricingPage() {
-  const [plans, batches, settings, ctx] = await Promise.all([getPlans(), getBatches(), getSettings(), getPricingContext()]);
+  const [plans, batches, settings] = await Promise.all([getPlans(), getBatches(), getSettings()]);
   const open = batches.filter((b) => b.status === "published" && b.enrollment_open);
   return (
     <Section>
@@ -48,7 +48,17 @@ export default async function PricingPage() {
             <p className="mt-1 text-ink-600">{bn.pricing.monthlyDesc}</p>
             {plans.map((p) => <p key={p.id} className="mt-3 font-heading text-3xl font-bold text-brand-800">{formatPrice(p.price_bdt)}<span className="text-base font-normal text-ink-600"> / {formatNumber(p.duration_days)} দিন</span></p>)}
             <ul className="mt-4 space-y-2">{bn.pricing.subPoints.map((p) => <li key={p}>✓ {p}</li>)}</ul>
-            <div className="mt-auto pt-5">{plans.length ? <BuyButton ctx={{ ...ctx, batch: null }} label="সাবস্ক্রিপশন কিনুন" size="lg" /> : <p className="text-ink-600">শীঘ্রই আসছে।</p>}</div>
+            <div className="mt-auto pt-5">
+              {plans.length && settings.admin_whatsapp ? (
+                <a
+                  href={waLink(settings.admin_whatsapp, bn.pricing.waSubText(plans[0].name_bn, formatPrice(plans[0].price_bdt)))}
+                  target="_blank" rel="noopener noreferrer"
+                  className={buttonStyles({ variant: "whatsapp", size: "lg" })}
+                >
+                  <MessageCircle className="size-5" aria-hidden />সাবস্ক্রিপশন কিনুন
+                </a>
+              ) : <p className="text-ink-600">শীঘ্রই আসছে।</p>}
+            </div>
           </Card>
         </div>
 
