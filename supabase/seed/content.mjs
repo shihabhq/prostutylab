@@ -101,8 +101,16 @@ export const batches = [
   },
   {
     slug: "medical-admission-prep", title_bn: "মেডিকেল ভর্তি প্রস্তুতি ব্যাচ", title_en: "Medical Admission Preparation Batch", category: "medical",
-    status: "coming_soon", price_bdt: 1299, total_exams: 0, sort_order: 40, subtitle: "মেডিকেল ভর্তি পরীক্ষার MCQ প্রস্তুতি — শীঘ্রই আসছে",
-    highlights: [], description: [{ p: "মেডিকেল ভর্তির জন্য জীববিজ্ঞান, রসায়ন, পদার্থবিজ্ঞান ও ইংরেজির ব্যাচ প্রস্তুত হচ্ছে।" }], faq: faqCommon, curriculum: [], exams: [], practice: [],
+    status: "published", price_bdt: 1299, compare_at_price_bdt: null, total_exams: 4, is_featured: true, sort_order: 40,
+    subtitle: "বিগত বছরের মেডিকেল ও ডেন্টাল প্রশ্ন, সমাধান ও মডেল টেস্ট",
+    highlights: ["২০১৬-১৭ থেকে ২০২৫-২৬ সালের মেডিকেল ভর্তি পরীক্ষার প্রশ্ন", "প্রতিটি প্রশ্নের বাংলা সমাধান", "৪টি নির্ধারিত মডেল টেস্ট", "ফলাফল, র‍্যাঙ্ক ও মেধাতালিকা"],
+    description: [{ p: "মেডিকেল ও ডেন্টাল ভর্তি পরীক্ষায় বিগত বছরগুলোতে আসা প্রশ্ন দিয়ে সাজানো ব্যাচ। প্রতিটি প্রশ্নপত্র আলাদাভাবে অনুশীলন করতে পারবে এবং জমা দেওয়ার সঙ্গে সঙ্গে সমাধান দেখবে।" }, { p: "ভুল ছাপা, একাধিক সঠিক উত্তর বা এখন আর প্রাসঙ্গিক নয় এমন প্রশ্ন বাদ দেওয়া হয়েছে।" }, { p: disclaimer }],
+    faq: faqCommon,
+    curriculum: [1, 2, 3, 4].map((n) => ({ title: `মডেল টেস্ট ${"০১২৩৪"[n]}`, description: "জীববিজ্ঞান, রসায়ন, পদার্থবিজ্ঞান, ইংরেজি ও সাধারণ জ্ঞান", exam: `model-test-${n}` })),
+    exams: [1, 2, 3, 4].map((n) => ({ slug: `model-test-${n}`, title: `মেডিকেল ভর্তি মডেল টেস্ট ${"০১২৩৪"[n]}`, dayOffset: n * 7 + 2, duration: 60, past: true,
+      subjects: [["biology", 30], ["chemistry", 25], ["physics", 20], ["english", 15], ["general-knowledge-bangladesh", 10]],
+      syllabus: "বিগত বছরের প্রশ্ন থেকে: জীববিজ্ঞান, রসায়ন, পদার্থবিজ্ঞান, ইংরেজি ও সাধারণ জ্ঞান।" })),
+    practice: [["biology", 20], ["chemistry", 20], ["physics", 20], ["english", 20]],
   },
   {
     slug: "hsc-mcq-model-test", title_bn: "HSC MCQ মডেল টেস্ট ব্যাচ", title_en: "HSC MCQ Model Test Batch", category: "hsc",
