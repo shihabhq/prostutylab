@@ -1,0 +1,57 @@
+@slug ju-c-2018-19-b
+@title জাবি C ইউনিট ২০১৮-১৯ (প্রশ্নপত্র ২)
+@label জাবি C ইউনিট ২০১৮-১৯
+@year 2018
+@batch ju-c-unit-prep
+3 ¦ bn.lit ¦ ‘হেই সামালো ধান হো/কাস্তেটা দাও শান হো’ গানটির রচয়িতা কে? ¦ শচীন দেববর্মণ ;; হেমন্ত মুখোপাধ্যায় ;; সলিল চৌধুরী ;; হেমাঙ্গ বিশ্বাস ¦ c ¦ তেভাগা আন্দোলনের গান।
+5 ¦ bn.lit ¦ ‘রুষিলা বাসবত্রাস’—এখানে ‘বাসব’ কে? ¦ বিভীষণ ;; লক্ষ্মণ ;; মেঘনাদ ;; ইন্দ্র ¦ d ¦ ইন্দ্র যাকে ভয় পান, সেই মেঘনাদকে বলা হয় বাসবত্রাস।
+7 ¦ bn.lit ¦ উত্তম পুরুষে কাহিনি বর্ণিত হয়েছে কোন রচনায়? ¦ লালসালু ;; আহ্বান ;; মাসি-পিসি ;; রেইনকোট ¦ b ¦ বিভূতিভূষণের গল্পে কথক গ্রামে ফিরে বুড়ির কথা বলেন।
+8 ¦ bn.lit ¦ ‘অতীত হঠাৎ হানা দেয় মানুষের বন্ধ দরোজায়।’ উক্তিটি কোন রচনার? ¦ ফেব্রুয়ারি ১৯৬৯ ;; জাদুঘরে কেন যাব ;; আমি কিংবদন্তির কথা বলছি ;; নূরলদীনের কথা মনে পড়ে যায় ¦ d ¦ কবি সৈয়দ শামসুল হক।
+10 ¦ bn.lit ¦ আল মাহমুদ সম্পাদিত পত্রিকা কোনটি? ¦ দৈনিক গণবাণী ;; দৈনিক বাংলা ;; দৈনিক গণকণ্ঠ ;; দৈনিক বাংলার বাণী ¦ c ¦ স্বাধীনতার পরে প্রকাশিত পত্রিকা।
+11 ¦ bn.usage ¦ Honorary শব্দের বাংলা পরিভাষা কোনটি? ¦ সম্মানিত ;; অবৈতনিক ;; স্নাতক সম্মান ;; বৈতনিক ¦ b ¦ বিনা বেতনে দায়িত্ব পালন। ¦ e
+12 ¦ bn.voc ¦ ‘মুকুল’ শব্দের সমার্থক নয় কোনটি — ¦ কুঁড়ি ;; কোরক ;; জালক ;; পাদপ ¦ d ¦ পাদপ অর্থ গাছ।
+13 ¦ bn.voc ¦ ‘শাক্ত’ শব্দের বিপরীতার্থক কোনটি — ¦ সংযত ;; দুর্বল ;; বৈষ্ণব ;; শৈব ¦ c ¦ শাক্ত শক্তির উপাসক, বৈষ্ণব বিষ্ণুর।
+14 ¦ bn.usage ¦ কোন বানানটি শুদ্ধ? ¦ দ্বিপবাসিনী ;; দ্বীপবাসীনী ;; দ্বিপবাসীনী ;; দ্বীপবাসিনী ¦ d ¦ দ্বীপ-এ ঈ, স্ত্রীবাচক -বাসিনী-তে ই। ¦ e
+15 ¦ bn.gram ¦ ‘ণিচ্ + অন্ত = ণিজন্ত’ কোন সন্ধির দৃষ্টান্ত? ¦ স্বরসন্ধি ;; নিপাতনে সিদ্ধ স্বরসন্ধি ;; ব্যঞ্জনসন্ধি ;; বিসর্গসন্ধি ¦ c ¦ চ্ + অ মিলে জ্। ¦ e
+16 ¦ mn.anal ¦ Statement: Soldiers serve their country. Conclusions: I. those who serve their country are soldiers. II. Some men who are soldiers serve their country. ¦ Only conclusion I follows ;; Only conclusion II follows ;; Both conclusions follow ;; Neither conclusion follows ¦ b ¦ সৈনিক ছাড়াও অন্যরা দেশের সেবা করতে পারে।
+19 ¦ mn.anal ¦ Statement: Every library has books. Conclusions: I. Books are found only in libraries. II. Libraries are meant for books only. ¦ Only conclusion I follows ;; Only conclusion II follows ;; Both conclusions follow ;; Neither conclusion follows ¦ d ¦ বই অন্য জায়গায়ও থাকে, গ্রন্থাগারে অন্য জিনিসও থাকে।
+20 ¦ mn.anal ¦ Jen took 50% of a cash prize and spent 3/5 of what he took. Ken took 40% of the prize and spent 3/4 of what he took. Who spent more? ¦ Jen ;; Ken ;; They spent the same amount ;; It cannot be determined ¦ c ¦ Jen 50% × 3/5 = 30%, Ken 40% × 3/4 = 30%। ¦ P
+21 ¦ mn.anal ¦ If 1 < x < 3, Quantity A is x and Quantity B is 2x. Which is correct? ¦ Quantity A is greater ;; Quantity B is greater ;; Both quantities are equal ;; It is impossible to determine ¦ b ¦ x ধনাত্মক, তাই 2x বড়। ¦ e
+22 ¦ mn.anal ¦ Shimul finished behind Murad but before Suman. Maruf finished behind Suman but before Ripon. Who stood first? ¦ Suman ;; Shimul ;; Murad ;; Maruf ¦ c ¦ ক্রম: মুরাদ, শিমুল, সুমন, মারুফ, রিপন।
+23 ¦ mn.anal ¦ If 2 = 0, 3 = 3 and 4 = 8, then 7 = ? ¦ 15 ;; 21 ;; 30 ;; 35 ¦ d ¦ সূত্র n(n − 2)।
+24 ¦ mn.anal ¦ ধারাটির পরের সংখ্যা কোনটি? ৪, ১২, ২৪, ৭২, ১৪৪, ____ ¦ ৪৩২ ;; ৪২৮ ;; ২৯২ ;; ২৮৮ ¦ a ¦ পালাক্রমে ৩ ও ২ দিয়ে গুণ। ¦ e
+27 ¦ gkb.state ¦ What was the subject of the 13th amendment to the constitution of Bangladesh? ¦ Abolition of caretaker government ;; Establishment of caretaker government ;; Return to parliamentary democracy ;; Reserved seats for women ¦ b ¦ ১৯৯৬ সালে, পঞ্চদশ সংশোধনীতে বাতিল হয়।
+28 ¦ gki.ev ¦ The Annan Commission (2016–17) was related to the — ¦ Qatar diplomatic crisis ;; Syria crisis ;; Rohingya refugee crisis ;; Palestine crisis ¦ c ¦ রাখাইন রাজ্য নিয়ে কফি আনান কমিশন।
+29 ¦ gki.ev ¦ UNESCO declared 21 February International Mother Language Day at its ____ General Conference. ¦ 29th ;; 30th ;; 31st ;; 32nd ¦ b ¦ ১৯৯৯ সালের ১৭ নভেম্বর, প্যারিসে।
+32 ¦ gki.cap ¦ The McMahon Line lies between — ¦ India and Pakistan ;; India and China ;; North and South Korea ;; USA and Mexico ¦ b ¦ ১৯১৪ সালের সিমলা চুক্তিতে নির্ধারিত।
+33 ¦ gki.civ ¦ Which country was the first to use nuclear weapons in war? ¦ USA ;; USSR ;; France ;; United Kingdom ¦ a ¦ ১৯৪৫ সালে জাপানে। ¦ e
+34 ¦ gki.civ ¦ The Balfour Declaration was announced in — ¦ 1914 ;; 1915 ;; 1916 ;; 1917 ¦ d ¦ ফিলিস্তিনে ইহুদি আবাসভূমির প্রতি ব্রিটিশ সমর্থন।
+36 ¦ gkb.hist ¦ ‘মালজামিনি প্রথা’র প্রবর্তক কে? ¦ মুর্শিদকুলী খান ;; শায়েস্তা খান ;; শের শাহ ;; আলীবর্দী খান ¦ a ¦ রাজস্ব আদায়ে ইজারাদার নিয়োগ করেন।
+37 ¦ gkb.hist ¦ চন্দননগরে কুঠি স্থাপন করে কারা? ¦ ফরাসি বণিক ;; ইংরেজ বণিক ;; পর্তুগিজ বণিক ;; দিনেমার বণিক ¦ a ¦ হুগলি নদীর তীরে।
+39 ¦ gkb.hist ¦ ৬ দফা অনুযায়ী কেন্দ্রীয় সরকারের হাতে থাকবে কোন বিষয়? ¦ প্রতিরক্ষা ও মুদ্রা ;; বৈদেশিক বিষয় ও মুদ্রা ;; প্রতিরক্ষা ও রাজস্ব ;; প্রতিরক্ষা ও বৈদেশিক বিষয় ¦ d ¦ বাকি সব বিষয় প্রদেশের হাতে। ¦ P
+41 ¦ gki.civ ¦ রোবসপিয়ার কোন বিপ্লবের নেতা ছিলেন? ¦ ফরাসি ;; জুলাই ;; আগস্ট ;; অক্টোবর ¦ a ¦ ‘ত্রাসের রাজত্ব’-এর প্রধান নেতা।
+44 ¦ gkb.hist ¦ ১৯৭১ সালের মার্চে অস্ত্রবোঝাই ‘সোয়াত’ জাহাজ কোথায় ছিল? ¦ মোংলা বন্দরে ;; করাচি বন্দরে ;; কলকাতা বন্দরে ;; চট্টগ্রাম বন্দরে ¦ d ¦ জাহাজটি পাকিস্তানি অস্ত্র নিয়ে এসেছিল।
+45 ¦ gkb.state ¦ ঢাকা মেট্রোরেল (MRT-6) প্রকল্পে প্রধান ঋণদাতা কে? ¦ আইএমএফ ;; জাইকা ;; বিশ্বব্যাংক ;; এশিয়ান উন্নয়ন ব্যাংক ¦ b ¦ বাংলাদেশ সরকারের সঙ্গে জাপানি ঋণ সহায়তা।
+46 ¦ gkb.hist ¦ Who was I-tsing? ¦ A 7th-century ruler of Bengal ;; King of Harikela ;; A king of Samatata ;; A 7th-century traveller ¦ d ¦ চীনা বৌদ্ধ পরিব্রাজক।
+49 ¦ mn.anal ¦ Rothi is 4 times as old as Sujoy and 1.5 times as old as Sumi. How many times Sujoy's age is Sumi's age? ¦ $\frac38$ ;; $2\frac23$ ;; $3\frac34$ ;; $12$ ¦ b ¦ 4S = 1.5M, তাই M = 8S/3।
+50 ¦ gki.cap ¦ Which planet looks reddish in the night sky? ¦ Mercury ;; Venus ;; Earth ;; Mars ¦ d ¦ মাটিতে আয়রন অক্সাইড আছে। ¦ e
+51 ¦ gkb.hist ¦ Birshreshtho Mohammad Ruhul Amin was born in the district of — ¦ Noakhali ;; Dhaka ;; Bhola ;; Narail ¦ a ¦ বাগপাঁচড়া গ্রামে।
+53 ¦ gkb.hist ¦ Present Chattogram was included in the ancient janapada of — ¦ Samatata ;; Pundra ;; Vanga ;; Harikela ¦ d ¦ সিলেটও এই জনপদের অংশ ধরা হয়। ¦ e
+54 ¦ gki.cap ¦ Vienna, Budapest and Belgrade lie on the river — ¦ Volga ;; Rhone ;; Rhine ;; Danube ¦ d ¦ ভলগার পর ইউরোপের দ্বিতীয় দীর্ঘতম নদী।
+55 ¦ gki.cap ¦ In which city is ‘Red Square’ located? ¦ Moscow ;; Paris ;; New York ;; London ¦ a ¦ ক্রেমলিনের পাশে। ¦ e
+58 ¦ en.word ¦ Which is NOT true about a novel? ¦ It is an extended work of prose fiction ;; It is limited to a single effect ;; Its magnitude allows greater complication of plot ;; Novels may have any kind of plot form ¦ b ¦ একক প্রভাব ছোটগল্পের বৈশিষ্ট্য।
+59 ¦ en.word ¦ She looked bloated, like a body long ____ in motionless water, and of that ____ hue. ¦ aloft, robust ;; immersed, ruddy ;; atop, pellucid ;; submerged, pallid ¦ d ¦ পানিতে ডুবে থাকা দেহ ফ্যাকাশে হয়।
+61 ¦ en.ows ¦ Who is the author of the novel ‘Beloved’? ¦ Toni Morrison ;; Zadie Smith ;; Kazuo Ishiguro ;; John Donne ¦ a ¦ ১৯৮৭ সালের উপন্যাস।
+62 ¦ en.prep ¦ The path leads ____ the main road. ¦ in ;; on ;; across ;; onto ¦ d ¦ এক পথ থেকে অন্য পথে ওঠা।
+63 ¦ en.word ¦ Which word rhymes with ‘niche’ (pronounced ‘neesh’)? ¦ Leash ;; Neigh ;; Ray ;; Cliche ¦ a ¦ niche-এর এক উচ্চারণ ‘নিশ’।
+64 ¦ en.syn ¦ Which word is most nearly similar to ‘importune’? ¦ Exhibit ;; Pester ;; Visit ;; Console ¦ b ¦ বারবার অনুরোধে বিরক্ত করা।
+65 ¦ en.word ¦ diamond : baseball :: court : ____ ¦ poker ;; jury ;; grass ;; squash ¦ d ¦ খেলার মাঠ ও খেলার সম্পর্ক।
+67 ¦ en.word ¦ Impromptu : Rehearsal :: ____ ¦ Numerical: Calculation ;; Offhand: Premeditation ;; Practiced: Technique ;; Makeshift: Whim ¦ b ¦ দুটিতেই প্রস্তুতির অভাব। ¦ h
+69 ¦ en.idiom ¦ ‘Hot potato’ means — ¦ The most popular item ;; a difficult or controversial topic ;; The most recent trend before it becomes old ;; A bad-tempered person ¦ b ¦ যে বিষয় কেউ হাতে নিতে চায় না। ¦ e
+70 ¦ en.word ¦ A memorandum (memo) is a brief written communication mainly for — ¦ internal use ;; informing customers ;; external use ;; notifying shareholders ¦ a ¦ প্রতিষ্ঠানের ভেতরে পাঠানো হয়। ¦ e
+71 ¦ gkb.hist ¦ ____ is known as the birthplace of the Bangladesh Awami League. ¦ Rose Garden ;; Suhrawardy Udyan ;; Osmani Udyan ;; Baldha Garden ¦ a ¦ ১৯৪৯ সালের ২৩ জুন, ঢাকার টিকাটুলীতে।
+75 ¦ gki.civ ¦ Hindu College, Calcutta was founded in — ¦ 1800 ;; 1817 ;; 1824 ;; 1857 ¦ b ¦ পরে প্রেসিডেন্সি কলেজ হয়।
+77 ¦ gki.civ ¦ The film ‘A.I. Artificial Intelligence’ was directed by — ¦ Ridley Scott ;; James Cameron ;; Steven Spielberg ;; Christopher Nolan ¦ c ¦ ২০০১ সালে মুক্তি পায়।
+78 ¦ gki.civ ¦ ‘Imagination is more important than knowledge’ is a statement by — ¦ Bertrand Russell ;; Shakespeare ;; Albert Einstein ;; Wordsworth ¦ c ¦ ১৯২৯ সালের এক সাক্ষাৎকারে। ¦ e
+79 ¦ gkb.geo ¦ The Garo people mainly live in the ____ region. ¦ Rangpur ;; Mymensingh ;; Chittagong ;; Faridpur ¦ b ¦ গারো পাহাড়ের পাদদেশে। ¦ e
+80 ¦ gkb.state ¦ The Rooppur Nuclear Power Plant is designed to generate ____ of electricity. ¦ 1,200 megawatts ;; 2,400 megawatts ;; 3,600 megawatts ;; 4,800 megawatts ¦ b ¦ ১২০০ মেগাওয়াটের দুটি ইউনিট।

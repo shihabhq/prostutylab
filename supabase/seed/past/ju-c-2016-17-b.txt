@@ -1,0 +1,69 @@
+@slug ju-c-2016-17-b
+@title জাবি C ইউনিট ২০১৬-১৭ (প্রশ্নপত্র ২)
+@label জাবি C ইউনিট ২০১৬-১৭
+@year 2016
+@batch ju-c-unit-prep
+1 ¦ bn.gram ¦ কোনটি উচ্চ-মধ্য পশ্চাৎ স্বরধ্বনি? ¦ এ ;; ও ;; অ্যা ;; অ ¦ b ¦ উচ্চারণে জিভের পেছন উঁচু হয়, ঠোঁট গোল।
+3 ¦ bn.gram ¦ কোনটিতে মন্দ অর্থে উপসর্গ প্রযুক্ত হয়েছে? ¦ প্রতিশোধ ;; উপপতি ;; পরিপন্থি ;; অতিকায় ¦ b ¦ অতিকায়-এ অর্থ বড়।
+4 ¦ bn.voc ¦ কোন জোড়টি ‘দ্রুম’ শব্দের সমার্থক? ¦ তরু, মঞ্জুরি ;; বৃক্ষ, অম্বুদ ;; পাদপ, বিটপি ;; কানন, পাদপ ¦ c ¦ দ্রুম অর্থ গাছ। অম্বুদ মেঘ, কানন বন।
+5 ¦ bn.usage ¦ কোন গুচ্ছের শব্দগুলো অভিধানের ক্রম অনুযায়ী সাজানো? ¦ নির্দোষ, নির্দ্বন্দ্ব, নির্দ্বিধ ;; নির্দ্বন্দ্ব, নির্দোষ, নির্দ্বিধ ;; নির্দ্বিধ, নির্দোষ, নির্দ্বন্দ্ব ;; নির্দোষ, নির্দ্বিধ, নির্দ্বন্দ্ব ¦ a ¦ স্বরযুক্ত দো আগে, যুক্তাক্ষর দ্ব পরে। ¦ h
+7 ¦ bn.lit ¦ কোন গুচ্ছের সবগুলো গ্রন্থ কাজী নজরুল ইসলামের নয়? ¦ অগ্নি-বীণা, সাম্যবাদী, মৃত্যুক্ষুধা ;; বিষের বাঁশি, সর্বহারা, রিক্তের বেদন ;; সিন্ধু-হিন্দোল, কুহেলিকা, রুদ্র-মঙ্গল ;; চক্রবাক, ফাল্গুনী, ব্যথার দান ¦ d ¦ ‘ফাল্গুনী’ রবীন্দ্রনাথের নাটক।
+11 ¦ bn.lit ¦ ‘রেইনকোট’ গল্পে আমাদের বর্ষাকালের সঙ্গে কোন দেশের শীতকালের তুলনা করা হয়েছে? ¦ রাশিয়ার ;; কানাডায় ;; আমেরিকার ;; সাইবেরিয়ার ¦ a ¦ ‘জেনারেল উইন্টার’-এর মতো ‘জেনারেল মনসুন’।
+13 ¦ bn.usage ¦ ‘Glossary’ শব্দের বাংলা পরিভাষা কোনটি? ¦ গ্রন্থতালিকা ;; পুস্তক বিপণিকেন্দ্র ;; শব্দকোষ ;; ভূমিকা ¦ c ¦ বইয়ের শেষে শব্দার্থের তালিকা।
+14 ¦ bn.lit ¦ বিভূতিভূষণ বন্দ্যোপাধ্যায় কোথায় জন্মগ্রহণ করেন? ¦ ঘাটশিলায় ;; ব্যারাকপুরে ;; বারাসাতে ;; মুরারিপুরে ¦ d ¦ মাতুলালয়ে।
+15 ¦ bn.lit ¦ ‘সে’ গ্রন্থের রচয়িতা কে? ¦ বিভূতিভূষণ বন্দ্যোপাধ্যায় ;; মানিক বন্দ্যোপাধ্যায় ;; আখতারুজ্জামান ইলিয়াস ;; রবীন্দ্রনাথ ঠাকুর ¦ d ¦ নাতনিকে বলা আজগুবি গল্পের বই।
+18 ¦ en.syn ¦ A synonym of the word ‘hesitant’ is — ¦ Intent ;; keen ;; reluctant ;; desirous ¦ c ¦ দ্বিধাগ্রস্ত। ¦ e
+20 ¦ en.word ¦ The verb form of the word ‘wide’ is — ¦ Widen ;; Widely ;; Wider ;; Widest ¦ a ¦ -en যোগে verb হয়েছে। ¦ e
+21 ¦ en.idiom ¦ The phrase ‘take after’ means — ¦ contrast ;; oppose ;; mismatch ;; resemble ¦ d ¦ চেহারা বা স্বভাবে মা-বাবার মতো হওয়া।
+22 ¦ en.idiom ¦ ____, I enjoyed my time at college. ¦ By the by ;; By and large ;; By and by ;; Bye-bye ¦ b ¦ by and large = মোটের উপর।
+25 ¦ en.gram ¦ Would you mind ____ the window? ¦ to open ;; opening ;; open ;; to opening ¦ b ¦ mind-এর পরে gerund। ¦ e
+26 ¦ en.voice ¦ The passive form of ‘Do the task as directed’ is — ¦ Let the task is done as directed. ;; Let the task to be done as directed. ;; Let the task be done as directed. ;; Do the task as to be directed. ¦ c ¦ Let + object + be + V3।
+27 ¦ en.gram ¦ The reported speech of: He says to me, ‘You were not serious about the duty’ is — ¦ He tells me that I was not serious about the duty. ;; He tells me that he was not serious about the duty. ;; He says to me that he was not serious about the duty. ;; He says to me that you were not serious about the duty. ¦ a ¦ reporting verb present, তাই tense বদলায় না।
+28 ¦ en.gram ¦ To greet your friend on meeting at 10:30 pm, you will say — ¦ good night ;; good late night ;; good late evening ;; good evening ¦ d ¦ সাক্ষাতের সম্ভাষণ, বিদায়ের নয়।
+30 ¦ en.ows ¦ ‘The Merchant of Venice’ by William Shakespeare is a — ¦ story ;; essay ;; play ;; novel ¦ c ¦ শাইলক এর বিখ্যাত চরিত্র। ¦ e
+33 ¦ gkb.state ¦ The Speaker of the Parliament of Bangladesh is elected by — ¦ Members of Parliament ;; The cabinet ;; Prime Minister ;; Prime Minister and Leader of opposition ¦ a ¦ প্রথম বৈঠকেই নির্বাচন হয়। ¦ e
+34 ¦ gkb.hist ¦ How many police officers were killed in the Gulshan attack of 2016? ¦ 2 ;; 3 ;; 4 ;; 5 ¦ a ¦ রবিউল করিম ও সালাহউদ্দিন খান।
+35 ¦ gkb.hist ¦ In which year did China recognise Bangladesh? ¦ 1972 ;; 1973 ;; 1974 ;; 1975 ¦ d ¦ ৩১ আগস্ট।
+39 ¦ gki.cap ¦ What is the symbol of the US Republican Party? ¦ Donkey ;; Dog ;; Elephant ;; Kingfisher ¦ c ¦ গাধা ডেমোক্র্যাটদের। ¦ e
+40 ¦ gki.civ ¦ The speech ‘I Have a Dream’ was delivered by — ¦ Woodrow Wilson ;; Martin Luther King ;; John Milton ;; Bertrand Russell ¦ b ¦ ১৯৬৩ সালে ওয়াশিংটনে। ¦ e
+41 ¦ gki.media ¦ Fox News is a TV channel of which country? ¦ UK ;; USA ;; Germany ;; Australia ¦ b ¦ ১৯৯৬ সালে চালু। ¦ e
+43 ¦ gki.cap ¦ How many electoral votes are needed to be elected president of the USA? ¦ 250 ;; 265 ;; 290 ;; 270 ¦ d ¦ মোট 538টির অর্ধেকের বেশি।
+46 ¦ gki.ev ¦ What was the target year to achieve the MDGs? ¦ 2010 ;; 2015 ;; 2020 ;; 2025 ¦ b ¦ এরপর আসে SDG। ¦ e
+47 ¦ gki.ev ¦ What is START II? ¦ a TV drama serial ;; a strategic arms reduction treaty ;; a strategic business agreement ;; a space mission ¦ b ¦ যুক্তরাষ্ট্র ও রাশিয়া ১৯৯৩ সালে সই করে।
+48 ¦ gki.cap ¦ What is Abu Ghraib (Iraq) known as? ¦ a pious man ;; a prison ;; a mosque ;; a religious book ¦ b ¦ বন্দি নির্যাতনের ঘটনায় কুখ্যাত।
+49 ¦ gkb.state ¦ The Right to Information Act of Bangladesh was enacted in — ¦ 2008 ;; 2009 ;; 2010 ;; 2011 ¦ b ¦ তথ্য কমিশনও এ আইনে গঠিত।
+51 ¦ gki.civ ¦ ‘Histories’ গ্রন্থের লেখক কে? ¦ কার্ল মার্কস ;; টয়েনবি ;; ইবনে খালদুন ;; হেরোডোটাস ¦ d ¦ তাঁকে ইতিহাসের জনক বলা হয়। ¦ e
+52 ¦ gkb.hist ¦ গঙ্গরিডই রাজ্যের সৈন্যদলকে কারা ভয় পেয়েছিল? ¦ ব্রিটিশ সৈন্যরা ;; অ্যাসিরীয় সৈন্যরা ;; আরবীয় সৈন্যরা ;; গ্রিক সৈন্যরা ¦ d ¦ আলেকজান্ডারের সৈন্যরা আর এগোতে চায়নি।
+56 ¦ gkb.hist ¦ কোন ঘটনাটি বক্সারের যুদ্ধের পরে ঘটে? ¦ ইংরেজদের বিতাড়ন ;; ছিয়াত্তরের মন্বন্তর ;; পলাশীর ষড়যন্ত্র ;; বাংলায় ইংরেজদের আগমন ¦ b ¦ বঙ্গাব্দ ১১৭৬, খ্রিস্টাব্দ ১৭৭০।
+58 ¦ gki.civ ¦ জৈন মতে প্রথম তীর্থঙ্কর কে? ¦ মহাবীর ;; আলেকজান্ডার ;; ঋষভদেব ;; গৌতম বুদ্ধ ¦ c ¦ মহাবীর ২৪তম ও শেষ তীর্থঙ্কর। ¦ h
+60 ¦ gkb.hist ¦ পর্তুগিজদের পরে বাংলায় আসে কারা? ¦ ওলন্দাজরা ;; ইংরেজরা ;; জার্মানরা ;; দিনেমাররা ¦ a ¦ নেদারল্যান্ডসের বণিক।
+61 ¦ gkb.geo ¦ কয়লাভিত্তিক বিদ্যুৎকেন্দ্রের স্থান রামপাল কোন জেলায়? ¦ খুলনা ;; বাগেরহাট ;; চট্টগ্রাম ;; সিলেট ¦ b ¦ সুন্দরবনের কাছে।
+62 ¦ gki.civ ¦ ওয়াটারগেট কেলেঙ্কারির সঙ্গে কোন মার্কিন প্রেসিডেন্টের নাম জড়িত? ¦ বিল ক্লিনটন ;; জর্জ ওয়াশিংটন ;; রুজভেল্ট ;; নিক্সন ¦ d ¦ ১৯৭৪ সালে পদত্যাগ করেন। ¦ e
+63 ¦ ict.world ¦ UPS-এর পূর্ণ রূপ কী? ¦ United Power Supply ;; Uninterruptible Power Supply ;; Ultra Power Supply ;; Universal Power Supply ¦ b ¦ বিদ্যুৎ গেলে কিছু সময় ব্যাকআপ দেয়। ¦ e
+64 ¦ ict.world ¦ কোনটি কম্পিউটারের data সংরক্ষণ ও স্থানান্তরে ব্যবহৃত হয় না? ¦ Pen Drive ;; Floppy Disk ;; Key Board ;; Memory Card ¦ c ¦ এটি ইনপুট ডিভাইস। ¦ e
+65 ¦ gki.cap ¦ কোন দুর্যোগের কার্যকর পূর্বাভাস দেওয়া এখনও সম্ভব হয়নি? ¦ বন্যা ;; খরা ;; সাইক্লোন ;; ভূমিকম্প ¦ d ¦ কখন হবে তা আগে বলা যায় না। ¦ e
+66 ¦ mn.anal ¦ একটি বাক্সে আপেল ও কমলা মিলিয়ে ৪৮টি ফল আছে। কোন অনুপাতটি অসম্ভব? ¦ ১:১ ;; ১:৩ ;; ৩:১ ;; ৪:৩ ¦ d ¦ ৪ + ৩ = ৭, যা ৪৮-কে ভাগ করে না।
+67 ¦ mn.anal ¦ ১, ৯, ২৫, ৪৯, ৮১ ধারাটির পরবর্তী সংখ্যা কত? ¦ ১২১ ;; ১২০ ;; ১১৭ ;; ১৪৩ ¦ a ¦ বিজোড় সংখ্যার বর্গ, পরেরটি ১১²। ¦ e
+68 ¦ ph.grav ¦ পৃথিবী থেকে চাঁদে নিলে বস্তুর কী পরিবর্তন ঘটবে? ¦ ভর একই থাকবে, ওজন বদলাবে ;; ওজন একই থাকবে, ভর বদলাবে ;; ভর ও ওজন দুটিই একই থাকবে ;; ভর ও ওজন দুটিই বদলাবে ¦ a ¦ ওজন g-এর উপর নির্ভর করে। ¦ e
+69 ¦ mn.anal ¦ Breeze : Gust :: Whisper : ? ¦ Shout ;; Microphone ;; Noise ;; Ear ¦ a ¦ একই জিনিসের মৃদু ও তীব্র রূপ।
+70 ¦ bi.micro ¦ AIDS রোগের জন্য দায়ী কোনটি? ¦ ভাইরাস ;; ব্যাকটেরিয়া ;; ছত্রাক ;; অ্যামিবা ¦ a ¦ নাম HIV। ¦ e
+71 ¦ gkb.hist ¦ গুপ্ত প্রশাসনের সর্বনিম্ন একক কোনটি ছিল? ¦ ভুক্তি ;; জনপদ ;; গ্রাম ;; বিষয় ¦ c ¦ ক্রম: ভুক্তি, বিষয়, মণ্ডল, বীথি, গ্রাম।
+72 ¦ gkb.geo ¦ দিনাজপুরের ঘোড়াঘাটের পাশ দিয়ে কোন নদী বয়ে গেছে? ¦ করতোয়া ;; তুলসীগঙ্গা ;; নবগঙ্গা ;; ছোটযমুনা ¦ a ¦ একসময়ের বড় নদী।
+73 ¦ gkb.hist ¦ নবাব মুর্শিদকুলী খানের শাসনকাল কত? ¦ ১৭১৭-১৭২৭ ;; ১৭৩৯-১৭৪০ ;; ১৭৩০-১৭৪০ ;; ১৭৪০-১৭৫৬ ¦ a ¦ বাংলার প্রথম স্বাধীন নবাব ধরা হয়।
+74 ¦ gki.civ ¦ কুতুব মিনারের নির্মাণ শুরু করেন কে? ¦ গিয়াসউদ্দিন বলবন ;; ইউসুফ শাহ ;; সুলতান রাজিয়া ;; কুতুবউদ্দিন আইবেক ¦ d ¦ শেষ করেন ইলতুৎমিশ। ¦ e
+75 ¦ gki.civ ¦ Wheeled transport is usually credited to the — ¦ Greeks ;; Sumerians ;; Egyptians ;; Romans ¦ b ¦ মেসোপটেমিয়ায়।
+76 ¦ gki.civ ¦ The ‘Lyceum’ was the school of — ¦ Aristotle ;; Plato ;; Socrates ;; Pythagoras ¦ a ¦ প্লেটোর প্রতিষ্ঠান ছিল Academy। ¦ P
+77 ¦ gki.civ ¦ The Parthenon is a — ¦ Persian temple ;; Greek temple ;; Egyptian temple ;; Roman temple ¦ b ¦ এথেন্সে, দেবী এথেনার মন্দির। ¦ e
+79 ¦ gkb.dist ¦ ভিতরগড় কোন জেলায় অবস্থিত? ¦ গাইবান্ধা ;; ঠাকুরগাঁও ;; কুড়িগ্রাম ;; পঞ্চগড় ¦ d ¦ প্রাচীন দুর্গনগরীর ধ্বংসাবশেষ।
+80 ¦ gkb.hist ¦ মোগল আমলে রাজমহলের নাম কী রাখা হয়? ¦ সুজানগর ;; আকবরনগর ;; মুরাদনগর ;; জাহাঙ্গীরনগর ¦ b ¦ মানসিংহ ১৫৯৫ সালে রাজধানী করেন।
+81 ¦ bn.lit ¦ কোনটি রবীন্দ্রনাথের নাটক? ¦ চিত্রাঙ্গদা ;; প্রফুল্ল ;; ভদ্রার্জুন ;; কুলীনকুলসর্বস্ব ¦ a ¦ ‘কুলীনকুলসর্বস্ব’ রামনারায়ণ তর্করত্নের।
+82 ¦ bn.lit ¦ ‘মহাকবি আলাওল’ নাটকটির রচয়িতা কে? ¦ নূরুল মোমেন ;; সিকান্দার আবু জাফর ;; মুনীর চৌধুরী ;; আলাউদ্দিন আল আজাদ ¦ b ¦ ১৯৬৬ সালে প্রকাশিত।
+84 ¦ en.ows ¦ শেক্সপিয়র রচিত নাটক কোনটি? ¦ Measure for Measure ;; Doctor Faustus ;; Waiting for Godot ;; A Streetcar Named Desire ¦ a ¦ ‘ডক্টর ফস্টাস’ ক্রিস্টোফার মার্লোর।
+85 ¦ gki.civ ¦ নাট্যকার হেনরিক ইবসেন কোন দেশের? ¦ আমেরিকা ;; ফ্রান্স ;; জার্মানি ;; নরওয়ে ¦ d ¦ ‘A Doll's House’-এর রচয়িতা।
+88 ¦ gkb.lit ¦ ‘আমার বন্ধু রাশেদ’ চলচ্চিত্রের পরিচালক কে? ¦ জহির রায়হান ;; আমজাদ হোসেন ;; নাসির উদ্দীন ইউসুফ ;; মোর্শেদুল ইসলাম ¦ d ¦ মুহম্মদ জাফর ইকবালের উপন্যাস থেকে।
+89 ¦ bn.lit ¦ ‘আগে কী সুন্দর দিন কাটাইতাম’ গানটির গীতিকার কে? ¦ লালন ফকির ;; হাসন রাজা ;; শাহ আবদুল করিম ;; রাধারমণ দত্ত ¦ c ¦ সুনামগঞ্জের বাউল। ¦ e
+90 ¦ gkb.geo ¦ গম্ভীরা কোন অঞ্চলের গান? ¦ রাজশাহী-চাঁপাইনবাবগঞ্জ ;; রাজবাড়ী ;; রাঙ্গামাটি ;; নোয়াখালী ¦ a ¦ নানা-নাতির সংলাপে গাওয়া হয়। ¦ e
+95 ¦ gki.civ ¦ মহেঞ্জোদারো কোথায় অবস্থিত? ¦ পাকিস্তান ;; ভারত ;; আফগানিস্তান ;; ইরান ¦ a ¦ সিন্ধু প্রদেশে। ¦ e
+97 ¦ gki.civ ¦ অজন্তা গুহা কোথায় অবস্থিত? ¦ ভারত ;; পাকিস্তান ;; আফগানিস্তান ;; শ্রীলঙ্কা ¦ a ¦ মহারাষ্ট্রে, বৌদ্ধ গুহাচিত্রের জন্য বিখ্যাত। ¦ e
+98 ¦ gkb.dist ¦ কাপড়ে মোম দিয়ে রং আটকে যে নকশা করা হয় তাকে কী বলে? ¦ টাই-ডাই ;; বাটিক ;; ট্যাপেস্ট্রি ;; ম্যুরাল ¦ b ¦ মোম লাগানো অংশে রং ঢোকে না। ¦ e
+100 ¦ gki.civ ¦ লাস্কো গুহা কোথায় অবস্থিত? ¦ আফ্রিকা ;; ভারত ;; ইতালি ;; ফ্রান্স ¦ d ¦ প্রাগৈতিহাসিক গুহাচিত্রের জন্য বিখ্যাত।

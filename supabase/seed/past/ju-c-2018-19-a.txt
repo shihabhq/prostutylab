@@ -1,0 +1,55 @@
+@slug ju-c-2018-19-a
+@title জাবি C ইউনিট ২০১৮-১৯ (প্রশ্নপত্র ১)
+@label জাবি C ইউনিট ২০১৮-১৯
+@year 2018
+@batch ju-c-unit-prep
+5 ¦ bn.lit ¦ ‘হে বিধাতঃ, নন্দন কাননে ভ্রমে দুরাচার দৈত্য?’ এখানে ‘দুরাচার’ কে? ¦ বিভীষণ ;; লক্ষ্মণ ;; রাম ;; বাসব ¦ b ¦ মেঘনাদ নিকুম্ভিলা যজ্ঞাগারে লক্ষ্মণের প্রবেশকে এভাবে দেখেছেন।
+6 ¦ bn.lit ¦ ‘জীবনে জীবন যোগ করা/না হলে কৃত্রিম পণ্যে ব্যর্থ হয় ____।’ শূন্যস্থানে বসবে— ¦ হৃদয়-পসরা ;; গানের পসরা ;; লেখার পসরা ;; সুন্দর এ ধরা ¦ b ¦ রবীন্দ্রনাথের ‘ঐকতান’ কবিতার চরণ।
+7 ¦ bn.lit ¦ উত্তম পুরুষের ভাষ্যে কাহিনি বর্ণনা করা হয়েছে কোন রচনাটিতে? ¦ লালসালু ;; অপরিচিতা ;; মাসি-পিসি ;; রেইনকোট ¦ b ¦ কথক অনুপম নিজের গল্প বলে। ¦ P
+8 ¦ bn.lit ¦ ‘সমস্ত নদীর অশ্রু অবশেষে ব্রহ্মপুত্রে মেশে।’ উক্তিটি কোন রচনার? ¦ ফেব্রুয়ারি ১৯৬৯ ;; জীবন ও বৃক্ষ ;; আমি কিংবদন্তির কথা বলছি ;; নূরলদীনের কথা মনে পড়ে যায় ¦ d ¦ কাব্যনাট্যের প্রস্তাবনা অংশের চরণ।
+9 ¦ bn.usage ¦ ‘একটি কথার দ্বিধাথরথর চূড়ে/ভর করেছিল সাতটি অমরাবতী।’ ছন্দ ও পর্ববিন্যাস যথাক্রমে— ¦ মাত্রাবৃত্ত, ৬+৬+২ ;; স্বরবৃত্ত, ৪+৪+২ ;; অক্ষরবৃত্ত, ৮+৬ ;; মাত্রাবৃত্ত, ৫+৫+২ ¦ a ¦ মূল পর্ব ছয় মাত্রার। ¦ h
+10 ¦ bn.lit ¦ শামসুর রাহমান সম্পাদিত পত্রিকা কোনটি? ¦ দৈনিক গণবাণী ;; দৈনিক বাংলা ;; দৈনিক গণকন্ঠ ;; দৈনিক বাংলার বাণী ¦ b ¦ গণকণ্ঠ সম্পাদনা করেন আল মাহমুদ।
+11 ¦ bn.usage ¦ Abstract শব্দের বাংলা পরিভাষা কোনটি — ¦ শিল্পকর্ম ;; সৌন্দর্য ;; বিমূর্ত ;; বস্তুগত ¦ c ¦ Concrete হলো মূর্ত। ¦ e
+12 ¦ bn.voc ¦ ‘রাজা’ শব্দের সমার্থক নয় কোনটি — ¦ নৃপতি ;; নরেশ ;; মহীন্দ্র ;; বিপিন ¦ d ¦ বিপিন অর্থ বন। ¦ P
+15 ¦ bn.gram ¦ ‘জগৎ+ঈশ=জগদীশ’ কোন সন্ধির দৃষ্টান্ত? ¦ স্বরসন্ধি ;; ব্যঞ্জনসন্ধি ;; নিপাতনে সিদ্ধ স্বরসন্ধি ;; বিসর্গসন্ধি ¦ b ¦ ত্ + ঈ মিলে দ্। ¦ e
+19 ¦ mn.anal ¦ Statement: He stressed the need to stop the present examination system and its replacement by other methods which would measure the real merit of the students. Conclusions: I. Examinations should be abolished. II. The present examination system does not measure the real merit of the students. ¦ Only conclusion I follows ;; Only conclusion II follows ;; Both conclusions follow ;; Neither conclusion follows ¦ b ¦ ‘replacement by methods which would measure the real merit’ বলায় দ্বিতীয়টি বোঝা যায়। পরীক্ষা পুরো তুলে দেওয়ার কথা নেই।
+22 ¦ mn.anal ¦ What is the next number in the series 1, 3, 6, 10, 15, ...? ¦ 17 ;; 19 ;; 20 ;; 21 ¦ d ¦ পার্থক্য 2, 3, 4, 5, 6। ¦ e
+23 ¦ mn.anal ¦ One number is wrong in the series 1, 3, 2, 4, 3, 5, 4, 5, 5, 7, 6. What should that number be? ¦ 1 ;; 5 ;; 6 ;; No number is wrong ¦ c ¦ দুটি ধারা মেশানো: 1,2,3,4,5,6 এবং 3,4,5,?,7।
+27 ¦ gki.civ ¦ Which country was the first to launch an artificial satellite into space? ¦ USA ;; Soviet Union ;; France ;; Germany ¦ b ¦ স্পুটনিক-১, ১৯৫৭ সালে। ¦ e
+32 ¦ gki.cap ¦ The Radcliffe Line was drawn between — ¦ India and Pakistan ;; China and India ;; North and South Korea ;; USA and Mexico ¦ a ¦ ১৯৪৭ সালে সিরিল র‍্যাডক্লিফ টানেন। ¦ e
+33 ¦ gki.civ ¦ What was the name of the nuclear bomb that the US detonated over Nagasaki? ¦ Fat Man ;; Little Boy ;; Thin Man ;; Flying Man ¦ a ¦ হিরোশিমায় ফেলা হয় Little Boy। ¦ e
+34 ¦ gki.civ ¦ About ____ million Jews were killed in the Nazi Holocaust. ¦ Three ;; Four ;; Five ;; Six ¦ d ¦ দ্বিতীয় বিশ্বযুদ্ধের সময়।
+35 ¦ gki.cap ¦ The headquarters of ICAN is located in _____ ¦ Geneva, Switzerland ;; Doha, Qatar ;; Vienna, Austria ;; Warsaw, Poland ¦ a ¦ পারমাণবিক অস্ত্র বিলোপের প্রচারণা, ২০১৭ সালে নোবেল শান্তি পুরস্কার পায়।
+36 ¦ gkb.hist ¦ বাংলার রাজস্ব ব্যবস্থা পুনর্গঠন করেন — ¦ মুর্শিদকুলী খান ;; শায়েস্তা খান ;; কাশিম খান ;; আলীবর্দী খান ¦ a ¦ মালজামিনি ব্যবস্থা চালু করেন।
+37 ¦ gkb.hist ¦ ভারতে ইউরোপীয় বণিকদের মধ্যে প্রথম আসে কারা? ¦ ওলন্দাজ ;; ইংরেজ ;; পর্তুগিজ ;; দিনেমার ¦ c ¦ ভাস্কো দা গামা ১৪৯৮ সালে কালিকটে পৌঁছান। ¦ e
+38 ¦ gkb.dist ¦ ছোট কাটরার নির্মাতা — ¦ সুবাদার শাহ সুজা ;; সুবাদার শায়েস্তা খান ;; সুবাদার মীর জুমলা ;; সুবাদার ফিদাহ খান ¦ b ¦ বড় কাটরা নির্মিত হয় শাহ সুজার সময়। ¦ P
+39 ¦ gkb.hist ¦ ১১ দফা কর্মসূচি কে ঘোষণা করে? ¦ ছাত্রলীগ ;; ছাত্র ইউনিয়ন ;; ছাত্র ফেডারেশন ;; ছাত্র সংগ্রাম পরিষদ ¦ d ¦ ১৯৬৯ সালের গণঅভ্যুত্থানের দাবি।
+40 ¦ gkb.hist ¦ ২১ ফেব্রুয়ারির প্রথম শহিদ দিবস পালিত হয় কোন সালে? ¦ ১৯৫২ ;; ১৯৫৩ ;; ১৯৫৪ ;; ১৯৫৫ ¦ b ¦ শহিদ হওয়ার এক বছর পর। ¦ e
+41 ¦ gki.civ ¦ দাঁতো কোন বিপ্লবের নেতা ছিলেন? ¦ ফরাসি ;; জুলাই ;; আগস্ট ;; রুশ ¦ a ¦ জ্যাকোবিন নেতা জর্জ দাঁতো।
+42 ¦ gkb.lit ¦ কাজী নজরুল ইসলাম কোথায় যোগ দেন? ¦ অনুশীলন দলে ;; ফরওয়ার্ড ব্লকে ;; আজাদ হিন্দ ফৌজে ;; বাঙালি পল্টনে ¦ d ¦ ১৯১৭ সালে, প্রথম বিশ্বযুদ্ধের সময়।
+43 ¦ gkb.lit ¦ ‘সেপ্টেম্বর অন যশোর রোড’ কবিতার রচয়িতা কে? ¦ সাইমন ড্রিং ;; অ্যালেন গিন্সবার্গ ;; উইলিয়াম ওডারল্যান্ড ;; অ্যান্থনি ম্যাসকারেনহাস ¦ b ¦ মার্কিন কবি, ১৯৭১ সালে শরণার্থীদের দেখে লেখেন। ¦ e
+49 ¦ mn.anal ¦ A man walks 10 miles north, turns right and walks 5 miles, then turns right again and walks 2 miles. In which direction is he walking now? ¦ East ;; West ;; South ;; no definite direction ¦ c ¦ উত্তর, তারপর ডানে পূর্ব, আবার ডানে দক্ষিণ। ¦ e
+50 ¦ gki.cap ¦ Which is known as the ‘watery planet’? ¦ Mercury ;; Venus ;; Earth ;; Jupiter ¦ c ¦ পৃষ্ঠের প্রায় ৭১% পানি। ¦ e
+51 ¦ gkb.hist ¦ Birshreshtho Nur Mohammad Sheikh was born in the district of — ¦ Cumilla ;; Dhaka ;; Jashore ;; Narail ¦ d ¦ মহিষখোলা গ্রামে।
+52 ¦ gkb.geo ¦ What is the length of the Hardinge Bridge? ¦ 0.6 km ;; 1.8 km ;; 1.5 km ;; 1.2 km ¦ b ¦ পদ্মার উপর, ১৯১৫ সালে চালু।
+54 ¦ gki.cap ¦ The European river Po flows through — ¦ Austria ;; Yugoslavia ;; Italy ;; France ¦ c ¦ ইতালির দীর্ঘতম নদী।
+55 ¦ gki.cap ¦ In which city is ‘Times Square’ located? ¦ Moscow ;; Paris ;; New York ;; London ¦ c ¦ ম্যানহাটনে। ¦ e
+56 ¦ en.word ¦ Her unexpected demise, at first mistakenly diagnosed as due to a ____ fever, was later ____ poison. ¦ mild, attributed to ;; moderate, blamed ;; raging, ascribed to ;; simple, occasioned by ¦ c ¦ raging fever প্রচলিত জোড়, আর ascribed to অর্থ কারণ হিসেবে ধরা।
+59 ¦ en.word ¦ The ____ of job opportunities ____ employees from trying to find a well-paying, secure job. ¦ Profusion, deludes ;; Excess, dismays ;; Paucity, disheartens ;; Insufficiency, reassures ¦ c ¦ চাকরির অভাব (paucity) নিরুৎসাহিত করে।
+60 ¦ en.word ¦ ‘The cat's fur was a blanket of warmth’ is an example of — ¦ simile ;; metaphor ;; aphorism ;; euphony ¦ b ¦ like বা as ছাড়া সরাসরি তুলনা। ¦ e
+61 ¦ en.ows ¦ Who is the author of the novel ‘1984’? ¦ George Orwell ;; Haruki Murakami ;; Kazuo Ishiguro ;; Harper Lee ¦ a ¦ ১৯৪৯ সালে প্রকাশিত। ¦ e
+62 ¦ en.prep ¦ The survivors were ____ sea for several days before being rescued. ¦ at ;; in ;; on ;; into ¦ a ¦ at sea = সমুদ্রে ভাসমান।
+63 ¦ en.word ¦ Which word rhymes with ‘coup’? ¦ Scoop ;; Flow ;; Flew ;; Soup ¦ c ¦ coup-এর উচ্চারণ ‘কু’, p উচ্চারিত হয় না।
+64 ¦ en.syn ¦ The opposite meaning of ‘retrospection’ is — ¦ introversion ;; Equivocation ;; Gregariousness ;; Anticipation ¦ d ¦ retrospection পেছনে দেখা, anticipation আগাম ভাবা।
+65 ¦ en.word ¦ jibe : praise :: ____ : enlighten ¦ jibe ;; delude ;; worship ;; wed ¦ b ¦ বিপরীত সম্পর্ক: jibe অর্থ বিদ্রূপ।
+66 ¦ en.prep ¦ There is a big picture of you ____ the front page. ¦ at ;; on ;; in ;; by ¦ b ¦ পৃষ্ঠার উপর on। ¦ e
+67 ¦ en.word ¦ Hidebound : Flexibility :: ____ ¦ Concrete: Tangibility ;; Concealed: Determination ;; Mercurial: Stability ;; Destined: Opportunity ¦ c ¦ hidebound-এ flexibility নেই, mercurial-এ stability নেই। ¦ h
+69 ¦ ict.net ¦ In an e-mail, ‘BCC’ stands for — ¦ Backup Core Copy ;; Bold Carbon Copy ;; Blind Carbon Copy ;; Bold Clear Copy ¦ c ¦ অন্য প্রাপকেরা এই ঠিকানা দেখেন না। ¦ e
+70 ¦ en.idiom ¦ ‘Long shot’ means — ¦ A task that takes unusually long time ;; Something very difficult to achieve ;; A very influential person ;; A very proud person ¦ b ¦ সফল হওয়ার সম্ভাবনা খুব কম।
+71 ¦ gkb.hist ¦ The Bangladesh Nationalist Party (BNP) was founded in — ¦ 1972 ;; 1974 ;; 1975 ;; 1978 ¦ d ¦ ১ সেপ্টেম্বর।
+73 ¦ gki.civ ¦ Filmmaker Shyam Benegal was — ¦ British ;; French ;; Indian ;; Canadian ¦ c ¦ বায়োপিকটির নাম ‘মুজিব: একটি জাতির রূপকার’।
+74 ¦ gki.cap ¦ Which country is the biggest exporter of ready-made garments? ¦ India ;; Bangladesh ;; China ;; Vietnam ¦ c ¦ বাংলাদেশও শীর্ষ রপ্তানিকারকদের একটি।
+75 ¦ gki.civ ¦ The University of Calcutta was founded in — ¦ 1817 ;; 1857 ;; 1870 ;; 1905 ¦ b ¦ একই বছরে বোম্বে ও মাদ্রাজ বিশ্ববিদ্যালয়ও হয়।
+76 ¦ gkb.geo ¦ Bangladesh shares a ____ border with Myanmar. ¦ 171 km ;; 271 km ;; 371 km ;; 471 km ¦ b ¦ ভারতের সঙ্গে সীমান্ত এর অনেক গুণ।
+78 ¦ gki.cap ¦ Which is the home galaxy of Earth? ¦ Ursa Minor Dwarf ;; Andromeda ;; Canis Major Dwarf ;; Milky Way ¦ d ¦ বাংলায় আকাশগঙ্গা। ¦ e
+80 ¦ gkb.state ¦ Which is the licensing authority for motor vehicle drivers in Bangladesh? ¦ Bangladesh Road Transport Corporation ;; Bangladesh Road Transport Authority ;; Dhaka Transport Coordination Authority ;; Road Transport and Highways Division ¦ b ¦ সংক্ষেপে BRTA। ¦ e

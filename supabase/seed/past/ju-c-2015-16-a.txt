@@ -1,0 +1,59 @@
+@slug ju-c-2015-16-a
+@title জাবি C ইউনিট ২০১৫-১৬ (প্রশ্নপত্র ১)
+@label জাবি C ইউনিট ২০১৫-১৬
+@year 2015
+@batch ju-c-unit-prep
+11 ¦ en.idiom ¦ ‘I have two left feet.’ This sentence indicates — ¦ I have a rare disease ;; I am not good at dancing ;; I have pain in my feet ;; I have poor eye sight ¦ b ¦ নাচে আনাড়ি।
+12 ¦ en.prep ¦ Go ____ these stairs until you reach the top floor. ¦ up ;; through ;; on ;; in ¦ a ¦ উপরে ওঠা বোঝাতে up। ¦ e
+13 ¦ en.tense ¦ The princess ____ down and slept for twenty years. ¦ lain ;; lied ;; lay ;; laid ¦ d ¦ lie-এর past lay, অর্থ শোয়া। ¦ P
+14 ¦ en.idiom ¦ ‘If Winter comes, can Spring be far behind?’ is a famous line by — ¦ P. B. Shelley ;; Ernest Hemingway ;; Robert Frost ;; Jane Austen ¦ a ¦ ‘Ode to the West Wind’ কবিতার শেষ পঙ্‌ক্তি।
+15 ¦ en.syn ¦ What is the closest meaning of ‘miscellaneous’? ¦ Homogenous ;; Mischievous ;; Assorted ;; Rigid ¦ c ¦ অর্থ বিবিধ।
+16 ¦ en.tense ¦ He said that he ____ be unable to come. ¦ will ;; shall ;; should ;; would ¦ d ¦ মূল verb past, তাই will হয় would। ¦ e
+17 ¦ en.gram ¦ A friend of mine phoned ____ me to a party. ¦ for invite ;; to invite ;; for inviting ;; for to invite ¦ b ¦ উদ্দেশ্য বোঝাতে infinitive। ¦ e
+18 ¦ en.spell ¦ Which of the following spellings is correct? ¦ Fience ;; Parallal ;; Priveledge ;; Archipelago ¦ d ¦ অর্থ দ্বীপপুঞ্জ।
+19 ¦ gki.civ ¦ Who is the author of ‘The Man in the Iron Mask’? ¦ Alexandre Dumas ;; Mark Twain ;; William Shakespeare ;; Jonathan Swift ¦ a ¦ ফরাসি ঔপন্যাসিক।
+20 ¦ en.ows ¦ A philologist is a person who deals with — ¦ Parasites ;; Ancient philosophy ;; Language ;; Music ¦ c ¦ ভাষার ইতিহাস ও গঠন নিয়ে কাজ করেন।
+22 ¦ gki.civ ¦ Who wrote ‘Les Misérables’? ¦ Victor Hugo ;; George Orwell ;; Antonio Gramsci ;; Jean-Jacques Rousseau ¦ a ¦ ১৮৬২ সালে প্রকাশিত ফরাসি উপন্যাস।
+23 ¦ gki.civ ¦ Who was the god of the sky and king of the gods in Roman mythology? ¦ Jupiter ;; Apollo ;; Neptune ;; Venus ¦ a ¦ গ্রিক নাম জিউস।
+24 ¦ gki.civ ¦ What is ‘harakiri’? ¦ Ritual suicide ;; Sword of Samurai ;; A traditional Japanese game ;; A Japanese war song ¦ a ¦ সামুরাইদের প্রথা, অন্য নাম সেপুকু।
+26 ¦ mn.anal ¦ What number comes next: 7, 10, 8, 11, 9, 12, ? ¦ 7 ;; 10 ;; 12 ;; 13 ¦ b ¦ একান্তর পদে 7, 8, 9 এবং 10, 11, 12। বসবে 10।
+27 ¦ gki.cap ¦ A bullfighter in Spain is called a — ¦ Fighter ;; Matador ;; Gladiator ;; Survivor ¦ b ¦ স্পেনীয় শব্দ। ¦ e
+28 ¦ gki.cap ¦ The Thomas Cup is related to — ¦ Golf ;; Tennis ;; Badminton ;; Horse Race ¦ c ¦ পুরুষদের দলগত বিশ্ব প্রতিযোগিতা। ¦ e
+29 ¦ ict.world ¦ Which of the following is not an output device of a computer? ¦ Monitor ;; Printer ;; Mouse ;; Speaker ¦ c ¦ মাউস ইনপুট ডিভাইস। ¦ e
+31 ¦ gki.civ ¦ ‘The Last Judgment’ in the Sistine Chapel was painted by — ¦ Michelangelo ;; Vincent van Gogh ;; Leonardo da Vinci ;; Pablo Picasso ¦ a ¦ সিস্টিন চ্যাপেলের দেয়ালে আঁকা।
+33 ¦ ict.net ¦ Which of the following is not an online shopping site? ¦ Ekhanei.com ;; Alibaba.com ;; Amazon.com ;; Paypal.com ¦ d ¦ এটি অর্থ লেনদেনের মাধ্যম।
+34 ¦ mn.anal ¦ Which of the following is least like the others? ¦ Cube ;; Pyramid ;; Cylinder ;; Circle ¦ d ¦ বৃত্ত দ্বিমাত্রিক, বাকিগুলো ঘনবস্তু। ¦ P
+35 ¦ mn.anal ¦ Lamp A is less bright than Lamp B. Lamp B is brighter than Lamp C. Lamp C is as bright as Lamp D. Which lamp is the brightest? ¦ Lamp A ;; Lamp B ;; Lamp C ;; Lamp D ¦ b ¦ B অন্য তিনটির চেয়েই উজ্জ্বল। ¦ e
+36 ¦ mn.anal ¦ If 25% of 260 equals 6.5% of A, what is A? ¦ 65 ;; 300 ;; 625 ;; 1000 ¦ d ¦ $0.25\times260=65$, আর $65/0.065=1000$।
+37 ¦ ph.unit ¦ 1 nautical mile is equal to — ¦ 1.852 km ;; 1.621 km ;; 2.2 km ;; 0.92 km ¦ a ¦ সমুদ্রপথে দূরত্ব মাপার একক। ¦ e
+40 ¦ gki.cap ¦ The Convention Relating to the Status of Refugees is also known as the — ¦ The 1951 Refugee Convention ;; The 1952 Refugee Convention ;; 1949 Refugee Convention ;; The 1950 Refugee Convention ¦ a ¦ জেনেভায় গৃহীত।
+41 ¦ gki.cap ¦ Which country is not a member of ASEAN? ¦ Thailand ;; Malaysia ;; India ;; Singapore ¦ c ¦ ভারত দক্ষিণ এশিয়ার দেশ। ¦ e
+45 ¦ gki.ev ¦ The Magna Carta was sealed by the King of — ¦ France ;; Austria ;; Italy ;; England ¦ d ¦ ১২১৫ সালে রাজা জন। ¦ e
+46 ¦ gki.ev ¦ Who commanded the Japanese Combined Fleet at the time of the Pearl Harbor attack? ¦ Isoroku Yamamoto ;; Isoroku Myamoto ;; Isoroku Hirohito ;; Isoroku Matsuhito ¦ a ¦ পার্ল হারবার আক্রমণের পরিকল্পনাকারী।
+47 ¦ gki.cap ¦ What is the name of the Japanese parliament? ¦ Bundestag ;; Knesset ;; Diet ;; Duma ¦ c ¦ দুই কক্ষ নিয়ে গঠিত। ¦ e
+48 ¦ gki.cap ¦ Which water bodies are connected by the Strait of Gibraltar? ¦ Arabian Sea and Caspian Sea ;; Atlantic Ocean and Mediterranean Sea ;; Arabian Sea and Gulf of Aden ;; Indian Ocean and Pacific Ocean ¦ b ¦ স্পেন ও মরক্কোর মাঝখানে।
+49 ¦ gki.ev ¦ In which country was Ernesto Che Guevara born? ¦ Bolivia ;; Argentina ;; Cuba ;; Mexico ¦ b ¦ রোজারিও শহরে। ¦ e
+50 ¦ gki.ev ¦ The Cuban Missile Crisis occurred in — ¦ 1959 ;; 1961 ;; 1962 ;; 1964 ¦ c ¦ কেনেডি ও ক্রুশ্চেভের সময়। ¦ e
+52 ¦ gki.cap ¦ The headquarters of UNESCO is in — ¦ Canberra ;; Paris ;; Moscow ;; Geneva ¦ b ¦ জাতিসংঘের শিক্ষা ও সংস্কৃতি সংস্থা। ¦ e
+53 ¦ gki.cap ¦ The Uruguay Round is related to the — ¦ EU ;; IMF ;; NAFTA ;; WTO ¦ d ¦ এ আলোচনা থেকেই ১৯৯৫ সালে WTO গঠিত হয়।
+54 ¦ gki.cap ¦ APEC stands for — ¦ Arab Petroleum Exporting Cooperation ;; Arab Peoples' Economic Cooperation ;; Asia-Pacific Economic Cooperation ;; Asia-Pacific Exporters Cooperation ¦ c ¦ ১৯৮৯ সালে গঠিত।
+55 ¦ gki.cap ¦ World Red Cross Day is observed on — ¦ 2nd January ;; 21st March ;; 7th April ;; 8th May ¦ d ¦ হেনরি ডুনান্টের জন্মদিন।
+56 ¦ gki.ev ¦ The Orange Revolution took place in — ¦ Czech Republic ;; Ukraine ;; Hungary ;; Croatia ¦ b ¦ ২০০৪ সালে।
+57 ¦ gki.ev ¦ Pol Pot was the leader of — ¦ Cambodia ;; Vietnam ;; Laos ;; Thailand ¦ a ¦ খেমাররুজ নেতা। ¦ e
+58 ¦ gki.cap ¦ What is the capital of the UAE? ¦ Dubai ;; Abu Dhabi ;; Sharjah ;; Doha ¦ b ¦ সংযুক্ত আরব আমিরাত। ¦ e
+59 ¦ gki.ev ¦ How long did the Korean War last (approximately)? ¦ 2 years ;; 3 years ;; 8 years ;; 15 years ¦ b ¦ ১৯৫০ থেকে ১৯৫৩।
+60 ¦ gki.cap ¦ The Cayman Islands are located in the — ¦ Caribbean Sea ;; Micronesia ;; Mediterranean Sea ;; Polynesia ¦ a ¦ ব্রিটিশ শাসনাধীন দ্বীপপুঞ্জ।
+62 ¦ gki.ev ¦ ‘Liberty, equality, fraternity’ was the slogan of the — ¦ French Revolution ;; Renaissance ;; Bolshevik Revolution ;; American Revolution ¦ a ¦ ১৭৮৯ সালের বিপ্লব। ¦ e
+63 ¦ gki.civ ¦ Where is Machu Picchu? ¦ Mexico ;; Peru ;; Chile ;; Bolivia ¦ b ¦ ইনকা সভ্যতার নগরী। ¦ e
+64 ¦ gki.media ¦ ANTARA is the news agency of — ¦ Iran ;; Iraq ;; Indonesia ;; Italy ¦ c ¦ ১৯৩৭ সালে প্রতিষ্ঠিত।
+65 ¦ gkb.hist ¦ In which year did Bangladesh first participate in a UN peacekeeping operation? ¦ 1986 ;; 1988 ;; 1990 ;; 1999 ¦ b ¦ ইরাক-ইরান মিশনে।
+66 ¦ gkb.geo ¦ How many countries share a land border with Bangladesh? ¦ 1 ;; 2 ;; 3 ;; 5 ¦ b ¦ ভারত ও মিয়ানমার। ¦ e
+67 ¦ gkb.hist ¦ When was the Mujibnagar Government formed? ¦ April 10, 1971 ;; April 17, 1971 ;; April, 26, 1971 ;; December 16, 1971 ¦ a ¦ শপথ নেয় ১৭ এপ্রিল। ¦ P
+68 ¦ gkb.state ¦ Which part of the Constitution of Bangladesh deals with fundamental rights? ¦ II ;; III ;; IV ;; VI ¦ b ¦ অনুচ্ছেদ ২৬ থেকে ৪৭ক।
+70 ¦ gkb.geo ¦ Which is the eighth division of Bangladesh? ¦ Faridpur ;; Cumilla ;; Mymensingh ;; Rangpur ¦ c ¦ ২০১৫ সালে অষ্টম বিভাগ হয়। ¦ e
+73 ¦ gkb.dist ¦ Which is the oldest of these archaeological sites in Bangladesh? ¦ Mahasthangarh ;; Somapura Mahavihara ;; Sat Gumbaz Mosque ;; Panam City ¦ a ¦ প্রাচীন পুণ্ড্রনগর। ¦ e
+75 ¦ gkb.state ¦ Which article of the Constitution of Bangladesh deals with foreign policy? ¦ 4 ;; 25 ;; 141 ;; 101 ¦ b ¦ আন্তর্জাতিক শান্তি ও সংহতির নীতি।
+76 ¦ gkb.geo ¦ The climate of Bangladesh is mainly — ¦ Humid continental ;; Tundra ;; Arid ;; Tropical ¦ d ¦ মৌসুমি বায়ুর প্রভাব আছে। ¦ e
+77 ¦ gkb.dist ¦ The Garo people mainly live in which of these districts? ¦ Mymensingh ;; Bandarban ;; Dinajpur ;; Sylhet ¦ a ¦ গারো পাহাড়ের পাদদেশে। ¦ e
+78 ¦ gkb.state ¦ Who was the first chess Grandmaster in South Asia? ¦ Niaz Murshed ;; Mollah Abdullah Al-Rakib ;; Reefat Bin Sattar ;; G. M. Ziaur Rahman ¦ a ¦ ১৯৮৭ সালে এই খেতাব পান।
+80 ¦ en.word ¦ ‘Following one after another’ means — ¦ Considerable ;; Success ;; Successful ;; Successive ¦ d ¦ successive অর্থ একের পর এক, successful অর্থ সফল।

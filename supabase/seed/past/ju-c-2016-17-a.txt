@@ -1,0 +1,65 @@
+@slug ju-c-2016-17-a
+@title জাবি C ইউনিট ২০১৬-১৭ (প্রশ্নপত্র ১)
+@label জাবি C ইউনিট ২০১৬-১৭
+@year 2016
+@batch ju-c-unit-prep
+11 ¦ bn.lit ¦ ‘নেকলেস’ গল্পে জনশিক্ষামন্ত্রীর আমন্ত্রণের তারিখ কত ছিল? ¦ ২০শে জানুয়ারি ;; ১৮ই ফেব্রুয়ারি ;; ২০শে ফেব্রুয়ারি ;; ১৮ই জানুয়ারি ¦ d ¦ মোপাসাঁর ‘নেকলেস’ গল্পের আমন্ত্রণপত্রের তারিখ।
+13 ¦ bn.usage ¦ ‘Bilingual’ শব্দের বাংলা পরিভাষা কোনটি? ¦ দ্বিভাষিক ;; উভলিঙ্গ ;; স্বরযন্ত্র ;; বহুভাষী ¦ a ¦ bi অর্থ দুই, lingual অর্থ ভাষিক। ¦ e
+14 ¦ bn.lit ¦ আখতারুজ্জামান ইলিয়াস কোথায় জন্মগ্রহণ করেন? ¦ ঢাকায় ;; শেরপুরে ;; গাইবান্ধায় ;; বগুড়ায় ¦ c ¦ মাতুলালয় গোটিয়া গ্রামে।
+16 ¦ en.spell ¦ Which word is spelt incorrectly? ¦ vacant ;; vacous ;; vacuum ;; vacate ¦ b ¦ সঠিক বানান vacuous। ¦ P
+17 ¦ en.syn ¦ An antonym of the word ‘apposite’ is____ ¦ suitable ;; practical ;; applicable ;; inappropriate ¦ d ¦ apposite অর্থ উপযুক্ত।
+18 ¦ en.syn ¦ A synonym of the word ‘reluctant’ is____ ¦ willing ;; interested ;; hesitant ;; intent ¦ c ¦ অনিচ্ছুক, দ্বিধাগ্রস্ত। ¦ e
+20 ¦ en.word ¦ The verb form of the noun ‘friend’ is — ¦ befriend ;; frank ;; friendly ;; friendship ¦ a ¦ be- যোগে verb হয়েছে।
+21 ¦ en.idiom ¦ The phrase ‘put up with’ means___. ¦ avoid ;; resent ;; decline ;; tolerate ¦ d ¦ সহ্য করা। ¦ e
+23 ¦ en.sva ¦ Choose the correct sentence: ¦ Neither Sheila nor her parents is going to the place tomorrow. ;; Neither her parents nor Sheila are going to the place tomorrow. ;; Neither Sheila nor her parents are going to the place tomorrow. ;; Sheila and her parents is not going to the place tomorrow. ¦ c ¦ neither … nor-এ verb কাছের subject-এর সঙ্গে মেলে। ¦ P
+24 ¦ en.sva ¦ It ____ you who should have completed the task in time. ¦ is ;; are ;; am ;; can ¦ a ¦ It-এর পরে সবসময় singular verb।
+26 ¦ en.voice ¦ The passive form of the sentence ‘Let me show the picture’ is____. ¦ Let the picture to be shown by me. ;; Let me be shown by the picture ;; Let the picture be shown by me. ;; Let me to be shown by the picture. ¦ c ¦ Let + object + be + V3। ¦ e
+27 ¦ en.gram ¦ The reported speech of: She said, ‘What do you like to take for lunch?’ is — ¦ She asked what I liked to take for lunch. ;; She asked what did I like to take for lunch. ;; She said what I liked to take for lunch. ;; She said what did I like to take for lunch. ¦ a ¦ ভেতরের প্রশ্নে did বসে না।
+28 ¦ en.gram ¦ To greet your friend on meeting at 11 pm, you will say — ¦ good late evening ;; good late night ;; good night ;; good evening ¦ d ¦ good night বলা হয় বিদায় নিতে।
+29 ¦ en.ows ¦ William Shakespeare is a great — ¦ playwright ;; player ;; novelist ;; essayist ¦ a ¦ নাটক রচয়িতা। ¦ e
+30 ¦ en.ows ¦ ‘Lord of the Flies’ by William Golding is a — ¦ poem ;; drama ;; novel ;; short story ¦ c ¦ ১৯৫৪ সালে প্রকাশিত।
+31 ¦ gkb.hist ¦ Who was the Finance Minister of the Mujibnagar Government? ¦ M Mansur Ali ;; AHM Qamaruzzaman ;; Tajuddin Ahmad ;; Syed Nazrul Islam ¦ a ¦ তাজউদ্দীন আহমদ ছিলেন প্রধানমন্ত্রী। ¦ e
+32 ¦ gkb.geo ¦ Which district of Bangladesh has borders with two countries? ¦ Bandarban ;; Cox’s Bazar ;; Rangamati ;; Khagrachari ¦ c ¦ ভারত ও মিয়ানমার দুই দেশের সঙ্গেই সীমান্ত। ¦ P
+33 ¦ gkb.state ¦ In which Parliament of Bangladesh were there no seats reserved for women? ¦ Fourth Parliament ;; Fifth Parliament ;; Sixth Parliament ;; Seventh Parliament ¦ a ¦ ১৯৮৮ সালে সংরক্ষণের মেয়াদ শেষ ছিল।
+34 ¦ gkb.hist ¦ Operation Thunderbolt was a — ¦ rescue operation after the Rana Plaza collapse ;; rescue operation of hostages in Gulshan ;; rescue operation after the Spectrum factory collapse ;; flood relief operation ¦ b ¦ ২০১৬ সালের ২ জুলাই, হোলি আর্টিজান।
+35 ¦ gkb.hist ¦ The Soviet Union recognised Bangladesh in — ¦ 1971 ;; 1972 ;; 1973 ;; 1974 ¦ b ¦ ২৪ জানুয়ারি।
+36 ¦ gki.cap ¦ Which countries are the permanent members of the UN Security Council? ¦ Japan, West Germany, Russia, UK and USA ;; Canada, China, France, Russia and USA ;; Germany, China, Russia, UK and USA ;; China, France, Russia, UK and USA ¦ d ¦ এদের ভেটো ক্ষমতা আছে। ¦ e
+37 ¦ gki.cap ¦ Which country does not have a seaport? ¦ China ;; Afghanistan ;; Tanzania ;; Iran ¦ b ¦ চারদিকে স্থলভাগ। ¦ e
+39 ¦ gki.cap ¦ What is the symbol of the US Democratic Party? ¦ Donkey ;; Dog ;; Elephant ;; Kingfisher ¦ a ¦ রিপাবলিকান পার্টির প্রতীক হাতি। ¦ e
+40 ¦ gki.civ ¦ ‘Justice delayed is justice denied’ is commonly attributed to — ¦ Woodrow Wilson ;; Plato ;; Gladstone ;; Machiavelli ¦ c ¦ ব্রিটিশ প্রধানমন্ত্রীর নামে প্রচলিত।
+41 ¦ gkb.dist ¦ Where is the sculpture ‘Sangshaptak’ situated? ¦ University of Dhaka ;; Rajshahi University ;; Jahangirnagar University ;; Khulna University ¦ c ¦ ভাস্কর হামিদুজ্জামান খান। ¦ e
+46 ¦ gki.civ ¦ Who invented the movable-type printing press in Europe? ¦ Louis Marius Moyroud ;; Johannes Gutenberg ;; Joseph Devito ;; Napier ¦ b ¦ পঞ্চদশ শতকে জার্মানিতে। ¦ e
+47 ¦ ict.net ¦ ‘.nl’ is the country domain of which country? ¦ New Zealand ;; Netherlands ;; Norway ;; Nigeria ¦ b ¦ Nederland থেকে।
+51 ¦ gki.civ ¦ ‘Histories’ গ্রন্থের বিষয়বস্তু কী? ¦ পিলোপনেসিয়া যুদ্ধ ;; গ্রিক-পারসিক যুদ্ধ ;; এথেন্স-স্পার্টা যুদ্ধ ;; গ্রিক-রোমান যুদ্ধ ¦ b ¦ হেরোডোটাসের লেখা।
+52 ¦ gkb.hist ¦ গঙ্গরিডই রাজ্যের অবস্থান কোথায় ছিল? ¦ কণৌজে ;; কাশ্মীরে ;; উড়িষ্যায় ;; বাংলায় ¦ d ¦ গ্রিক লেখকদের বর্ণনায় পাওয়া যায়।
+53 ¦ gkb.hist ¦ ‘মাৎস্যন্যায়ম’ কোন সময়কে নির্দেশ করে? ¦ পাল-পরবর্তী কাল ;; সেন-পরবর্তী কাল ;; ব্রিটিশ শাসনামল ;; শশাঙ্ক-পরবর্তী কাল ¦ d ¦ পাল বংশের উত্থানে এর অবসান হয়।
+55 ¦ bn.lit ¦ কবীন্দ্র পরমেশ্বর কোন গ্রন্থ বাংলায় অনুবাদ করেন? ¦ শ্রীমদ্ভাগবত ;; রামচরিত ;; পুরাণ ;; মহাভারত ¦ d ¦ পরাগল খাঁর পৃষ্ঠপোষকতায়, তাই ‘পরাগলী মহাভারত’।
+56 ¦ gkb.hist ¦ বক্সারের যুদ্ধের ফলে কী ঘটে? ¦ ইংরেজরা বিতাড়িত হয় ;; সিরাজের পতন ঘটে ;; সতীদাহ প্রথা বিলুপ্ত হয় ;; ইংরেজরা দেওয়ানি লাভ করে ¦ d ¦ যুদ্ধ ১৭৬৪ সালে, দেওয়ানি ১৭৬৫ সালে। ¦ P
+58 ¦ gki.civ ¦ জৈন ধর্মগ্রন্থের নাম কী? ¦ আবেস্তা ;; আগম ;; ত্রিপিটক ;; ঋগ্বেদ ¦ b ¦ আবেস্তা জরথুস্ত্রীয়দের, ত্রিপিটক বৌদ্ধদের।
+60 ¦ gkb.hist ¦ ভারতে পর্তুগিজ শক্তির প্রকৃত প্রতিষ্ঠাতা কে? ¦ আলবুকার্ক ;; ভাস্কো দা গামা ;; বার্থোলোমিউ দিয়াজ ;; ফ্রান্সিসকো দ্য আলমেইডা ¦ a ¦ ১৫১০ সালে গোয়া দখল করেন।
+63 ¦ gkb.state ¦ UGC-এর পূর্ণ রূপ কী? ¦ University Guide Commission ;; University Grading Commission ;; University Grants Commission ;; University Graduate Commission ¦ c ¦ ১৯৭৩ সালে প্রতিষ্ঠিত। ¦ e
+64 ¦ ict.world ¦ কোনটি কম্পিউটারের data সংরক্ষণ ও স্থানান্তরে ব্যবহৃত হয়? ¦ Power Supply ;; Processor ;; ROM ;; Pen Drive ¦ d ¦ ফ্ল্যাশ মেমরি ব্যবহার করে। ¦ e
+65 ¦ ict.world ¦ Software কী? ¦ কম্পিউটারে ব্যবহৃত নরম তার ;; কম্পিউটারের যন্ত্রাংশ ;; কম্পিউটারের কার্য পরিচালনার প্রোগ্রাম ;; কম্পিউটারের ইলেকট্রনিক অংশ ¦ c ¦ যন্ত্রাংশ হলো hardware। ¦ e
+66 ¦ mn.anal ¦ একটি বাক্সে লাল ও হলুদ মিলিয়ে ৫২টি বল আছে। কোন অনুপাতটি অসম্ভব? ¦ ১:১ ;; ১:৩ ;; ৩:১০ ;; ৪:১৩ ¦ d ¦ ৪ + ১৩ = ১৭, যা ৫২-কে ভাগ করে না। ¦ P
+67 ¦ mn.anal ¦ ১, ৮, ২২, ৪৩, ৭১ ধারাটির পরবর্তী সংখ্যা কত? ¦ ১০৬ ;; ১২০ ;; ১১৭ ;; ১৪৩ ¦ a ¦ পার্থক্য ৭, ১৪, ২১, ২৮, তারপর ৩৫।
+68 ¦ ph.wave ¦ চন্দ্রপৃষ্ঠে প্রচণ্ড বিস্ফোরণ ঘটলে পৃথিবীতে কত সময় পরে শোনা যাবে? ¦ সাথে সাথে ;; ৬ সেকেন্ড পরে ;; ১২ সেকেন্ড পরে ;; কখনো শোনা যাবে না ¦ d ¦ মহাশূন্যে শব্দ চলার মাধ্যম নেই। ¦ e
+69 ¦ mn.anal ¦ Candidate : Campaign :: Product : ? ¦ Investment ;; Advertisement ;; Investor ;; Branding ¦ b ¦ প্রার্থী পরিচিত হয় প্রচারণায়, পণ্য বিজ্ঞাপনে।
+70 ¦ bi.hum ¦ ‘স্ট্রোক’ দেহের কোন অংশের ক্ষতি করে? ¦ ফুসফুস ;; হৃৎপিণ্ড ;; লিভার ;; মস্তিষ্ক ¦ d ¦ মস্তিষ্কে রক্ত চলাচল বন্ধ হয় বা রক্তক্ষরণ ঘটে। ¦ e
+71 ¦ gki.civ ¦ দক্ষিণ এশিয়ার প্রথম নগরায়ণ কোথায় ঘটে? ¦ সিন্ধু অববাহিকা ;; গাঙ্গেয় অববাহিকা ;; মেঘনা অববাহিকা ;; কাবেরী অববাহিকা ¦ a ¦ হরপ্পা ও মহেঞ্জোদারো। ¦ e
+72 ¦ gkb.geo ¦ বাংলাদেশের কোন অঞ্চল হাওরে ঘেরা? ¦ ফরিদপুর-কুষ্টিয়া ;; বরিশাল-পটুয়াখালী ;; ভোলা-লক্ষ্মীপুর ;; কিশোরগঞ্জ-সুনামগঞ্জ ¦ d ¦ হাওর সবচেয়ে বেশি এই অঞ্চলে। ¦ e
+73 ¦ gkb.hist ¦ নবাব সরফরাজ খানের শাসনকাল কত? ¦ ১৭২৭-১৭৩৯ ;; ১৭৩৯-১৭৪০ ;; ১৭৩০-১৭৪০ ;; ১৭১৭-১৭২৭ ¦ b ¦ গিরিয়ার যুদ্ধে আলীবর্দী খানের কাছে পরাজিত হন।
+74 ¦ gkb.hist ¦ মুর্শিদাবাদের পূর্বনাম কী? ¦ মুবারকাবাদ ;; মুহাম্মাদাবাদ ;; মুয়াজ্জামাবাদ ;; মকসুদাবাদ ¦ d ¦ মুর্শিদকুলী খান নিজের নামে নামকরণ করেন।
+77 ¦ gki.civ ¦ The Pantheon is a — ¦ Mexican temple ;; Assyrian temple ;; Roman temple ;; Greek temple ¦ c ¦ পার্থেনন গ্রিসে।
+78 ¦ gki.civ ¦ ফতেহপুর সিক্রি দুর্গনগরের নির্মাতা কে ছিলেন? ¦ সম্রাট বাবর ;; সম্রাট আকবর ;; সম্রাট জাহাঙ্গীর ;; সম্রাট শাহ্জাহান ¦ b ¦ ১৫৭০-এর দশকে কিছুকাল রাজধানী ছিল। ¦ e
+80 ¦ gkb.dist ¦ হলুদ বিহার কোন জেলায় অবস্থিত? ¦ নওগাঁ ;; নীলফামারী ;; লালমনিরহাট ;; নাটোর ¦ a ¦ পাহাড়পুরের কাছে বৌদ্ধ স্থাপনা।
+81 ¦ bn.lit ¦ ‘চণ্ডালিকা’ নাটকটির রচয়িতা কে? ¦ দ্বিজেন্দ্রলাল রায় ;; মধুসূদন দত্ত ;; রবীন্দ্রনাথ ঠাকুর ;; দীনবন্ধু মিত্র ¦ c ¦ পরে নৃত্যনাট্য রূপ দেন। ¦ e
+84 ¦ gki.civ ¦ অ্যারিস্টোফেনিস রচিত নাটক কোনটি? ¦ ইডিপাস দ্য কিং ;; দ্য ট্রোজান উইমেন ;; দ্য পার্সিয়ানস ;; দ্য বার্ডস ¦ d ¦ গ্রিক কমেডি নাট্যকার।
+85 ¦ gki.civ ¦ ‘মুদ্রারাক্ষস’ কোন ভাষার নাটক? ¦ গ্রিক ;; ফরাসি ;; সংস্কৃত ;; বাংলা ¦ c ¦ রচয়িতা বিশাখদত্ত।
+88 ¦ gkb.lit ¦ ‘গেরিলা’ চলচ্চিত্রের পরিচালক কে? ¦ জহির রায়হান ;; আমজাদ হোসেন ;; নাসির উদ্দীন ইউসুফ ;; মোর্শেদুল ইসলাম ¦ c ¦ ২০১১ সালে মুক্তি পায়।
+89 ¦ bn.lit ¦ ‘সহজ মানুষ ভজে দেখ না রে মন দিব্যজ্ঞানে’ গানটির গীতিকার কে? ¦ লালন ফকির ;; হাসন রাজা ;; শাহ আবদুল করিম ;; রাধারমণ দত্ত ¦ a ¦ লালনের দেহতত্ত্বের গান।
+90 ¦ bn.lit ¦ ময়মনসিংহ অঞ্চল থেকে সংগৃহীত পালাগান কী নামে পরিচিত? ¦ কথানাট্য ;; নৃত্যনাট্য ;; পাঁচালি ;; গীতিকা ¦ d ¦ ‘মৈমনসিংহ গীতিকা’, সংগ্রাহক চন্দ্রকুমার দে। ¦ e
+91 ¦ gkb.dist ¦ ঢাকায় গভর্নমেন্ট আর্ট ইনস্টিটিউট প্রতিষ্ঠিত হয় কত সালে? ¦ ১৯৪৭ ;; ১৯৪৮ ;; ১৯৮৪ ;; ১৯৪৩ ¦ b ¦ জয়নুল আবেদিনের উদ্যোগে।
+95 ¦ gkb.dist ¦ লোক ও কারুশিল্প জাদুঘর কোথায় অবস্থিত? ¦ নওগাঁ ;; সোনারগাঁ ;; কুমিল্লা ;; ময়মনসিংহ ¦ b ¦ ১৯৭৫ সালে প্রতিষ্ঠিত। ¦ e
+97 ¦ bn.lit ¦ ‘তেইশ নম্বর তৈলচিত্র’ কী? ¦ চিত্রকর্ম ;; নাটক ;; উপন্যাস ;; কাব্যগ্রন্থ ¦ c ¦ আলাউদ্দিন আল আজাদের লেখা। ¦ P
+98 ¦ gkb.hist ¦ কোন চিত্রশিল্পী মুক্তিযুদ্ধে সরাসরি অংশগ্রহণ করেন? ¦ শাহাবুদ্দিন আহমেদ ;; রশীদ চৌধুরী ;; জয়নুল আবেদিন ;; হামিদুর রহমান ¦ a ¦ প্লাটুন কমান্ডার ছিলেন।
+99 ¦ gki.civ ¦ আলতামিরা গুহা কোথায় অবস্থিত? ¦ স্পেন ;; ইংল্যান্ড ;; ইরাক ;; ইতালি ¦ a ¦ প্রাগৈতিহাসিক গুহাচিত্রের জন্য বিখ্যাত।

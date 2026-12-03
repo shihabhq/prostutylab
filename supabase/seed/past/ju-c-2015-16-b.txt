@@ -1,0 +1,50 @@
+@slug ju-c-2015-16-b
+@title জাবি C ইউনিট ২০১৫-১৬ (প্রশ্নপত্র ২)
+@label জাবি C ইউনিট ২০১৫-১৬
+@year 2015
+@batch ju-c-unit-prep
+1 ¦ bn.voc ¦ ‘বরখাস্ত’ শব্দটির বিপরীত শব্দ কোনটি? ¦ প্রদান ;; বহাল ;; পরিপালন ;; গ্রহণ ¦ b ¦ কাজে রাখা অর্থে বহাল। ¦ e
+2 ¦ bn.gram ¦ নিচের কোনটি আদিস্বর লোপের উদাহরণ? ¦ পিশাচ > পিচাশ ;; আশা > আশ ;; গামোছা > গামছা ;; অলাবু > লাউ ¦ d ¦ শব্দের শুরুর অ লোপ পেয়েছে।
+3 ¦ bn.gram ¦ নিচের কোন বাক্যটি সত্য নয়? ¦ উপসর্গের অর্থ বাচকতা নেই ;; উপসর্গের অর্থ-দ্যোতকতা আছে ;; সাধু ও চলিত ভাষার মধ্যে কোন সাদৃশ্য নেই ;; ক্রিয়ার মূল অংশকে ধাতু বলে ¦ c ¦ দুই রীতির বহু শব্দ ও গঠন একই।
+4 ¦ bn.gram ¦ নিচের কোনটি যৌগিক ক্রিয়া? ¦ মরিয়া গেল ;; খাইয়াছে ;; পড়া পড়িবে ;; খেলা খেলিল ¦ a ¦ দুটি ক্রিয়া মিলে এক অর্থ দিয়েছে।
+6 ¦ bn.gram ¦ ‘ভালো কে না চায়?’ এই বাক্যে ‘ভালো’ কোন পদ? ¦ বিশেষ্য ;; বিশেষণ ;; সর্বনাম ;; অব্যয় ¦ a ¦ ‘ভালো’ এখানে চাওয়ার বস্তু, অর্থাৎ কর্ম। ¦ h
+7 ¦ bn.gram ¦ ‘এসব কথা সে মুখে আনতে পারত না।’ বাক্যটির অস্তিবাচক রূপ কোনটি? ¦ এসব কথা সে মুখে আনতে পারত ;; এসব কথা তার মুখে আনা সম্ভব ছিল না কি? ;; এসব কথা তার পক্ষে বলা অসম্ভব ছিল ;; এসব কথা তার মুখে আনা সম্ভব ছিল কি? ¦ c ¦ অর্থ ঠিক রেখে ‘না’ বাদ গেছে।
+8 ¦ bn.gram ¦ নিচের কোনগুলো তালব্য ধ্বনি? ¦ ক খ গ ঘ ঙ ;; চ ছ জ ঝ ঞ ;; ট ঠ ড ঢ ণ ;; ত থ দ ধ ন ¦ b ¦ চ-বর্গের ধ্বনি। ¦ e
+9 ¦ bn.gram ¦ নিচের কোনটি যৌগিক বাক্য? ¦ আমরা আনন্দিত হইয়াছি যে তিনি উচ্চ সম্মান লাভ করিয়াছেন। ;; তাঁহার উচ্চ সম্মান লাভে আমরা আনন্দিত হইয়াছি ;; তিনি উচ্চ সম্মান লাভ করিয়াছেন, এই জন্য আমরা আনন্দিত হইয়াছি। ;; তিনি উচ্চ সম্মান লাভ করিয়াছেন বলিয়া আমরা আনন্দিত ¦ c ¦ দুটি স্বাধীন বাক্য ‘এই জন্য’ দিয়ে যুক্ত।
+11 ¦ gkb.lit ¦ ‘গেরিলা’ চলচ্চিত্রটি কোন উপন্যাস অবলম্বনে নির্মিত? ¦ ১৯৭১ ;; নিষিদ্ধ লোবান ;; নূরজাহান ;; একাত্তরের যীশু ¦ b ¦ সৈয়দ শামসুল হকের উপন্যাস।
+12 ¦ gki.civ ¦ Who is the author of ‘Alice's Adventures in Wonderland’? ¦ Rudyard Kipling ;; John Keats ;; Lewis Carroll ;; H. G. Wells ¦ c ¦ ১৮৬৫ সালে প্রকাশিত। ¦ e
+13 ¦ gki.civ ¦ Which one is not awarded for literature? ¦ Man Booker Prize ;; Nobel Prize ;; Sahitya Akademi Award ;; Academy Awards ¦ d ¦ চলচ্চিত্রের পুরস্কার, বাকিগুলো সাহিত্যেও দেওয়া হয়।
+14 ¦ gki.civ ¦ In ‘The Lord of the Rings’, Bilbo is a — ¦ dwarf ;; wizard ;; hobbit ;; rabbit ¦ c ¦ ‘The Hobbit’-এর প্রধান চরিত্র।
+16 ¦ gki.civ ¦ Whom does Hamlet love in Shakespeare's ‘Hamlet’? ¦ Ophelia ;; Desdemona ;; Cordelia ;; Rosalind ¦ a ¦ পোলোনিয়াসের মেয়ে।
+17 ¦ gki.civ ¦ Which of these was written by a Bangladesh-born British writer? ¦ The Reluctant Fundamentalist ;; The Hungry Tide ;; The Namesake ;; The Good Muslim ¦ d ¦ লেখক তাহমিমা আনাম।
+21 ¦ en.gram ¦ ‘Time is money’ is an example of — ¦ Simile ;; Metaphor ;; Personification ;; Allusion ¦ b ¦ like বা as ছাড়া সরাসরি তুলনা। ¦ e
+22 ¦ en.ows ¦ A ____ of fish. ¦ flock ;; group ;; school ;; fleet ¦ c ¦ একঝাঁক মাছ। ¦ e
+23 ¦ en.idiom ¦ As blind as a bat; as deaf as a ____. ¦ wall ;; bell ;; post ;; drum ¦ c ¦ প্রচলিত উপমা ‘deaf as a post’।
+25 ¦ en.gram ¦ Identify the error: ‘(i) As your old one, this new copier (ii) can collate and (iii) staple the copies in (iv) half the time.’ ¦ i ;; ii ;; iii ;; iv ¦ a ¦ তুলনায় Like your old one।
+26 ¦ en.prep ¦ These slums are a disgrace ____ the civic authorities. ¦ to ;; on ;; for ;; by ¦ a ¦ disgrace to।
+27 ¦ en.spell ¦ Which of the following words does not rhyme with ‘lion’? ¦ ion ;; iron ;; cyan ;; nylon ¦ d ¦ lion, iron, cyan শেষে একই ধ্বনি। ¦ h
+28 ¦ en.gram ¦ Which of these sentences is correct? ¦ We all swum at the beach yesterday. ;; They hadn't scarcely any feed for their cattle. ;; The cow has trod on my sweet peas. ;; The perfume is for your sister and yourself. ¦ c ¦ tread-এর past participle trod। ¦ h
+29 ¦ en.ows ¦ A literary device in which an author ridicules people, groups or aspects of society is called — ¦ Parody ;; Setting ;; Satire ;; Elegy ¦ c ¦ ব্যঙ্গরচনা।
+30 ¦ en.gram ¦ ‘My friend's cats, together with her dogs make a real racket.’ Which punctuation mark is missing? ¦ Apostrophe ;; Exclamation ;; Comma ;; Colon ¦ c ¦ dogs-এর পরে কমা বসবে।
+31 ¦ en.gram ¦ Do you happen to know ____ ¦ why has he left the office? ;; Why did he leave the office? ;; why he has left the office? ;; why had he left the office? ¦ c ¦ ভেতরের প্রশ্নে subject আগে।
+32 ¦ en.gram ¦ Leave me alone, ____ ¦ don't you? ;; can't you? ;; won't you? ;; aren't you? ¦ c ¦ imperative-এ will you বা won't you।
+34 ¦ en.gram ¦ Identify the tone: ‘She delicately placed the cooing baby on a soft, freshly cleaned blanket.’ ¦ Calm ;; Annoyed ;; Scary ;; Excited ¦ a ¦ delicately, cooing, soft শব্দে শান্ত ভাব। ¦ e
+35 ¦ en.gram ¦ Identify the error: ‘He (i) knows that his mother (ii) enjoys (iii) to travel (iv) by car.’ ¦ i ;; ii ;; iii ;; iv ¦ c ¦ enjoy-এর পরে travelling। ¦ e
+36 ¦ en.idiom ¦ To ‘blow one's own trumpet’ means to — ¦ rebuke others ;; praise others ;; speak proudly of oneself ;; scold others ¦ c ¦ নিজের প্রশংসা নিজে করা।
+40 ¦ en.sva ¦ Which of these sentences is correct? ¦ Every boy and every girl are participating in the programme. ;; Every boys and every girls are participating in the programme. ;; Every boy and every girl is participating in the programme. ;; Every boy and girl are participating in the programme. ¦ c ¦ every … and every … হলে verb singular।
+41 ¦ en.gram ¦ Rimon invited you to dinner. What may you say in reply? ¦ "My pleasure." ;; "I'd love to." ;; ‘No mention.’ ;; "Welcome." ¦ b ¦ নিমন্ত্রণ গ্রহণের রীতি।
+42 ¦ en.gram ¦ Which of these sentences is correctly punctuated? ¦ Spain is a beautiful country; the beache's are warm and clean. ;; Spain is a beautiful country; the beaches are warm and clean. ;; Spain is a beautiful country, the beaches are warm, and clean. ;; Spain is a beautiful country the beaches are warm and clean. ¦ b ¦ beaches বহুবচন, তাই অ্যাপোস্ট্রফি নেই।
+43 ¦ en.tense ¦ Would you mind if I ____ your phone? ¦ use ;; used ;; am using ;; had used ¦ b ¦ Would you mind if-এর পরে past।
+53 ¦ en.ows ¦ Who is a heretic? ¦ One who believes in God. ;; One who questions accepted beliefs. ;; One who believes in law and justice. ;; One who prays regularly. ¦ b ¦ প্রচলিত ধর্মমতের বিরোধী।
+55 ¦ mn.anal ¦ Condemned : Execution :: Elected : ? ¦ Graduation ;; Inauguration ;; Dismissal ;; Exhibition ¦ b ¦ রায়ের পরে দণ্ড কার্যকর, নির্বাচনের পরে অভিষেক।
+56 ¦ mn.anal ¦ If FRIEND is coded as HUMJTK, how is CANDLE written in that code? ¦ DEQJQM ;; DCQHQK ;; EDRIRL ;; ESJFME ¦ c ¦ অক্ষরগুলো ক্রমে +2, +3, +4, +5, +6, +7। ¦ h
+57 ¦ en.idiom ¦ ‘To talk through one's hat’ means — ¦ to talk softly ;; to talk insultingly ;; to talk wisely ;; to talk nonsense ¦ d ¦ বাজে কথা বলা।
+58 ¦ en.syn ¦ ‘Her hypothesis was that someone was watching her, but she could not prove it.’ Here ‘hypothesis’ means — ¦ expectation ;; mystery ;; working theory ;; conclusion ¦ c ¦ অনুমানভিত্তিক ব্যাখ্যা।
+59 ¦ en.syn ¦ ‘The striations in the rock showed that water used to flow along the channels.’ Here ‘striations’ means — ¦ circles ;; stripes ;; holes ;; dots ¦ b ¦ সমান্তরাল দাগ। ¦ h
+61 ¦ en.syn ¦ The orator was so ____ that the audience became ____. ¦ inaudible … elated ;; pompous … bombastic ;; tedious … drowsy ;; convincing … bored ¦ c ¦ একঘেয়ে বক্তৃতায় ঘুম আসে।
+62 ¦ en.gram ¦ Which of these sentences is correctly punctuated? ¦ I can't see Tim's car, there must have been an accident. ;; I cant see Tim's car; there must have been an accident. ;; I can't see Tim's car there must have been an accident. ;; I can't see Tim's car; there must have been an accident. ¦ d ¦ দুই স্বাধীন বাক্যের মাঝে সেমিকোলন।
+73 ¦ en.syn ¦ One who is diligent is — ¦ kind ;; careless ;; hard-working ;; cautious ¦ c ¦ পরিশ্রমী। ¦ e
+75 ¦ en.idiom ¦ A good judge never jumps ____ the conclusion. ¦ on ;; at ;; for ;; to ¦ d ¦ না ভেবে সিদ্ধান্তে পৌঁছানো। ¦ e
+77 ¦ en.sva ¦ Identify the error: ‘Every pair of (i) sunglasses she tried (ii) on (iii) were too (iv) dark.’ ¦ i ;; ii ;; iii ;; iv ¦ c ¦ subject pair, তাই was। ¦ P
+79 ¦ en.art ¦ There are a ____ Spanish books in her personal library. ¦ little ;; some ;; few ;; many ¦ c ¦ books গণনাযোগ্য, a few। ¦ e
+80 ¦ en.gram ¦ Identify the tone: ‘Ugh! Do I have to sit through another boring lecture?’ ¦ Calm ;; Annoyed ;; Scary ;; Excited ¦ b ¦ Ugh ও boring বিরক্তি বোঝায়। ¦ e
