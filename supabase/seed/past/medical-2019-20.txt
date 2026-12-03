@@ -1,0 +1,90 @@
+@slug medical-2019-20
+@title মেডিকেল ভর্তি পরীক্ষা ২০১৯-২০
+@label মেডিকেল ২০১৯-২০
+@year 2019
+@batch medical-admission-prep
+2 ¦ ch.gas ¦ কোনটি প্রধান ‘Green house gas’? ¦ $\mathrm{CH_4}$ ;; CFC ;; $\mathrm{CO_2}$ ;; $\mathrm{O_3}$ ¦ c ¦ উষ্ণায়নে এর অবদান সবচেয়ে বেশি। ¦ e
+3 ¦ ph.wep ¦ সিরাজ সাহেবের ভর ২০ কেজি। তিনি ২৫ সেন্টিমিটার উঁচু মোট ২০টি সিঁড়ি ১০ সেকেন্ডে উঠলে সম্পাদিত কাজ কত? ¦ 1000 J ;; 980 J ;; 1080 J ;; 900 J ¦ b ¦ মোট উচ্চতা 5 m, $W=20\times9.8\times5$। সময় লাগে না। ¦ P
+4 ¦ en.tense ¦ Which sentence is correct? ¦ If I won the lottery, I bought a big house. ;; If I won the lottery, I will buy a big house. ;; If I win the lottery, I shall buy a big house. ;; If I won the lottery, I shall buy a big house. ¦ c ¦ first conditional: if + present, তারপর shall/will। ¦ e
+5 ¦ gkb.hist ¦ মুক্তিযুদ্ধের সময় বাংলাদেশকে কয়টি সেক্টরে ভাগ করা হয়েছিল? ¦ ১০ ;; ১২ ;; ১৩ ;; ১১ ¦ d ¦ ১০ নং ছিল নৌ-সেক্টর। ¦ e
+6 ¦ bi.micro ¦ কোনটি DNA ভাইরাস? ¦ ডেঙ্গু ;; চিকুনগুনিয়া ;; টোবাকো মোজাইক ;; হেপাটাইটিস বি ¦ d ¦ বাকি তিনটি RNA ভাইরাস। ¦ e
+7 ¦ ch.bond ¦ কোনটি সহজে পানিতে দ্রবীভূত হয়? ¦ Iodine ;; Nitrogen ;; Ammonia ;; Carbon ¦ c ¦ পানির সঙ্গে হাইড্রোজেন বন্ধন গড়ে। ¦ e
+8 ¦ ph.unit ¦ কোনটি ক্ষমতার একক নয়? ¦ ওয়াট ;; জুল ;; অশ্বশক্তি ;; জুল/সেকেন্ড ¦ b ¦ জুল কাজ বা শক্তির একক। ¦ e
+9 ¦ en.syn ¦ Synonyms for 'ability' are all of the following except— ¦ Avail ;; Competency ;; Skill ;; Talent ¦ a ¦ avail অর্থ কাজে আসা।
+10 ¦ bi.hum ¦ পাকস্থলীর কোন কোষ থেকে হাইড্রোক্লোরিক এসিড নিঃসৃত হয়? ¦ জি-কোষ ;; প্যারাইটাল কোষ ;; পেপটিক কোষ ;; মিউকাস কোষ ¦ b ¦ পেপটিক কোষ পেপসিনোজেন ক্ষরণ করে। ¦ e
+11 ¦ gkb.geo ¦ সুন্দরবনকে ‘World Heritage’ ঘোষণা করে কোন সংস্থা? ¦ ILO ;; UNESCO ;; UNDP ;; WHO ¦ b ¦ ১৯৯৭ সালে। ¦ e
+12 ¦ ch.gas ¦ কোন গ্যাস বাতাসে সবচেয়ে বেশি থাকে? ¦ Carbon dioxide ;; Oxygen ;; Nitrogen ;; Hydrogen ¦ c ¦ আয়তনে প্রায় ৭৮%। ¦ e
+13 ¦ ph.unit ¦ চাপের SI একক কোনটি? ¦ cm Hg ;; cm $\mathrm{H_2O}$ ;; Pascal ;; mm Hg ¦ c ¦ 1 Pa = 1 N/m²। ¦ e
+14 ¦ en.tense ¦ Alam ___ in Dhaka for ten years. Now he lives in Rangpur. ¦ is living ;; lived ;; has been living ;; has lived ¦ b ¦ ঢাকায় থাকা শেষ হয়ে গেছে, তাই past simple। ¦ P
+16 ¦ bi.micro ¦ মসের স্ত্রীজননাঙ্গের নাম কী? ¦ Antheridium ;; Archegonium ;; Sporangium ;; Gametangium ¦ b ¦ অ্যান্থেরিডিয়াম পুংজননাঙ্গ। ¦ e
+18 ¦ en.prep ¦ I am accustomed ___ such a life. ¦ with ;; in ;; by ;; to ¦ d ¦ accustomed to = অভ্যস্ত। ¦ e
+20 ¦ ch.qual ¦ কোন পদ্ধতিতে পানির স্থায়ী খরতা দূর করা যায় না? ¦ ফুটন্তকরণ ;; সোডিয়াম কার্বনেট সংযোজন ;; পাতন ;; আয়ন বিনিময় ¦ a ¦ ফোটালে শুধু বাইকার্বনেটের অস্থায়ী খরতা যায়।
+21 ¦ bi.hum ¦ কোন গ্রন্থিটি ভিন্ন প্রকৃতির? ¦ অগ্ন্যাশয় ;; শুক্রাশয় ;; ডিম্বাশয় ;; অ্যাড্রেনাল ¦ d ¦ অন্য তিনটি মিশ্র গ্রন্থি, অ্যাড্রেনাল শুধু অন্তঃক্ষরা।
+22 ¦ en.tense ¦ Which sentence correctly uses the present continuous tense? ¦ Don't make so much noise, I am trying to work. ;; Don't make so much noise, I had tried to work. ;; Don't make so much noise, I was trying to work. ;; Don't make so much noise, I tried to work. ¦ a ¦ এই মুহূর্তে চলছে: am + trying। ¦ e
+23 ¦ gkb.dist ¦ বাংলাদেশের জাতীয় সংসদ ভবনের স্থপতি কে? ¦ মরিস জনসন ;; এফ আর খান ;; রবিউল হোসেন ;; লুই আই কান ¦ d ¦ ভবনটি ১৯৮২ সালে উদ্বোধন হয়। ¦ e
+24 ¦ ph.semi ¦ কোনটি অর্ধপরিবাহী নয়? ¦ আর্জেন্টাম ;; সিলিকন ;; জার্মেনিয়াম ;; গ্যালিয়াম আর্সেনাইড ¦ a ¦ আর্জেন্টাম হলো রুপা, সুপরিবাহী। ¦ e
+25 ¦ bi.micro ¦ Cycas উদ্ভিদের শস্য কোন ধরনের? ¦ ট্রিপ্লয়েড ;; পলিপ্লয়েড ;; ডিপ্লয়েড ;; হ্যাপ্লয়েড ¦ d ¦ নগ্নবীজীতে শস্য নিষেকের আগেই তৈরি হয়। ¦ P
+27 ¦ en.tense ¦ Sabrina has lost her cellphone again. This is the second time this ___. ¦ has happened ;; happens ;; happened ;; is happening ¦ a ¦ This is the second time-এর পরে present perfect।
+28 ¦ ph.wave ¦ শব্দের প্রাবল্য (তীব্রতা) মাপার একক কোনটি? ¦ $\mathrm{W\,m^{-1}}$ ;; $\mathrm{W\,m}$ ;; $\mathrm{W\,m^{-2}}$ ;; $\mathrm{W\,m^{2}}$ ¦ c ¦ একক ক্ষেত্রফলে লম্বভাবে প্রবাহিত ক্ষমতা। ¦ e
+29 ¦ bi.cell ¦ কোন জীবে আদিকোষ থাকে? ¦ ব্রায়োফাইটস ;; ছত্রাক ;; শৈবাল ;; ব্যাকটেরিয়া ¦ d ¦ সুগঠিত নিউক্লিয়াস নেই। ¦ e
+30 ¦ gkb.geo ¦ কার অর্থায়নে পদ্মা সেতু নির্মিত হয়? ¦ বাংলাদেশ সরকার ;; বিশ্ব ব্যাংক ;; আইএমএফ ;; এশিয়ান ডেভেলপমেন্ট ব্যাংক ¦ a ¦ নিজস্ব অর্থায়নে। ¦ e
+32 ¦ en.tense ¦ Which is an example of the present perfect continuous tense? ¦ It rained. ;; It was raining. ;; It has been raining. ;; It had been raining. ¦ c ¦ has/have been + verb-ing। ¦ e
+33 ¦ bi.ani ¦ কবুতর কোন শ্রেণির প্রাণী? ¦ Actinopterygii ;; Reptilia ;; Aves ;; Amphibia ¦ c ¦ পালক ও ডানা আছে। ¦ e
+34 ¦ ch.ph ¦ কোনটির প্রোটন আসক্তি সবচেয়ে বেশি? ¦ $\mathrm{H_2S}$ ;; $\mathrm{NH_3}$ ;; $\mathrm{H_2O}$ ;; $\mathrm{PH_3}$ ¦ b ¦ এদের মধ্যে সবচেয়ে শক্তিশালী ক্ষারক।
+35 ¦ bi.hum ¦ প্যারাসিমপ্যাথেটিক স্নায়ু কোন করোটিক স্নায়ুতে পাওয়া যায়? ¦ ট্রকলিয়ার ;; অলফ্যাক্টরি ;; অকুলোমোটর ;; অপটিক ¦ c ¦ III, VII, IX ও X নং স্নায়ুতে থাকে। ¦ h
+36 ¦ ph.unit ¦ পদার্থবিদ্যার আওতায় আসে না কোনটি? ¦ Anthropometry ;; Astronomy ;; Electromagnetism ;; Thermodynamics ¦ a ¦ এটি মানবদেহের মাপজোখ। ¦ e
+37 ¦ ph.matter ¦ পানিকে বরফে রূপান্তর করলে ঘনত্বের কী পরিবর্তন হয়? ¦ শূন্য হয় ;; কমে ;; একই থাকে ;; বাড়ে ¦ b ¦ তাই বরফ পানিতে ভাসে। ¦ e
+38 ¦ gkb.dist ¦ ‘স্বাধীনতা স্তম্ভ’ কোথায় অবস্থিত? ¦ মেহেরপুর ;; রাজশাহী বিশ্ববিদ্যালয় ;; ঢাকা সেনানিবাস ;; সোহরাওয়ার্দী উদ্যান ¦ d ¦ এখানেই পাকিস্তানি বাহিনী আত্মসমর্পণ করে। ¦ e
+39 ¦ bi.hum ¦ সবচেয়ে বেশি খাদ্যসার শোষণ হয় কোথায়? ¦ পাকস্থলীতে ;; ডিওডেনামে ;; জেজুনামে ;; সিকামে ¦ c ¦ এখানে ভিলাই সবচেয়ে ঘন।
+40 ¦ en.voice ¦ Which sentence is in the passive form? ¦ The room has been cleaned. ;; Somebody has cleaned the room. ;; Somebody is using the computer now. ;; They are building a new road in the city. ¦ a ¦ has been + past participle। ¦ e
+41 ¦ bi.hum ¦ কোন রক্তকণিকা অ্যান্টিবডি তৈরি করে? ¦ মনোসাইট ;; বেসোফিল ;; বি-লিম্ফোসাইট ;; টি-লিম্ফোসাইট ¦ c ¦ প্লাজমা কোষে বদলে গিয়ে তৈরি করে। ¦ e
+42 ¦ ph.mech ¦ 48.0 m/s বেগে একটি বল খাড়া উপরে নিক্ষেপ করলে কত সময় শূন্যে থাকবে? ¦ 8.4 s ;; 9.8 s ;; 9.0 s ;; 4.8 s ¦ b ¦ $T=\frac{2u}{g}=\frac{96}{9.8}$। ¦ P
+43 ¦ ch.quant ¦ 5% (w/v) সোডিয়াম কার্বনেট দ্রবণের মোলারিটি কত? ¦ 0.74 M ;; 0.98 M ;; 0.88 M ;; 0.47 M ¦ d ¦ লিটারে 50 g, $\frac{50}{106}$। ¦ P
+46 ¦ bi.hum ¦ কোন অঙ্গ ইরাইথ্রোপোয়েটিন উৎপাদন করে? ¦ হৃৎপিণ্ড ;; বৃক্ক ;; ফুসফুস ;; মগজ ¦ b ¦ এটি লোহিত রক্তকণিকা তৈরি বাড়ায়। ¦ e
+47 ¦ ch.gas ¦ আগুন নেভাতে কোন গ্যাস ব্যবহার করা হয়? ¦ Sulphur dioxide ;; Nitrogen oxide ;; Carbon dioxide ;; Carbon monoxide ¦ c ¦ বায়ুর চেয়ে ভারী বলে আগুন ঢেকে ফেলে। ¦ e
+48 ¦ bi.hum ¦ শ্বাসতন্ত্রের কোন অংশে গ্যাসীয় বিনিময় হয়? ¦ ট্রাকিয়া ;; ব্রঙ্কিওল ;; অ্যালভিওলাস ;; ব্রঙ্কাস ¦ c ¦ প্রাচীর এক কোষ পুরু। ¦ e
+49 ¦ ph.unit ¦ এক অশ্বশক্তি সমান কত ওয়াট? ¦ 766 ;; 746 ;; 776 ;; 756 ¦ b ¦ 1 hp = 746 W। ¦ e
+50 ¦ ch.per ¦ সোডিয়াম আয়নে কতটি ইলেকট্রন থাকে? ¦ 11 ;; 5 ;; 13 ;; 10 ¦ d ¦ $\mathrm{Na^+}$ একটি ইলেকট্রন হারিয়েছে। ¦ e
+51 ¦ bi.hum ¦ আন্তঃকশেরুকা চাকতিতে কোন ধরনের তরুণাস্থি থাকে? ¦ চুনময় ;; স্বচ্ছ ;; শ্বেততন্তুময় ;; স্থিতিস্থাপক ¦ c ¦ চাপ ও টান সহ্য করতে পারে।
+53 ¦ ch.bond ¦ কোন বন্ধন দ্বারা দুটি হাইড্রোজেন পরমাণু যুক্ত থাকে? ¦ Hydrophilic ;; Hydrophobic ;; Ionic ;; Covalent ¦ d ¦ একজোড়া ইলেকট্রন ভাগ করে। ¦ e
+54 ¦ ch.ph ¦ কোনটি সবচেয়ে শক্তিশালী এসিড? ¦ $\mathrm{ClCH_2COOH}$ ;; $\mathrm{H_2FSbF_6}$ ;; $\mathrm{BrCH_2COOH}$ ;; $\mathrm{ICH_2COOH}$ ¦ b ¦ এটি সুপার এসিড, বাকিগুলো দুর্বল এসিড।
+56 ¦ bi.tissue ¦ কোনটিতে ঐচ্ছিক পেশি পাওয়া যায়? ¦ জিহ্বা ;; হৃৎপিণ্ড ;; জরায়ু ;; পাকস্থলী ¦ a ¦ জিহ্বা ইচ্ছামতো নাড়ানো যায়। ¦ e
+57 ¦ bi.hum ¦ কোনটি রক্তনালির সংকোচন ঘটিয়ে রক্তপাত কমায়? ¦ হেপারিন ;; হিস্টামিন ;; থ্রম্বোপ্লাস্টিন ;; সেরোটোনিন ¦ d ¦ অণুচক্রিকা থেকে নিঃসৃত হয়।
+58 ¦ en.gram ¦ In which sentence is 'but' used as a preposition? ¦ We tried hard but did not succeed. ;; There is no one but likes him. ;; None but the brave deserves the fair. ;; It is but right to admit our faults. ¦ c ¦ but = except। ¦ P
+59 ¦ gkb.hist ¦ ১৯৭২ সালের কোন তারিখে শেখ মুজিবুর রহমান স্বাধীন বাংলাদেশে প্রত্যাবর্তন করেন? ¦ ৯ জানুয়ারি ;; ১১ জানুয়ারি ;; ১০ জানুয়ারি ;; ১২ জানুয়ারি ¦ c ¦ লন্ডন ও দিল্লি হয়ে ঢাকায় ফেরেন। ¦ e
+61 ¦ bi.cell ¦ কোনটি সাধারণত উদ্ভিদকোষে থাকে না? ¦ প্লাস্টিড ;; সঞ্চিত শ্বেতসার ;; কোষপ্রাচীর ;; সেন্ট্রোসোম ¦ d ¦ প্রাণিকোষে স্পিন্ডল তৈরিতে লাগে। ¦ e
+62 ¦ bi.model ¦ ঘাসফড়িংয়ের হেপাটিক সিকা কয়টি? ¦ ১২ ;; ৮ ;; ১৪ ;; ১০ ¦ a ¦ ছয় জোড়া, পরিপাকরস ক্ষরণ করে।
+63 ¦ ph.unit ¦ এক কিউসেক প্রবাহে প্রতি সেকেন্ডে কত লিটার পানি যায়? ¦ 28.717 ;; 28.517 ;; 28.317 ;; 28.917 ¦ c ¦ এক ঘনফুট = 28.317 L।
+64 ¦ ch.qual ¦ কোনটি শিখা পরীক্ষায় সোনালি হলুদ রং দেয়? ¦ Ca ;; K ;; Cu ;; Na ¦ d ¦ K দেয় বেগুনি, Cu সবুজ। ¦ e
+65 ¦ bi.micro ¦ ফ্ল্যাজেলাযুক্ত স্পোর কী নামে পরিচিত? ¦ Resting spore ;; Aplanospore ;; Hypnospore ;; Zoospore ¦ d ¦ পানিতে সাঁতার কাটতে পারে। ¦ e
+66 ¦ gki.civ ¦ কোন সালে বাংলাদেশ ক্রিকেটে ওয়ানডে স্ট্যাটাস লাভ করে? ¦ ১৯৯৬ ;; ১৯৯৭ ;; ১৯৯৯ ;; ১৯৯৮ ¦ b ¦ আইসিসি ট্রফি জয়ের বছর।
+67 ¦ en.gram ¦ She said, "I taught in many schools." The indirect speech is— ¦ She said: she had taught in many schools. ;; She said that she had taught in many schools. ;; She said she had educated in many schools. ;; She said that she teaches in many schools. ¦ b ¦ past simple হয় past perfect। ¦ e
+68 ¦ bi.hum ¦ কোন লিপোপ্রোটিনকে Bad Cholesterol বলে? ¦ Low density lipoprotein ;; Very low density lipoprotein ;; High density lipoprotein ;; Chylomicron ¦ a ¦ ধমনির গায়ে জমে। ¦ e
+69 ¦ bi.hum ¦ মানবদেহের কোন অঙ্গে সর্বোচ্চ সংখ্যক গবলেট কোষ থাকে? ¦ বৃহদন্ত্র ;; যকৃত ;; ফুসফুস ;; ক্ষুদ্রান্ত্র ¦ a ¦ মিউকাস মল চলাচল সহজ করে।
+70 ¦ ch.quant ¦ কোনটি গ্যাসীয় জারক? ¦ $\mathrm{H_2O_2}$ ;; $\mathrm{H_2SO_4}$ ;; $\mathrm{KMnO_4}$ ;; $\mathrm{O_3}$ ¦ d ¦ বাকিগুলো সাধারণ অবস্থায় তরল বা কঠিন। ¦ e
+71 ¦ en.gram ¦ Which is not a noun? ¦ Fairly ;; Childhood ;; Loneliness ;; Purity ¦ a ¦ fairly একটি adverb। ¦ e
+72 ¦ ph.opt ¦ শূন্যে আলোর গতি কত m/s? ¦ 499 992 658 ;; 599 692 758 ;; 399 892 558 ;; 299 792 458 ¦ d ¦ প্রায় $3\times10^8$। ¦ e
+73 ¦ ph.thermo ¦ পরম শূন্য তাপমাত্রা কত? ¦ −273.15 °C ;; −273.25 °C ;; −273.45 °C ;; −273.35 °C ¦ a ¦ 0 K। ¦ e
+74 ¦ ch.per ¦ কোন হাইড্রোক্সাইডটি অম্লধর্মী? ¦ $\mathrm{Zn(OH)_2}$ ;; $\mathrm{B(OH)_3}$ ;; $\mathrm{Mg(OH)_2}$ ;; $\mathrm{Ga(OH)_3}$ ¦ b ¦ এটি বোরিক এসিড।
+75 ¦ bi.ang ¦ কোনটি যৌগিক পাতাযুক্ত উদ্ভিদ নয়? ¦ লজ্জাবতী ;; জবা ;; নারিকেল ;; গোলাপ ¦ b ¦ জবার পাতা সরল। ¦ e
+76 ¦ ch.gas ¦ কোনটি এসিড বৃষ্টির জন্য দায়ী? ¦ $\mathrm{O_2}$ ;; $\mathrm{SO_2}$ ;; CO ;; $\mathrm{N_2}$ ¦ b ¦ বাতাসে $\mathrm{H_2SO_4}$ তৈরি করে। ¦ e
+77 ¦ ch.org ¦ তরলিত প্রাকৃতিক গ্যাস কিসে সমৃদ্ধ? ¦ Hexane ;; Butane ;; Methane ;; Propane ¦ c ¦ LPG-তে থাকে প্রোপেন ও বিউটেন। ¦ e
+78 ¦ bi.div ¦ মাইটোসিসে নিউক্লিয়াসের বিভাজনকে কী বলে? ¦ অ্যামাইটোসিস ;; ডায়াকাইনেসিস ;; সাইটোকাইনেসিস ;; ক্যারিওকাইনেসিস ¦ d ¦ এরপর সাইটোপ্লাজম ভাগ হয়। ¦ e
+79 ¦ ph.opt ¦ LASER-এর পূর্ণ রূপ কী? ¦ Light Amplification by Stimulated Emission of Electromagnetic Radiation ;; Light Amplification by Stimulated Emission of Radiation ;; Light Augmentation by Stimulated Emission of Radiation ;; Light Amplification by Stimulated Emission of Rays ¦ b ¦ উদ্দীপিত নিঃসরণে আলোর বিবর্ধন। ¦ e
+80 ¦ en.gram ¦ In which sentence is 'right' used as a verb? ¦ It is a matter of right. ;; Serve him right. ;; He is the right man for the job. ;; It is such a fault that it will right itself. ¦ d ¦ will-এর পরে বসে ‘ঠিক করা’ বোঝায়।
+81 ¦ ch.quant ¦ কোনটি জারণ-বিজারণ বিক্রিয়া? ¦ $\mathrm{NaCl+AgNO_3\rightarrow NaNO_3+AgCl}$ ;; $\mathrm{HF+KOH\rightarrow KF+H_2O}$ ;; $\mathrm{CaCO_3\rightarrow CaO+CO_2}$ ;; $\mathrm{2H_2S+SO_2\rightarrow2H_2O+3S}$ ¦ d ¦ সালফারের জারণ সংখ্যা −2 ও +4 থেকে 0 হয়। ¦ P
+83 ¦ ph.grav ¦ ‘গ্রহগুলির গতিপথ উপবৃত্তাকার’—তত্ত্বটি কার? ¦ গ্যালিলিও ;; পিথাগোরাস ;; কেপলার ;; টলেমি ¦ c ¦ কেপলারের প্রথম সূত্র। ¦ e
+84 ¦ bi.ani ¦ কোনটি দ্বিস্তরী? ¦ ম্যালেরিয়ার জীবাণু ;; জোঁক ;; হাইড্রা ;; ফিতা কৃমি ¦ c ¦ এক্টোডার্ম ও এন্ডোডার্ম আছে। ¦ e
+86 ¦ gkb.dist ¦ বাংলা একাডেমির মূল ভবনের নাম কী ছিল? ¦ বাংলা ভবন ;; বর্ধমান হাউজ ;; চামেলি হাউজ ;; আহসান মঞ্জিল ¦ b ¦ ১৯৫৫ সালে এখানে একাডেমি প্রতিষ্ঠিত হয়। ¦ e
+88 ¦ ch.ph ¦ কোন দ্রবণে নীল লিটমাস লাল হয়? ¦ Base ;; Alkali ;; Neutral salt ;; Acid ¦ d ¦ ক্ষারে লাল লিটমাস নীল হয়। ¦ e
+89 ¦ bi.hum ¦ সর্বজনীন গ্রহীতা blood group কোনটি? ¦ AB ;; B ;; O ;; A ¦ a ¦ প্লাজমায় anti-A বা anti-B নেই। ¦ e
+90 ¦ ch.func ¦ কোন এনজাইম glucose-কে ethyl alcohol-এ পরিবর্তিত করে? ¦ Zymase ;; Diastase ;; Maltase ;; Invertase ¦ a ¦ ঈস্ট থেকে পাওয়া যায়। ¦ e
+92 ¦ ch.mole ¦ WHO নির্দেশিকা অনুযায়ী পানীয় জলে আর্সেনিকের নিরাপদ মাত্রা কত? ¦ 1 mg/L ;; 0.001 mg/L ;; 0.1 mg/L ;; 0.01 mg/L ¦ d ¦ বাংলাদেশের মান 0.05 mg/L।
+93 ¦ gkb.hist ¦ মুক্তিযুদ্ধের সময় কে নিউইয়র্কে কনসার্ট করে বাংলাদেশের জন্য অর্থ সংগ্রহ করেন? ¦ লতা মঙ্গেশকর ;; মোহাম্মদ রাফি ;; জর্জ হ্যারিসন ;; এলভিস প্রিসলি ¦ c ¦ ১৯৭১ সালের ১ আগস্ট, রবিশংকরের সঙ্গে। ¦ e
+94 ¦ bi.hum ¦ মানবদেহের কোন অঙ্গ ফিব্রিনোজেন তৈরি করে? ¦ অগ্ন্যাশয় ;; ফুসফুস ;; যকৃত ;; ক্ষুদ্রান্ত্র ¦ c ¦ রক্ত জমাট বাঁধায় লাগে। ¦ e
+95 ¦ ph.opt ¦ কোনটিতে পদার্থবিদ্যার জ্ঞান চিকিৎসাবিদ্যায় প্রয়োগ করা হয় না? ¦ Magnetic Resonance Imaging ;; X-ray ;; Biometric attendance ;; Ultrasound ¦ c ¦ এটি হাজিরা নেওয়ার ব্যবস্থা। ¦ e
+96 ¦ en.syn ¦ The antonym of 'refractory' is— ¦ Obedient ;; Cussed ;; Intractable ;; Stubborn ¦ a ¦ refractory অর্থ অবাধ্য।
+97 ¦ bi.hum ¦ হৃৎপিণ্ডের কোন সংযোগী কলাকে পেসমেকার বলা হয়? ¦ সাইনো-অ্যাট্রিয়াল নোড ;; বান্ডল অব হিস ;; পারকিঞ্জি তন্তু ;; অ্যাট্রিও-ভেন্ট্রিকুলার নোড ¦ a ¦ এখানেই স্পন্দন শুরু হয়। ¦ e
+98 ¦ en.tense ¦ The past participle form of 'swim' is— ¦ swum ;; swom ;; swam ;; sweem ¦ a ¦ swim – swam – swum। ¦ e
+99 ¦ ph.thermo ¦ 98.5 °F তাপমাত্রা সেলসিয়াস স্কেলে কত? ¦ 45.456 °C ;; 35.944 °C ;; 36.544 °C ;; 36.944 °C ¦ d ¦ $\frac59(98.5-32)$। ¦ e
+100 ¦ bi.model ¦ হাইড্রার কোন অংশে নিডোসাইট কোষ সবচেয়ে বেশি থাকে? ¦ দেহকাণ্ড ;; দেহপ্রাচীর ;; পাদচাকতি ;; কর্ষিকা ¦ d ¦ শিকার ধরতে লাগে। ¦ e
