@@ -1,0 +1,85 @@
+@slug jnu-a-2014-15
+@title জগন্নাথ A ইউনিট ২০১৪-১৫
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ ph.mod ¦ চলন্ত অবস্থায় একটি রকেটের দৈর্ঘ্য স্থির অবস্থার অর্ধেক হলে এটি আলোর বেগের কত শতাংশে চলছে? ¦ 99% ;; 87% ;; 75% ;; 50% ¦ b ¦ $\sqrt{1-\frac{v^2}{c^2}}=\frac12$, তাই $v=\frac{\sqrt3}2c$ ¦ ¦ @JNU A 14
+2 ¦ ph.unit ¦ আলো শূন্য মাধ্যমে 10 বছরে কত দূরত্ব অতিক্রম করে? ¦ $2.5\times10^{13}$ km ;; $4.5\times10^{13}$ km ;; $9.5\times10^{13}$ km ;; $7.5\times10^{13}$ km ¦ c ¦ এক আলোকবর্ষ প্রায় $9.46\times10^{12}$ km। ¦ ¦ @JNU A 14
+3 ¦ ph.thermo ¦ একটি কার্নো ইঞ্জিন 327 K ও 27 K তাপমাত্রায় কাজ করে। এর কর্মদক্ষতা প্রায় কত? ¦ 92% ;; 8% ;; 100% ;; 50% ¦ a ¦ $1-\frac{27}{327}\approx0.92$। এখানে তাপমাত্রা কেলভিনেই দেওয়া। ¦ P ¦ @JNU A 14
+4 ¦ ph.vec ¦ $\vec C=\vec A\times\vec B$ হলে $\vec C$ এর দিক কোনটি? ¦ $\vec A$ বরাবর ;; $\vec B$ বরাবর ;; $\vec A$ ও $\vec B$ উভয়ের লম্ব বরাবর ;; $\vec A+\vec B$ বরাবর ¦ c ¦ ডানহাতি স্ক্রু নিয়মে পাওয়া যায়। ¦ e ¦ @JNU A 14
+5 ¦ ph.unit ¦ পীড়নের মাত্রা কোনটি? ¦ $[ML^{-1}T^{-2}]$ ;; $[ML^{-2}T^{-2}]$ ;; $[ML^{-1}T^{-1}]$ ;; $[MLT^{-2}]$ ¦ a ¦ বল ভাগ ক্ষেত্রফল। ¦ e ¦ @JNU A 14
+6 ¦ ph.thermo ¦ স্টেফানের সূত্র কোনটি? (E বিকিরিত শক্তি, T পরম তাপমাত্রা) ¦ $E\propto T^4$ ;; $E\propto T^2$ ;; $E\propto T^3$ ;; $E\propto T$ ¦ a ¦ আদর্শ কৃষ্ণবস্তুর বিকিরণের সূত্র। ¦ e ¦ @JNU A 14
+7 ¦ ph.thermo ¦ প্রত্যাগামী রুদ্ধতাপীয় প্রক্রিয়ায় এনট্রপি — ¦ বৃদ্ধি পায় ;; কমে যায় ;; পরিবর্তন হয় না ;; অসীম হয় ¦ c ¦ $dS=\frac{dQ}T$, এখানে $dQ=0$। ¦ ¦ @JNU A 14
+8 ¦ ph.mod ¦ আলোক তড়িৎ ক্রিয়া আলোর কোন তত্ত্ব সমর্থন করে? ¦ ইথার তত্ত্ব ;; তরঙ্গ তত্ত্ব ;; কোয়ান্টাম তত্ত্ব ;; তড়িৎচৌম্বক তত্ত্ব ¦ c ¦ আইনস্টাইন ফোটন দিয়ে ব্যাখ্যা করেন। ¦ e ¦ @JNU A 14
+9 ¦ ph.mech ¦ একটি বস্তুকে ভূমি থেকে $v_0$ বেগে খাড়া উপরে ছুড়লে সর্বোচ্চ কত উচ্চতায় পৌঁছাবে? ¦ $\frac{v_0}{2g}$ ;; $\frac{2v_0}g$ ;; $\frac{v_0^2}g$ ;; $\frac{v_0^2}{2g}$ ¦ d ¦ শীর্ষে বেগ শূন্য: $0=v_0^2-2gh$ ¦ e ¦ @JNU A 14
+10 ¦ ph.atom ¦ একটি U-235 নিউক্লিয়াসের ফিশনে প্রায় কত শক্তি উৎপন্ন হয়? ¦ 20 MeV ;; 200 MeV ;; 200 eV ;; 20 eV ¦ b ¦ ভর ত্রুটি থেকে এ শক্তি আসে। ¦ ¦ @JNU A 14
+11 ¦ ph.grav ¦ মহাকর্ষীয় ধ্রুবক G-এর SI একক কোনটি? ¦ N m⁻² kg⁻² ;; m³ kg⁻² s⁻² ;; N m² kg⁻¹ ;; N m² kg⁻² ¦ d ¦ $G=\frac{Fd^2}{m_1m_2}$ ¦ e ¦ @JNU A 14
+12 ¦ ph.opt ¦ মাধ্যমের প্রতিসরাঙ্ক ও আলোর তরঙ্গদৈর্ঘ্যের সম্পর্ক কোনটি? ¦ $_a\mu_b=\frac{\lambda_a}{\lambda_b}$ ;; $_a\mu_b=\frac{\lambda_b}{\lambda_a}$ ;; $_a\mu_b=\sqrt{\frac{\lambda_b}{\lambda_a}}$ ;; $_a\mu_b=\lambda_a\lambda_b$ ¦ a ¦ কম্পাঙ্ক একই, তাই বেগের অনুপাতই তরঙ্গদৈর্ঘ্যের অনুপাত। ¦ ¦ @JNU A 14
+13 ¦ ph.atom ¦ কোনটি নিউক্লিয়াস থেকে নির্গত হয় না? ¦ এক্স রশ্মি ;; বিটা রশ্মি ;; আলফা রশ্মি ;; গামা রশ্মি ¦ a ¦ এক্স রশ্মি আসে ইলেকট্রনের স্তর বদল বা মন্দন থেকে। ¦ ¦ @JNU A 14
+14 ¦ ph.wave ¦ শব্দ তরঙ্গে কোনটি ঘটে না? ¦ ব্যতিচার ;; অপবর্তন ;; সমবর্তন ;; প্রতিসরণ ¦ c ¦ সমবর্তন শুধু অনুপ্রস্থ তরঙ্গে হয়। ¦ P ¦ @JNU A 14
+15 ¦ ph.mag ¦ কোনটি চৌম্বক ফ্লাক্সের একক? ¦ ফ্যারাড ;; হেনরি ;; টেসলা ;; ওয়েবার ¦ d ¦ 1 Wb = 1 T m² ¦ e ¦ @JNU A 14
+16 ¦ ph.wave ¦ একটি তরঙ্গের দুটি বিন্দুর পথ পার্থক্য $\frac\lambda4$ হলে দশা পার্থক্য কত? ¦ $\frac\pi2$ ;; $2\pi$ ;; $\frac\pi4$ ;; $\pi$ ¦ a ¦ $\frac{2\pi}\lambda\times\frac\lambda4$ ¦ e ¦ @JNU A 14
+17 ¦ ph.grav ¦ গাছের একটি আপেল পৃথিবীকে f বলে এবং পৃথিবী আপেলকে F বলে আকর্ষণ করে। তাহলে — ¦ $F\gg f$ ;; $F=f$ ;; $F<f$ ;; $f=0$ ¦ b ¦ নিউটনের তৃতীয় সূত্র। ¦ e ¦ @JNU A 14
+18 ¦ ch.mole ¦ 10% (w/v) $\mathrm{Na_2CO_3}$ দ্রবণের মোলারিটি কত? ¦ 0.94 M ;; 1.06 M ;; 1.26 M ;; 2.50 M ¦ a ¦ $\frac{10\times10}{106}$ ¦ ¦ @JNU A 14
+19 ¦ ch.gas ¦ 12.0 L সিলিন্ডারে 23 °C তাপমাত্রা ও 7.08 atm চাপে কত মোল $\mathrm{H_2}$ আছে? ¦ 2.5 mol ;; 3.5 mol ;; 4.5 mol ;; 5.5 mol ¦ b ¦ $n=\frac{7.08\times12}{0.0821\times296}\approx3.5$ ¦ ¦ @JNU A 14
+20 ¦ ch.func ¦ নিচের কোনটি ইপোক্সি যৌগ? ¦ ডাইইথাইল ইথার ;; ইথিলিন অক্সাইড ;; মিথাইল ফিনাইল ইথার ;; ডাইমিথাইল ইথার ¦ b ¦ দুই C ও এক O মিলে তিন সদস্যের বলয়। ¦ ¦ @JNU A 14
+21 ¦ ch.org ¦ কক্ষ তাপমাত্রায় পানির সঙ্গে ক্যালসিয়াম কার্বাইডের বিক্রিয়ায় কোন যৌগ উৎপন্ন হয়? ¦ ইথিলিন ;; মিথেন ;; অ্যাসিটিলিন ;; ইথেন ¦ c ¦ $\mathrm{CaC_2+2H_2O\rightarrow C_2H_2+Ca(OH)_2}$ ¦ e ¦ @JNU A 14
+22 ¦ ch.func ¦ ফেনল থেকে স্যালিসাইলডিহাইড তৈরি হয় কোন বিক্রিয়ায়? ¦ রাইমার-টাইমান ;; ফ্রিডেল-ক্রাফটস ;; কোব ;; অ্যালডল ঘনীভবন ¦ a ¦ $\mathrm{CHCl_3}$ ও NaOH দরকার। কোব বিক্রিয়ায় হয় স্যালিসাইলিক এসিড। ¦ P ¦ @JNU A 14
+23 ¦ ch.bond ¦ $\mathrm{CH_3OH}$ যৌগে O-এর সংকরণ কী? ¦ sp ;; sp² ;; sp³ ;; sp³d ¦ c ¦ দুটি বন্ধন ও দুটি মুক্ত জোড়। ¦ ¦ @JNU A 14
+24 ¦ ch.per ¦ প্রধান কোয়ান্টাম সংখ্যা 4 হলে অরবিটালের সংখ্যা কত? ¦ 16 ;; 14 ;; 10 ;; 32 ¦ a ¦ $n^2=16$ ¦ e ¦ @JNU A 14
+25 ¦ ph.atom ¦ $^{14}_7\mathrm N+{}^4_2\mathrm{He}\rightarrow X+{}^1_1\mathrm H$ বিক্রিয়ায় X কোনটি? ¦ $^{11}_6\mathrm C$ ;; $^{16}_7\mathrm N$ ;; $^{17}_8\mathrm O$ ;; $^{16}_8\mathrm O$ ¦ c ¦ ভর $18-1=17$, আধান $9-1=8$। ¦ ¦ @JNU A 14
+26 ¦ ch.eq ¦ 95.6% ইথানল ও 4.4% পানির সমস্ফুটন মিশ্রণের স্ফুটনাঙ্ক প্রায় কত? ¦ 78.1 °C ;; 64.8 °C ;; 82.5 °C ;; 68.2 °C ¦ a ¦ বিশুদ্ধ ইথানলের (78.3 °C) চেয়ে সামান্য কম। ¦ h ¦ @JNU A 14
+27 ¦ ch.bond ¦ $\mathrm{[Fe(CN)_6]^{3-}}$ আয়নে Fe-এর জারণ সংখ্যা কত? ¦ 0 ;; +2 ;; +3 ;; $-3$ ¦ c ¦ $x-6=-3$ ¦ e ¦ @JNU A 14
+28 ¦ ch.elec ¦ ‘গ্যালেনা’ কোন ধাতুর আকরিক? ¦ Pb ;; Fe ;; Mg ;; Mn ¦ a ¦ সংকেত PbS। ¦ ¦ @JNU A 14
+29 ¦ ch.gas ¦ কোন গ্যাসকে নীরব ঘাতক বলা হয়? ¦ CO ;; $\mathrm{SO_2}$ ;; $\mathrm{CO_2}$ ;; $\mathrm{NH_3}$ ¦ a ¦ বর্ণ-গন্ধহীন, হিমোগ্লোবিনকে অকেজো করে। ¦ e ¦ @JNU A 14
+30 ¦ ch.org ¦ $\mathrm{C_5H_{12}}$ এর মোট সমাণু কয়টি? ¦ 1 ;; 2 ;; 3 ;; 5 ¦ c ¦ n-, আইসো- ও নিওপেন্টেন। ¦ e ¦ @JNU A 14
+31 ¦ ch.org ¦ কোনটি মেটা নির্দেশক মূলক? ¦ $\mathrm{-OH}$ ;; $\mathrm{-CN}$ ;; $\mathrm{-NHR}$ ;; $\mathrm{-NR_2}$ ¦ b ¦ বলয় থেকে ইলেকট্রন টানে। ¦ ¦ @JNU A 14
+32 ¦ ch.func ¦ লুকাস বিকারক কোনটি? ¦ গাঢ় HCl + $\mathrm{ZnCl_2}$ ;; গাঢ় $\mathrm{HNO_3}$ + $\mathrm{ZnCl_2}$ ;; NaOH + $\mathrm{I_2}$ ;; গাঢ় HCl + $\mathrm{FeCl_3}$ ¦ a ¦ ১°, ২°, ৩° অ্যালকোহল চিনতে কাজে লাগে। ¦ e ¦ @JNU A 14
+33 ¦ ch.org ¦ $\mathrm{CH_3-CH=C=CH_2}$ এর নাম কী? ¦ 1,3-বিউটাডাইইন ;; 1,2-বিউটাডাইইন ;; 2-বিউটিন ;; 1-বিউটাইন ¦ b ¦ দ্বিবন্ধন ১ ও ২ নম্বর কার্বনে শুরু। ¦ ¦ @JNU A 14
+34 ¦ ma.conic ¦ $x^2+4y^2=8$ উপবৃত্তের যে স্পর্শক দুটি x-অক্ষের উপর লম্ব তাদের সমীকরণ কোনটি? ¦ $x\pm\sqrt2=0$ ;; $x\pm2\sqrt2=0$ ;; $y\pm\sqrt2=0$ ;; $y\pm2\sqrt2=0$ ¦ b ¦ $a^2=8$, তাই $x=\pm2\sqrt2$। ¦ ¦ @JNU A 14
+35 ¦ ma.diff ¦ $x=\log_ya$ হলে $\frac{dy}{dx}=$ ? ¦ $-\frac{y\ln y}x$ ;; $\frac{y\ln y}x$ ;; $\frac{x\ln y}y$ ;; $-\frac{x\ln a}y$ ¦ a ¦ $x\ln y=\ln a$ কে অন্তরীকরণ করো। ¦ h ¦ @JNU A 14
+36 ¦ ma.vec ¦ $\lambda$ এর কোন মানের জন্য $4\hat i+2\hat j-3\hat k$ ও $\lambda\hat i-3\hat j+2\hat k$ পরস্পর লম্ব? ¦ 2 ;; 3 ;; $-2$ ;; 4 ¦ b ¦ $4\lambda-6-6=0$ ¦ e ¦ @JNU A 14
+37 ¦ ma.cx ¦ $\sqrt i+\sqrt{-i}$ এর একটি মান কোনটি? ¦ 2 ;; 1 ;; 0 ;; $\sqrt2$ ¦ d ¦ $\frac{1+i}{\sqrt2}+\frac{1-i}{\sqrt2}$ ¦ ¦ @JNU A 14
+38 ¦ ma.int ¦ $\int\sin^{-1}x\,dx=$ ? ¦ $\sin^{-1}x+\sqrt{1-x^2}+c$ ;; $x\sin^{-1}x+\sqrt{1-x^2}+c$ ;; $x\sin^{-1}x-\sqrt{1-x^2}+c$ ;; $\frac1{\sqrt{1-x^2}}+c$ ¦ b ¦ অংশে অংশে যোগজীকরণ করলে আসে। ¦ ¦ @JNU A 14
+39 ¦ ma.mat ¦ $A=\begin{bmatrix}-1&-3\cr2&4\end{bmatrix}$ হলে $A^{-1}=$ ? ¦ $\frac12\begin{bmatrix}4&3\cr-2&-1\end{bmatrix}$ ;; $-\frac12\begin{bmatrix}1&3\cr2&-4\end{bmatrix}$ ;; $\frac12\begin{bmatrix}4&2\cr-3&-1\end{bmatrix}$ ;; $-\frac1{10}\begin{bmatrix}4&3\cr-2&-1\end{bmatrix}$ ¦ a ¦ $|A|=-4+6=2$ ¦ ¦ @JNU A 14
+40 ¦ ma.prob ¦ 26 থেকে 50 পর্যন্ত সংখ্যা থেকে একটি দৈবভাবে নিলে সেটি মৌলিক না হওয়ার সম্ভাবনা কত? ¦ $\frac6{25}$ ;; $\frac{19}{25}$ ;; $\frac{18}{25}$ ;; $\frac15$ ¦ b ¦ 25টির মধ্যে মৌলিক 6টি: 29, 31, 37, 41, 43, 47। ¦ ¦ @JNU A 14
+41 ¦ ma.trig ¦ $\sin\theta=\frac{12}{13}$ ও $\frac\pi2<\theta<\pi$ হলে $\cot\theta+\operatorname{cosec}(-\theta)=$ ? ¦ $\frac23$ ;; $\frac53$ ;; $-\frac32$ ;; $\frac{10}3$ ¦ c ¦ $-\frac5{12}-\frac{13}{12}$ ¦ ¦ @JNU A 14
+42 ¦ ma.pc ¦ ‘DIGITAL’ শব্দের অক্ষরগুলো কতভাবে সাজালে স্বরবর্ণগুলো সবসময় একত্রে থাকে? ¦ 60 ;; 100 ;; 360 ;; 720 ¦ c ¦ $5!\times\frac{3!}{2!}$, কারণ I দুটি। ¦ ¦ @JNU A 14
+43 ¦ ma.circ ¦ $x^2+y^2-8x+6y+16=0$ বৃত্তের ক্ষেত্রফল কত বর্গ একক? ¦ $6\pi$ ;; $9\pi$ ;; $16\pi$ ;; $4\pi$ ¦ b ¦ $r=\sqrt{16+9-16}=3$ ¦ ¦ @JNU A 14
+44 ¦ ma.itrig ¦ $\sin\cot^{-1}\tan\cos^{-1}x$ এর মান কত? ¦ 0 ;; $x$ ;; $\frac1x$ ;; 1 ¦ b ¦ $\tan\theta=\cot(90^\circ-\theta)$, আর $\sin(90^\circ-\theta)=\cos\theta$। ¦ h ¦ @JNU A 14
+45 ¦ ma.line ¦ k-এর কোন মানের জন্য $2x-y+7=0$ ও $3x+ky-5=0$ পরস্পর লম্ব? ¦ 6 ;; 8 ;; 9 ;; 10 ¦ a ¦ $2\times3-k=0$ ¦ e ¦ @JNU A 14
+46 ¦ ma.ineq ¦ $|3-2x|\le1$ অসমতার সমাধান কোনটি? ¦ $1<x<2$ ;; $1\le x\le2$ ;; $x\le1$ বা $x\ge2$ ;; $1<x\le2$ ¦ b ¦ $2\le2x\le4$ ¦ e ¦ @JNU A 14
+47 ¦ ma.dyn ¦ একটি গাড়ি সমত্বরণে 30 km/h আদিবেগে 100 km গিয়ে 50 km/h বেগ পেল। ত্বরণ কত? ¦ 8 km/h² ;; 800 km/h² ;; 16 km/h² ;; 80 km/h² ¦ a ¦ $\frac{50^2-30^2}{200}$ ¦ ¦ @JNU A 14
+48 ¦ ict.num ¦ দশমিক সংখ্যা 181 কে বাইনারিতে প্রকাশ করলে কী হয়? ¦ 10010111 ;; 10110101 ;; 11010011 ;; 10101101 ¦ b ¦ $128+32+16+4+1=181$ ¦ ¦ @JNU A 14
+49 ¦ ma.diff ¦ $\lim_{x\to0}\frac{\sin x^2}x=$ ? ¦ 2 ;; $-1$ ;; 0 ;; 1 ¦ c ¦ $\frac{\sin x^2}{x^2}\times x\to1\times0$ ¦ P ¦ @JNU A 14
+50 ¦ ma.poly ¦ $9x^2-12x+4=0$ সমীকরণের মূল দুটির অনুপাত কত? ¦ 4 : 9 ;; 3 : 2 ;; 1 : 1 ;; 4 : 3 ¦ c ¦ $(3x-2)^2=0$, মূল দুটি সমান। ¦ e ¦ @JNU A 14
+51 ¦ ma.conic ¦ $9x^2+25y^2=225$ উপবৃত্তের উৎকেন্দ্রিকতা কত? ¦ $\frac35$ ;; $\frac12$ ;; $\frac45$ ;; $\frac34$ ¦ c ¦ $\sqrt{1-\frac9{25}}$ ¦ ¦ @JNU A 14
+52 ¦ bi.eco ¦ বাংলাদেশের মানদণ্ডে খাবার পানিতে প্রতি লিটারে আর্সেনিকের সর্বোচ্চ গ্রহণযোগ্য মাত্রা কত? ¦ 0.01 mg ;; 0.05 mg ;; 0.1 mg ;; 0.5 mg ¦ b ¦ WHO-এর মাত্রা 0.01 mg। ¦ P ¦ @JNU A 14
+53 ¦ bi.hum ¦ পূর্ণবয়স্ক মানুষের যকৃতের ওজন প্রায় কত? ¦ 2.5-3 kg ;; 0.5-0.8 kg ;; 1.5-2 kg ;; 3-4 kg ¦ c ¦ দেহের সবচেয়ে বড় গ্রন্থি। ¦ ¦ @JNU A 14
+54 ¦ bi.ani ¦ কোন জোড়াটি সঠিক? ¦ মাষকলাই: Pisum sativum ;; সরিষা: Basella rubra ;; তিল: Sesamum indicum ;; শসা: Luffa cylindrica ¦ c ¦ Pisum sativum মটর, Basella rubra পুঁইশাক। ¦ ¦ @JNU A 14
+55 ¦ bi.micro ¦ সূত্রাকার (filamentous) ভাইরাস কোনটি? ¦ ইবোলা ;; T₂ ফাজ ;; পোলিও ;; HIV ¦ a ¦ T₂ ব্যাঙাচি আকৃতির, HIV গোলাকার। ¦ h ¦ @JNU A 14
+56 ¦ bi.cell ¦ কোনটি এনজাইম নয়? ¦ অ্যামাইলেজ ;; লাইপেজ ;; প্রোটিয়েজ ;; সেলুলোজ ¦ d ¦ সেলুলোজ শর্করা, সেলুলেজ এনজাইম। ¦ P ¦ @JNU A 14
+57 ¦ bi.eco ¦ কোনটি ম্যানগ্রোভ উদ্ভিদ নয়? ¦ Heritiera fomes ;; Ceriops decandra ;; Excoecaria agallocha ;; Aquilaria agallocha ¦ d ¦ এটি আগর গাছ, পাহাড়ে জন্মে। ¦ ¦ @JNU A 14
+58 ¦ bi.cell ¦ 50S ও 30S উপএকক মিলে কোন রাইবোজোম গঠন করে? ¦ 80S ;; 50S ;; 60S ;; 70S ¦ d ¦ S একক সরাসরি যোগ হয় না। ¦ P ¦ @JNU A 14
+59 ¦ bi.hum ¦ মানবদেহে অ্যাড্রেনাল গ্রন্থি কোথায় থাকে? ¦ বৃক্কের মাঝখানে ;; বৃক্কের উপরে ;; বৃক্কের নিচে ;; যকৃতের নিচে ¦ b ¦ টুপির মতো বসানো। ¦ e ¦ @JNU A 14
+60 ¦ bi.hum ¦ কোন রক্তকণিকা ফ্যাগোসাইটোসিস করে জীবাণু ভক্ষণ করে? ¦ মনোসাইট ;; বেসোফিল ;; অণুচক্রিকা ;; লিম্ফোসাইট ¦ a ¦ নিউট্রোফিলও এ কাজ করে। ¦ ¦ @JNU A 14
+61 ¦ bi.hum ¦ মানুষের প্রতিটি বৃক্কে নেফ্রনের সংখ্যা প্রায় কত? ¦ ৩-৪ লাখ ;; ১০-১২ লাখ ;; ৫-৬ লাখ ;; ২০-২২ লাখ ¦ b ¦ বৃক্কের গঠন ও কাজের একক। ¦ ¦ @JNU A 14
+62 ¦ bi.tissue ¦ কোন কলায় রক্তনালি থাকে না? ¦ পেশি কলা ;; যোজক কলা ;; আবরণী কলা ;; স্নায়ু কলা ¦ c ¦ নিচের যোজক কলা থেকে ব্যাপনে পুষ্টি পায়। ¦ ¦ @JNU A 14
+63 ¦ bi.hum ¦ তরুণাস্থি কোন আবরণে ঢাকা থাকে? ¦ পেরিঅস্টিয়াম ;; প্লুরা ;; পেরিকার্ডিয়াম ;; পেরিকন্ড্রিয়াম ¦ d ¦ পেরিঅস্টিয়াম অস্থির আবরণ। ¦ P ¦ @JNU A 14
+64 ¦ bn.usage ¦ ‘যে অন্যের লেখা চুরি করে’ তাকে এক কথায় কী বলে? ¦ বর্ণচোরা ;; সব্যসাচী ;; নকলনবিশ ;; কুম্ভিলক ¦ d ¦ সাহিত্য চুরিকে বলে কুম্ভিলকবৃত্তি। ¦ ¦ @JNU A 14
+65 ¦ bn.voc ¦ ‘কাদম্বিনী’ শব্দের অর্থ কোনটি? ¦ মেঘমালা ;; কলা ;; কদর্য ;; ফুলের মালা ¦ a ¦ কদম্ব থেকে নয়, মেঘের সারি। ¦ ¦ @JNU A 14
+66 ¦ bn.gram ¦ ‘বিজ্ঞান’ শব্দে ‘বি’ উপসর্গ কী অর্থে ব্যবহৃত হয়েছে? ¦ গতি ;; সাধারণ ;; বিশেষ ;; অভাব ¦ c ¦ বিজ্ঞান মানে বিশেষ জ্ঞান। ¦ e ¦ @JNU A 14
+67 ¦ bn.voc ¦ ‘বারোয়ারি’ শব্দের অর্থ কী? ¦ বারো মাসের ;; সর্বজনীন ;; মঙ্গলজনক ;; ব্যক্তিগত ¦ b ¦ বহুজনের উদ্যোগে করা। ¦ ¦ @JNU A 14
+68 ¦ bn.gram ¦ ‘মহৈশ্বর্য’ শব্দের সন্ধি বিচ্ছেদ কোনটি? ¦ মহা + ঐশ্বর্য ;; মহি + ঐশ্বর্য ;; মহৈ + শ্বর্য ;; মহো + ঐশ্বর্য ¦ a ¦ আ + ঐ = ঐ। ¦ ¦ @JNU A 14
+69 ¦ bn.lit ¦ ‘এ বয়সে প্রাণ ____’ পঙ্‌ক্তির শূন্যস্থানে কী বসবে? ¦ তীব্র ও খরতর ;; প্রখর ও ভয়ংকর ;; তীব্র আর প্রখর ;; তীক্ষ্ণ আর প্রখর ¦ c ¦ সুকান্তের ‘আঠারো বছর বয়স’। ¦ ¦ @JNU A 14
+70 ¦ bn.usage ¦ কোন গুচ্ছের সব বানান শুদ্ধ? ¦ পুঙ্খানুপুঙ্খ, অলঙ্ঘনীয়, সদাসয় ;; বিবর্তন, পুরস্কার, নিরলস ;; অগোচর, নির্দেস, দুরাকাঙ্ক্ষা ;; অনির্বচনিয়, অশেষ, অস্থির ¦ b ¦ বাকিগুলোতে সদাশয়, নির্দেশ, অনির্বচনীয় হবে। ¦ ¦ @JNU A 14
+71 ¦ en.idiom ¦ ‘A rule of thumb’ means — ¦ an algebraic rule ;; a method based on experience or practice ;; a rule given by authority ;; an unimportant rule ¦ b ¦ কাজ চালানোর মতো অভিজ্ঞতার নিয়ম। ¦ ¦ @JNU A 14
+72 ¦ en.spell ¦ Choose the wrongly spelt word. ¦ commission ;; reminicence ;; etiquette ;; lieutenant ¦ b ¦ শুদ্ধ বানান reminiscence। ¦ ¦ @JNU A 14
+73 ¦ en.gram ¦ Choose the correct sentence. ¦ Erosion is where the soil is washed away. ;; Erosion occurs when the soil is washed away. ;; Erosion is when the soil washed away. ;; Erosion is the soil is washed away. ¦ b ¦ সংজ্ঞায় is when বা is where লেখা ঠিক নয়। ¦ h ¦ @JNU A 14
+74 ¦ en.gram ¦ The complex form of ‘A corrupt man cannot win the respect of others’ is — ¦ A man who is corrupt cannot respect others. ;; A man does not respect others who are corrupt. ;; A man who is corrupt cannot win the respect of others. ;; A man is corrupt and cannot win the respect of others. ¦ c ¦ অর্থ ঠিক রেখে relative clause এসেছে। ¦ ¦ @JNU A 14
+75 ¦ en.syn ¦ ‘What is 121 less 36?’ Here ‘less’ means — ¦ lessen ;; amount ;; minus ;; minimum ¦ c ¦ বিয়োগ বোঝায়। ¦ e ¦ @JNU A 14
+76 ¦ en.syn ¦ The synonym of ‘passive’ is — ¦ active ;; alert ;; playful ;; inert ¦ d ¦ নিষ্ক্রিয়। ¦ ¦ @JNU A 14
+77 ¦ en.gram ¦ Which one is a singular noun? ¦ crisis ;; phenomena ;; criteria ;; oases ¦ a ¦ বহুবচন crises। ¦ ¦ @JNU A 14
+78 ¦ gkb.hist ¦ Who wrote ‘The Unfinished Memoirs’? ¦ Mahatma Gandhi ;; Ataur Rahman Khan ;; Abraham Lincoln ;; Sheikh Mujibur Rahman ¦ d ¦ বাংলায় ‘অসমাপ্ত আত্মজীবনী’। ¦ e ¦ @JNU A 14
+79 ¦ en.gram ¦ ____ birds navigate using cues from the sun, the stars and the earth's magnetic field. ¦ Migration ;; Migrating ;; Migrate ;; Migrates ¦ b ¦ birds-এর বিশেষণ হিসেবে present participle। ¦ ¦ @JNU A 14
+80 ¦ en.word ¦ The government will set up an economic zone ____ for Japanese investors. ¦ inclusively ;; exclusively ;; automatically ;; seriously ¦ b ¦ শুধু তাদের জন্যই। ¦ ¦ @JNU A 14

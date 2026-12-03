@@ -1,0 +1,92 @@
+@slug jnu-a-2015-16
+@title জগন্নাথ A ইউনিট ২০১৫-১৬
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ ph.vec ¦ $\vec A$ ও $\vec B$ দুটি ভেক্টর রাশি হলে কোনটি সঠিক? ¦ $\vec A\times\vec B=\vec B\times\vec A$ ;; $\vec A\times\vec B=-\vec B\times\vec A$ ;; $\vec A\cdot\vec B=-\vec B\cdot\vec A$ ;; $\vec A\times\vec A=A^2$ ¦ b ¦ ক্রস গুণনে ক্রম বদলালে দিক উল্টে যায়। ¦ e ¦ @JNU A 15
+2 ¦ ph.mech ¦ একটি প্রাসকে অনুভূমিকের সঙ্গে $\theta$ কোণে $v_0$ বেগে ছুড়লে পাল্লা R কত? ¦ $\frac{v_0^2\sin2\theta}{g}$ ;; $\frac{v_0^2\sin2\theta}{2g}$ ;; $\frac{v_0\sin2\theta}{g}$ ;; $\frac{v_0^2\sin\theta}{g}$ ¦ a ¦ ওঠানামার সময় $\frac{2v_0\sin\theta}{g}$, অনুভূমিক বেগ $v_0\cos\theta$। ¦ e ¦ @JNU A 15
+3 ¦ ph.wave ¦ পথ পার্থক্য x ও দশা পার্থক্য $\delta$ এর সম্পর্ক কোনটি? ¦ $x=\frac{\lambda\delta}{2\pi}$ ;; $x=2\pi\delta\lambda$ ;; $x=\frac{2\pi}{\delta\lambda}$ ;; $x=\frac{2\pi\delta}{\lambda}$ ¦ a ¦ $\lambda$ পথে দশা বদলায় $2\pi$। ¦ ¦ @JNU A 15
+4 ¦ ph.wave ¦ কোনো শ্রেণিকক্ষে শব্দের তীব্রতা $10^{-8}$ W m⁻² হলে তীব্রতা লেভেল কত? ¦ 40 dB ;; 70 dB ;; 30 dB ;; 50 dB ¦ a ¦ $10\log\frac{10^{-8}}{10^{-12}}=40$ ¦ ¦ @JNU A 15
+5 ¦ ph.wave ¦ অগ্রগামী তরঙ্গের একক আয়তনের শক্তি কোনটি? (a বিস্তার, f কম্পাঙ্ক, $\rho$ ঘনত্ব) ¦ $2\pi^2a^2f\rho$ ;; $2\pi^2af^2\rho^2$ ;; $2\pi^2a^2f^2\rho$ ;; $2\pi^2a^2f^2\rho^2$ ¦ c ¦ $\frac12\rho\omega^2a^2$, যেখানে $\omega=2\pi f$। ¦ ¦ @JNU A 15
+6 ¦ ph.matter ¦ তাপমাত্রা বাড়লে তরলের পৃষ্ঠটান — ¦ বৃদ্ধি পায় ;; অসীম হয় ;; হ্রাস পায় ;; স্থির থাকে ¦ c ¦ অণুগুলোর আকর্ষণ দুর্বল হয়। ¦ e ¦ @JNU A 15
+7 ¦ ph.shm ¦ সরল ছন্দিত স্পন্দনের অন্তরক সমীকরণ কোনটি? ¦ $\frac{d^2x}{dt^2}=\omega^2x$ ;; $\frac{dx}{dt}+\omega^2x=0$ ;; $\frac{d^2x}{dt^2}+\omega^2t=0$ ;; $\frac{d^2x}{dt^2}+\omega^2x=0$ ¦ d ¦ ত্বরণ $=-\omega^2x$ ¦ ¦ @JNU A 15
+8 ¦ ph.cur ¦ রোধকের চতুর্থ ব্যান্ড সোনালি হলে টলারেন্স কত? ¦ 0% ;; 20% ;; 10% ;; 5% ¦ d ¦ রুপালি হলে 10%। ¦ P ¦ @JNU A 15
+9 ¦ ph.mech ¦ কৌণিক ভরবেগের ক্ষেত্রে কোনটি সঠিক? ¦ $\vec L=\vec r\times\vec p$ ;; $L=\vec r\cdot\vec p$ ;; $\vec L=\vec p\times\vec r$ ;; $\vec L=\vec r+\vec p$ ¦ a ¦ ব্যাসার্ধ ভেক্টর আগে। ¦ e ¦ @JNU A 15
+10 ¦ ph.wave ¦ 128 Hz ও 384 Hz কম্পাঙ্কের দুটি সুরশলাকা বায়ুতে যে তরঙ্গ তোলে তাদের তরঙ্গদৈর্ঘ্যের অনুপাত কত? ¦ 1 : 5 ;; 1 : 3 ;; 3 : 1 ;; 5 : 1 ¦ c ¦ তরঙ্গদৈর্ঘ্য কম্পাঙ্কের ব্যস্তানুপাতিক। ¦ ¦ @JNU A 15
+11 ¦ ph.mag ¦ চৌম্বক ক্ষেত্রে স্থির চার্জের উপর চৌম্বক বল — ¦ শূন্য ;; সর্বোচ্চ ;; ক্ষেত্রের সমান ;; চার্জের সমান ¦ a ¦ $F=qvB\sin\theta$, এখানে $v=0$। ¦ e ¦ @JNU A 15
+12 ¦ ph.gas ¦ দ্বিপরমাণুক গ্যাসের $\gamma$ এর মান কত? ¦ 1.40 ;; 1.20 ;; 1.33 ;; 1.67 ¦ a ¦ $\frac{7/2}{5/2}=1.4$ ¦ e ¦ @JNU A 15
+13 ¦ ph.opt ¦ ইয়ং-এর দ্বি-চিড় পরীক্ষা আলোর কোন তত্ত্ব সমর্থন করে? ¦ কণা তত্ত্ব ;; তরঙ্গ তত্ত্ব ;; কোয়ান্টাম তত্ত্ব ;; আপেক্ষিকতা তত্ত্ব ¦ b ¦ ব্যতিচার তরঙ্গের ধর্ম। ¦ ¦ @JNU A 15
+14 ¦ ch.eq ¦ তাপমাত্রা বাড়লে বিক্রিয়ার হার বাড়ার প্রধান কারণ কী? ¦ অণুর আকার বৃদ্ধি ;; সক্রিয় অণুর সংখ্যা বৃদ্ধি ;; সক্রিয়ন শক্তি হ্রাস ;; সক্রিয়ন শক্তি বৃদ্ধি ¦ b ¦ বেশি অণু সক্রিয়ন শক্তি পার হয়। ¦ ¦ @JNU A 15
+15 ¦ ch.per ¦ কোন ইলেকট্রন বিন্যাসের মৌলের পারমাণবিক ব্যাসার্ধ সবচেয়ে বেশি? ¦ 1s²2s¹ ;; 1s²2s²2p² ;; 1s²2s²2p¹ ;; 1s²2s² ¦ a ¦ একই পর্যায়ে বাঁ থেকে ডানে আকার কমে। ¦ ¦ @JNU A 15
+16 ¦ ch.mole ¦ 25% (w/v) $\mathrm{Na_2CO_3}$ দ্রবণের মোলারিটি কত? ¦ 0.94 M ;; 2.36 M ;; 2.20 M ;; 2.10 M ¦ b ¦ $\frac{25\times10}{106}=2.36$ ¦ ¦ @JNU A 15
+17 ¦ ch.bond ¦ $\mathrm{K_4[Fe(CN)_6]}$ জটিল যৌগে Fe-এর জারণ সংখ্যা কত? ¦ +3 ;; +2 ;; +4 ;; +6 ¦ b ¦ $4+x-6=0$ ¦ e ¦ @JNU A 15
+18 ¦ ph.atom ¦ $^9_4\mathrm{Be}+X\rightarrow{}^{12}_6\mathrm{C}+{}^1_0n$ বিক্রিয়ায় X কণাটি কী? ¦ আলফা কণা ;; নিউট্রন ;; প্রোটন ;; বিটা কণা ¦ a ¦ ভর সংখ্যা 4, আধান 2। ¦ ¦ @JNU A 15
+19 ¦ ch.org ¦ সাইক্লোহেক্সানোন অণুতে কয়টি $\sigma$ বন্ধন আছে? ¦ 7 ;; 17 ;; 10 ;; 16 ¦ b ¦ C–C 6টি, C–H 10টি, C–O 1টি। ¦ h ¦ @JNU A 15
+20 ¦ ch.elec ¦ Zn অ্যানোড (জারণ বিভব +0.76 V) হলে কোনটি ক্যাথোড হিসেবে ব্যবহার করা যাবে? জারণ বিভব দেওয়া আছে। ¦ Co (+0.28 V) ;; Mg (+2.36 V) ;; Ca (+2.87 V) ;; Al (+1.66 V) ¦ a ¦ ক্যাথোডের জারণ বিভব অ্যানোডের চেয়ে কম হতে হয়। ¦ ¦ @JNU A 15
+21 ¦ ch.org ¦ 2-বিউটানলকে গাঢ় $\mathrm{H_2SO_4}$ সহ উত্তপ্ত করলে কোনটি বেশি পরিমাণে উৎপন্ন হয়? ¦ 1-বিউটিন ;; বিউটান্যাল ;; 2-বিউটানোন ;; 2-বিউটিন ¦ d ¦ সাইৎজেফ নিয়মে বেশি প্রতিস্থাপিত অ্যালকিন বেশি হয়। ¦ ¦ @JNU A 15
+22 ¦ ch.quant ¦ শিখা পরীক্ষায় প্লাটিনাম তার কোন এসিডে ভিজিয়ে নেওয়া হয়? ¦ $\mathrm{HNO_3}$ ;; $\mathrm{CH_3COOH}$ ;; HCl ;; $\mathrm{H_2SO_4}$ ¦ c ¦ উদ্বায়ী ধাতব ক্লোরাইড তৈরি হয়। ¦ e ¦ @JNU A 15
+23 ¦ ch.org ¦ কোনটি অর্থো-প্যারা নির্দেশক? ¦ $\mathrm{-NH_2}$ ;; $\mathrm{-COOH}$ ;; $\mathrm{-SO_3H}$ ;; $\mathrm{-NO_2}$ ¦ a ¦ N-এর মুক্ত জোড় বলয়ে ইলেকট্রন দেয়। ¦ ¦ @JNU A 15
+24 ¦ ch.quant ¦ কোন পদার্থ কাচের পাত্রকে ক্ষয় করে? ¦ রাজঅম্ল ;; $\mathrm{H_3PO_4}$ ;; HF ;; HCl ¦ c ¦ কাচের $\mathrm{SiO_2}$ এর সঙ্গে বিক্রিয়া করে। ¦ e ¦ @JNU A 15
+25 ¦ ch.func ¦ কোনটি অ্যালডল ঘনীভবন বিক্রিয়া দেয়? ¦ HCHO ;; $\mathrm{C_6H_5CHO}$ ;; $\mathrm{(CH_3)_3CCHO}$ ;; $\mathrm{CH_3CHO}$ ¦ d ¦ আলফা-হাইড্রোজেন থাকতে হয়। ¦ P ¦ @JNU A 15
+26 ¦ ch.eq ¦ 75 g সম্পৃক্ত NaCl দ্রবণে 20 g NaCl দ্রবীভূত আছে। ওই তাপমাত্রায় NaCl-এর দ্রাব্যতা কত? ¦ 36.36 ;; 26.26 ;; 40.33 ;; 39.22 ¦ a ¦ পানি 55 g, তাই $\frac{20}{55}\times100$। ¦ ¦ @JNU A 15
+27 ¦ ch.org ¦ কোনটি জ্যামিতিক সমাণুতা দেখায়? ¦ 1-বিউটিন ;; 1-ক্লোরোপেন্টেন ;; 2-বিউটিন ;; 1-পেনটিন ¦ c ¦ দ্বিবন্ধনের দুই কার্বনেই ভিন্ন দুটি মূলক আছে। ¦ ¦ @JNU A 15
+28 ¦ ch.org ¦ দুই এনানশিওমারের সমমোলার মিশ্রণকে কী বলে? ¦ রেসিমিক মিশ্রণ ;; সমস্ফুটন মিশ্রণ ;; মেসো যৌগ ;; টটোমার ¦ a ¦ আলোক-ঘূর্ণন পরস্পর কাটা যায়। ¦ e ¦ @JNU A 15
+29 ¦ ch.org ¦ $\mathrm{CH_3CN}$ যৌগে কার্বন দুটির সংকরণ যথাক্রমে কী? ¦ sp², sp ;; sp³, sp³ ;; sp², sp² ;; sp³, sp ¦ d ¦ প্রথমটিতে চারটি একক বন্ধন, দ্বিতীয়টিতে ত্রিবন্ধন। ¦ ¦ @JNU A 15
+30 ¦ ch.quant ¦ কলাম ক্রোমাটোগ্রাফিতে স্থির মাধ্যম হিসেবে কোনটি ব্যবহৃত হয় না? ¦ সেলুলোজ ;; অ্যালুমিনা ;; সিলিকা ;; উল ¦ d ¦ বাকিগুলো সূক্ষ্ম অধিশোষক গুঁড়া। ¦ ¦ @JNU A 15
+31 ¦ ma.ineq ¦ $x\le\frac12$ বা $x\ge\frac92$ কে পরমমান আকারে লিখলে কী হয়? ¦ $|2x-5|\le4$ ;; $|5-2x|\ge4$ ;; $|5-2x|\le4$ ;; $|5-2x|\le\frac14$ ¦ b ¦ $2x-5\le-4$ বা $2x-5\ge4$ ¦ ¦ @JNU A 15
+32 ¦ ma.bin ¦ $|x|<1$ হলে $\left(\frac{1-x}{1+x}\right)^2$ এর বিস্তৃতিতে $x^0$ এর সহগ কত? ¦ 1 ;; 5 ;; $-4$ ;; 4 ¦ a ¦ $x=0$ বসালেই পাওয়া যায়। ¦ ¦ @JNU A 15
+33 ¦ ma.line ¦ $(x,y)$, $(2,3)$ ও $(5,-1)$ একই সরলরেখায় থাকলে কোনটি সঠিক? ¦ $4x-3y-17=0$ ;; $3x+4y-17=0$ ;; $3x+4y+17=0$ ;; $4x+3y-17=0$ ¦ d ¦ দুটি বিন্দু বসিয়ে মিলিয়ে দেখো: $8+9=17$, $20-3=17$। ¦ ¦ @JNU A 15
+34 ¦ ma.int ¦ $\int_0^{\pi/2}\sin^2x\,dx=$ ? ¦ $\frac\pi4$ ;; 1 ;; $\frac\pi2$ ;; 0 ¦ a ¦ $\frac12\int_0^{\pi/2}(1-\cos2x)dx$ ¦ ¦ @JNU A 15
+35 ¦ ma.poly ¦ একটি মূল $5+3i$ এমন বাস্তব সহগের দ্বিঘাত সমীকরণ কোনটি? ¦ $x^2-10x+34=0$ ;; $x^2-5x-34=0$ ;; $x^2+5x-34=0$ ;; $x^2+5x+34=0$ ¦ a ¦ অন্য মূল $5-3i$। যোগফল 10, গুণফল 34। ¦ ¦ @JNU A 15
+36 ¦ ma.dyn ¦ একটি গাড়ি স্থিরাবস্থা থেকে সমত্বরণে চলে 5 সেকেন্ডে 75 m/s বেগ পেল। ত্বরণ কত? ¦ 15 m/s² ;; 7 m/s² ;; 18 m/s² ;; 12 m/s² ¦ a ¦ $\frac{75}{5}$ ¦ e ¦ @JNU A 15
+37 ¦ ma.pc ¦ ‘CALCULUS’ শব্দের অক্ষরগুলো কতভাবে সাজালে শুরুতে ও শেষে দুই জায়গাতেই U থাকে? ¦ 180 ;; 360 ;; 90 ;; 280 ¦ a ¦ বাকি C, C, L, L, A, S: $\frac{6!}{2!\,2!}$ ¦ ¦ @JNU A 15
+38 ¦ ma.func ¦ $f(x)=|x|$ হলে $f$ এর রেঞ্জ কত? ¦ $(0,\infty)$ ;; $[0,\infty)$ ;; $(-\infty,\infty)$ ;; $(-\infty,0]$ ¦ b ¦ পরমমান ঋণাত্মক হয় না, শূন্য হতে পারে। ¦ P ¦ @JNU A 15
+39 ¦ ma.trig ¦ $\sin\theta-\cos\theta=0$ হলে $\theta$ এর ক্ষুদ্রতম ধনাত্মক মান কত? ¦ $\frac\pi3$ ;; $\frac\pi2$ ;; $\frac\pi4$ ;; $\frac\pi6$ ¦ c ¦ $\tan\theta=1$ ¦ e ¦ @JNU A 15
+40 ¦ ma.circ ¦ $x^2+y^2-by=0$ বৃত্তের পোলার সমীকরণ কোনটি? ¦ $r=b\tan\theta$ ;; $r=b$ ;; $r=b\sin\theta$ ;; $r=b\cos\theta$ ¦ c ¦ $r^2=br\sin\theta$ ¦ ¦ @JNU A 15
+41 ¦ ma.conic ¦ $4x^2+9y^2=36$ উপবৃত্তের ক্ষেত্রফল কত বর্গ একক? ¦ $6\pi$ ;; $12\pi$ ;; $8\pi$ ;; $2\pi$ ¦ a ¦ $\pi ab=\pi\times3\times2$ ¦ ¦ @JNU A 15
+42 ¦ ma.trig ¦ A সূক্ষ্মকোণ ও $\cot A=\frac{12}5$ হলে $\sin A+\cos A=$ ? ¦ $\frac{13}{17}$ ;; $-\frac{13}{17}$ ;; $\frac{17}{13}$ ;; $-\frac7{13}$ ¦ c ¦ $\frac5{13}+\frac{12}{13}$ ¦ e ¦ @JNU A 15
+43 ¦ ma.vec ¦ $2\hat i+\hat j-\hat k$, $3\hat i-2\hat j+4\hat k$ ও $\hat i-3\hat j+a\hat k$ সমতলীয় হলে a কত? ¦ 2 ;; 5 ;; $-4$ ;; 3 ¦ b ¦ নির্ণায়ক $=35-7a=0$ ¦ ¦ @JNU A 15
+44 ¦ ma.conic ¦ $\frac{x^2}{16}-\frac{y^2}9=1$ অধিবৃত্তের নিয়ামক রেখার সমীকরণ কোনটি? ¦ $5x=\pm9$ ;; $x=\pm16$ ;; $5x=\pm48$ ;; $5x=\pm16$ ¦ d ¦ $e=\frac54$, তাই $x=\pm\frac ae=\pm\frac{16}5$ ¦ ¦ @JNU A 15
+45 ¦ ma.int ¦ $\int\ln x\,dx=$ ? ¦ $\frac1x+c$ ;; $x\ln x+x+c$ ;; $x\ln x-x+c$ ;; $x+c$ ¦ c ¦ অংশে অংশে যোগজীকরণ, 1-কে দ্বিতীয় ফাংশন ধরে। ¦ ¦ @JNU A 15
+46 ¦ ma.itrig ¦ $2(\sec x+\cos x)=5$ সমীকরণের সাধারণ সমাধান কোনটি? ¦ $n\pi+\frac\pi3$ ;; $2n\pi\pm\frac\pi6$ ;; $2n\pi\pm\frac\pi3$ ;; $2n\pi+\frac\pi3$ ¦ c ¦ $(\cos x-2)(2\cos x-1)=0$, তাই $\cos x=\frac12$। ¦ ¦ @JNU A 15
+47 ¦ ma.line ¦ $y=3x+7$ ও $3y-x=8$ রেখা দুটির মধ্যকার সূক্ষ্মকোণ কত? ¦ $\tan^{-1}1$ ;; $\tan^{-1}\frac34$ ;; $\tan^{-1}\frac43$ ;; $\tan^{-1}\frac12$ ¦ c ¦ $\frac{3-\frac13}{1+3\times\frac13}=\frac43$ ¦ ¦ @JNU A 15
+48 ¦ ma.diff ¦ $\sqrt{e^{\sqrt x}}$ এর অন্তরজ কত? ¦ $-\frac{\sqrt{e^{\sqrt x}}}{4\sqrt x}$ ;; $\frac{\sqrt{e^{\sqrt x}}}{4\sqrt x}$ ;; $\frac{\sqrt{e^{\sqrt x}}}{2\sqrt x}$ ;; $\frac{e^{\sqrt x}}{4\sqrt x}$ ¦ b ¦ ফাংশনটি $e^{\sqrt x/2}$, ঘাতের অন্তরজ $\frac1{4\sqrt x}$। ¦ h ¦ @JNU A 15
+49 ¦ bi.hum ¦ রক্ততঞ্চনে কোন ধাতব আয়ন অংশ নেয়? ¦ Ca²⁺ ;; Mg²⁺ ;; Cu²⁺ ;; Fe²⁺ ¦ a ¦ এটি ৪ নম্বর তঞ্চন ফ্যাক্টর। ¦ e ¦ @JNU A 15
+50 ¦ bi.micro ¦ অ্যাগার (agar) কী? ¦ কালচার মিডিয়ায় ব্যবহৃত কার্বোহাইড্রেট ;; কালচার মিডিয়ায় ব্যবহৃত লবণ ;; কালচার মিডিয়ায় ব্যবহৃত লিপিড ;; কালচার মিডিয়ায় ব্যবহৃত প্রোটিন ¦ a ¦ লোহিত শৈবাল থেকে পাওয়া যায়। ¦ ¦ @JNU A 15
+51 ¦ bi.micro ¦ আলুর বিলম্বিত ধসা রোগের জীবাণু কোনটি? ¦ Helminthosporium oryzae ;; Mucor rouxii ;; Penicillium camemberti ;; Phytophthora infestans ¦ d ¦ আয়ারল্যান্ডের দুর্ভিক্ষের জন্য দায়ী। ¦ e ¦ @JNU A 15
+52 ¦ bi.model ¦ স্পাইকলেট পুষ্পবিন্যাস কোন উদ্ভিদে দেখা যায়? ¦ ধান ;; কলা ;; কাঁঠাল ;; আম ¦ a ¦ Poaceae গোত্রের বৈশিষ্ট্য। ¦ ¦ @JNU A 15
+53 ¦ bi.hum ¦ কোনটি নিউরোট্রান্সমিটার? ¦ অ্যাসিটাইলকোলিন ;; প্লাজমা প্রোটিন ;; ইনসুলিন ;; গ্লুকাগন ¦ a ¦ সিন্যাপসে সংকেত পাঠায়। ¦ e ¦ @JNU A 15
+54 ¦ bi.micro ¦ গনোরিয়া রোগ সৃষ্টিকারী ব্যাকটেরিয়া কোনটি? ¦ Treponema pallidum ;; Neisseria gonorrhoeae ;; Salmonella typhi ;; Vibrio cholerae ¦ b ¦ Treponema pallidum করে সিফিলিস। ¦ ¦ @JNU A 15
+55 ¦ bi.cell ¦ কোনটি এনজাইম নয়? ¦ অ্যামাইলেজ ;; প্রোটিয়েজ ;; সেলুলেজ ;; পেকটিন ¦ d ¦ এটি কোষপ্রাচীরের পলিস্যাকারাইড। ¦ e ¦ @JNU A 15
+56 ¦ bi.model ¦ রুই মাছের আঁইশ কোন ধরনের? ¦ গ্যানয়েড ;; সাইক্লয়েড ;; প্ল্যাকয়েড ;; টিনয়েড ¦ b ¦ পাতলা, গোলাকার ও মসৃণ কিনারার। ¦ ¦ @JNU A 15
+57 ¦ bi.ani ¦ মুক্তার প্রধান উপাদান কোনটি? ¦ কনকিওলিন ;; সোডিয়াম কার্বনেট ;; অ্যারাগোনাইট ;; পানি ¦ c ¦ এটি ক্যালসিয়াম কার্বনেটের কেলাস। ¦ h ¦ @JNU A 15
+58 ¦ bi.gen ¦ কোনটি সঠিক জেনেটিক কোডের ক্রম হতে পারে? ¦ AUG CUG DPA ;; AAA GGC CRC ;; UAP PAT GCA ;; AUG GUC CUA ¦ d ¦ কোডনে শুধু A, U, G, C থাকে। ¦ ¦ @JNU A 15
+59 ¦ bi.hum ¦ কোন গ্রন্থি থেকে ইনসুলিন নিঃসৃত হয়? ¦ অগ্ন্যাশয় ;; থাইরয়েড ;; প্লীহা ;; যকৃৎ ¦ a ¦ বিটা কোষ থেকে। ¦ e ¦ @JNU A 15
+60 ¦ bi.gen ¦ কোনটিকে আণবিক কাঁচি (molecular scissors) বলা হয়? ¦ অ্যামাইলেজ এনজাইম ;; লাইগেজ এনজাইম ;; রেস্ট্রিকশন এনজাইম ;; প্রোটিয়েজ এনজাইম ¦ c ¦ DNA-কে নির্দিষ্ট ক্রমে কাটে। ¦ e ¦ @JNU A 15
+61 ¦ bi.cell ¦ কোন জোড়ার দুটিই আদিকোষী (prokaryotic)? ¦ ব্যাকটেরিয়া ও সায়ানোব্যাকটেরিয়া ;; মস ও ফার্ন ;; ভাইরাস ও ছত্রাক ;; ঈস্ট ও সবুজ শৈবাল ¦ a ¦ সুগঠিত নিউক্লিয়াস নেই। ¦ ¦ @JNU A 15
+62 ¦ bi.div ¦ প্রোফেজ-১ এর কোন উপপর্যায়ে ক্রসিং ওভার ঘটে? ¦ ডিপ্লোটিন ;; প্যাকাইটিন ;; জাইগোটিন ;; লেপ্টোটিন ¦ b ¦ জাইগোটিনে হয় সিন্যাপসিস। ¦ P ¦ @JNU A 15
+63 ¦ bi.micro ¦ জুস্পোর পাওয়া যায় কোন গণে? ¦ Penicillium ;; Rhizopus ;; Saprolegnia ;; Aspergillus ¦ c ¦ জলজ ছত্রাক, স্পোর ফ্ল্যাজেলাযুক্ত। ¦ h ¦ @JNU A 15
+64 ¦ bn.voc ¦ ‘ভূত’ (অতীত) এর বিপরীত শব্দ কোনটি? ¦ গোপন ;; মুক্ত ;; বর্তমান ;; ভবিষ্যৎ ¦ d ¦ অতীতের উল্টো দিকে ভবিষ্যৎ। ¦ ¦ @JNU A 15
+65 ¦ bn.usage ¦ যার দুই হাত সমান চলে, তাকে এক কথায় কী বলে? ¦ দোহাতি ;; পরভৃতিকা ;; সব্যসাচী ;; দ্বিজ ¦ c ¦ অর্জুনের আরেক নাম। ¦ e ¦ @JNU A 15
+66 ¦ bn.gram ¦ ‘জনতা’ কোন জাতীয় বিশেষ্য? ¦ জাতিবাচক ;; সমষ্টিবাচক ;; নামবাচক ;; ভাববাচক ¦ b ¦ অনেক মানুষের সমষ্টি বোঝায়। ¦ e ¦ @JNU A 15
+67 ¦ bn.gram ¦ ব্যাকরণে ‘বচন’ অর্থ কী? ¦ পরিমাপের ধারণা ;; সংখ্যার ধারণা ;; ক্রমের ধারণা ;; কালের ধারণা ¦ b ¦ এক না একাধিক, তা বোঝায়। ¦ e ¦ @JNU A 15
+68 ¦ bn.gram ¦ কোনটি দেশি শব্দ? ¦ ঢেঁকি ;; মাথা ;; নেমন্তন্ন ;; চন্দ্র ¦ a ¦ কুলা, ডাব, টোপরও দেশি। ¦ ¦ @JNU A 15
+69 ¦ bn.gram ¦ ধ্বনি-নির্দেশক চিহ্নকে কী বলে? ¦ বর্ণ ;; শব্দ ;; উপসর্গ ;; অক্ষর ¦ a ¦ অক্ষর হলো এক ঝোঁকে উচ্চারিত অংশ। ¦ P ¦ @JNU A 15
+70 ¦ bn.usage ¦ কোন গুচ্ছে অশুদ্ধ বানান আছে? ¦ মন্ত্রিত্ব, ব্যুৎপত্তি, অস্তিত্ব ;; ব্যবসা, সায়াহ্ন, পূর্বাহ্ণ ;; দ্বন্দ্ব, রন্ধ্র, পণ্ড ;; মূর্খ, মুখ্য, সুক্ষ্ম ¦ d ¦ শুদ্ধ বানান ‘সূক্ষ্ম’। ¦ ¦ @JNU A 15
+71 ¦ bn.usage ¦ সাপের খোলসকে এক কথায় কী বলে? ¦ অজিন ;; বল্কল ;; কৃত্তি ;; নির্মোক ¦ d ¦ অজিন হলো হরিণের চামড়া। ¦ ¦ @JNU A 15
+72 ¦ bn.gram ¦ ‘অহরহ’ শব্দের সন্ধিবিচ্ছেদ কোনটি? ¦ অহঃ + রহ ;; অহর + হ ;; অহো + রহ ;; অহঃ + অহ ¦ d ¦ বিসর্গ র হয়েছে। ¦ ¦ @JNU A 15
+73 ¦ bn.gram ¦ ‘সৌভাগ্য’ শব্দের সঠিক প্রকৃতি-প্রত্যয় কোনটি? ¦ সুভগ + ষ্ণ্য ;; সৌভগ + ষ্ণ ;; সৌভগ + ষ্ণ্য ;; সুভগ + ষ্ণ ¦ a ¦ ষ্ণ্য প্রত্যয়ে শুরুর স্বর দীর্ঘ হয়। ¦ h ¦ @JNU A 15
+74 ¦ bn.gram ¦ ‘যত গর্জে তত বর্ষে না’ বাক্যে ‘যত … তত’ কীসের উদাহরণ? ¦ ক্রিয়া বিভক্তি ;; সাপেক্ষ পদ ;; সমাসবদ্ধ পদ ;; সম্বোধন পদ ¦ b ¦ একটি ছাড়া অন্যটির অর্থ পূর্ণ হয় না। ¦ ¦ @JNU A 15
+75 ¦ en.syn ¦ ____ rainfall has raised the water levels of rivers across many districts. ¦ Incessant ;; Light ;; Scanty ;; Rare ¦ a ¦ অবিরাম বৃষ্টি। ¦ e ¦ @JNU A 15
+76 ¦ en.gram ¦ He thinks reading a newspaper is a ____ waste of money. ¦ only ;; plainly ;; mere ;; completely ¦ c ¦ a-এর পরে noun-এর আগে adjective লাগে। ¦ ¦ @JNU A 15
+77 ¦ en.idiom ¦ You can't predict everything. Often things don't ____ as you expect. ¦ make out ;; get out ;; work out ;; break out ¦ c ¦ প্রত্যাশামতো ঘটা। ¦ ¦ @JNU A 15
+78 ¦ en.idiom ¦ The phrase ‘stand out’ means — ¦ to sit properly ;; to kick out ;; to be noticeable by being exceptional ;; to stand erect ¦ c ¦ আলাদা করে চোখে পড়া। ¦ e ¦ @JNU A 15
+79 ¦ en.gram ¦ Choose the correct sentence. ¦ Every language has its own collection of wise sayings. ;; Every language have its own collection of wise sayings. ;; Every languages has its own collection of wise sayings. ;; Every language has his own collection of wise sayings. ¦ a ¦ Every + singular noun + singular verb। ¦ e ¦ @JNU A 15
+80 ¦ en.gram ¦ The simple form of ‘If you help me, I will help you’ is — ¦ Help me and I will help you. ;; Despite your help I will help you. ;; In case of your helping me, I will help you. ;; In case you help me, I will help you. ¦ c ¦ একটিই finite verb। ¦ ¦ @JNU A 15
+81 ¦ en.gram ¦ The indirect form of: He said, ‘Would that I were rich.’ ¦ He wished that he had been rich. ;; He said would that he were rich. ;; He asked if he were rich. ;; He ordered that he should be rich. ¦ a ¦ আক্ষেপ বোঝাতে wished। ¦ h ¦ @JNU A 15
+82 ¦ en.tense ¦ Mita ____ to Rifat for seven years. They still live together. ¦ has been married ;; married ;; was marrying ;; is married ¦ a ¦ for seven years ও এখনো চলছে, তাই present perfect। ¦ P ¦ @JNU A 15
+83 ¦ en.idiom ¦ Yesterday he had a ____ from a serious accident. ¦ narrow escape ;; possibility ;; danger ;; chance ¦ a ¦ অল্পের জন্য বেঁচে যাওয়া। ¦ e ¦ @JNU A 15
+84 ¦ en.syn ¦ The synonym of the word ‘tyranny’ is — ¦ democracy ;; dictatorship ;; typical ;; thoughtfulness ¦ b ¦ অত্যাচারী শাসন। ¦ ¦ @JNU A 15
+85 ¦ en.voice ¦ A 79-year-old man ____ on Saturday while driving his brand new car. ¦ slightly injured ;; had slightly injured ;; has been slightly injured ;; was slightly injured ¦ d ¦ আহত হওয়া passive, সময় past। ¦ ¦ @JNU A 15
+86 ¦ en.gram ¦ The correct translation of ‘আর কে কে ওখানে উপস্থিত ছিল?’ is — ¦ Who else were present there? ;; Whom else were present there? ;; Who else has present there? ;; Who were presenting there? ¦ a ¦ ‘আর কে’ = who else। ¦ ¦ @JNU A 15
+87 ¦ en.idiom ¦ The idiom ‘a hot potato’ means — ¦ a controversial issue ;; a potato just baked ;; a tasty dish ;; a forgotten issue ¦ a ¦ যে বিষয় সবাই এড়াতে চায়। ¦ ¦ @JNU A 15

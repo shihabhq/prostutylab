@@ -1,0 +1,92 @@
+@slug jnu-a-2016-17
+@title জগন্নাথ A ইউনিট ২০১৬-১৭
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ ph.gas ¦ গ্যাসের অণুর গড় মুক্ত পথ গ্যাসের ঘনত্বের — ¦ সমানুপাতিক ;; বর্গের ব্যস্তানুপাতিক ;; বর্গের সমানুপাতিক ;; ব্যস্তানুপাতিক ¦ d ¦ ঘনত্ব বাড়লে অণুগুলো ঘন ঘন ধাক্কা খায়। ¦ ¦ @JNU A 16
+2 ¦ ph.mech ¦ হাতঘড়ির মিনিটের কাঁটার কৌণিক বেগ কত? ¦ $\frac{\pi}{180}$ rad/s ;; $\frac{\pi}{1800}$ rad/s ;; $\frac{\pi}{600}$ rad/s ;; $\frac{\pi}{1200}$ rad/s ¦ b ¦ $\omega=\frac{2\pi}{3600}=\frac{\pi}{1800}$ rad/s ¦ ¦ @JNU A 16
+3 ¦ ph.mech ¦ নিউটনের গতির দ্বিতীয় সূত্র অনুসারে $\vec F=0$ হলে বেগ $\vec v$ — ¦ ধ্রুব থাকে ;; অবশ্যই শূন্য হয় ;; সমহারে বাড়ে ;; সমহারে কমে ¦ a ¦ বল না থাকলে ত্বরণ শূন্য, তাই বেগ বদলায় না। ¦ e ¦ @JNU A 16
+4 ¦ ph.opt ¦ পানির প্রতিসরাঙ্ক 1.3 হলে পানিতে আলোর বেগ কত? (শূন্যস্থানে $3\times10^8$ m/s) ¦ $3.31\times10^8$ m/s ;; $2.31\times10^8$ m/s ;; $2\times10^8$ m/s ;; $4.31\times10^8$ m/s ¦ b ¦ $v=\frac{c}{\mu}=\frac{3\times10^8}{1.3}\approx2.31\times10^8$ m/s ¦ ¦ @JNU A 16
+5 ¦ ph.mod ¦ 6630 Å তরঙ্গদৈর্ঘ্যের ফোটনের শক্তি কত? ¦ $6\times10^{-19}$ J ;; $4\times10^{-19}$ J ;; $5\times10^{-19}$ J ;; $3\times10^{-19}$ J ¦ d ¦ $E=\frac{hc}{\lambda}=\frac{6.63\times10^{-34}\times3\times10^8}{6630\times10^{-10}}=3\times10^{-19}$ J ¦ ¦ @JNU A 16
+6 ¦ ph.mod ¦ আলোক তড়িৎ ক্রিয়ার সমীকরণ থেকে কোন ধ্রুবকটি নির্ণয় করা যায়? ¦ বোল্টজম্যান ধ্রুবক ;; স্টেফান-বোল্টজম্যান ধ্রুবক ;; রিডবার্গ ধ্রুবক ;; প্লাঙ্কের ধ্রুবক ¦ d ¦ গতিশক্তি বনাম কম্পাঙ্ক লেখের ঢাল হলো h। ¦ ¦ @JNU A 16
+7 ¦ ph.vec ¦ $|\vec A\cdot\vec B|=|\vec A\times\vec B|$ হলে $\vec A$ ও $\vec B$ এর মধ্যকার কোণ কত হতে পারে? ¦ $\pi$ ;; $\frac{\pi}{4}$ ;; $\frac{\pi}{6}$ ;; $2\pi$ ¦ b ¦ $\cos\theta=\sin\theta$, তাই $\theta=45^\circ$। ¦ e ¦ @JNU A 16
+8 ¦ ph.cur ¦ একটি 220 V – 44 W বাল্বের মধ্য দিয়ে কত তড়িৎ প্রবাহিত হয়? ¦ 0.002 A ;; 2 A ;; 0.2 A ;; 5 A ¦ c ¦ $I=\frac PV=\frac{44}{220}=0.2$ A ¦ e ¦ @JNU A 16
+9 ¦ ph.atom ¦ তেজস্ক্রিয় ক্ষয়সূত্র কোনটি? ¦ $N=N_0e^{\lambda t}$ ;; $N=N_0e^{-t/\lambda}$ ;; $N=N_0e^{-\lambda t}$ ;; $N=N_0(1-\lambda t)$ ¦ c ¦ সময়ের সঙ্গে অক্ষত পরমাণু সূচকীয় হারে কমে। ¦ e ¦ @JNU A 16
+10 ¦ ph.wave ¦ একটি চলমান তরঙ্গের সমীকরণ $y=0.2\sin4\pi(240t-x)$ হলে তরঙ্গদৈর্ঘ্য কত? (SI এককে) ¦ 0.5 m ;; 1 m ;; 2 m ;; 4 m ¦ a ¦ $\frac{2\pi}{\lambda}=4\pi$, তাই $\lambda=0.5$ m ¦ ¦ @JNU A 16
+11 ¦ ph.atom ¦ ইলেকট্রনের প্রতিকণা (antiparticle) কোনটি? ¦ পজিট্রন ;; নিউট্রন ;; প্রোটন ;; অ্যান্টিপ্রোটন ¦ a ¦ ভর সমান, আধান বিপরীত। ¦ e ¦ @JNU A 16
+12 ¦ ph.matter ¦ একই পদার্থের বিভিন্ন অণুর মধ্যে পারস্পরিক আকর্ষণ বলকে কী বলে? ¦ আসঞ্জন বল ;; পৃষ্ঠশক্তি ;; সংসক্তি বল ;; পৃষ্ঠটান ¦ c ¦ ভিন্ন পদার্থের অণুর মধ্যে হলে আসঞ্জন বল। ¦ P ¦ @JNU A 16
+13 ¦ ph.mag ¦ 1 H (হেনরি) সমান কত? ¦ 1 VA⁻¹s⁻¹ ;; 1 AsV⁻¹ ;; 1 AsV ;; 1 VsA⁻¹ ¦ d ¦ $L=\frac{\mathcal E}{di/dt}$ থেকে। ¦ ¦ @JNU A 16
+14 ¦ ph.shm ¦ সরল দোলকগতিসম্পন্ন কোনো বস্তুর সর্বোচ্চ গতিশক্তি কত? (বিস্তার a) ¦ $\frac12m\omega^2a^2$ ;; $m\omega^2a$ ;; $\frac12m\omega a^2$ ;; $\frac12m\omega a$ ¦ a ¦ সর্বোচ্চ বেগ $\omega a$। ¦ e ¦ @JNU A 16
+15 ¦ ph.shm ¦ মহাকাশে ওজনহীন অবস্থায় একটি সেকেন্ড দোলকের কম্পাঙ্ক কত হবে? ¦ 1 Hz ;; 0 Hz ;; 2 Hz ;; অসীম ¦ b ¦ কার্যকর g শূন্য, তাই দোলক দোলে না। ¦ P ¦ @JNU A 16
+16 ¦ ph.opt ¦ একটি জলাশয়ের প্রকৃত গভীরতা 6 m। পানির প্রতিসরাঙ্ক 4/3 হলে আপাত গভীরতা কত? ¦ 4 m ;; 5 m ;; 4.5 m ;; 5.5 m ¦ c ¦ $\frac{6}{4/3}=4.5$ m ¦ e ¦ @JNU A 16
+17 ¦ ch.eq ¦ কোন এসিডের উপস্থিতিতে সালফিউরিক এসিড ক্ষারক হিসেবে কাজ করে? ¦ $\mathrm{HNO_2}$ ;; $\mathrm{H_3PO_4}$ ;; $\mathrm{HNO_3}$ ;; $\mathrm{HClO_4}$ ¦ d ¦ $\mathrm{HClO_4}$ বেশি শক্তিশালী, তাই প্রোটন দেয়। ¦ h ¦ @JNU A 16
+18 ¦ ch.eq ¦ নিচের কোনটি লুইস এসিড? ¦ $\mathrm{NH_3}$ ;; $\mathrm{BF_3}$ ;; $\mathrm{H_2O}$ ;; $\mathrm{Cl^-}$ ¦ b ¦ B-এর অষ্টক অপূর্ণ, তাই ইলেকট্রন জোড় নেয়। ¦ ¦ @JNU A 16
+19 ¦ ch.gas ¦ $PV=K$ (স্থির তাপমাত্রায়) সমীকরণটি কোন সূত্রের প্রকাশ? ¦ বয়েলের সূত্র ;; চাপের সূত্র ;; চার্লসের সূত্র ;; অ্যাভোগাড্রোর সূত্র ¦ a ¦ স্থির তাপমাত্রায় আয়তন চাপের ব্যস্তানুপাতিক। ¦ e ¦ @JNU A 16
+20 ¦ ch.mole ¦ হাইড্রোজেন পারঅক্সাইডের শতকরা সংযুক্তি কোনটি? ¦ H = 5.88%, O = 94.12% ;; H = 11.1%, O = 88.9% ;; H = 50%, O = 50% ;; H = 2.0%, O = 98.0% ¦ a ¦ $\mathrm{H_2O_2}$ = 34, H = $\frac{2}{34}\times100$। ¦ ¦ @JNU A 16
+21 ¦ ch.quant ¦ কোন আয়ন শিখা পরীক্ষায় কোনো বর্ণ দেয় না? ¦ $\mathrm{K^+}$ ;; $\mathrm{Ca^{2+}}$ ;; $\mathrm{Cu^{2+}}$ ;; $\mathrm{Mg^{2+}}$ ¦ d ¦ উত্তেজনা শক্তি বেশি বলে শিখায় বর্ণ আসে না। ¦ ¦ @JNU A 16
+22 ¦ ch.func ¦ মৌচাকের মোম (wax) রাসায়নিকভাবে কোন ধরনের যৌগ? ¦ অ্যামিন ;; এস্টার ;; লবণ ;; কিটোন ¦ b ¦ দীর্ঘ শিকল এসিড ও অ্যালকোহলের এস্টার। ¦ ¦ @JNU A 16
+23 ¦ ch.func ¦ কোন অ্যামাইড হফম্যান ক্ষুদ্রাংশকরণ বিক্রিয়ায় অংশ নেয় না? ¦ $\mathrm{CH_3CONH_2}$ ;; $\mathrm{(CH_3)_2CHCONH_2}$ ;; $\mathrm{CH_3CONHCH_3}$ ;; $\mathrm{CH_3CH_2CONH_2}$ ¦ c ¦ শুধু $\mathrm{-CONH_2}$ যুক্ত প্রাইমারি অ্যামাইড এই বিক্রিয়া দেয়। ¦ h ¦ @JNU A 16
+24 ¦ ch.org ¦ HCl যোগ করে ও পরে পলিমারকরণে কোনটি থেকে PVC তৈরি করা যায়? ¦ $\mathrm{CH_2=CH_2}$ ;; $\mathrm{CH\equiv CH}$ ;; $\mathrm{CH_3CH=CH_2}$ ;; $\mathrm{CH_3CH_3}$ ¦ b ¦ অ্যাসিটিলিন ও HCl থেকে ভিনাইল ক্লোরাইড হয়। ¦ ¦ @JNU A 16
+25 ¦ ch.bond ¦ $\mathrm{PCl_5}$ অণুর জ্যামিতিক আকৃতি কেমন? ¦ সরলরৈখিক ;; অষ্টতলকীয় ;; ত্রিকোণীয় দ্বিপিরামিড ;; চতুস্তলকীয় ¦ c ¦ P-এর সংকরণ sp³d। ¦ e ¦ @JNU A 16
+26 ¦ ma.circ ¦ $x^2+y^2-6x=0$ ও $x^2+y^2-8y=0$ বৃত্ত দুটির কেন্দ্রের মধ্যবর্তী দূরত্ব কত? ¦ 1 ;; 5 ;; 7 ;; 10 ¦ b ¦ কেন্দ্র $(3,0)$ ও $(0,4)$। ¦ e ¦ @JNU A 16
+27 ¦ ma.int ¦ $\int e^{2x}dx=$ ? ¦ $\frac12e^{2x}+c$ ;; $e^{2x}+c$ ;; $\frac12e^x+c$ ;; $2e^{2x}+c$ ¦ a ¦ x-এর সহগ 2 দিয়ে ভাগ হয়। ¦ e ¦ @JNU A 16
+28 ¦ ma.diff ¦ $y=\tan^{-1}\frac{4x}{1-4x^2}$ হলে $\frac{dy}{dx}=$ ? ¦ $\frac{4}{1+4x^2}$ ;; $\frac{-4}{1-4x^2}$ ;; $\frac{4}{1-4x^2}$ ;; $\frac{1}{4x^2-1}$ ¦ a ¦ $y=2\tan^{-1}2x$ ¦ ¦ @JNU A 16
+29 ¦ ma.prob ¦ 40 থেকে 50 পর্যন্ত সংখ্যাগুলো থেকে একটি দৈবভাবে নিলে সেটি মৌলিক অথবা 7-এর গুণিতক হওয়ার সম্ভাবনা কত? ¦ $\frac5{11}$ ;; $\frac7{11}$ ;; $\frac6{11}$ ;; $\frac6{121}$ ¦ a ¦ 41, 43, 47, 42, 49 মোট 5টি, সংখ্যা 11টি। ¦ P ¦ @JNU A 16
+30 ¦ ma.line ¦ $x-y+2=0$ রেখার উপর লম্ব ও $(1,1)$ বিন্দুগামী সরলরেখার সমীকরণ কোনটি? ¦ $x-y=0$ ;; $x+y+2=0$ ;; $x+y-2=0$ ;; $x-y-2=0$ ¦ c ¦ ঢাল $-1$, বিন্দু $(1,1)$। ¦ e ¦ @JNU A 16
+31 ¦ ma.pc ¦ ‘BANGLADESH’ শব্দের DESH-এর অবস্থান না বদলে বাকি অক্ষরগুলো কতভাবে সাজানো যায়? ¦ 720 ;; 360 ;; 2520 ;; 60480 ¦ b ¦ BANGLA-তে 6 অক্ষর, A দুটি: $\frac{6!}{2!}$। ¦ ¦ @JNU A 16
+32 ¦ ma.line ¦ $x=0$, $x=4$, $y=1$ ও $y=5$ রেখা দিয়ে আবদ্ধ এলাকার ক্ষেত্রফল কত বর্গ একক? ¦ 20 ;; 24 ;; 15 ;; 16 ¦ d ¦ প্রতি বাহু 4 এককের বর্গক্ষেত্র। ¦ e ¦ @JNU A 16
+33 ¦ ma.mat ¦ $M=\begin{bmatrix}1&-2\cr -3&5\end{bmatrix}$ হলে $M^{-1}=$ ? ¦ $\begin{bmatrix}5&2\cr 3&1\end{bmatrix}$ ;; $\begin{bmatrix}-5&-2\cr -3&-1\end{bmatrix}$ ;; $\begin{bmatrix}-5&2\cr 3&-1\end{bmatrix}$ ;; $\begin{bmatrix}-1&3\cr 2&-5\end{bmatrix}$ ¦ b ¦ $|M|=-1$, তাই অ্যাডজয়েন্টের সব চিহ্ন বদলায়। ¦ ¦ @JNU A 16
+34 ¦ ma.ineq ¦ $|x-8|<4$ এর সমাধান কোনটি? ¦ $4<x<10$ ;; $4<x<12$ ;; $x<12$ ;; $x>4$ ¦ b ¦ $-4<x-8<4$ ¦ e ¦ @JNU A 16
+35 ¦ ma.diff ¦ $\lim_{x\to\pi}\frac{\sin x}{\pi-x}=$ ? ¦ $\pi$ ;; $\infty$ ;; 1 ;; 0 ¦ c ¦ $\sin x=\sin(\pi-x)$ ¦ ¦ @JNU A 16
+36 ¦ ma.trig ¦ $\tan75^\circ-\tan30^\circ-\tan75^\circ\tan30^\circ=$ ? ¦ $-1$ ;; 1 ;; $\sqrt3$ ;; 0 ¦ b ¦ $\tan(75^\circ-30^\circ)=1$ সূত্র ভেঙে সাজালে পাওয়া যায়। ¦ ¦ @JNU A 16
+37 ¦ ma.line ¦ মূলবিন্দু থেকে $\sqrt3x+y=12$ রেখার লম্বদূরত্ব কত? ¦ 5 ;; 6 ;; 4 ;; 12 ¦ b ¦ $\frac{12}{\sqrt{3+1}}=6$ ¦ e ¦ @JNU A 16
+38 ¦ ma.dyn ¦ একটি বস্তু উপর থেকে মুক্তভাবে 4 সেকেন্ড পড়ল। শেষ 2 সেকেন্ডে কত ফুট পড়েছিল? ($g=32$ ft/s²) ¦ 128 ft ;; 16 ft ;; 96 ft ;; 192 ft ¦ d ¦ $16(4^2-2^2)=192$ ¦ ¦ @JNU A 16
+39 ¦ ma.vec ¦ $2\hat i-\hat j+3\hat k$ ও $4\hat i-2\hat j+6\hat k$ ভেক্টর দুটির মধ্যবর্তী কোণ কত? ¦ 45° ;; 90° ;; 180° ;; 0° ¦ d ¦ দ্বিতীয়টি প্রথমটির দ্বিগুণ, দিক একই। ¦ e ¦ @JNU A 16
+40 ¦ ma.line ¦ $2y=6x+3$ রেখার ঢাল কত? ¦ 6 ;; 2 ;; 3 ;; $\frac32$ ¦ c ¦ $y=3x+\frac32$ ¦ e ¦ @JNU A 16
+41 ¦ ma.trig ¦ $\cos\theta=\frac{12}{13}$ হলে $\tan2\theta=$ ? ¦ $\pm\frac{120}{119}$ ;; $\pm\frac5{12}$ ;; $\pm\frac{144}{169}$ ;; $\pm\frac{25}{144}$ ¦ a ¦ $\tan\theta=\pm\frac5{12}$ বসিয়ে $\frac{2\tan\theta}{1-\tan^2\theta}$। ¦ ¦ @JNU A 16
+42 ¦ ma.bin ¦ $0.3+0.003+0.00003+\cdots$ ধারাটির যোগফল কত? ¦ $\frac{10}{33}$ ;; $\frac13$ ;; $\frac1{33}$ ;; $\frac{33}{100}$ ¦ a ¦ $\frac{0.3}{1-0.01}$ ¦ ¦ @JNU A 16
+43 ¦ ma.pc ¦ $^nC_5={}^nC_7$ হলে n-এর মান কত? ¦ 2 ;; 7 ;; 12 ;; 35 ¦ c ¦ $n=5+7$ ¦ e ¦ @JNU A 16
+44 ¦ bi.gen ¦ জিন প্রকৌশলে সবচেয়ে বেশি ব্যবহৃত পোষক ব্যাকটেরিয়া কোনটি? ¦ Agrobacterium tumefaciens ;; Escherichia coli ;; Vibrio cholerae ;; Bacillus subtilis ¦ b ¦ দ্রুত বাড়ে, প্লাজমিড সহজে নেয়। ¦ ¦ @JNU A 16
+45 ¦ bi.hum ¦ কোনটি মানুষের নাইট্রোজেনঘটিত রেচন বর্জ্য নয়? ¦ অ্যামোনিয়া ;; হিপনোটক্সিন ;; ক্রিয়েটিনিন ;; ইউরিয়া ¦ b ¦ হিপনোটক্সিন হাইড্রার নেমাটোসিস্টের বিষ। ¦ ¦ @JNU A 16
+46 ¦ bi.cell ¦ ভুট্টার জেইন (zein) কোন ধরনের প্রোটিন? ¦ হিস্টোন ;; মেটালোপ্রোটিন ;; গ্লুটেলিন ;; প্রোলামিন ¦ d ¦ ৭০-৮০% অ্যালকোহলে দ্রবণীয়। ¦ h ¦ @JNU A 16
+47 ¦ bi.gen ¦ DNA-কে নির্দিষ্ট স্থানে কাটে কোন এনজাইম? ¦ লাইগেজ ;; রেস্ট্রিকশন এন্ডোনিউক্লিয়েজ ;; প্রোটিয়েজ ;; অ্যামাইলেজ ¦ b ¦ একে আণবিক কাঁচি বলে। ¦ e ¦ @JNU A 16
+48 ¦ bi.phys ¦ কোনটি C₄ উদ্ভিদ? ¦ ধান ;; ভুট্টা ;; গম ;; আলু ¦ b ¦ আখও C₄। ¦ e ¦ @JNU A 16
+49 ¦ bi.cell ¦ DNA-তে ক্ষারকের জোড় ও হাইড্রোজেন বন্ধন কোনটিতে সঠিক? ¦ A = T, C = G ;; A = G, C ≡ A ;; A = T, C ≡ G ;; A ≡ T, C = G ¦ c ¦ A-T জোড়ে ২টি, C-G জোড়ে ৩টি বন্ধন। ¦ P ¦ @JNU A 16
+50 ¦ bi.micro ¦ কোনটি ভাইরাসঘটিত রোগ? ¦ ডেঙ্গু ;; যক্ষ্মা ;; অ্যানথ্রাক্স ;; ডিপথেরিয়া ¦ a ¦ বাকি তিনটি ব্যাকটেরিয়াজনিত। ¦ e ¦ @JNU A 16
+51 ¦ bi.phys ¦ কোনটি সবাত ও অবাত উভয় শ্বসনে ঘটে? ¦ ক্রেবস চক্র ;; ল্যাকটিক এসিড সৃষ্টি ;; ইথানল সৃষ্টি ;; গ্লাইকোলাইসিস ¦ d ¦ দুই শ্বসনেরই প্রথম ধাপ। ¦ e ¦ @JNU A 16
+52 ¦ bi.hum ¦ ব্যাকটেরিয়া ধ্বংসে অ্যান্টিবডিকে সহায়তা করে রক্তরসের কোন প্রোটিন ব্যবস্থা? ¦ কমপ্লিমেন্ট সিস্টেম ;; ফাইব্রিনোজেন ;; অ্যালবুমিন ;; হেপারিন ¦ a ¦ ব্যাকটেরিয়ার ঝিল্লি ফুটো করে দেয়। ¦ ¦ @JNU A 16
+53 ¦ bi.ani ¦ কোনটি স্তন্যপায়ী প্রাণী নয়? ¦ সিল ;; হাঙর ;; তিমি ;; ডলফিন ¦ b ¦ হাঙর তরুণাস্থিময় মাছ। ¦ e ¦ @JNU A 16
+54 ¦ bi.micro ¦ যেসব ব্যাকটেরিয়া ক্রিস্টাল ভায়োলেট রং ধরে রাখে তাদের কী বলে? ¦ হাইড্রোফিলিক ;; গ্রাম নেগেটিভ ;; অম্লসহা ;; গ্রাম পজিটিভ ¦ d ¦ কোষপ্রাচীরের পুরু পেপটাইডোগ্লাইকান রং আটকে রাখে। ¦ ¦ @JNU A 16
+55 ¦ bi.gen ¦ বাংলাদেশে অনুমোদিত প্রথম GM খাদ্য ফসল কোনটি? ¦ Bt তুলা ;; Bt কলা ;; Bt ডাল ;; Bt বেগুন ¦ d ¦ ২০১৪ সালে চাষ শুরু। ¦ e ¦ @JNU A 16
+56 ¦ bi.eco ¦ কোনটি জৈব-ভূরাসায়নিক চক্র নয়? ¦ কার্বন চক্র ;; নাইট্রোজেন চক্র ;; ক্যালভিন চক্র ;; পানি চক্র ¦ c ¦ এটি সালোকসংশ্লেষণের বিক্রিয়া চক্র। ¦ ¦ @JNU A 16
+57 ¦ bi.hum ¦ স্মৃতিকোষ (memory cell) কোথা থেকে উৎপন্ন হয়? ¦ নিউরোসাইট ;; লিম্ফোসাইট ;; এরিথ্রোসাইট ;; নিডোসাইট ¦ b ¦ B ও T দুই ধরনের লিম্ফোসাইট থেকেই হয়। ¦ ¦ @JNU A 16
+58 ¦ bn.gram ¦ ‘লোকটি দরিদ্র হলেও সৎ’ বাক্যটির যৌগিক রূপ কী? ¦ লোকটি দরিদ্র বলে সৎ ;; লোকটি দরিদ্র কিন্তু সৎ ;; লোকটি যদিও দরিদ্র তবু সৎ ;; যদিও লোকটি দরিদ্র, তথাপি সৎ ¦ b ¦ ‘কিন্তু’ দুই সমান অংশকে জুড়েছে। ¦ ¦ @JNU A 16
+59 ¦ bn.usage ¦ ‘সৃষ্টি করার ইচ্ছা’ এক কথায় কী? ¦ সৃষ্টিশীল ;; সিসৃক্ষা ;; সৃজনশীল ;; দিদৃক্ষা ¦ b ¦ দিদৃক্ষা অর্থ দেখার ইচ্ছা। ¦ ¦ @JNU A 16
+60 ¦ bn.gram ¦ ‘দুগ্ধ’ শব্দের প্রকৃতি-প্রত্যয় কোনটি? ¦ √দুগ্ + হ ;; √দুগ্ + ধ ;; √দুহ্ + ক্ত ;; √দুহ্ + ধ ¦ c ¦ দুহ্ অর্থ দোহন করা। ¦ h ¦ @JNU A 16
+61 ¦ bn.gram ¦ ‘জলধি’ অর্থগতভাবে কী ধরনের শব্দ? ¦ যোগরূঢ় ;; রূঢ়ি ;; যৌগিক ;; মৌলিক ¦ a ¦ জল ধারণ করে অনেক কিছুই, বোঝায় শুধু সমুদ্র। ¦ ¦ @JNU A 16
+62 ¦ bn.lit ¦ ‘লঙ্কার কলঙ্ক আজি ভঞ্জিব আহবে’। এখানে ‘আহবে’ শব্দের অর্থ কী? ¦ আসিবে ;; আহ্বানে ;; যুদ্ধে ;; সশব্দে ¦ c ¦ আহব মানে যুদ্ধ। ¦ e ¦ @JNU A 16
+63 ¦ bn.voc ¦ ‘গড্ডল’ শব্দের সমার্থক শব্দ কোনটি? ¦ ছাগল ;; ভেড়া ;; গরু ;; মহিষ ¦ b ¦ সেখান থেকেই গড্ডলিকা প্রবাহ। ¦ ¦ @JNU A 16
+64 ¦ bn.gram ¦ ‘চিড়িয়াখানা’ শব্দটির উৎসভাষা কোনটি? ¦ শুধু হিন্দি ;; শুধু ফারসি ;; হিন্দি ও ফারসি ;; তুর্কি ও হিন্দি ¦ c ¦ চিড়িয়া হিন্দি, খানা ফারসি। ¦ ¦ @JNU A 16
+65 ¦ bn.gram ¦ ‘নিরাকরণ’ শব্দের সন্ধি-বিচ্ছেদ কোনটি? ¦ নিঃ + আকরণ ;; নি + আকরণ ;; নিঃ + করণ ;; নিরা + করণ ¦ a ¦ বিসর্গ র হয়েছে। ¦ ¦ @JNU A 16
+66 ¦ bn.gram ¦ ‘বিমুগ্ধ’ শব্দটি ব্যাকরণের কোন নিয়মে গঠিত? ¦ প্রত্যয়যোগে ;; সমাসযোগে ;; উপসর্গযোগে ;; সন্ধিযোগে ¦ c ¦ বি + মুগ্ধ। ¦ e ¦ @JNU A 16
+67 ¦ bn.voc ¦ ‘অগ্নিমান্দ্য’ শব্দের অর্থ কী? ¦ দিবারাত্রি ;; জীর্ণতা ;; অজীর্ণতা ;; আগুন নেভা ¦ c ¦ হজমশক্তির দুর্বলতা। ¦ ¦ @JNU A 16
+68 ¦ bn.voc ¦ ‘কুঞ্জর’ শব্দের সমার্থক কোনটি? ¦ রমণী ;; অক্ষি ;; হাতি ;; কোকিল ¦ c ¦ হস্তী, গজ, করীও একই অর্থের। ¦ e ¦ @JNU A 16
+69 ¦ bn.usage ¦ প্রয়োগের বিচারে কোন শব্দটি শুদ্ধ? ¦ সুস্বাস্থ্য ;; স্বাগত ;; সচিত্রিত ;; শ্রেষ্ঠতম ¦ b ¦ বাকিগুলোতে একই অর্থ দুবার এসেছে। ¦ ¦ @JNU A 16
+70 ¦ bn.gram ¦ সম্বন্ধ পদে কোন বিভক্তি যুক্ত হয়? ¦ ‘য়’ বা ‘তে’ ;; ‘এ’ বা ‘এতে’ ;; ‘র’ বা ‘এর’ ;; ‘থেকে’ বা ‘চেয়ে’ ¦ c ¦ যেমন রহিমের বই। ¦ e ¦ @JNU A 16
+71 ¦ bn.usage ¦ কোন বানানটি শুদ্ধ? ¦ মূহুর্মুহু ;; মুহূর্মূহু ;; মূহূর্মূহূ ;; মুহুর্মুহু ¦ d ¦ সবগুলোই হ্রস্ব উ-কার। ¦ P ¦ @JNU A 16
+72 ¦ bn.gram ¦ কোনটি একাক্ষর শব্দ? ¦ মামা ;; বোন ;; বাবা ;; খালা ¦ b ¦ এক ঝোঁকে উচ্চারিত হয়। ¦ e ¦ @JNU A 16
+73 ¦ bn.gram ¦ কোনটি বাক্যের গুণ নয়? ¦ আকাঙ্ক্ষা ;; আসক্তি ;; যোগ্যতা ;; আসত্তি ¦ b ¦ আসত্তি অর্থ পদের নৈকট্য, আসক্তি নয়। ¦ P ¦ @JNU A 16
+74 ¦ bn.gram ¦ কোনটি স্পৃষ্ট ব্যঞ্জন? ¦ প ;; ল ;; শ ;; হ ¦ a ¦ উচ্চারণে বাতাস পুরো আটকে যায়। ¦ ¦ @JNU A 16
+75 ¦ en.gram ¦ Which of the following is a singular noun? ¦ premium ;; phenomena ;; syllabi ;; media ¦ a ¦ বাকিগুলো phenomenon, syllabus, medium-এর বহুবচন। ¦ ¦ @JNU A 16
+76 ¦ en.syn ¦ An antonym of the word ‘filthy’ is — ¦ clean ;; dirty ;; pretty ;; ugly ¦ a ¦ filthy অর্থ নোংরা। ¦ e ¦ @JNU A 16
+77 ¦ en.gram ¦ ‘Walking is good for health.’ The word ‘walking’ is a — ¦ gerund ;; adjective ;; participle ;; adverb ¦ a ¦ বাক্যের subject হিসেবে noun-এর কাজ করছে। ¦ e ¦ @JNU A 16
+78 ¦ en.gram ¦ ‘He wanted motherly affection from her.’ Here ‘motherly’ is — ¦ an adjective ;; a noun ;; an adverb ;; a verb ¦ a ¦ noun + ly সাধারণত adjective। ¦ P ¦ @JNU A 16
+79 ¦ en.gram ¦ If you have a headache, stop ____ TV. ¦ watched ;; watch ;; watching ;; to watch ¦ c ¦ কাজ বন্ধ করা বোঝাতে stop + -ing। ¦ ¦ @JNU A 16
+80 ¦ en.voice ¦ The passive form of ‘She was then making tea’ is — ¦ Tea was being made by her then. ;; Tea was made by her then. ;; Tea were being made by her then. ;; Tea has been made by her then. ¦ a ¦ past continuous: was being + V3। ¦ ¦ @JNU A 16
+81 ¦ en.gram ¦ Choose the simple form: ‘Rifa told her mother to send Tk 1,000 so that she could buy some books.’ ¦ Rifa told her mother to send Tk 1,000 so that she should buy some books. ;; Since Rifa wanted to buy some books, she told her mother to send Tk 1,000. ;; Rifa wanted to buy some books and she told her mother to send Tk 1,000. ;; Rifa told her mother to send Tk 1,000 to buy some books. ¦ d ¦ একটিমাত্র finite verb: told। ¦ ¦ @JNU A 16
+82 ¦ en.syn ¦ It needs ____ practice to become a successful cricketer. ¦ effortless ;; rigorous ;; rare ;; careless ¦ b ¦ অর্থ কঠোর। ¦ e ¦ @JNU A 16
+83 ¦ en.gram ¦ The indirect form of: The stranger said to me, ‘Could you help me?’ ¦ The stranger asked me if I could help him. ;; The stranger said to me if I could help him. ;; The stranger asked me that I could help him. ;; The stranger told me to could help him. ¦ a ¦ yes/no প্রশ্নে asked … if। ¦ e ¦ @JNU A 16
+84 ¦ en.gram ¦ In which sentence is ‘like’ used as a preposition? ¦ He climbed the tree like a cat. ;; He laughs like his father does. ;; He likes to eat fish. ;; We are of like minds. ¦ a ¦ পরে শুধু noun আছে, verb নেই। ¦ h ¦ @JNU A 16
+85 ¦ en.gram ¦ I am sorry ____ you last night. ¦ to disturb ;; by disturbing ;; for disturb ;; to have disturbed ¦ d ¦ আগের ঘটনা বোঝাতে perfect infinitive। ¦ ¦ @JNU A 16
+86 ¦ en.gram ¦ Which of the following is a compound sentence? ¦ After he came here, he talked to him. ;; He came here but I did not talk to him. ;; He stopped to talk to him. ;; He could not but talk to him. ¦ b ¦ but দুটি independent clause জুড়েছে। ¦ ¦ @JNU A 16
+87 ¦ en.gram ¦ The complex form of ‘Weather permitting, the match will be held tomorrow’ is — ¦ Weather permits and the match will be held tomorrow. ;; The match will be held tomorrow in good weather. ;; If weather permitted, the match will be held tomorrow. ;; If the weather permits, the match will be held tomorrow. ¦ d ¦ if-অংশে present, অন্য অংশে will। ¦ ¦ @JNU A 16
