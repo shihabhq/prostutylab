@@ -1,0 +1,28 @@
+@slug math-limit-collection
+@title লিমিট ও অন্তরীকরণের শুরু: বিগত বছরের প্রশ্ন
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ ma.diff ¦ $\lim_{x\to0}\frac{e^x-2e^{3x}+e^{5x}}{x^2}$ কত? ¦ 4 ;; 2 ;; 0 ;; 1 ¦ a ¦ লোপিতাল দুবার: $\frac{1-18+25}2$। ¦ m ¦ @CU 23
+2 ¦ ma.diff ¦ $\lim_{x\to1}\frac{2x^3-(2k+1)x^2+2x+k}{x-1}=-6$ হলে $k$ কত? ¦ 1 ;; −1 ;; 3 ;; $-\frac12$ ¦ c ¦ $x=1$-এ লব শূন্য হতে হবে: $3-k=0$। ¦ Pm ¦ @DU 22
+3 ¦ ma.diff ¦ $\lim_{x\to0}\frac{e^{5x}+e^{-5x}-2}{x^2}$ কত? ¦ −2 ;; 0 ;; 25 ;; 50 ¦ c ¦ $\frac{25+25}2$। ¦ ¦ @GST 21
+4 ¦ ma.diff ¦ $\lim_{x\to\pi/2}\frac{1-\sin x}{(\frac\pi2-x)^2}$ কত? ¦ 2 ;; 0.5 ;; 1 ;; 0 ¦ b ¦ $h=\frac\pi2-x$ ধরলে $\frac{1-\cos h}{h^2}$। ¦ ¦ @JU 18
+5 ¦ ma.diff ¦ $\lim_{x\to0}\frac{e^x-e^{-x}-2x}{x-\sin x}$ কত? ¦ 0 ;; 1 ;; 2 ;; 3 ¦ c ¦ লব $\approx\frac{x^3}3$, হর $\approx\frac{x^3}6$। ¦ h ¦ @KU 17
+6 ¦ ma.diff ¦ $\lim_{x\to0}\frac x{2-\sqrt{4+x}}$ কত? ¦ −2 ;; −1 ;; −3 ;; −4 ¦ d ¦ অনুবন্ধী দিয়ে গুণ করলে $-(2+\sqrt{4+x})$। ¦ ¦ @RU 22
+7 ¦ ma.diff ¦ $\lim_{x\to0}\frac{\sqrt{1+3x}-\sqrt{1-4x}}x$ কত? ¦ $\frac72$ ;; $\frac12$ ;; $\frac92$ ;; $-\frac12$ ¦ a ¦ $\frac32+2$। ¦ ¦ @RU 19
+8 ¦ ma.diff ¦ $\lim_{x\to a}\frac{x^{5/2}-a^{5/2}}{\sqrt x-\sqrt a}$ কত? ¦ $5a^2$ ;; $4a^2$ ;; $3a^2$ ;; $2a^2$ ¦ a ¦ $t=\sqrt x$ ধরলে $5t^4$। ¦ m ¦ @JU 18
+9 ¦ ma.diff ¦ $\lim_{x\to0}\frac{\sin x}{\tan^{-1}3x}$ কত? ¦ 0 ;; $\frac13$ ;; 1 ;; 3 ¦ b ¦ ছোট $x$-এ সহগের অনুপাত। ¦ e ¦ @DU 18
+10 ¦ ma.diff ¦ $\lim_{x\to0}\frac{\sin x°}x$ কত? ¦ 1 ;; 0 ;; $\frac\pi{180}$ ;; $\frac{180}\pi$ ¦ c ¦ $x°=\frac{\pi x}{180}$ রেডিয়ান। ¦ P ¦ @RU 17
+11 ¦ ma.diff ¦ $\lim_{x\to-\infty}\frac{\sqrt{x^2+x}}{x+1}$ কত? ¦ 1 ;; $-\infty$ ;; $\infty$ ;; −1 ¦ d ¦ $x<0$ হলে $\sqrt{x^2}=-x$। ¦ Pm ¦ @DU 23
+12 ¦ ma.diff ¦ $\lim_{x\to\infty}2^x\sin\frac y{2^x}$ কত? ¦ $\infty$ ;; 2 ;; $2^y$ ;; $y$ ¦ d ¦ $\frac y{2^x}\to0$। ¦ ¦ @GST 23
+13 ¦ ma.diff ¦ $\lim_{x\to\infty}x^2\left(\frac2{x^4+1}+\frac3{x^3+7}+\frac5{x^2+1}+\frac6{x^2-5}\right)$ কত? ¦ 8 ;; 10 ;; 11 ;; 16 ¦ c ¦ প্রথম দুটি পদ শূন্যে যায়। ¦ ¦ @GST 22
+14 ¦ ma.diff ¦ $\lim_{x\to-\infty}\frac{2x^2+3x+5}{3x^2+5x-6}$ কত? ¦ $\frac35$ ;; $-\frac56$ ;; $\frac23$ ;; $-\frac23$ ¦ c ¦ সর্বোচ্চ ঘাতের সহগের অনুপাত। ¦ e ¦ @DU 17
+15 ¦ ma.diff ¦ $\lim_{x\to0}(1+4x)^{\frac{3x+2}x}$ কত? ¦ $e^2$ ;; $e^{3/4}$ ;; $e^3$ ;; $e^8$ ¦ d ¦ $(1+4x)^3\cdot(1+4x)^{2/x}$। ¦ m ¦ @RU 21
+16 ¦ ma.diff ¦ $\lim_{x\to0}\frac{1-\cos x}{\sin^22x}$ কত? ¦ $\frac14$ ;; $\frac18$ ;; $\frac12$ ;; 1 ¦ b ¦ $\frac{x^2/2}{4x^2}$। ¦ ¦ @DU 20
+17 ¦ ma.diff ¦ $\lim_{x\to0}\frac{\cos7x-\cos9x}{\cos3x-\cos5x}$ কত? ¦ 1 ;; $\frac12$ ;; 2 ;; 0 ¦ c ¦ $\frac{81-49}{25-9}$। ¦ ¦ @RU 20
+18 ¦ ma.diff ¦ $\lim_{x\to0}\frac{\cos2x-\cos3x}{x^2}$ কত? ¦ 0 ;; $\frac52$ ;; 5 ;; $\infty$ ¦ b ¦ $\frac{9-4}2$। ¦ ¦ @CU 17
+19 ¦ ma.diff ¦ $\lim_{h\to0}\frac{\sec(x+h)-\sec x}h$ কত? ¦ $\sec^2x$ ;; $\tan x$ ;; $\sec x\,\mathrm{cosec}x$ ;; $\sec x\tan x$ ¦ d ¦ এটি $\sec x$-এর অন্তরজের সংজ্ঞা। ¦ e ¦ @BAU 18
+20 ¦ ma.diff ¦ $\frac d{dx}(\log_{10}x)$ কত? ¦ $\frac1x$ ;; $\frac1x\log_{10}e$ ;; $\frac1x\log_e10$ ;; $\log_{10}e$ ¦ b ¦ $\log_{10}x=\ln x\cdot\log_{10}e$। ¦ ¦ @RU 23
+21 ¦ ma.diff ¦ $a>1$ হলে $\frac d{dx}(\ln a^x)$ কত? ¦ $\frac{a^x}{\ln a}$ ;; $\ln a$ ;; $a^x$ ;; $x\ln a$ ¦ b ¦ $\ln a^x=x\ln a$। ¦ e ¦ @GST 22
+22 ¦ ma.diff ¦ $\sin x+\cos x>0$ হলে $y=\frac{\sin x+\cos x}{\sqrt{1+\sin2x}}$-এর $\frac{dy}{dx}$ কত? ¦ $2\sin2x$ ;; 0 ;; 1 ;; $\cos2x$ ¦ b ¦ হরটি $\sin x+\cos x$, তাই $y=1$। ¦ ¦ @DU 15
+23 ¦ ma.diff ¦ $\frac d{dx}\left(\frac{x^2}{x^2-4}\right)$ কত? ¦ $-\frac{8x}{(x^2-4)^2}$ ;; $\frac{8x}{(x^2-4)^2}$ ;; $-\frac{2x}{(x^2-4)^2}$ ;; $\frac{2x}{(x^2-4)^2}$ ¦ a ¦ ভাগের সূত্রে লব $2x(x^2-4)-2x^3$। ¦ ¦ @JU 21

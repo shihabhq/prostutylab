@@ -1,0 +1,43 @@
+@slug math-derivative-collection
+@title অন্তরীকরণ ও প্রয়োগ: বিগত বছরের প্রশ্ন
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ ma.diff ¦ $y=\frac{\ln x}x$ হলে $\frac{dy}{dx}$ কত? ¦ $\frac{1-\ln x}{x^2}$ ;; $\frac{x-\ln x}{x^2}$ ;; $-\frac{\ln x}{x^2}$ ;; $\frac{1-\ln x}x$ ¦ a ¦ ভাগের সূত্র। ¦ e ¦ @RU 19
+2 ¦ ma.diff ¦ $e^y=\tan^{-1}x$ হলে $\frac{dx}{dy}$ কত? ¦ $\sqrt{1+x^2}\tan^{-1}x$ ;; $(1+x^2)\tan^{-1}x$ ;; $\sqrt{1-x^2}\tan^{-1}x$ ;; $(1-x^2)\tan^{-1}x$ ¦ b ¦ $y$ সাপেক্ষে: $e^y=\frac1{1+x^2}\frac{dx}{dy}$। ¦ m ¦ @GST 22
+3 ¦ ma.diff ¦ $y=\log_xa^5$ হলে $\frac{dy}{dx}$ কত? ¦ $5x\ln a$ ;; $\frac{5\ln a}{x(\ln x)^2}$ ;; $-\frac{\ln a^5}{x\ln x}$ ;; $-\frac{5\ln a}{x(\ln x)^2}$ ¦ d ¦ $y=\frac{5\ln a}{\ln x}$। ¦ m ¦ @GST 21
+4 ¦ ma.diff ¦ $\frac d{dx}\cos^2(\ln x)$ কত? ¦ $-\frac{\sin(2\ln x)}2$ ;; $-\frac{2\cos(\ln x)}x$ ;; $-\frac{\sin(2\ln x)}x$ ;; $-2x\cos(\ln x)\sin(\ln x)$ ¦ c ¦ $2\cos(\ln x)\cdot(-\sin(\ln x))\cdot\frac1x$। ¦ ¦ @DU 20
+5 ¦ ma.diff ¦ $\frac d{dx}\sin^{-1}(x^2)$ কত? ¦ $\frac{2x^2}{\sqrt{1-x^4}}$ ;; $\frac x{\sqrt{1-x^4}}$ ;; $\frac{2x}{\sqrt{1-x^4}}$ ;; $-\frac{2x}{\sqrt{1-x^4}}$ ¦ c ¦ চেইন নিয়ম। ¦ e ¦ @JU 18
+6 ¦ ma.diff ¦ $y=\ln\cos x°$ হলে $\frac{dy}{dx}$ কত? ¦ $-\tan x°$ ;; $\tan x°$ ;; $\frac\pi{180}\tan x°$ ;; $-\frac\pi{180}\tan x°$ ¦ d ¦ $x°=\frac{\pi x}{180}$। ¦ ¦ @RU 17
+7 ¦ ma.diff ¦ $y=e^{1+\ln x}$ হলে $\frac{dy}{dx}$ কত? ¦ $e^{1+\ln x}$ ;; $\frac1{x^2}e^{1+\ln x}$ ;; $\frac{1+\ln x}{ex}$ ;; $e$ ¦ d ¦ $y=ex$। ¦ P ¦ @RU 17
+8 ¦ ma.diff ¦ $y=\tan^{-1}\frac{p+qx}{q-px}$ হলে $\frac{dy}{dx}$ কত? ¦ $1+qx$ ;; $p+qx$ ;; $\frac1{1+x^2}$ ;; $\frac2{1-x^2}$ ¦ c ¦ $y=\tan^{-1}\frac pq+\tan^{-1}x$ (ধ্রুবক পার্থক্যসহ)। ¦ ¦ @RU 23
+9 ¦ ma.diff ¦ $y=\tan^{-1}\frac{4x}{1-4x^2}$ হলে $\frac{dy}{dx}$ কত? ¦ $\frac4{1+4x^2}$ ;; $-\frac4{1-4x^2}$ ;; $\frac4{1-4x^2}$ ;; $\frac1{4x^2-1}$ ¦ a ¦ $y=2\tan^{-1}2x$। ¦ ¦ @RU 23
+10 ¦ ma.diff ¦ $y=\tan^{-1}\sqrt{\frac{1-\cos x}{1+\cos x}}$ ($0<x<\pi$) হলে $\frac{dy}{dx}$ কত? ¦ $\frac14$ ;; $\frac12$ ;; $\frac34$ ;; 1 ¦ b ¦ $y=\frac x2$। ¦ ¦ @RU 17
+11 ¦ ma.diff ¦ $y=x^x$ হলে $\frac{dy}{dx}$ কত? ¦ $x^{x-1}$ ;; $x\cdot x^{x-1}$ ;; $x\ln x$ ;; $x^x(1+\ln x)$ ¦ d ¦ দুই পাশে ln নিয়ে অন্তরীকরণ। ¦ P ¦ @RU 20
+12 ¦ ma.diff ¦ $e^{xy+1}=5$ হলে $\frac{dy}{dx}$ কত? ¦ $\frac{\ln5}{xy}$ ;; $-\frac{\ln5}x$ ;; $-\frac yx$ ;; $\frac{\ln5}x$ ¦ c ¦ $xy$ ধ্রুবক। ¦ ¦ @DU 14
+13 ¦ ma.diff ¦ $x^xy^y=1$ হলে $\frac{dy}{dx}$ কত? ¦ $\frac{1+\ln x}{1+\ln y}$ ;; $-\frac{1+\ln x}{1+\ln y}$ ;; $\frac{1-\ln x}{1+\ln y}$ ;; $\frac{1+\ln x}{1-\ln y}$ ¦ b ¦ $x\ln x+y\ln y=0$। ¦ ¦ @RU 22
+14 ¦ ma.diff ¦ $x^n+y^n=a^n$ হলে $\frac{dy}{dx}$ কত? ¦ $(\frac xy)^n$ ;; $(-\frac xy)^n$ ;; $-(\frac xy)^{n-1}$ ;; $(\frac xy)^{n-1}$ ¦ c ¦ $nx^{n-1}+ny^{n-1}y'=0$। ¦ ¦ @DU 13
+15 ¦ ma.diff ¦ $y=\sqrt{x+\sqrt{x+\sqrt{x+\cdots}}}$ হলে $\frac{dy}{dx}$ কত? ¦ $\frac1{2y-1}$ ;; $\frac x{1-2y}$ ;; $\frac x{2y-1}$ ;; $\frac y{1-2y}$ ¦ a ¦ $y^2=x+y$। ¦ P ¦ @JNU 13
+16 ¦ ma.diff ¦ $x=a(\theta-\sin\theta)$, $y=a(1+\cos\theta)$ ও $\frac{dy}{dx}=\sqrt3$ হলে $\theta$ কোনটি? ¦ $\frac{2\pi}3$ ;; $\frac{2\pi}5$ ;; $\frac{5\pi}3$ ;; $\frac\pi3$ ¦ c ¦ $\frac{dy}{dx}=-\cot\frac\theta2$। ¦ h ¦ @RU 22
+17 ¦ ma.diff ¦ $\cos x$-এর সাপেক্ষে $\sin x$-এর অন্তরজ কত? ¦ $\cot x$ ;; $-\cot x$ ;; $\sec^2x$ ;; $\mathrm{cosec}^2x$ ¦ b ¦ $\frac{\cos x}{-\sin x}$। ¦ ¦ @GST 20
+18 ¦ ma.diff ¦ $y=\frac1x$ হলে $y_n$ কত? ¦ $\frac{n!}{x^{n+1}}$ ;; $\frac{(-1)^nn!}{x^{n+1}}$ ;; $\frac{(-1)^{n+1}n!}{(n+1)!}$ ;; $\frac{(-1)^{n+1}n!}{(n-1)!}$ ¦ b ¦ প্রতিবার চিহ্ন বদলায় ও ঘাত এক বাড়ে। ¦ ¦ @GST 23
+19 ¦ ma.diff ¦ $y=x^{-2}\ln x$ হলে $\frac{d^2y}{dx^2}$ কত? ¦ $x^{-4}\ln x-5x^{-4}$ ;; $6x^{-4}\ln x-5x^{-4}$ ;; $6x^{-4}\ln x+5x^{-4}$ ;; $6x^{-3}\ln x-5x^{-4}$ ¦ b ¦ $y_1=x^{-3}(1-2\ln x)$। ¦ m ¦ @DU 22
+20 ¦ ma.diff ¦ $f(x)=\sin x$ হলে $f^{(11)}(0)$ কত? ¦ 1 ;; 0 ;; −1 ;; $\frac12$ ¦ c ¦ $11=4\times2+3$, তৃতীয় অন্তরজ $-\cos x$। ¦ ¦ @SUST 19
+21 ¦ ma.diff ¦ $y=x^3\ln x$ হলে $\frac{d^4y}{dx^4}$ কত? ¦ $\frac4x$ ;; $\frac1x$ ;; $\frac6x$ ;; $\frac6{x^2}$ ¦ c ¦ $y_3=6\ln x+11$। ¦ ¦ @BAU 18
+22 ¦ ma.diff ¦ $(1-x^2)\frac{d^2y}{dx^2}-x\frac{dy}{dx}=2$ কোন ফাংশনে সত্য? ¦ $\cos^{-1}x$ ;; $(\cos^{-1}x)^2$ ;; $\sin^{-1}x$ ;; $\tan^{-1}x$ ¦ b ¦ $(1-x^2)y_1^2=4y$ আবার অন্তরীকরণ করলে পাওয়া যায়। ¦ h ¦ @DU 21
+23 ¦ ma.diff ¦ $y=\frac{\ln x}x$ হলে $x^3y_2-2xy$ কত? ¦ −3 ;; −2 ;; −1 ;; 0 ¦ a ¦ $x^3y_2=2\ln x-3$। ¦ m ¦ @RU 17
+24 ¦ ma.diff ¦ $y=kx(1-x)$-এর মূলবিন্দুতে স্পর্শক $x$-অক্ষের সঙ্গে 30° করলে $k$ কত? ¦ $\frac1{\sqrt3}$ ;; $\sqrt3$ ;; $\frac{\sqrt3}2$ ;; 1 ¦ a ¦ মূলবিন্দুতে ঢাল $k$। ¦ e ¦ @GST 23
+25 ¦ ma.diff ¦ $y=x^3+2x+6$-এর (0, 6) বিন্দুতে অভিলম্ব কোনটি? ¦ $2x-y+6=0$ ;; $2x+y+6=0$ ;; $x-2y+12=0$ ;; $x+2y-12=0$ ¦ d ¦ স্পর্শকের ঢাল 2, অভিলম্বের $-\frac12$। ¦ ¦ @RU 23
+26 ¦ ma.diff ¦ $y(x-1)(x-2)-x+3=0$ বক্ররেখা $x$-অক্ষকে যেখানে কাটে সেখানে স্পর্শক কোনটি? ¦ $2x-2y-3=0$ ;; $x-2y-3=0$ ;; $x+2y+3=0$ ;; $x+2y-3=0$ ¦ b ¦ বিন্দু (3, 0), ঢাল $\frac12$। ¦ m ¦ @RU 22
+27 ¦ ma.diff ¦ $x^3-2xy^2=1$-এর (−1, 1) বিন্দুতে স্পর্শকের ঢাল কত? ¦ 1 ;; $-\frac14$ ;; $\frac14$ ;; 0 ¦ b ¦ $\frac{dy}{dx}=\frac{3x^2-2y^2}{4xy}$। ¦ ¦ @RU 21
+28 ¦ ma.diff ¦ $y=x^3-6x^2+12x-9$-এর কোন বিন্দুতে স্পর্শক $x$-অক্ষের সমান্তরাল? ¦ (0, 0) ;; (2, 2) ;; (2, −1) ;; (3, 0) ¦ c ¦ $3(x-2)^2=0$। ¦ ¦ @CU 16
+29 ¦ ma.diff ¦ $x=0$ বিন্দুতে $y=x+e^x$-এর স্পর্শক কোনটি? ¦ $y=x$ ;; $y=x+1$ ;; $y=2x+1$ ;; $y=2x$ ¦ c ¦ বিন্দু (0, 1), ঢাল 2। ¦ ¦ @DU 14
+30 ¦ ma.diff ¦ ট্রেন $t$ সেকেন্ডে $3t+\frac{t^2}8$ m যায়। 5 মিনিট পরে বেগ কত? ¦ 78 m/s ;; 87 m/s ;; 75 m/s ;; 85 m/s ¦ a ¦ $v=3+\frac t4$, $t=300$। ¦ ¦ @JU 19
+31 ¦ ma.diff ¦ থালার ব্যাসার্ধ 0.25 cm/s হারে বাড়ছে। ব্যাসার্ধ 7 cm হলে ক্ষেত্রফল বৃদ্ধির হার কত cm²/s? ¦ 10.99 ;; 12.99 ;; 3.25 ;; 5.50 ¦ a ¦ $2\pi r\frac{dr}{dt}$। ¦ ¦ @KU 12
+32 ¦ ma.diff ¦ $y=x\ln x$-এর লঘুমান কোন $x$-এ? ¦ $e$ ;; $2e$ ;; $\frac1e$ ;; 1 ¦ c ¦ $\ln x+1=0$। ¦ ¦ @GST 22
+33 ¦ ma.diff ¦ $4e^x+9e^{-x}$-এর লঘুমান কত? ¦ 12 ;; 10 ;; 40 ;; 1 ¦ a ¦ AM-GM: $2\sqrt{36}$। ¦ P ¦ @RU 22
+34 ¦ ma.diff ¦ $3x-x^2-5$-এর গরিষ্ঠ মান কত? ¦ $\frac{11}3$ ;; $\frac{11}4$ ;; $-\frac{11}4$ ;; $\frac{17}4$ ¦ c ¦ $-(x-\frac32)^2-\frac{11}4$। ¦ ¦ @CU 22
+35 ¦ ma.diff ¦ $k$ কত হলে $x=1$-এ $f(x)=x^2+\frac kx$-এর লঘুমান থাকে? ¦ 0 ;; −1 ;; 2 ;; 1 ¦ c ¦ $f'(1)=2-k=0$। ¦ ¦ @DU 21
+36 ¦ ma.diff ¦ $f(x)=\frac x{x^2+1}$ কোন ব্যবধিতে ক্রমবর্ধমান? ¦ $(-\infty,0)$ ;; $(-1,1)$ ;; $(0,\infty)$ ;; $(-1,\infty)$ ¦ b ¦ $f'(x)=\frac{1-x^2}{(x^2+1)^2}>0$। ¦ m ¦ @DU 21
+37 ¦ ma.diff ¦ $y=x^4-4x^3+4x^2+5$-এর লঘিষ্ঠ মান কত? ¦ 4 ;; 5 ;; 6 ;; 8 ¦ b ¦ $y=x^2(x-2)^2+5$। ¦ P ¦ @DU 17
+38 ¦ ma.diff ¦ $f(x)=2x^3-21x^2+36x$-এর স্থানীয় গুরুমান ও লঘুমান কত? ¦ 20, −128 ;; −3, −128 ;; 17, −108 ;; −30, −128 ¦ c ¦ $x=1$ ও $x=6$-এ। ¦ ¦ @RU 15

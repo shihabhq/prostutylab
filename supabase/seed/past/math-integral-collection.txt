@@ -1,0 +1,51 @@
+@slug math-integral-collection
+@title যোগজীকরণ: বিগত বছরের প্রশ্ন
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ ma.int ¦ $\int_0^{1/2}e^{1-2x}dx$ কত? ¦ $e-1$ ;; $\frac{e-1}2$ ;; $\frac e2$ ;; $-\frac e2$ ¦ b ¦ $-\frac12[e^{1-2x}]_0^{1/2}$। ¦ ¦ @RU 19
+2 ¦ ma.int ¦ $\int\sqrt{e^x}\,dx$ কত? ¦ $\frac23e^{3x/2}+c$ ;; $\frac12\sqrt{e^x}+c$ ;; $2e^{x/2}+c$ ;; $e^{x/2}+c$ ¦ c ¦ $\sqrt{e^x}=e^{x/2}$। ¦ e ¦ @DU 18
+3 ¦ ma.int ¦ $\int_0^4\sqrt{2x+1}\,dx$ কত? ¦ $\frac{26}5$ ;; $\frac{26}3$ ;; $\frac3{26}$ ;; 26 ¦ b ¦ $\frac13(27-1)$। ¦ ¦ @JU 18
+4 ¦ ma.int ¦ $\int\frac{e^{\cos^{-1}x}}{\sqrt{1-x^2}}dx$ কত? ¦ $e^{\cos^{-1}x}+c$ ;; $-e^{\cos^{-1}x}+c$ ;; $-\frac12e^{\cos^{-1}x}+c$ ;; $\frac12e^{\cos^{-1}x}+c$ ¦ b ¦ $z=\cos^{-1}x$ ধরলে $dz=-\frac{dx}{\sqrt{1-x^2}}$। ¦ ¦ @RU 23
+5 ¦ ma.int ¦ $3\int_0^{\pi/2}\sin3x\,e^{\cos3x}dx$ কত? ¦ $3e$ ;; $1-e$ ;; $e-1$ ;; $3e-1$ ¦ c ¦ $-[e^{\cos3x}]_0^{\pi/2}=-(1-e)$। ¦ m ¦ @GST 22
+6 ¦ ma.int ¦ $\int_0^1\frac{e^{\sqrt x}}{\sqrt x}dx$ কত? ¦ $e-1$ ;; $\frac12(e-1)$ ;; $2(e-1)$ ;; $2(1-e)$ ¦ c ¦ $z=\sqrt x$। ¦ ¦ @RU 22
+7 ¦ ma.int ¦ $\int e^{x+e^x}dx$ কত? ¦ $e^x+c$ ;; $e^{x+e^x}+c$ ;; $e^{e^x}+c$ ;; $e^{x^2}+c$ ¦ c ¦ $\int e^{e^x}d(e^x)$। ¦ ¦ @RU 21
+8 ¦ ma.int ¦ $\int_0^1\frac{\tan^{-1}x}{1+x^2}dx$ কত? ¦ $\frac\pi{32}$ ;; $\frac\pi{16}$ ;; $\frac{\pi^2}{32}$ ;; $\frac{\pi^2}{16}$ ¦ c ¦ $\frac12(\frac\pi4)^2$। ¦ ¦ @JU 19
+9 ¦ ma.int ¦ $\int\frac{e^x(1+x)}{\cos^2(xe^x)}dx=f(x)+c$ হলে $f(x)$ কোনটি? ¦ $\sin(xe^x)$ ;; $\tan(xe^x)$ ;; $\cot(xe^x)$ ;; $\sec(xe^x)$ ¦ b ¦ $z=xe^x$ ধরলে $dz=e^x(1+x)dx$। ¦ P ¦ @DU 15
+10 ¦ ma.int ¦ $\int_0^1x^3\sqrt{1+3x^4}\,dx$ কত? ¦ $\frac3{18}$ ;; $\frac7{18}$ ;; $\frac7{36}$ ;; $\frac{14}9$ ¦ b ¦ $\frac1{18}(8-1)$। ¦ ¦ @CU 14
+12 ¦ ma.int ¦ $\int_0^1x^4(1-x)^5dx$ কত? ¦ $\frac1{1260}$ ;; $\frac1{280}$ ;; $\frac1{315}$ ;; $\frac1{630}$ ¦ a ¦ $\frac{4!\,5!}{10!}$। ¦ h ¦ @RU 18
+13 ¦ ma.int ¦ $\int\tan^2x\,dx$ কত? ¦ $\tan x-x+c$ ;; $\cot x+x+c$ ;; $\cot x-x+c$ ;; $\tan x+x+c$ ¦ a ¦ $\tan^2x=\sec^2x-1$। ¦ e ¦ @JU 17
+14 ¦ ma.int ¦ $\int_0^{\pi/4}\frac{\cos2\theta}{\cos^2\theta}d\theta$ কত? ¦ $\frac\pi2-1$ ;; $\frac\pi4-1$ ;; $\frac\pi3-2$ ;; $2-\frac\pi4$ ¦ a ¦ সমাকল্য $2-\sec^2\theta$। ¦ ¦ @RU 15
+15 ¦ ma.int ¦ $\int_0^{\pi/4}\frac{dx}{1+\sin x}$ কত? ¦ $2+\sqrt2$ ;; $3-\sqrt2$ ;; $3+\sqrt2$ ;; $2-\sqrt2$ ¦ d ¦ $[\tan x-\sec x]_0^{\pi/4}$। ¦ m ¦ @JU 23
+16 ¦ ma.int ¦ $\int_0^{\pi/2}\frac{dx}{1+\cos x}$ কত? ¦ $\frac\pi2$ ;; 1 ;; $\frac\pi4$ ;; −1 ¦ b ¦ $[\tan\frac x2]_0^{\pi/2}$। ¦ ¦ @JU 18
+17 ¦ ma.int ¦ $\int_0^{\pi/2}\sin^6x\,dx$ কত? ¦ $\frac\pi{32}$ ;; $\frac{3\pi}{32}$ ;; $\frac{5\pi}{32}$ ;; $\frac{7\pi}{32}$ ¦ c ¦ $\frac{1\cdot3\cdot5}{2\cdot4\cdot6}\cdot\frac\pi2$। ¦ P ¦ @JU 22
+18 ¦ ma.int ¦ $\int_0^{\pi/2}\cos^3x\sqrt{\sin x}\,dx$ কত? ¦ $\frac8{21}$ ;; $\frac14$ ;; $\frac9{21}$ ;; $\frac5{21}$ ¦ a ¦ $\frac23-\frac27$। ¦ m ¦ @JU 21
+19 ¦ ma.int ¦ $\int_0^\pi\sin^4x\cos^5x\,dx$ কত? ¦ 0 ;; $\frac{22}7$ ;; $\frac8{315}$ ;; $\frac{16}{315}$ ¦ a ¦ $x\to\pi-x$ করলে সমাকল্যের চিহ্ন বদলায়। ¦ ¦ @CU 14
+20 ¦ ma.int ¦ $\int\frac{x\,dx}{\sqrt{1-x^2}}$ কত? ¦ $-\sqrt x+c$ ;; $-\sqrt{1-x}+c$ ;; $\sqrt{1-x^2}+c$ ;; $-\sqrt{1-x^2}+c$ ¦ d ¦ $z=1-x^2$। ¦ ¦ @DU 23
+21 ¦ ma.int ¦ $\int_0^{\ln2}\frac{e^x}{1+e^x}dx$ কত? ¦ $\ln\frac32$ ;; $\ln\frac23$ ;; $\frac32$ ;; $\frac23$ ¦ a ¦ $\ln3-\ln2$। ¦ e ¦ @JU 23
+22 ¦ ma.int ¦ $\int_1^{15}\frac{x+2}{(x+1)(x+3)}dx$ কত? ¦ 2 ;; 6 ;; 4 ;; $\ln6$ ¦ d ¦ $\frac12\ln\frac{288}8$। ¦ m ¦ @RU 22
+23 ¦ ma.int ¦ $\int_0^{\pi/2}\frac{dx}{1+\tan x}$ কত? ¦ $\frac\pi3$ ;; $\frac\pi4$ ;; $\pi$ ;; $\frac\pi2$ ¦ b ¦ $x\to\frac\pi2-x$ করে যোগ করলে $2I=\frac\pi2$। ¦ P ¦ @CU 18
+24 ¦ ma.int ¦ $\int_2^5\frac{dx}{x^2-4x+13}$ কত? ¦ $\frac\pi4$ ;; $\frac\pi6$ ;; $\frac\pi{12}$ ;; $\frac\pi{24}$ ¦ c ¦ হর $(x-2)^2+3^2$। ¦ ¦ @JU 22
+25 ¦ ma.int ¦ $\int\frac{dx}{\sqrt{4-9x^2}}=\frac13\sin^{-1}(ax)+c$ হলে $a$ কত? ¦ 2 ;; 4 ;; $\frac32$ ;; $\frac23$ ¦ c ¦ $\sin^{-1}\frac{3x}2$। ¦ ¦ @RU 20
+26 ¦ ma.int ¦ $\int\frac{dx}{e^x+e^{-x}}$ কত (ধ্রুবক বাদে)? ¦ $\sin^{-1}(e^x)$ ;; $\frac1{1+e^x}$ ;; $\cos^{-1}(e^{-x})$ ;; $\tan^{-1}(e^x)$ ¦ d ¦ লব ও হরকে $e^x$ দিয়ে গুণ করো। ¦ P ¦ @DU 22
+27 ¦ ma.int ¦ $\int\frac{dx}{(e^x+e^{-x})^2}$ কত? ¦ $\frac1{2(e^{2x}+1)}+c$ ;; $-\frac1{2(e^{2x}+1)}+c$ ;; $\frac1{2e^{2x}}+c$ ;; $-\frac1{2e^{2x}}+c$ ¦ b ¦ $z=e^{2x}+1$। ¦ m ¦ @DU 19
+28 ¦ ma.int ¦ $\int_1^{\sqrt e}x\ln x\,dx$ কত? ¦ $\frac12$ ;; $\frac13$ ;; $\frac14$ ;; 1 ¦ c ¦ $[\frac{x^2}2\ln x-\frac{x^2}4]$। ¦ ¦ @JU 22
+29 ¦ ma.int ¦ $\int(\ln x)^2dx$ কত? ¦ $x(\ln x)^2+2x\ln x+2x+c$ ;; $x(\ln x)^2+2x\ln x-2x+c$ ;; $x(\ln x)^2-2x\ln x-2x+c$ ;; $x(\ln x)^2-2x\ln x+2x+c$ ¦ d ¦ অংশক্রমে দুবার। ¦ m ¦ @RU 22
+30 ¦ ma.int ¦ $\int_0^{\pi^2/4}\sin\sqrt x\,dx$ কত? ¦ 0 ;; $\frac1{\sqrt{2\pi}}$ ;; 1 ;; 2 ¦ d ¦ $2[\sin u-u\cos u]_0^{\pi/2}$। ¦ m ¦ @RU 17
+31 ¦ ma.int ¦ $x>0$ ও $F(x)=\int_1^x\ln t\,dt$ হলে $F'(x)$ কত? ¦ $\frac1x$ ;; $\ln x$ ;; $x\ln x$ ;; $x\ln x-x$ ¦ b ¦ যোগজীকরণের মূল উপপাদ্য। ¦ ¦ @DU 13
+32 ¦ ma.int ¦ $\int\frac{xe^x}{(1+x)^2}dx$ কত? ¦ $\frac{e^x}{(1+x)^2}+c$ ;; $-\frac{e^x}{1+x}+c$ ;; $\frac{e^x}{1-x}+c$ ;; $\frac{e^x}{1+x}+c$ ¦ d ¦ $e^x\left[\frac1{1+x}-\frac1{(1+x)^2}\right]$। ¦ m ¦ @RU 21
+33 ¦ ma.int ¦ $\int e^x(\sec x+\sec x\tan x)dx$ কত? ¦ $e^x\sec x+c$ ;; $e^x\tan x+c$ ;; $e^x\sec x\tan x+c$ ;; $\sec x+c$ ¦ a ¦ $\int e^x(f+f')dx=e^xf$। ¦ e ¦ @JU 21
+34 ¦ ma.int ¦ $\int_0^2\frac x{\sqrt{9-2x^2}}dx$ কত? ¦ $\frac12$ ;; $\ln2$ ;; $\frac1{\sqrt2}$ ;; 1 ¦ d ¦ $-\frac12[\sqrt{9-2x^2}]_0^2$। ¦ ¦ @RU 23
+35 ¦ ma.int ¦ $\int_0^1\frac{1-x}{1+x}dx$ কত? ¦ $-\ln\frac4e$ ;; $\ln\frac4e$ ;; $-\ln4e$ ;; $\ln4e$ ¦ b ¦ $2\ln2-1$। ¦ ¦ @GST 21
+36 ¦ ma.int ¦ $\int_0^2f(x)dx=2$ হলে $\int_{-1/2}^{1/2}f(1-2x)dx$ কত? ¦ $\frac14$ ;; $\frac12$ ;; 1 ;; 4 ¦ c ¦ $z=1-2x$ ধরলে $\frac12\int_0^2f$। ¦ ¦ @GST 21
+37 ¦ ma.int ¦ $\int_1^4f(x)dx=5$ হলে $\int_0^1f(3x+1)dx$ কত? ¦ $\frac54$ ;; $\frac43$ ;; $\frac53$ ;; 5 ¦ c ¦ $z=3x+1$। ¦ ¦ @DU 16
+38 ¦ ma.int ¦ $\int_{-2}^{-1}(x+|x|)dx$ কত? ¦ 3 ;; 0 ;; 1 ;; 6 ¦ b ¦ ঋণাত্মক $x$-এ $|x|=-x$। ¦ P ¦ @DU 21
+39 ¦ ma.int ¦ $\int_0^{10}|x-5|dx$ কত? ¦ $\frac{25}2$ ;; 25 ;; 50 ;; 5 ¦ b ¦ দুটি ত্রিভুজ, প্রতিটি $\frac{25}2$। ¦ ¦ @DU 15
+40 ¦ ma.int ¦ $y^2=4x$ ও $y=x$ দ্বারা আবদ্ধ ক্ষেত্রফল কত? ¦ $\frac38$ ;; $\frac83$ ;; 3 ;; 8 ¦ b ¦ $\int_0^4(2\sqrt x-x)dx$। ¦ ¦ @DU 23
+41 ¦ ma.int ¦ $xy=4$, $x$-অক্ষ, $x=1$ ও $x=e$ দ্বারা আবদ্ধ ক্ষেত্রফল কত? ¦ 2 ;; 3 ;; 4 ;; 5 ¦ c ¦ $4\ln e$। ¦ e ¦ @GST 23
+42 ¦ ma.int ¦ $y=x^2$ ও $y=2x$ দ্বারা আবদ্ধ ক্ষেত্রফল কত? ¦ 4 ;; 3 ;; $\frac43$ ;; $\frac34$ ¦ c ¦ $\int_0^2(2x-x^2)dx$। ¦ ¦ @CU 22
+43 ¦ ma.int ¦ $9x^2+25y^2=225$ উপবৃত্তের ক্ষেত্রফল কত? ¦ $15\pi$ ;; $10\pi$ ;; $20\pi$ ;; $25\pi$ ¦ a ¦ $\pi ab$, $a=5$, $b=3$। ¦ e ¦ @RU 22
+44 ¦ ma.int ¦ প্রথম চতুর্ভাগে $x^2+y^2=1$ ও $4x^2+y^2=4$-এর মধ্যবর্তী ক্ষেত্রফল কত? ¦ $2\pi$ ;; $\pi$ ;; $\frac\pi2$ ;; $\frac\pi4$ ¦ d ¦ $\frac14(2\pi-\pi)$। ¦ m ¦ @GST 21
+45 ¦ ma.int ¦ [0, 2] ব্যবধিতে $y=x-1$ ও $y=0$ দ্বারা আবদ্ধ মোট ক্ষেত্রফল কোনটি? ¦ $\int_0^2(x-1)dx$ ;; $\int_0^2|x-1|dx$ ;; $2\int_1^2(1-x)dx$ ;; $2\int_0^1(x-1)dx$ ¦ b ¦ $x$-অক্ষের নিচের অংশও ধনাত্মক ধরতে হয়। ¦ ¦ @DU 19
+46 ¦ ma.int ¦ $y=\frac12x^2+1$ ও তার উপকেন্দ্রিক লম্ব দ্বারা আবদ্ধ ক্ষেত্রফল কত? ¦ $\frac32$ ;; $\frac13$ ;; $\frac23$ ;; $\frac34$ ¦ c ¦ $\frac{8a^2}3$, $a=\frac12$। ¦ m ¦ @RU 18
+47 ¦ ma.int ¦ $y=-\sqrt{a^2-x^2}$ ও $y=0$ দ্বারা আবদ্ধ ক্ষেত্রফল কত? ¦ $\frac14\pi a^2$ ;; $\frac12\pi a^2$ ;; $\pi a^2$ ;; $\frac12a^2$ ¦ b ¦ নিচের অর্ধবৃত্ত। ¦ ¦ @DU 13
