@@ -1,0 +1,135 @@
+@slug english-admission-2022
+@title ইংরেজি: ভর্তি পরীক্ষার প্রশ্ন ২০২২-২৩
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.syn ¦ Even though the former boss has always been rude with me, I do not hold any ___ against him. ¦ prejudice ;; grudge ;; consolation ;; prowess ¦ b ¦ hold a grudge = মনে ক্ষোভ পুষে রাখা। ¦ ¦ @DU A 22
+2 ¦ en.prep ¦ The CEO suddenly resigned ___ rumors of misconduct. ¦ between ;; among ;; of ;; amidst ¦ d ¦ amidst = কোনো পরিস্থিতির মাঝখানে। ¦ ¦ @DU A 22
+3 ¦ en.word ¦ The verb form of the word ‘prison’ is ___. ¦ enprison ;; inprison ;; imprison ;; imprisonment ¦ c ¦ p-এর আগে im- বসে: imprison। imprisonment হলো noun। ¦ e ¦ @DU A 22
+4 ¦ en.syn ¦ The ___ of the moon on the river never fails to amaze us. ¦ glimmer ;; plethora ;; panacea ;; garrulity ¦ a ¦ glimmer = মৃদু আলো। plethora = আধিক্য, panacea = সর্বরোগের ওষুধ। ¦ ¦ @DU A 22
+5 ¦ en.gram ¦ Nuclear energy is ___ dangerous to be used widely. ¦ so ;; such ;; too ;; that ¦ c ¦ too + adjective + to + verb = এত বেশি যে করা যায় না। ¦ e ¦ @DU A 22
+6 ¦ en.gram ¦ If his friend had not helped him, Arif ___ it really difficult to complete the assignment. ¦ would have to find ;; might have done ;; would have found ;; might not have done ¦ c ¦ Third conditional: if + past perfect, would have + V3। ¦ P ¦ @DU A 22
+7 ¦ en.gram ¦ Those who are vulnerable are ___. ¦ aggressive and uncooperative ;; in need of intensive care units ;; guilty of a crime ;; susceptible to injury or disease ¦ d ¦ vulnerable = সহজে আক্রান্ত বা ক্ষতিগ্রস্ত হতে পারে এমন। ¦ ¦ @DU A 22
+8 ¦ en.spell ¦ Which of the following words has been properly spelled? ¦ bizarre ;; decidous ;; cemetry ;; liasion ¦ a ¦ সঠিক রূপ: deciduous, cemetery, liaison। ¦ ¦ @DU A 22
+9 ¦ en.syn ¦ What is the antonym of the word ‘pernicious’? ¦ mellifluous ;; onerous ;; beneficial ;; spurious ¦ c ¦ pernicious = ক্ষতিকর, beneficial = উপকারী। ¦ ¦ @DU A 22
+10 ¦ en.gram ¦ She says, “I had a headache yesterday.” Which is its indirect speech form? ¦ She said she had a headache the day before yesterday. ;; She says that she had a headache yesterday. ;; She says that she has a headache the previous day. ;; She said that she was having a headache the day before yesterday. ¦ b ¦ reporting verb present হলে tense ও সময়সূচক শব্দ বদলায় না। ¦ ¦ @DU A 22
+11 ¦ en.syn ¦ Which of the following is not a synonym for ‘speculate’? ¦ guess ;; figure out ;; wonder ;; abstain ¦ d ¦ abstain = বিরত থাকা। ¦ ¦ @DU A 22
+12 ¦ en.prep ¦ She has happily been married ___ the poet for the last ten years. ¦ with ;; by ;; to ;; into ¦ c ¦ be married to somebody। ¦ e ¦ @DU B 22
+13 ¦ en.tense ¦ It was the first time that ___ the book. ¦ I read ;; I was reading ;; I had read ;; I have read ¦ c ¦ It was the first time + past perfect; It is the first time + present perfect। ¦ ¦ @DU B 22
+14 ¦ en.gram ¦ The accident not only ___ his leg but also ___ his joints. ¦ breaks, dislocate ;; broke, dislocated ;; broke, dislocating ;; breaking, dislocating ¦ b ¦ not only… but also-র দুই পাশে একই গঠন (parallelism)। ¦ ¦ @DU B 22
+15 ¦ en.gram ¦ I don’t mind ___ negative feedback if it is true. ¦ accept ;; accepting ;; to accept ;; of accepting ¦ b ¦ mind-এর পরে gerund বসে। ¦ e ¦ @DU B 22
+16 ¦ en.syn ¦ You should not ___ at strangers that way. ¦ stare ;; glance ;; see ;; observe ¦ a ¦ stare at = একদৃষ্টে তাকিয়ে থাকা। ¦ e ¦ @DU B 22
+17 ¦ en.gram ¦ My grandfather said, “I will have a glass of milk at night.” The correct indirect speech is: ¦ My grandfather said that he will have a glass of milk at night. ;; My grandfather told that he can have a glass of milk at night. ;; My grandfather said that he would have a glass of milk at night. ;; My grandfather said that he might have a glass of milk at night. ¦ c ¦ past reporting verb-এর পরে will হয় would। ¦ e ¦ @DU B 22
+18 ¦ en.syn ¦ Because of its global status and colonial history, English is often considered to have ___. ¦ monopoly ;; hegemony ;; sanctimony ;; equanimity ¦ b ¦ hegemony = আধিপত্য। ¦ h ¦ @DU B 22
+19 ¦ en.syn ¦ The synonym of the word ‘progress’ is ___. ¦ performance ;; regression ;; advancement ;; hindrance ¦ c ¦ regression = পশ্চাদ্গতি, বিপরীত। ¦ e ¦ @DU B 22
+20 ¦ en.spell ¦ Find the correctly spelt word. ¦ Nausea ;; Spacesuite ;; Mandetory ;; Diseminate ¦ a ¦ সঠিক রূপ: spacesuit, mandatory, disseminate। ¦ ¦ @DU B 22
+21 ¦ en.gram ¦ He said, “I need your help now.” Change the speech. ¦ He said he need my help now. ;; He said that he needed my help then. ;; He said that I needed your help now. ;; He said that he needs my help then. ¦ b ¦ need → needed, your → my, now → then। ¦ ¦ @JU A 22
+22 ¦ en.prep ¦ The book is ___ the mug and the pen. ¦ in ;; among ;; between ;; of ¦ c ¦ দুটি জিনিসের মাঝে between। ¦ e ¦ @JU A 22
+23 ¦ en.gram ¦ If you ___ hard, you would not have failed in the examinations. ¦ have been worked ;; have worked ;; had been worked ;; had worked ¦ d ¦ Third conditional: if + past perfect। ¦ e ¦ @JU A 22
+24 ¦ en.voice ¦ Change the voice: She never understood me, whenever I said something. ¦ Whenever I said something, I never understood by her. ;; Whenever I said something, I had never understood by her. ;; Whenever I said something, I was being never understood by her. ;; Whenever I said something, I was never understood by her. ¦ d ¦ Past simple passive: was + V3। ¦ ¦ @JU A 22
+25 ¦ en.spell ¦ Choose the correctly spelled word. ¦ awkward ;; questionaire ;; belive ;; logrehea ¦ a ¦ সঠিক রূপ: questionnaire, believe, logorrhoea। ¦ ¦ @JU A 22
+26 ¦ en.gram ¦ Change into a negative sentence: Mili is prettier than Neha. ¦ Neha is not as pretty as Mili. ;; Neha is not as prettier as Mili. ;; Mili is not as pretty as Neha. ;; Mili is not prettier than Neha. ¦ a ¦ as… as-এর মাঝে positive degree বসে, অর্থও একই থাকে। ¦ ¦ @JU A 22
+27 ¦ en.sva ¦ The boy with his friends ___ helping the old woman cross the road. ¦ are ;; is ;; were ;; will ¦ b ¦ with-এর আগের subject ‘The boy’ singular। ¦ P ¦ @JU C 22
+28 ¦ en.gram ¦ He is not used to ___ so much at lunchtime. ¦ ate ;; eats ;; eat ;; eating ¦ d ¦ be used to + gerund = অভ্যস্ত। ¦ ¦ @JU C 22
+29 ¦ en.word ¦ The noun of the word ‘manage’ is ___. ¦ management ;; manageable ;; managerial ;; managed ¦ a ¦ manageable ও managerial adjective। ¦ e ¦ @JU C 22
+30 ¦ en.gram ¦ Please try to avoid ___ poor persons. ¦ to insult ;; insulted ;; insult ;; insulting ¦ d ¦ avoid-এর পরে gerund। ¦ e ¦ @JU C 22
+31 ¦ en.gram ¦ The girl does the domestic chores, ___? ¦ does she ;; doesn’t she ;; isn’t she ;; don’t she ¦ b ¦ affirmative বাক্যে negative tag। ¦ e ¦ @JU C 22
+32 ¦ en.gram ¦ Choose the correct sentence. ¦ He is neither a meritorious student or a good cricketer. ;; He is neither a meritorious student not a good cricketer. ;; He is neither a meritorious student nor a good cricketer. ;; He is neither a meritorious student never a good cricketer. ¦ c ¦ neither… nor। ¦ e ¦ @JU C 22
+33 ¦ en.voice ¦ The passive form of ‘Who finished the task?’ is ___. ¦ By who was the task finished? ;; By whom the task was finished? ;; By whom was the task finished? ;; By who the task was finished? ¦ c ¦ By whom + auxiliary + subject + V3। ¦ ¦ @JU C 22
+34 ¦ en.gram ¦ No sooner had she said it ___ she burst into tears. ¦ then ;; when ;; before ;; than ¦ d ¦ No sooner… than; hardly… when। ¦ ¦ @JU C 22
+35 ¦ en.word ¦ What is the singular form of ‘data’? ¦ Dative ;; Datus ;; Datum ;; Datas ¦ c ¦ datum → data, medium → media। ¦ ¦ @JU E 22
+36 ¦ en.word ¦ Which word is plural in form? ¦ Medium ;; Media ;; Phenomenon ;; Basis ¦ b ¦ বহুবচন: media, phenomena, bases। ¦ ¦ @JU E 22
+37 ¦ en.gram ¦ Which one of the following is an example of a distributive pronoun? ¦ Such ;; Either ;; That ;; Any ¦ b ¦ each, either, neither distributive pronoun। ¦ ¦ @JU E 22
+38 ¦ en.tense ¦ Ever since Nona moved back to Nebraska, she ___ a lot of problems with allergies. ¦ had ;; is having ;; has ;; has had ¦ d ¦ since + past, main clause-এ present perfect। ¦ ¦ @JU E 22
+39 ¦ en.gram ¦ ‘What do you want?’ she asked him. The indirect form is ___. ¦ She asked him what he wanted. ;; She asked him what he wants. ;; She asked him what did he want. ;; She wanted him. ¦ a ¦ indirect question-এ subject আগে, verb পরে। ¦ ¦ @JU E 22
+40 ¦ en.voice ¦ What is the passive of “They say that you did that”? ¦ You are told to do that. ;; You are advised to do that. ;; You did that said by them. ;; You are said to have done that. ¦ d ¦ আগের কাজ বোঝাতে to have + V3। ¦ h ¦ @JU E 22
+41 ¦ en.word ¦ She dismisses astrology as pseudo-science. What is the meaning of the prefix ‘pseudo’? ¦ False ;; Pure ;; Natural ;; Social ¦ a ¦ pseudo- = মিথ্যা বা ছদ্ম। ¦ ¦ @JU E 22
+42 ¦ en.syn ¦ Which one is the synonym of SYNOPSIS? ¦ Index ;; Mixture ;; Content ;; Summary ¦ d ¦ synopsis = সারসংক্ষেপ। ¦ e ¦ @JU E 22
+43 ¦ en.syn ¦ The word ‘LUCRATIVE’ means ___. ¦ Good looking ;; Oily ;; Professional ;; Profitable ¦ d ¦ lucrative = লাভজনক। ¦ ¦ @JU E 22
+44 ¦ en.ows ¦ Someone who designs houses is ___. ¦ a tailor ;; an architect ;; a builder ;; a plumber ¦ b ¦ architect = স্থপতি। ¦ e ¦ @JU E 22
+45 ¦ en.gram ¦ ‘Do or die.’ What type of sentence is that? ¦ Simple sentence ;; Complex sentence ;; Compound sentence ;; Complex-compound sentence ¦ c ¦ or দিয়ে দুটি principal clause যুক্ত। ¦ ¦ @JU E 22
+46 ¦ en.tense ¦ By 2030, I ___ for this firm for 15 years. ¦ will be working ;; will work ;; have worked ;; will have worked ¦ d ¦ By + ভবিষ্যৎ সময় + future perfect। ¦ ¦ @JU E 22
+47 ¦ en.spell ¦ Which one is not spelt correctly? ¦ supercede ;; accommodate ;; conscience ;; eclipse ¦ a ¦ সঠিক বানান supersede। ¦ h ¦ @RU A 22
+48 ¦ en.gram ¦ This isn’t my book. It’s ___. ¦ of my sister ;; my sister’s ;; of my sister’s ;; my sisters ¦ b ¦ my sister’s = my sister’s book। ¦ e ¦ @RU A 22
+49 ¦ en.syn ¦ The ship ___ through the Mediterranean. ¦ approached ;; ploughed ;; washed ;; galloped ¦ b ¦ plough through = কেটে এগিয়ে যাওয়া। ¦ h ¦ @RU A 22
+50 ¦ en.gram ¦ The English translation of ‘তোমার গাড়িটি সারিয়ে নাও’ is ___. ¦ Have repair your car. ;; Have your car repair. ;; Have your car repaired. ;; Bring your car repaired. ¦ c ¦ have + object + V3 = অন্যকে দিয়ে করানো। ¦ ¦ @RU A 22
+51 ¦ en.prep ¦ Everyone has a right ___ good education. ¦ for ;; about ;; in ;; to ¦ d ¦ a right to something। ¦ e ¦ @RU A 22
+52 ¦ en.syn ¦ ‘Culinary’ is connected with ___. ¦ cooking ;; cultivation ;; colour ;; medicine ¦ a ¦ culinary = রান্নাসংক্রান্ত। ¦ ¦ @RU A 22
+53 ¦ en.gram ¦ A friend in need is a friend indeed. The word ‘indeed’ is ___. ¦ a noun ;; an adjective ;; an adverb ;; a preposition ¦ c ¦ indeed = সত্যিই, adverb। ¦ ¦ @RU A 22
+54 ¦ en.voice ¦ ‘Who is calling you?’ The passive form is ___. ¦ By whom have you been called? ;; By whom you are being called? ;; By whom are you called? ;; By whom are you being called? ¦ d ¦ Present continuous passive: are being + V3। ¦ ¦ @RU A 22
+55 ¦ en.gram ¦ Rakib plans to join the air force when he leaves college. ‘when he leaves college’ is ___. ¦ a noun clause ;; an adverbial clause ;; an adjective clause ;; a principal clause ¦ b ¦ কখন, তা বলছে, তাই adverbial clause of time। ¦ ¦ @RU A 22
+56 ¦ en.gram ¦ Choose the correct sentence. ¦ Being in haste, the door was left. ;; Being in haste, the door was left open. ;; Being in haste, she left the door open. ;; Being in haste, the door was opened. ¦ c ¦ participle-এর কর্তা ও বাক্যের subject এক হতে হবে, নইলে dangling modifier। ¦ P ¦ @RU A 22
+57 ¦ en.ows ¦ A speech full of too many words is ___. ¦ a big speech ;; a maiden speech ;; a verbose speech ;; a laconic speech ¦ c ¦ laconic = অল্প কথার, maiden speech = প্রথম বক্তৃতা। ¦ ¦ @RU A 22
+58 ¦ en.idiom ¦ Rajon left Rajshahi ___. ¦ at daggers drawn ;; bag and baggage ;; loaves and fishes ;; at sixes and sevens ¦ b ¦ bag and baggage = তল্পিতল্পাসহ। ¦ ¦ @RU B 22
+59 ¦ en.gram ¦ ‘He ordered for a cup of tea.’ Identify the redundant word. ¦ ordered ;; for ;; a ;; tea ¦ b ¦ order transitive verb, for লাগে না। ¦ ¦ @RU B 22
+60 ¦ en.gram ¦ Choose the correct sentence. ¦ Me and him am going to the store. ;; Him and I is going to the store. ;; Me and he is going to the store. ;; He and I are going to the store. ¦ d ¦ subject-এ he ও I, দুজন তাই are। ¦ e ¦ @RU B 22
+61 ¦ en.gram ¦ Which sentence contains a reflexive pronoun used as the object? ¦ She made the cake all alone. ;; He took his sister to the park for a picnic. ;; They are going to the beach to relax. ;; I see myself in the mirror. ¦ d ¦ I-এর reflexive রূপ myself। ¦ ¦ @RU B 22
+62 ¦ en.syn ¦ The synonym of ‘affluent’ is ___. ¦ Impecunious ;; Prosperous ;; Destitute ;; Indigent ¦ b ¦ বাকি তিনটির অর্থ দরিদ্র। ¦ ¦ @RU B 22
+63 ¦ en.syn ¦ Which of the following is an antonym for ‘benevolent’? ¦ Benign ;; Generous ;; Caring ;; Malevolent ¦ d ¦ bene- = ভালো, male- = মন্দ। ¦ ¦ @RU B 22
+64 ¦ en.gram ¦ ‘How gorgeous the sunset is!’ Make it assertive. ¦ How is the sunset so gorgeous? ;; The sunset is gorgeous, isn’t it? ;; The sunset is very gorgeous. ;; What a gorgeous sunset! ¦ c ¦ How → very। ¦ e ¦ @RU B 22
+65 ¦ en.word ¦ Choose the noun form of ‘clear’. ¦ cleared ;; clearly ;; clarity ;; clarify ¦ c ¦ clarify verb, clearly adverb। ¦ e ¦ @RU C 22
+66 ¦ en.prep ¦ He is angry ___ you. ¦ upon ;; on ;; with ;; to ¦ c ¦ angry with ব্যক্তি, angry at বিষয়। ¦ e ¦ @RU C 22
+67 ¦ en.idiom ¦ ‘I couldn’t agree more’ conveys the sense of ___. ¦ complete agreement ;; complete disagreement ;; incompatibility ;; slight support ¦ a ¦ এর চেয়ে বেশি একমত হওয়া সম্ভব নয়। ¦ ¦ @RU C 22
+68 ¦ en.gram ¦ My brother, who works in Canada, has come home. The clause ‘who works in Canada’ is ___. ¦ a noun clause ;; an adjective clause ;; a conditional clause ;; an adverbial clause ¦ b ¦ brother noun-কে বর্ণনা করছে। ¦ ¦ @RU C 22
+69 ¦ en.ows ¦ A dramatist is also called a ___. ¦ drama queen ;; playwright ;; playwrite ;; dramatic ¦ b ¦ বানান playwright, write নয়। ¦ ¦ @RU C 22
+70 ¦ en.idiom ¦ Your performance in the exam was not up to the mark. ‘Up to the mark’ means ___. ¦ remarkable ;; satisfactory ;; significant ;; promising ¦ b ¦ up to the mark = সন্তোষজনক। ¦ ¦ @RU C 22
+71 ¦ en.ows ¦ A person who uses their strength to frighten or hurt weaker people is called ___. ¦ a fighter ;; a bully ;; a tool ;; a cadre ¦ b ¦ bully = উৎপীড়ক। ¦ e ¦ @RU C 22
+72 ¦ en.idiom ¦ I came across a childhood friend yesterday. ‘Come across’ means ___. ¦ to meet after a long time ;; to meet by chance ;; to come with the friend ;; to search for the friend ¦ b ¦ come across = হঠাৎ দেখা হওয়া। ¦ e ¦ @RU C 22
+73 ¦ en.sva ¦ The decision of the judges ___ not in his favour. ¦ was ;; were ;; did ;; have ¦ a ¦ subject হলো decision, singular। ¦ e ¦ @RU C 22
+74 ¦ en.gram ¦ You take sugar in tea, ___? ¦ do you ;; isn’t it ;; would you ;; don’t you ¦ d ¦ present simple affirmative → don’t you। ¦ e ¦ @RU C 22
+75 ¦ en.ows ¦ Deforestation means ___. ¦ planting different trees ;; dividing the forest ;; clearing a wide area of trees ;; selling trees ¦ c ¦ বন উজাড় করা। ¦ e ¦ @RU C 22
+76 ¦ en.syn ¦ The English word for ‘অসামঞ্জস্যপূর্ণ’ is ___. ¦ irrelevant ;; incongruous ;; irrational ;; indecisive ¦ b ¦ irrelevant = অপ্রাসঙ্গিক, irrational = অযৌক্তিক। ¦ ¦ @RU C 22
+77 ¦ en.spell ¦ Choose the right spelling. ¦ parsuit ;; persuit ;; pursuit ;; pursuite ¦ c ¦ pursue → pursuit। ¦ ¦ @RU C 22
+78 ¦ en.idiom ¦ We could not make out what he said. ‘Make out’ means ___. ¦ describe ;; explain ;; understand ;; elaborate ¦ c ¦ make out = বুঝতে পারা। ¦ e ¦ @RU C 22
+79 ¦ en.gram ¦ The promise sounds hollow. The word ‘sounds’ is ___. ¦ a complement ;; an adverb ;; a transitive verb ;; a linking verb ¦ d ¦ পরে adjective (hollow) subject-কে বর্ণনা করে। ¦ ¦ @RU C 22
+80 ¦ en.prep ¦ Some people are never ashamed ___ their wrongdoings. ¦ about ;; of ;; with ;; at ¦ b ¦ ashamed of। ¦ e ¦ @RU C 22
+81 ¦ en.gram ¦ If Hanif ___ all this cake, he ___ sick. ¦ won’t eat / feeling ;; eats / will feel ;; eats / has felt ;; will eat / feels ¦ b ¦ First conditional: present + will। ¦ e ¦ @CU A 22
+82 ¦ en.gram ¦ She didn’t see anyone she knew, and ___. ¦ either did Tanu ;; Tanu did not see ;; nor did Tanu either ;; neither did Tanu ¦ d ¦ and neither + auxiliary + subject। ¦ ¦ @CU A 22
+83 ¦ en.gram ¦ The thief ran away ___ he should be caught. ¦ unless ;; lest ;; otherwise ;; but ¦ b ¦ lest… should = পাছে। ¦ ¦ @CU A 22
+84 ¦ en.gram ¦ My classmates introduced me ___ the professor ___ we loved most. ¦ with / whom ;; to / whose ;; with / that ;; to / whom ¦ d ¦ introduce to; loved-এর object তাই whom। ¦ ¦ @CU A 22
+85 ¦ en.gram ¦ It is urgent that she ___. ¦ leave now ;; leaves now ;; must leaves now ;; left now ¦ a ¦ urgent that-এর পরে subjunctive: verb-এর base form। ¦ ¦ @CU A 22
+86 ¦ en.tense ¦ He ___ from the university in 1995. Then, he ___ two years in the army. ¦ graduated / spent ;; had graduated / has spent ;; has graduated / spent ;; graduated / has spent ¦ a ¦ অতীতের নির্দিষ্ট সময়ে past simple। ¦ ¦ @CU A 22
+87 ¦ en.gram ¦ I am excited to see all the historical structures ___ by the Roman Empire. ¦ to build ;; built ;; to have built ;; having built ¦ b ¦ which were built-এর সংক্ষেপ, past participle। ¦ ¦ @CU A 22
+88 ¦ en.prep ¦ Do you have prejudice ___ science? ¦ for ;; against ;; in ;; at ¦ b ¦ prejudice against। ¦ ¦ @CU A 22
+89 ¦ en.prep ¦ Maya was debarred ___ appearing ___ the examination. ¦ from, at ;; on, in ;; to, for ;; on, to ¦ a ¦ debar from; appear at the examination। ¦ ¦ @CU A 22
+90 ¦ en.idiom ¦ I felt as though I was sitting on pins and needles all night while I waited for the phone call. This means I ___. ¦ was nervous ;; was in pain ;; was relaxed ;; was angry ¦ a ¦ on pins and needles = উৎকণ্ঠায় থাকা। ¦ ¦ @CU A 22
+91 ¦ en.gram ¦ The sun ___, they went home. ¦ is set ;; having set ;; being setting ;; was set ¦ b ¦ Absolute construction: noun + perfect participle। ¦ ¦ @CU A 22
+92 ¦ en.gram ¦ How ___ learning English? ¦ long have you been ;; much time are you ;; long are you ;; many time have you been ¦ a ¦ অতীতে শুরু হয়ে চলছে: present perfect continuous। ¦ e ¦ @CU A 22
+93 ¦ en.prep ¦ I don’t know why you were angry ___ your friend. ¦ to ;; by ;; with ;; over ¦ c ¦ angry with person। ¦ e ¦ @GST A 22
+94 ¦ en.prep ¦ I’ve been impressed ___ the dedication of the instructor. ¦ at ;; by ;; over ;; to ¦ b ¦ impressed by। ¦ ¦ @GST A 22
+95 ¦ en.syn ¦ The Paralympics is a competition for the ___. ¦ disabled ;; disadvantaged ;; deprived ;; discouraged ¦ a ¦ শারীরিক প্রতিবন্ধী ক্রীড়াবিদদের প্রতিযোগিতা। ¦ ¦ @GST A 22
+96 ¦ en.prep ¦ I bought this watch ___ twenty dollars. ¦ in ;; at ;; for ;; by ¦ c ¦ মোট দামের আগে for। ¦ ¦ @GST A 22
+97 ¦ en.sva ¦ Ninety miles ___ a long distance. ¦ are ;; were ;; have ;; is ¦ d ¦ দূরত্বকে একক পরিমাণ ধরে singular verb। ¦ e ¦ @GST A 22
+98 ¦ en.gram ¦ I wish I ___ a bird. ¦ am ;; be ;; were ;; have been ¦ c ¦ অবাস্তব ইচ্ছায় were। ¦ e ¦ @GST A 22
+99 ¦ en.voice ¦ Which sentence cannot be made passive? ¦ The news surprised me. ;; Handle the box with care. ;; A tree stood here. ;; She gifted me a book. ¦ c ¦ stood intransitive, object নেই। ¦ P ¦ @GST A 22
+100 ¦ en.ows ¦ Words written on a tombstone as an inscription are called an ___. ¦ epigram ;; epitome ;; epitaph ;; epic ¦ c ¦ epitaph = সমাধিলিপি। ¦ ¦ @GST A 22
+101 ¦ en.gram ¦ Which sentence is incorrect? ¦ Nasima had her nails done. ;; I had my horse carry the luggage. ;; I made him say sorry. ;; Let’s get our car fix. ¦ d ¦ get + object + V3: get our car fixed। ¦ ¦ @GST A 22
+102 ¦ en.gram ¦ Identify the part of speech of ‘vulnerable’: Floods leave people vulnerable to water-borne diseases. ¦ Noun ;; Adverb ;; Preposition ;; Adjective ¦ d ¦ people-কে বর্ণনা করছে। ¦ e ¦ @GST A 22
+103 ¦ en.syn ¦ Choose the pair that matches the relationship of ‘obstinate : stubborn’. ¦ Kind : Harsh ;; Prolonged : Quick ;; Brilliant : Talented ;; Expensive : Affordable ¦ c ¦ সমার্থক জোড়া। বাকিগুলো বিপরীতার্থক। ¦ ¦ @GST A 22
+104 ¦ en.syn ¦ The word ‘perpetrate’ means to ___. ¦ commit a crime ;; protest against injustice ;; protect from cruelty ;; perform humanitarian service ¦ a ¦ perpetrator = অপরাধী। ¦ ¦ @GST A 22
+105 ¦ en.idiom ¦ He may call on the mayor tomorrow. Here, ‘call on’ means to ___. ¦ insist ;; telephone ;; assist ;; pay a visit ¦ d ¦ call on ব্যক্তি = দেখা করতে যাওয়া। ¦ ¦ @GST A 22
+106 ¦ en.spell ¦ Which word is spelt correctly? ¦ Questionnaire ;; Questionnare ;; Questionnire ;; Questionaire ¦ a ¦ দুটি n এবং শেষে -aire। ¦ ¦ @GST A 22
+107 ¦ en.syn ¦ Choose the appropriate antonym for ‘abundant’. ¦ Ample ;; Overflowing ;; Scarce ;; Copious ¦ c ¦ scarce = দুষ্প্রাপ্য। ¦ e ¦ @GST A 22
+108 ¦ en.idiom ¦ All his tall talk came to nothing. Here, ‘tall talk’ means ___. ¦ exaggerated statement ;; carefully measured utterance ;; unpretentious statement ;; a believable story ¦ a ¦ tall talk = বাগাড়ম্বর। ¦ ¦ @GST A 22
+109 ¦ en.gram ¦ The man has just ___ on the bed as he is ill. ¦ laid ;; lain ;; lied ;; lay ¦ b ¦ lie-lay-lain (শোয়া); lay-laid-laid (রাখা)। ¦ h ¦ @GST C 22
+110 ¦ en.idiom ¦ Extensive tests have been ___ on the patient. ¦ carried out ;; made up ;; gone through ;; come up ¦ a ¦ carry out = সম্পাদন করা। ¦ ¦ @GST C 22
+111 ¦ en.syn ¦ We must not ___ faith in humanity. ¦ loose ;; lose ;; loss ;; louse ¦ b ¦ lose verb, loose adjective (ঢিলা), loss noun। ¦ e ¦ @GST C 22
+112 ¦ en.gram ¦ Stephen King’s thrillers are always a gripping read. Here the word ‘read’ is ___. ¦ a verb ;; an adjective ;; a noun ;; an adverb ¦ c ¦ a + adjective-এর পরে noun। ¦ ¦ @GST C 22
+113 ¦ en.gram ¦ Which of the following sentences is correct? ¦ The company had its employees work. ;; The company had its employees to work. ;; The company had its employees to working. ;; The company had its employees works. ¦ a ¦ have + ব্যক্তি + base verb। ¦ ¦ @GST C 22
+114 ¦ en.prep ¦ He was driving his car ___ a great speed. ¦ on ;; at ;; of ;; in ¦ b ¦ গতির সঙ্গে at। ¦ e ¦ @GST C 22
+115 ¦ en.prep ¦ All are equal ___ the law. ¦ in front of ;; in ;; above ;; before ¦ d ¦ before the law = আইনের চোখে। ¦ ¦ @GST C 22
+116 ¦ en.spell ¦ Which word is spelt correctly? ¦ Recepient ;; Recipient ;; Ricipient ;; Recipeint ¦ b ¦ recipient = প্রাপক। ¦ ¦ @GST C 22
+117 ¦ en.syn ¦ To handle customers, you need an affable manager. The synonym of ‘affable’ is ___. ¦ smart ;; lazy ;; sharp ;; friendly ¦ d ¦ affable = অমায়িক। ¦ ¦ @GST C 22
+118 ¦ en.syn ¦ The synonym of ‘valiant’ is ___. ¦ active ;; capable ;; brave ;; capricious ¦ c ¦ capricious = খামখেয়ালি। ¦ ¦ @7C A 22
+119 ¦ en.idiom ¦ What does the idiom ‘a slow coach’ mean? ¦ A lost guy ;; A slow vehicle ;; A lethargic fellow ;; A bad companion ¦ c ¦ slow coach = অলস বা ধীরগতির মানুষ। ¦ ¦ @7C A 22
+120 ¦ en.gram ¦ Rubina is looking forward to ___ America. ¦ go to ;; going to ;; going ;; go in ¦ b ¦ look forward to + gerund। ¦ ¦ @7C A 22
+121 ¦ en.syn ¦ The antonym of ‘despise’ is ___. ¦ admire ;; criticize ;; scorn ;; deride ¦ a ¦ despise = ঘৃণা করা। ¦ ¦ @7C A 22
+122 ¦ en.prep ¦ Would you like to go ___ a walk? ¦ to ;; out for ;; out to ;; out ¦ b ¦ go out for a walk। ¦ e ¦ @7C A 22
+123 ¦ en.word ¦ Choose the correct singular form. ¦ Index ;; Data ;; Alumni ;; Criteria ¦ a ¦ index → indices; criterion → criteria। ¦ ¦ @7C A 22
+124 ¦ en.gram ¦ Hardly had the bell rung ___ I reached the class. ¦ then ;; than ;; when ;; after ¦ c ¦ hardly… when। ¦ e ¦ @7C A 22
+125 ¦ en.sva ¦ The Dean accompanied by all faculty members ___ in the last meeting. ¦ was present ;; present ;; were present ;; have been present ¦ a ¦ subject ‘The Dean’ singular। ¦ ¦ @7C A 22
+126 ¦ en.gram ¦ I feel very lonely because I have ___ friends here. ¦ a few ;; few ;; little ;; the few ¦ b ¦ few = প্রায় নেই; a few = কয়েকজন আছে। ¦ ¦ @7C A 22
+127 ¦ en.gram ¦ Which of the following sentences is not correct? ¦ Inform the police of the robbery. ;; I shall discuss about the matter. ;; My father has resigned his post. ;; Twenty miles is a long way. ¦ b ¦ discuss-এর পরে about বসে না। ¦ ¦ @7C A 22
+128 ¦ en.gram ¦ It is high time we ___ on the matter. ¦ act ;; acted ;; are acting ;; have acted ¦ b ¦ It is high time + past simple। ¦ ¦ @7C A 22
+129 ¦ en.gram ¦ The teacher advised the student ___. ¦ not telling a lie ;; don’t tell a lie ;; not to tell a lie ;; never tell a lie ¦ c ¦ advise + object + (not) to + verb। ¦ e ¦ @7C A 22
+130 ¦ en.gram ¦ He said, ‘Good bye, my friends.’ Choose the correct indirect speech. ¦ He wished his friends a good bye. ;; He bade his friends good bye. ;; He said his friends good bye. ;; He proposed his friends good bye. ¦ b ¦ বিদায়ে bade… good bye। ¦ ¦ @7C A 22
