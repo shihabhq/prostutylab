@@ -24,10 +24,12 @@ export function aliasToKey(alias) {
 }
 
 // Per-question source, e.g. "@RU C 22" = RU, C unit, session 2022-23 (for collections that mix papers).
-const UNI = { NUR: "নার্সিং", DU: "ঢাবি", JU: "জাবি", RU: "রাবি", CU: "চবি", KU: "খুবি", JNU: "জবি", IU: "ইবি", BU: "ববি", COU: "কুবি", BRUR: "বেরোবি", SUST: "শাবিপ্রবি", HSTU: "হাবিপ্রবি", MBSTU: "মাভাবিপ্রবি", NSTU: "নোবিপ্রবি", PSTU: "পবিপ্রবি", PUST: "পাবিপ্রবি", JUST: "যবিপ্রবি", BSMRSTU: "গোপালগঞ্জ বিপ্রবি", BAU: "বাকৃবি", SAU: "শেকৃবি", BUET: "বুয়েট", KUET: "কুয়েট", RUET: "রুয়েট", CUET: "চুয়েট", BUTEX: "বুটেক্স", MIST: "এমআইএসটি", BUP: "বিইউপি", GST: "গুচ্ছ", MAT: "মেডিকেল", DAT: "ডেন্টাল", "7C": "ঢাবি ৭ কলেজ", AGRI: "কৃষি গুচ্ছ", CKRUET: "প্রকৌশল গুচ্ছ" };
+const UNI = { JKKNIU: "জাককানইবি", NUR: "নার্সিং", DU: "ঢাবি", JU: "জাবি", RU: "রাবি", CU: "চবি", KU: "খুবি", JNU: "জবি", IU: "ইবি", BU: "ববি", COU: "কুবি", BRUR: "বেরোবি", SUST: "শাবিপ্রবি", HSTU: "হাবিপ্রবি", MBSTU: "মাভাবিপ্রবি", NSTU: "নোবিপ্রবি", PSTU: "পবিপ্রবি", PUST: "পাবিপ্রবি", JUST: "যবিপ্রবি", BSMRSTU: "গোপালগঞ্জ বিপ্রবি", BAU: "বাকৃবি", SAU: "শেকৃবি", BUET: "বুয়েট", KUET: "কুয়েট", RUET: "রুয়েট", CUET: "চুয়েট", BUTEX: "বুটেক্স", MIST: "এমআইএসটি", BUP: "বিইউপি", GST: "গুচ্ছ", MAT: "মেডিকেল", DAT: "ডেন্টাল", "7C": "ঢাবি ৭ কলেজ", AGRI: "কৃষি গুচ্ছ", CKRUET: "প্রকৌশল গুচ্ছ" };
 const bn = (s) => String(s).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[d]);
 function source(code) {
-  const m = code.match(/^@(\w+)(?: ([A-Z]\d?))? (\d\d)$/);
+  const bcs = code.match(/^@BCS (\d\d)$/);
+  if (bcs) return { label: `${bn(bcs[1])}তম বিসিএস`, year: null };
+  const m = code.match(/^@(\w+)(?: ([A-Z]\d?|[ক-ঙ]))? (\d\d)$/);
   if (!m || !UNI[m[1]]) throw new Error(`bad source ${code}`);
   const y = Number(m[3]), year = y > 50 ? 1900 + y : 2000 + y;
   return { label: `${UNI[m[1]]}${m[2] ? ` ${m[2]} ইউনিট` : ""} ${bn(year)}-${bn(String((year + 1) % 100).padStart(2, "0"))}`, year };
