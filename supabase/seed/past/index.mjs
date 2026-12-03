@@ -29,7 +29,7 @@ const bn = (s) => String(s).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮�
 function source(code) {
   const bcs = code.match(/^@BCS (\d\d)$/);
   if (bcs) return { label: `${bn(bcs[1])}তম বিসিএস`, year: null };
-  const m = code.match(/^@(\w+)(?: ([A-Z]\d?|[ক-ঙ]))? (\d\d)$/);
+  const m = code.match(/^@(\w+)(?: ([A-Z]\d?|[ক-হ]))? (\d\d)$/);
   if (!m || !UNI[m[1]]) throw new Error(`bad source ${code}`);
   const y = Number(m[3]), year = y > 50 ? 1900 + y : 2000 + y;
   return { label: `${UNI[m[1]]}${m[2] ? ` ${m[2]} ইউনিট` : ""} ${bn(year)}-${bn(String((year + 1) % 100).padStart(2, "0"))}`, year };
