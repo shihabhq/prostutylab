@@ -1,0 +1,51 @@
+@slug math-inverse-trig-collection
+@title বিপরীত ত্রিকোণমিতি, ত্রিকোণমিতিক সমীকরণ ও কনিকের স্পর্শক: বিগত বছরের প্রশ্ন
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ ma.itrig ¦ $2\tan^{-1}\frac13+\tan^{-1}\frac17$ কত? ¦ $\frac\pi4$ ;; $\frac\pi2$ ;; 1 ;; 0 ¦ a ¦ $\tan^{-1}\frac34+\tan^{-1}\frac17=\tan^{-1}1$। ¦ ¦ @DU 23
+2 ¦ ma.itrig ¦ $\theta=\cos^{-1}\frac45$ হলে $\frac{1-\tan^2\theta}{1+\tan^2\theta}$ কত? ¦ $\frac{16}{25}$ ;; $\frac9{25}$ ;; $\frac8{25}$ ;; $\frac7{25}$ ¦ d ¦ রাশিটি $\cos2\theta$। ¦ ¦ @GST 23
+3 ¦ ma.itrig ¦ $\sin\{\frac\pi3-\sin^{-1}(-\frac12)\}$ কত? ¦ $\frac12$ ;; $\frac13$ ;; −1 ;; 1 ¦ d ¦ $\sin(\frac\pi3+\frac\pi6)$। ¦ e ¦ @GST 23
+4 ¦ ma.itrig ¦ $\tan^{-1}6+\tan^{-1}\frac75$ কত? ¦ $\frac{3\pi}4$ ;; $\frac{3\pi}2$ ;; $\frac{7\pi}2$ ;; $\frac\pi3$ ¦ a ¦ tan-এর মান −1, আর যোগফল 90°-এর বেশি। ¦ P ¦ @RU 23
+5 ¦ ma.itrig ¦ $\sin(\tan^{-1}\frac12+\cot^{-1}3)$ কত? ¦ $\frac1{\sqrt3}$ ;; $\frac14$ ;; $\frac1{\sqrt2}$ ;; $\frac34$ ¦ c ¦ ভেতরের কোণ $\frac\pi4$। ¦ ¦ @CU 23
+6 ¦ ma.itrig ¦ $\sin^{-1}\frac45+\cos^{-1}\frac2{\sqrt5}$ কার সমান? ¦ $\tan^{-1}\frac2{11}$ ;; $\sin^{-1}\frac2{11}$ ;; $\tan^{-1}\frac{11}2$ ;; $\cos^{-1}\frac2{11}$ ¦ c ¦ $\tan^{-1}\frac43+\tan^{-1}\frac12$। ¦ m ¦ @DU 14
+7 ¦ ma.itrig ¦ $\tan^{-1}1+\tan^{-1}2+\tan^{-1}3$ কত? ¦ 0 ;; $\frac\pi2$ ;; $\pi$ ;; $2\pi$ ¦ c ¦ $\tan^{-1}2+\tan^{-1}3=\frac{3\pi}4$। ¦ P ¦ @JU 22
+8 ¦ ma.itrig ¦ $\tan^{-1}\sin\cos^{-1}\sqrt{\frac23}$ কত? ¦ 30° ;; 45° ;; 60° ;; 0° ¦ a ¦ $\tan^{-1}\frac1{\sqrt3}$। ¦ ¦ @RU 22
+9 ¦ ma.itrig ¦ $\sin\cot^{-1}\tan\cos^{-1}\frac34$ কত? ¦ $\frac12$ ;; $\frac32$ ;; $\frac34$ ;; $\frac13$ ¦ c ¦ $\cot^{-1}\tan\theta=\frac\pi2-\theta$, তাই $\sin(\frac\pi2-\theta)=\cos\theta$। ¦ m ¦ @RU 22
+10 ¦ ma.itrig ¦ $\mathrm{cosec}^2(\tan^{-1}\frac12)-3\sec^2(\cot^{-1}\sqrt3)$ কত? ¦ 15 ;; $\frac29$ ;; 1 ;; 25 ¦ c ¦ $5-3\times\frac43$। ¦ m ¦ @DU 21
+11 ¦ ma.itrig ¦ $\cot(\sin^{-1}\frac12)$ কত? ¦ $\frac1{\sqrt3}$ ;; $\frac2{\sqrt3}$ ;; $\frac{\sqrt3}2$ ;; $\sqrt3$ ¦ d ¦ $\cot30°$। ¦ e ¦ @DU 19
+12 ¦ ma.itrig ¦ $\sin\cot^{-1}\cos\tan^{-1}x$ কত? ¦ $\sqrt{\frac{1-x^2}{2-x^2}}$ ;; $\sqrt{\frac{1+x^2}{2-x^2}}$ ;; $\sqrt{\frac{1+x^2}{2+x^2}}$ ;; $\sqrt{\frac{1-x^2}{2+x^2}}$ ¦ c ¦ $\cos\tan^{-1}x=\frac1{\sqrt{1+x^2}}$। ¦ m ¦ @RU 21
+13 ¦ ma.itrig ¦ $f(x)=\cos x$ হলে $f(\cot^{-1}\frac34)$ কত? ¦ $\frac43$ ;; $\frac35$ ;; $\frac45$ ;; $\frac34$ ¦ b ¦ 3-4-5 ত্রিভুজ। ¦ e ¦ @JU 21
+14 ¦ ma.itrig ¦ $\tan^{-1}2+\tan^{-1}3+\tan^{-1}4=\theta$ হলে $\tan\theta$ কত? ¦ 9 ;; $\frac72$ ;; $\frac35$ ;; $\frac45$ ¦ c ¦ $\frac{9-24}{1-26}$। ¦ m ¦ @AGRI 20
+15 ¦ ma.itrig ¦ $\tan^{-1}x+\tan^{-1}y=\tan^{-1}\frac{x+y}{1-xy}$ কোন শর্তে বৈধ? ¦ $xy<1$ ;; $xy>1$ ;; $xy<2$ ;; $xy>2$ ¦ a ¦ $xy>1$ হলে সূত্রে $\pm\pi$ যোগ করতে হয়। ¦ ¦ @BAU 18
+16 ¦ ma.itrig ¦ $\cos(\sin^{-1}\frac14+\cos^{-1}\frac14)$ কত? ¦ −1 ;; 1 ;; $\frac12$ ;; 0 ¦ d ¦ $\cos\frac\pi2$। ¦ e ¦ @RU 17
+17 ¦ ma.itrig ¦ $\sin(\sin^{-1}x+2\cos^{-1}x)$ কত? ¦ $x$ ;; $2x$ ;; $3x$ ;; $4x$ ¦ a ¦ $\sin(\frac\pi2+\cos^{-1}x)$। ¦ ¦ @CU 17
+18 ¦ ma.itrig ¦ $\sin^{-1}x+\tan^{-1}x+\cot^{-1}x+\cos^{-1}x$ কত? ¦ $\frac\pi2$ ;; $2\pi$ ;; $\pi$ ;; 0 ¦ c ¦ $\frac\pi2+\frac\pi2$। ¦ e ¦ @CU 16
+19 ¦ ma.itrig ¦ $\sin^{-1}x+\sin^{-1}y=\frac\pi2$ হলে কোনটি সঠিক? ¦ $x^2+y^2=1$ ;; $x^2-y^2=1$ ;; $x+y=1$ ;; $x-y=1$ ¦ a ¦ $\sin^{-1}x=\cos^{-1}y$। ¦ ¦ @DU 17
+20 ¦ ma.itrig ¦ $\tan(\sin^{-1}\sqrt{1-x^2})=\sin(\cos^{-1}\frac1{\sqrt5})$ হলে ধনাত্মক $x$ কত? ¦ $\frac23$ ;; $\frac{\sqrt5}3$ ;; $\frac{\sqrt5}2$ ;; $\frac53$ ¦ b ¦ $\frac{1-x^2}{x^2}=\frac45$। ¦ m ¦ @GST 22
+21 ¦ ma.itrig ¦ $\sec^{-1}3=\tan^{-1}x$ হলে $x$ কত? ¦ 3 ;; $\sqrt3$ ;; $\sqrt2$ ;; $2\sqrt2$ ¦ d ¦ $1+x^2=9$। ¦ ¦ @GST 20
+22 ¦ ma.itrig ¦ $\tan^{-1}(x+\frac13)+\tan^{-1}(x-\frac13)=\tan^{-1}2$ হলে $x$ কত? ¦ $-\frac56$ ;; $-\frac13$ ;; $\frac13$ ;; $\frac23$ ¦ d ¦ $\tan^{-1}1+\tan^{-1}\frac13=\tan^{-1}2$। ¦ m ¦ @DU 16
+23 ¦ ma.itrig ¦ $\sin^{-1}x+\sin^{-1}2x=\frac\pi3$ হলে $x$ কত? ¦ $\frac{2\sqrt3}{\sqrt7}$ ;; $\frac{\sqrt3}{2\sqrt7}$ ;; $-\frac{2\sqrt3}7$ ;; $-\frac{\sqrt3}{2\sqrt7}$ ¦ b ¦ $5x=\sqrt3\sqrt{1-x^2}$। ¦ h ¦ @KU 14
+24 ¦ ma.itrig ¦ $\sqrt3\cos A+\sin A=2$ ও $0<A<\pi$ হলে $A$ কত? ¦ $\frac\pi3$ ;; $\frac\pi2$ ;; $\frac\pi6$ ;; $\frac{2\pi}3$ ¦ c ¦ $\cos(A-30°)=1$। ¦ ¦ @RU 23
+25 ¦ ma.itrig ¦ $\tan\theta+\cot\theta=2\,\mathrm{cosec}\,\theta$, $0<\theta<\frac\pi2$ হলে $\theta$ কত? ¦ $\frac\pi4$ ;; $\frac{5\pi}3$ ;; $\frac\pi6$ ;; $\frac\pi3$ ¦ d ¦ $\frac1{\sin\theta\cos\theta}=\frac2{\sin\theta}$। ¦ ¦ @DU 22
+26 ¦ ma.itrig ¦ $\cos\theta+\sin\theta=\sqrt2\cos\theta$ হলে $\cos\theta-\sin\theta$ কত? ¦ $\pm\sqrt2\sin\theta$ ;; $2\sin\theta$ ;; $\sqrt2\sin\theta$ ;; $\sqrt{2\sin\theta}$ ¦ c ¦ $\sin\theta=(\sqrt2-1)\cos\theta$। ¦ m ¦ @JU 22
+27 ¦ ma.itrig ¦ $\mathrm{cosec}\,\theta+\cot\theta=\sqrt3$ হলে $\theta$ কত? ¦ $\frac\pi6$ ;; $\frac\pi3$ ;; $\frac\pi4$ ;; $\frac\pi2$ ¦ b ¦ বাম পাশ $\cot\frac\theta2$। ¦ P ¦ @DU 20
+28 ¦ ma.itrig ¦ $\cos x+\sec x=2$ হলে $x$ কত ($n\in\mathbb Z$)? ¦ $(2n+1)\pi$ ;; $(2n+1)\frac\pi2$ ;; $2n\pi$ ;; $(2n+1)\frac\pi4$ ¦ c ¦ $(\cos x-1)^2=0$। ¦ ¦ @JU 21
+29 ¦ ma.itrig ¦ $\cot\theta+\sqrt3=2\,\mathrm{cosec}\,\theta$-এর সমাধান কোনটি? ¦ $2n\pi-\frac\pi3$ ;; $2n\pi+\frac\pi3$ ;; $2n\pi+\frac\pi6$ ;; $2n\pi-\frac\pi6$ ¦ b ¦ $\sin(\theta+\frac\pi6)=1$। ¦ m ¦ @DU 13
+30 ¦ ma.itrig ¦ $\cot\theta\cot3\theta=1$-এর সাধারণ সমাধান কোনটি? ¦ $(2n+1)\frac\pi4$ ;; $(2n+1)\frac\pi8$ ;; $\frac{n\pi}4$ ;; $(2n-1)\frac\pi2$ ¦ b ¦ $\cos4\theta=0$। ¦ ¦ @DU 18
+31 ¦ ma.itrig ¦ $\tan\theta+\tan2\theta+\sqrt3\tan\theta\tan2\theta=\sqrt3$ হলে $\theta$ কত? ¦ $\frac n3+\frac\pi7$ ;; $\frac{n\pi}3+\frac\pi7$ ;; $\frac n3+\frac\pi9$ ;; $\frac{n\pi}3+\frac\pi9$ ¦ d ¦ $\tan3\theta=\sqrt3$। ¦ m ¦ @KU 18
+32 ¦ ma.itrig ¦ $[-\pi,2\pi]$ ব্যবধিতে $\cos\theta+1=0$-এর সমাধান সেট কোনটি? ¦ $\{-\pi,\pi\}$ ;; $\{\pi,2\pi\}$ ;; $\{\pi,\frac{3\pi}2\}$ ;; $\{-\pi,\frac{3\pi}2\}$ ¦ a ¦ $\theta=(2n+1)\pi$। ¦ e ¦ @GST 21
+33 ¦ ma.itrig ¦ $\sin\theta=-1$-এর সাধারণ সমাধান কোনটি? ¦ $(4n+1)\frac\pi2$ ;; $(4n-1)\frac\pi2$ ;; $(2n+1)\frac\pi2$ ;; $(2n-1)\frac\pi2$ ¦ b ¦ $-\frac\pi2$-এর সঙ্গে $2n\pi$ যোগ। ¦ ¦ @CU 21
+34 ¦ ma.itrig ¦ $0\le x\le90°$ হলে $\sin3x=\cos x$-এর সমাধান কোনটি? ¦ 0°, 45° ;; 0°, 22.5° ;; 45°, 90° ;; 22.5°, 45° ¦ d ¦ $3x+x=90°$ অথবা $3x-x=90°$। ¦ P ¦ @DU 17
+35 ¦ ma.itrig ¦ $5\tan^2\theta-\sec^2\theta=11$ ($\pi<\theta<2\pi$) হলে $\theta$ কোনটি? ¦ $\frac{7\pi}3$ ;; $\frac{2\pi}3$ ;; $\frac{4\pi}3$ ;; $\frac\pi3$ ¦ c ¦ $\tan^2\theta=3$। ¦ ¦ @RU 23
+36 ¦ ma.itrig ¦ $3\sec^4\theta+8=10\sec^2\theta$ হলে $\tan\theta$ কত? ¦ শুধু $\pm\frac1{\sqrt3}$ ;; শুধু ±1 ;; $\pm\frac1{\sqrt2}$ ;; $\pm\frac1{\sqrt3},\pm1$ ¦ d ¦ $\sec^2\theta=2$ বা $\frac43$। ¦ m ¦ @JU 23
+37 ¦ ma.itrig ¦ $2\cos^2x+3\cos x=2$, $0<x<2\pi$-এর সমাধান সেট কোনটি? ¦ $\{\frac\pi3,\frac{5\pi}3\}$ ;; $\{\frac\pi3,\pi\}$ ;; $\{\frac\pi3,\frac{2\pi}3\}$ ;; $\{\frac\pi2,\frac{5\pi}3\}$ ¦ a ¦ $\cos x=\frac12$, −2 গ্রহণযোগ্য নয়। ¦ ¦ @GST 22
+38 ¦ ma.itrig ¦ $2\cos^2\theta+2\sqrt2\sin\theta=3$ হলে $\theta$ কোনটি? ¦ 30° ;; 45° ;; 60° ;; 120° ¦ b ¦ $(\sqrt2\sin\theta-1)^2=0$। ¦ ¦ @JU 22
+39 ¦ ma.itrig ¦ $\sec^2\theta+\tan^2\theta=\frac53$, $0<\theta<\pi$-এর সমাধান কোনটি? ¦ $\frac\pi3,\frac{5\pi}6$ ;; $\frac\pi3,\frac{2\pi}3$ ;; $\frac\pi6,\frac{2\pi}3$ ;; $\frac\pi6,\frac{5\pi}6$ ¦ d ¦ $\tan^2\theta=\frac13$। ¦ ¦ @DU 16
+40 ¦ ma.itrig ¦ $\cot^2\theta-(\sqrt3+1)\cot\theta+\sqrt3=0$, $0<\theta<\frac\pi2$ হলে $\theta$ কত? ¦ $\frac\pi6,\frac\pi3$ ;; $\frac\pi4,\frac\pi3$ ;; $\frac\pi3,\frac\pi5$ ;; $\frac\pi6,\frac\pi4$ ¦ d ¦ $\cot\theta=\sqrt3$ বা 1। ¦ ¦ @DU 15
+41 ¦ ma.itrig ¦ $\sin\theta-\cos2\theta=2$-এর সাধারণ সমাধান কোনটি? ¦ $(2n-1)\frac\pi2$ ;; $(4n+1)\frac\pi2$ ;; $(2n+1)\frac\pi2$ ;; $(2n+1)\frac\pi3$ ¦ b ¦ $(2\sin\theta+3)(\sin\theta-1)=0$। ¦ m ¦ @CU 14
+42 ¦ ma.conic ¦ $y=4x+c$ রেখা $y^2=32x$-কে স্পর্শ করলে $c$ কত? ¦ 2 ;; −128 ;; 128 ;; $\frac12$ ¦ a ¦ $c=\frac am=\frac84$। ¦ ¦ @RU 23
+43 ¦ ma.conic ¦ $x+2y-1=0$-এর লম্ব এবং $y^2=12x$-এর স্পর্শক কোনটি? ¦ $4x+2y+3=0$ ;; $4x-2y-3=0$ ;; $4x-2y+3=0$ ;; $4x+2y-3=0$ ¦ c ¦ $m=2$, $c=\frac32$। ¦ m ¦ @RU 22
+44 ¦ ma.conic ¦ $y=x-5$ রেখা $9x^2+16y^2=144$-কে কোন বিন্দুতে স্পর্শ করে? ¦ $(-\frac{16}5,\frac95)$ ;; $(\frac{16}5,-\frac95)$ ;; $(\frac{16}5,\frac95)$ ;; $(-\frac{16}5,-\frac95)$ ¦ b ¦ $(5x-16)^2=0$। ¦ m ¦ @RU 22
+45 ¦ ma.conic ¦ $y^2=3x$ ও $x^2=3y$-এর ছেদবিন্দুগামী সরলরেখার ঢাল কত? ¦ −1 ;; 1 ;; 2 ;; 3 ¦ b ¦ ছেদবিন্দু (0, 0) ও (3, 3)। ¦ e ¦ @GST 21
+46 ¦ ma.conic ¦ $\frac{x^2}{36}+\frac{y^2}{25}=1$-এর স্পর্শক $y=2x+c$ হলে $c$ কত? ¦ ±12 ;; ±13 ;; ±14 ;; ±15 ¦ b ¦ $c^2=36\times4+25$। ¦ P ¦ @RU 20
