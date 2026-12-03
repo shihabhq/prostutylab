@@ -3,7 +3,7 @@
 import { connect } from "./_pg.mjs";
 import { loadEnv } from "./_env.mjs";
 import { categories, subjects, chapters } from "../supabase/seed/taxonomy.mjs";
-import { allQuestions } from "../supabase/seed/all-questions.mjs";
+import { allQuestions, pastQuestions, papers } from "../supabase/seed/all-questions.mjs";
 import { instructor, plans, batches, posts, hubs, freePractice, settings } from "../supabase/seed/content.mjs";
 import { markupToRich, tiptapToHtml, tiptapToText, contentHash, normalizeText } from "../shared/rich.ts";
 
@@ -81,8 +81,11 @@ try {
   void letters;
   // Batched: 4 round trips per 60 questions instead of ~8 per question.
   const CHUNK = 60;
-  for (let start = 0; start < allQuestions.length; start += CHUNK) {
-    const chunk = allQuestions.slice(start, start + CHUNK);
+  const idBySeedKey = new Map();
+  const pastByKey = {};     // topic key -> [ids] of past-paper questions (kept out of qIds/byKey so existing exams and free sets stay stable)
+  const everyQuestion = [...allQuestions.map((x) => ({ ...x, seedKey: `${x.key}#${x.index}`, sourceKind: "seed_ai" })), ...pastQuestions];
+  for (let start = 0; start < everyQuestion.length; start += CHUNK) {
+    const chunk = everyQuestion.slice(start, start + CHUNK);
     const params = [];
     const rows = chunk.map((item) => {
       const [subject, chapter] = item.key.split("/");
@@ -90,20 +93,20 @@ try {
       const expl = markupToRich(item.explanation);
       const base = params.length;
       params.push(subjId[subject], chId[`${subject}/${chapter}`], topicId[item.key], item.difficulty, stem.json, stem.html, stem.text,
-        expl.json, expl.html, expl.text, item.public, contentHash(stem.text), `${item.key}#${item.index}`);
-      return `(${Array.from({ length: 13 }, (_, i) => `$${base + i + 1}`).join(",").replace(`$${base + 4}`, `$${base + 4}::public.difficulty`)},'seed_ai','needs_review')`;
+        expl.json, expl.html, expl.text, item.public, contentHash(stem.text), item.seedKey, item.sourceKind, item.sourceLabel ?? null, item.sourceYear ?? null);
+      return `(${Array.from({ length: 16 }, (_, i) => `$${base + i + 1}${{ 3: "::public.difficulty", 13: "::public.source_kind", 15: "::int" }[i] ?? ""}`).join(",")},'needs_review')`;
     });
     const res = await q(
       `insert into public.questions(subject_id,chapter_id,topic_id,difficulty,stem_json,stem_html,stem_text,explanation_json,explanation_html,explanation_text,
-         is_public_sample,content_hash,seed_key,source_kind,review_status)
+         is_public_sample,content_hash,seed_key,source_kind,source_label,source_year,review_status)
        values ${rows.join(",")}
        on conflict (seed_key) do update set subject_id=excluded.subject_id, chapter_id=excluded.chapter_id, topic_id=excluded.topic_id, difficulty=excluded.difficulty,
          stem_json=excluded.stem_json, stem_html=excluded.stem_html, stem_text=excluded.stem_text, explanation_json=excluded.explanation_json,
          explanation_html=excluded.explanation_html, explanation_text=excluded.explanation_text, is_public_sample=excluded.is_public_sample,
-         content_hash=excluded.content_hash, source_kind='seed_ai'
+         content_hash=excluded.content_hash, source_kind=excluded.source_kind, source_label=excluded.source_label, source_year=excluded.source_year
        returning id, seed_key`, params);
     const idBySeed = new Map(res.rows.map((r) => [r.seed_key, r.id]));
-    const ids = chunk.map((item) => idBySeed.get(`${item.key}#${item.index}`));
+    const ids = chunk.map((item) => idBySeed.get(item.seedKey));
 
     await q("update public.question_options set is_correct=false where question_id = any($1::uuid[]) and is_correct", [ids]);
     const op = [];
@@ -123,9 +126,11 @@ try {
       [ids, chunk.map((item) => item.correct + 1)]);
     chunk.forEach((item, ci) => {
       const subject = item.key.split("/")[0];
+      idBySeedKey.set(item.seedKey, ids[ci]);
+      bump("questions");
+      if (item.sourceKind === "past_paper") { (pastByKey[item.key] ??= []).push(ids[ci]); return; }
       (byKey[item.key] ??= []).push(ids[ci]);
       (qIds[subject] ??= []).push(ids[ci]);
-      bump("questions");
     });
   }
 
@@ -150,7 +155,20 @@ try {
     const ymd = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Dhaka" }).format(d);
     return new Date(`${ymd}T20:00:00+06:00`);
   };
+  /** Past questions of a batch's papers, per subject, in a stable order. */
+  const keyToSubject = new Map(everyQuestion.map((x) => [x.seedKey, x.key.split("/")[0]]));
+  const pastPool = (batch) => {
+    const pool = {};
+    const seen = new Set();
+    for (const p of papers.filter((x) => x.batch === batch)) for (const k of p.seedKeys) {
+      if (seen.has(k)) continue; seen.add(k);
+      (pool[keyToSubject.get(k)] ??= []).push(idBySeedKey.get(k));
+    }
+    return pool;
+  };
   for (const b of batches) {
+    const pool = b.exams.some((e) => e.past) ? pastPool(b.slug) : {};
+    const taken = {};
     const desc = richOf(b.description);
     const exists = await one("select id from public.batches where slug=$1", [b.slug]);
     const params = [b.slug, b.title_bn, b.title_en, b.subtitle, catId[b.category], desc.html, desc.json, b.highlights, b.total_exams, b.price_bdt, b.compare_at_price_bdt ?? null,
@@ -171,7 +189,8 @@ try {
     const examIds = {};
     for (const e of b.exams) {
       const starts = dhakaAt20(e.dayOffset);
-      const ends = new Date(starts.getTime() + 60 * 60000); // 30 min exam + 30 min join window
+      const minutes = e.duration ?? 30;
+      const ends = new Date(starts.getTime() + (minutes + 30) * 60000); // exam + 30 min join window
       const ex = await one("select id from public.exams where batch_id=$1 and slug=$2", [id, e.slug]);
       let eid;
       if (ex) {
@@ -180,10 +199,10 @@ try {
       } else {
         eid = (await one(`insert into public.exams(batch_id,title,slug,syllabus_text,starts_at,ends_at,duration_minutes,marks_per_question,negative_marks_per_wrong,status,
             description_html,description_json)
-            values ($1,$2,$3,$4,$5,$6,30,1,0.25,$7::public.exam_status,$8,$9) returning id`,
+            values ($1,$2,$3,$4,$5,$6,$10,1,0.25,$7::public.exam_status,$8,$9) returning id`,
           [id, e.title, e.slug, e.syllabus, starts.toISOString(), ends.toISOString(), b.status === "published" ? "scheduled" : "draft",
             richOf([{ p: "এটি একটি মডেল টেস্ট। প্রতি প্রশ্নে ১ নম্বর; প্রতি ভুল উত্তরে ০.২৫ নম্বর কাটা যাবে। ফলাফল প্রকাশের পর সমাধান ও মেধাতালিকা দেখা যাবে।" }]).html,
-            richOf([{ p: "এটি একটি মডেল টেস্ট। প্রতি প্রশ্নে ১ নম্বর; প্রতি ভুল উত্তরে ০.২৫ নম্বর কাটা যাবে। ফলাফল প্রকাশের পর সমাধান ও মেধাতালিকা দেখা যাবে।" }]).json])).id;
+            richOf([{ p: "এটি একটি মডেল টেস্ট। প্রতি প্রশ্নে ১ নম্বর; প্রতি ভুল উত্তরে ০.২৫ নম্বর কাটা যাবে। ফলাফল প্রকাশের পর সমাধান ও মেধাতালিকা দেখা যাবে।" }]).json, minutes])).id;
       }
       examIds[e.slug] = eid;
       // questions: first N of each subject, in a stable order
@@ -191,7 +210,10 @@ try {
       await q("delete from public.exam_questions eq where eq.exam_id=$1 and not exists (select 1 from public.attempts a where a.exam_id=eq.exam_id)", [eid]);
       const used = new Set();
       for (const [subject, count] of e.subjects) {
-        for (const qid of (qIds[subject] ?? []).slice(0, count)) {
+        // `past: true` exams take the next unused past questions, so a batch's model tests never overlap
+        const from = e.past ? (taken[subject] ?? 0) : 0;
+        if (e.past) taken[subject] = from + count;
+        for (const qid of ((e.past ? pool : qIds)[subject] ?? []).slice(from, from + count)) {
           if (used.has(qid)) continue; used.add(qid);
           await q("insert into public.exam_questions(exam_id,question_id,position) values ($1,$2,$3) on conflict (exam_id,question_id) do nothing", [eid, qid, ++pos]);
         }
@@ -215,8 +237,7 @@ try {
        returning id`, [slug, title, kind, access, status, selection, count ?? null, batch ?? null, subject ?? null, chapter ?? null, topic ?? null]);
     if (selection === "fixed") {
       await q("delete from public.practice_set_questions where practice_set_id=$1", [row.id]);
-      let p = 0;
-      for (const qid of ids) await q("insert into public.practice_set_questions(practice_set_id,question_id,position) values ($1,$2,$3)", [row.id, qid, ++p]);
+      if (ids.length) await q("insert into public.practice_set_questions(practice_set_id,question_id,position) select $1, t.id, t.ord from unnest($2::uuid[]) with ordinality as t(id, ord)", [row.id, ids]);
     }
     bump("practice_sets");
     return row.id;
@@ -229,7 +250,7 @@ try {
   }
   for (const [subject, slug, name_bn, , status] of chapters) {
     if (status !== "active") continue;
-    const ids = Object.entries(byKey).filter(([k]) => k.startsWith(`${subject}/${slug}/`)).flatMap(([, v]) => v);
+    const ids = [byKey, pastByKey].flatMap((m) => Object.entries(m).filter(([k]) => k.startsWith(`${subject}/${slug}/`)).flatMap(([, v]) => v));
     if (!ids.length) continue;
     const sSlug = `${subject}-${slug}-practice`;
     if (freeSlugs.has(sSlug)) continue;
@@ -245,6 +266,12 @@ try {
       await upsertSet({ slug: `${b.slug}-${subject}-random`, title: `${sn} — র‍্যান্ডম অনুশীলন`, kind: "batch_practice", access: "batch", status: "published",
         selection: "random_from_scope", count, batch: batchId[b.slug], subject: subjId[subject], ids: [] });
     }
+  }
+
+  for (const p of papers) {
+    if (!batchId[p.batch]) throw new Error(`${p.slug}: unknown batch ${p.batch}`);
+    await upsertSet({ slug: `past-${p.slug}`, title: `${p.title} — প্রশ্ন ও সমাধান`, kind: "past_paper", access: p.access ?? "batch", status: "published", selection: "fixed",
+      batch: batchId[p.batch], ids: p.seedKeys.map((k) => idBySeedKey.get(k)) });
   }
 
   // ---- posts ----

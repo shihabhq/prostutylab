@@ -7,6 +7,7 @@ import { mathGenerated } from "./gen/math.mjs";
 import { biologyMore, humanPhysiology, ecologyMicro } from "./questions-biology-more.mjs";
 import { englishGenerated } from "./gen/english.mjs";
 import { gkGenerated } from "./gen/gk.mjs";
+import { papers as rawPapers } from "./past/index.mjs";
 
 // Hand-written groups come before generated ones for the same key, so existing question indexes (seed keys) never shift.
 const groups = [physics, physicsGenerated, chemistry, chemistryGenerated, higherMath, mathGenerated, biology, biologyMore, humanPhysiology, ecologyMicro, english, englishGenerated, gk, gkGenerated];
@@ -41,3 +42,23 @@ export const allQuestions = groups.flatMap((g) =>
     }; }),
   ),
 );
+
+/**
+ * Past admission questions. Two papers often share a question, so each distinct question (stem + options) is stored once
+ * and papers point at it by seed key. "Which is correct?"-style stems repeat with different options, hence the options in the hash.
+ */
+const fullHash = (q) => [norm(q.stem), ...q.options.map(norm).sort()].join("|");
+const keyByHash = new Map(allQuestions.map((q) => [fullHash(q), `${q.key}#${q.index}`]));
+export const pastQuestions = [];
+export const papers = rawPapers.map((p) => ({
+  ...p,
+  seedKeys: [...new Set(p.items.map((item) => {
+    const h = fullHash(item);
+    if (!keyByHash.has(h)) {
+      const seedKey = `past/${p.slug}#${item.no}`;
+      keyByHash.set(h, seedKey);
+      pastQuestions.push({ ...item, seedKey, sourceKind: "past_paper", sourceLabel: p.label, sourceYear: Number(p.year) });
+    }
+    return keyByHash.get(h);
+  }))],
+}));

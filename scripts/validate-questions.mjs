@@ -1,10 +1,11 @@
 // Validates seed questions: option count, exactly one correct, non-empty explanation, no duplicates, valid taxonomy.
 // Usage: node --import tsx scripts/validate-questions.mjs
 import { chapters, subjects } from "../supabase/seed/taxonomy.mjs";
-import { allQuestions } from "../supabase/seed/all-questions.mjs";
+import { allQuestions as bank, pastQuestions, papers } from "../supabase/seed/all-questions.mjs";
 import { markupToRich, contentHash } from "../shared/rich.ts";
 
 const errors = [];
+const allQuestions = [...bank, ...pastQuestions];
 const subjectSlugs = new Set(subjects.map((s) => s.slug));
 const topicKeys = new Set();
 for (const [s, c, , , , topics] of chapters) for (const [t] of topics) topicKeys.add(`${s}/${c}/${t}`);
@@ -14,7 +15,7 @@ let n = 0, pub = 0;
 const perKey = {};
 for (const q of allQuestions) {
   n++;
-  const where = `${q.key}#${q.index}`;
+  const where = q.seedKey ?? `${q.key}#${q.index}`;
   const [subject] = q.key.split("/");
   if (!subjectSlugs.has(subject)) errors.push(`${where}: unknown subject`);
   if (!topicKeys.has(q.key)) errors.push(`${where}: unknown taxonomy key`);
@@ -24,7 +25,8 @@ for (const q of allQuestions) {
   if (q.options.some((o) => !o.trim())) errors.push(`${where}: empty option`);
   if (!q.explanation?.trim()) errors.push(`${where}: empty explanation`);
   if (!q.stem?.trim()) errors.push(`${where}: empty stem`);
-  const h = contentHash(markupToRich(q.stem).text);
+  // past papers reuse stems such as "কোনটি শুদ্ধ?" with different options, so options count towards the identity there
+  const h = contentHash(markupToRich(q.stem).text) + (q.seedKey ? q.options.join("|") : "");
   if (seen.has(h)) errors.push(`${where}: duplicate of ${seen.get(h)}`); else seen.set(h, where);
   if (q.public) pub++;
   perKey[q.key] = (perKey[q.key] ?? 0) + 1;
@@ -35,6 +37,7 @@ for (const q of allQuestions) {
 const positions = [0, 0, 0, 0, 0, 0];
 allQuestions.forEach((q) => positions[q.correct]++);
 console.log(`questions: ${n} | public samples: ${pub} (${Math.round((pub / n) * 100)}%) | correct-option spread:`, positions.slice(0, 4).join("/"));
+console.log(`past papers: ${papers.length} | distinct past questions: ${pastQuestions.length}`);
 console.log("topics with questions:", Object.keys(perKey).length, "of", topicKeys.size);
 const empty = [...topicKeys].filter((k) => !perKey[k]);
 if (empty.length) console.log("active topics without questions:", empty.join(", "));

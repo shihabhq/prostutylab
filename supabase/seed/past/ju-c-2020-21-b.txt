@@ -1,0 +1,42 @@
+@slug ju-c-2020-21-b
+@title জাবি C ইউনিট ২০২০-২১ (প্রশ্নপত্র ২)
+@label জাবি C ইউনিট ২০২০-২১
+@year 2020
+@batch ju-c-unit-prep
+1 ¦ bn.lit ¦ আখতারুজ্জামান ইলিয়াসের গল্পগ্রন্থ কয়টি? ¦ ৩টি ;; ৪টি ;; ৫টি ;; ৬টি ¦ c ¦ অন্য ঘরে অন্য স্বর, খোঁয়ারি, দুধভাতে উৎপাত, দোজখের ওম, জাল স্বপ্ন স্বপ্নের জাল।
+8 ¦ bn.lit ¦ বাংলা সাহিত্যের যুগবিভাগে ছোটগল্প কোন যুগের সৃষ্টি? ¦ প্রাচীন যুগ ;; মধ্যযুগ ;; আধুনিক যুগ ;; উত্তর-আধুনিক যুগ ¦ c ¦ উনিশ শতকে রবীন্দ্রনাথের হাতে সার্থক বাংলা ছোটগল্পের সূচনা। ¦ e
+9 ¦ bn.lit ¦ নিচের কোন কবিতাটি মাত্রাবৃত্ত ছন্দে রচিত? ¦ সেই অস্ত্র ;; রক্তে আমার অনাদি অস্থি ;; আমি কিংবদন্তির কথা বলছি ;; লোক-লোকান্তর ¦ b ¦ দিলওয়ারের কবিতাটি মাত্রাবৃত্ত ছন্দে লেখা।
+13 ¦ bn.voc ¦ ‘কোকিল’- এর প্রতিশব্দ কোনটি? ¦ পরভৃত ;; বিহগ ;; পক্ষী ;; চাতক ¦ a ¦ কোকিলের ডিমে কাক তা দেয়, অর্থাৎ পরের দ্বারা পালিত: পরভৃত।
+15 ¦ bn.gram ¦ তৎসম শব্দের প্রাধান্য কোন রীতিতে? ¦ প্রমিত লেখ্য ;; প্রমিত কথ্য ;; সাধু ভাষা ;; আঞ্চলিক ভাষা ¦ c ¦ সাধু ভাষা তৎসম শব্দবহুল ও গুরুগম্ভীর।
+16 ¦ en.gram ¦ It looks easy ____ is hard to deal with. ¦ but ;; and ;; yet ;; so ¦ a ¦ দুটি বিপরীত ধারণা যুক্ত করতে but। ¦ e
+17 ¦ en.voice ¦ Let the task ____ done as directed. ¦ is ;; to be ;; was ;; be ¦ d ¦ Let + object + be + past participle। ¦ e
+18 ¦ en.gram ¦ They haven't visited the garden, ____? ¦ do they ;; were they ;; haven't they ;; have they ¦ d ¦ মূল বাক্য negative (haven't), তাই positive tag ‘have they?’।
+20 ¦ en.art ¦ He needs ____ book that you bought yesterday. ¦ a ;; the ;; an ;; those ¦ b ¦ নির্দিষ্ট বই (that you bought), তাই the। ¦ e
+22 ¦ en.gram ¦ Hardly had he reached Dhaka ____ his sister received him. ¦ after ;; before ;; then ;; than ¦ c ¦ Hardly-এর সাথে when বসে।
+23 ¦ en.prep ¦ Pay attention ____ English grammar to use correct sentences. ¦ to ;; in ;; on ;; with ¦ a ¦ pay attention to। ¦ e
+24 ¦ en.syn ¦ The synonym of the verb ‘elaborate’ is — ¦ explain ;; example ;; excuse ;; expression ¦ a ¦ elaborate (verb) অর্থ বিস্তারিত ব্যাখ্যা করা।
+25 ¦ en.syn ¦ The antonym of the word ‘delicate’ is — ¦ subtle ;; fragile ;; weak ;; strong ¦ d ¦ delicate (নাজুক) ↔ strong। subtle ও fragile কাছাকাছি অর্থের।
+26 ¦ en.word ¦ William Golding wrote — ¦ King Lear ;; Great Expectations ;; Lord of the Flies ;; Arms and the Man ¦ c ¦ ‘Lord of the Flies’ (১৯৫৪) উইলিয়াম গোল্ডিংয়ের।
+27 ¦ en.gram ¦ Choose the correct sentence: ¦ He's had his hair cut really shortly. ;; He's had his hair cut really short. ;; He's had cut his hair really short. ;; He's had cut his hair real short. ¦ b ¦ Causative: have + object + past participle; আর ‘short’ ফলাফল বোঝায়।
+28 ¦ en.tense ¦ The past participle form of the verb ‘lie’ (to recline) is — ¦ laid ;; lain ;; lay ;; lying ¦ b ¦ lie – lay – lain (শোয়া)। lay – laid – laid (রাখা)। ¦ P
+29 ¦ en.gram ¦ The adjective of the word ‘sustain’ is — ¦ sustainability ;; sustaining ;; sustainable ;; sustainably ¦ c ¦ sustain + able = sustainable। ¦ e
+32 ¦ gkb.geo ¦ মিজোরামের লুসাই পাহাড় থেকে উৎপন্ন নদী কোনটি? ¦ হালদা ;; খোয়াই ;; মাতামুহুরি ;; কর্ণফুলী ¦ d ¦ কর্ণফুলী মিজোরামের লুসাই পাহাড় থেকে উৎপন্ন।
+33 ¦ gki.cap ¦ ১ ডিগ্রি অক্ষাংশের দূরত্ব প্রায় কত? ¦ ১১ কিমি ;; ২১১ কিমি ;; ১১১ কিমি ;; ৩১১ কিমি ¦ c ¦ পৃথিবীর পরিধি ৪০,০০০ কিমি ÷ ৩৬০ ≈ ১১১ কিমি।
+34 ¦ gki.civ ¦ মেসোপটেমীয় সভ্যতা কোন নদীর তীরে গড়ে উঠেছিল? ¦ নীল নদের তীরে ;; টাইগ্রিস ইউফ্রেটিস নদীর তীরে ;; সিন্ধু নদীর তীরে ;; ভলগা নদীর তীরে ¦ b ¦ টাইগ্রিস (দজলা) ও ইউফ্রেটিস (ফোরাত) নদীর তীরে। ¦ e
+35 ¦ gkb.hist ¦ বর্তমান ফরিদপুর অঞ্চল মধ্যযুগে কী নামে পরিচিত ছিল? ¦ ইসলামাবাদ ;; খলিফাতাবাদ ;; ফতেহাবাদ ;; মোয়াজ্জেমাবাদ ¦ c ¦ সুলতান জালালুদ্দিন ফতেহ শাহের নামে ফতেহাবাদ। ইসলামাবাদ ছিল চট্টগ্রাম, খলিফাতাবাদ বাগেরহাট।
+36 ¦ mn.anal ¦ যদি ৫ ★ ৭ = ২৫৩৫ এবং ৮ ★ ৯ = ৪০৪৫ হয়, তবে ৫ ★ ২ = ? ¦ ২৫১০ ;; ১০৪০ ;; ১০২৫ ;; ২৫২০ ¦ a ¦ নিয়ম: দুটি সংখ্যাই ×৫ করে পাশাপাশি লেখা। ৫×৫=২৫, ২×৫=১০।
+38 ¦ gkb.geo ¦ কোন জেলার সাথে ভারত ও মিয়ানমার—দুই দেশেরই সীমান্ত আছে? ¦ কক্সবাজার ;; রাঙামাটি ;; ফেনী ;; খাগড়াছড়ি ¦ b ¦ রাঙামাটির সীমান্তে ভারত ও মিয়ানমার দুটি দেশই আছে।
+39 ¦ gkb.hist ¦ মুজিবনগর সরকার কবে শপথ গ্রহণ করে? ¦ ১৯ এপ্রিল ১৯৭১ ;; ১০ এপ্রিল ১৯৭১ ;; ১৭ এপ্রিল ১৯৭১ ;; ১১ এপ্রিল ১৯৭১ ¦ c ¦ ১০ এপ্রিল গঠিত হয়ে ১৭ এপ্রিল মেহেরপুরের বৈদ্যনাথতলায় শপথ নেয়। ¦ e
+40 ¦ gkb.state ¦ বাংলাদেশের সংবিধানের দ্বাদশ সংশোধনীর বিষয় কী? ¦ সংসদীয় ব্যবস্থার পুনঃপ্রবর্তন ;; তত্ত্বাবধায়ক ব্যবস্থা প্রবর্তন ;; রাষ্ট্রধর্ম প্রবর্তন ;; বাকশাল প্রতিষ্ঠা ¦ a ¦ ১৯৯১ সালের দ্বাদশ সংশোধনীতে সংসদীয় ব্যবস্থা ফেরে।
+42 ¦ gki.ev ¦ OIC-এর বর্তমান পূর্ণরূপ কী? ¦ Organisation of Islamic Cooperation ;; Organisation of Islamic Committee ;; Organisation of Islamic Countries ;; Organisation of Islamic Conference ¦ a ¦ ২০১১ সালে ‘Conference’ বদলে ‘Cooperation’ করা হয়।
+43 ¦ gki.media ¦ ‘ল্যারি কিং লাইভ’ কোন টেলিভিশন চ্যানেলে প্রচারিত হতো? ¦ এনবিসি ;; ডয়চে ভেলে ;; সিএনএন ;; বিবিসি ¦ c ¦ ল্যারি কিং ১৯৮৫–২০১০ সিএনএনে অনুষ্ঠানটি করেন।
+44 ¦ gki.media ¦ কোনটি সাংবাদিক মোনাজাতউদ্দিন রচিত গ্রন্থ? ¦ মিডিয়ার অন্দরমহল ;; সংবাদের জগৎ ;; যখন সাংবাদিক ছিলাম ;; পথ থেকে পথে ¦ d ¦ ‘চারণ সাংবাদিক’ মোনাজাতউদ্দিনের অন্যতম বই ‘পথ থেকে পথে’।
+46 ¦ gki.media ¦ রয়্যাল বায়োস্কোপ কোম্পানির প্রতিষ্ঠাতা কে? ¦ মতিলাল সেন ;; হীরালাল সেন ;; শৈলজানন্দ ;; দীননাথ সেন ¦ b ¦ হীরালাল সেন ১৮৯৮ সালে কোম্পানিটি গড়েন। তিনি উপমহাদেশের চলচ্চিত্রের পথিকৃৎ।
+48 ¦ gki.media ¦ দেশভাগের প্রেক্ষাপটে নির্মিত চলচ্চিত্র কোনটি? ¦ জীবন থেকে নেয়া ;; তিতাস একটি নদীর নাম ;; পদ্মা নদীর মাঝি ;; চিত্রা নদীর পারে ¦ d ¦ তানভীর মোকাম্মেলের ‘চিত্রা নদীর পারে’ (১৯৯৯)।
+49 ¦ gkb.hist ¦ রাজা রামমোহন রায় কোনটি প্রতিষ্ঠা করেন? ¦ অনুশীলন সমিতি ;; ভারতীয় জাতীয় কংগ্রেস ;; ব্রাহ্মসভা ;; এশিয়াটিক সোসাইটি ¦ c ¦ ১৮২৮ সালে রামমোহন রায় ব্রাহ্মসভা প্রতিষ্ঠা করেন।
+51 ¦ gkb.hist ¦ ‘The state language of Pakistan is going to be Urdu and no other language’—১৯৪৮ সালে বক্তব্যটি কে দেন? ¦ খাজা নাজিমুদ্দীন ;; মোহাম্মদ আলী জিন্নাহ ;; ধীরেন্দ্রনাথ দত্ত ;; লিয়াকত আলী খান ¦ b ¦ ২১ মার্চ ১৯৪৮ রেসকোর্স ময়দানে জিন্নাহর ভাষণ।
+52 ¦ gkb.hist ¦ ‘অষ্টসাহস্রিকা প্রজ্ঞাপারমিতা’ কী? ¦ হিন্দু ধর্মগ্রন্থ ;; কাব্যগ্রন্থ ;; বৌদ্ধ পুঁথি ;; জৈন ধর্মগ্রন্থ ¦ c ¦ পাল যুগের চিত্রিত বৌদ্ধ পুঁথি।
+53 ¦ gkb.hist ¦ ‘আমাদের বাঁচার দাবি: ৬-দফা কর্মসূচি’ পুস্তিকাটি কার নামে প্রচারিত হয়? ¦ শেখ মুজিবুর রহমান ;; মাওলানা আব্দুল হামিদ খান ভাসানী ;; তাজউদ্দীন আহমদ ;; সৈয়দ নজরুল ইসলাম ¦ a ¦ ১৯৬৬ সালে শেখ মুজিবুর রহমানের নামে পুস্তিকাটি প্রচারিত হয়।
+54 ¦ gkb.hist ¦ প্রীতিলতা ওয়াদ্দেদার কোন আন্দোলনে অংশ নেন? ¦ ব্রিটিশবিরোধী আন্দোলনে ;; তেভাগা আন্দোলনে ;; সত্যাগ্রহ আন্দোলনে ;; ভাষা আন্দোলনে ¦ a ¦ ১৯৩২ সালে পাহাড়তলী ইউরোপিয়ান ক্লাব আক্রমণের নেতৃত্ব দিয়ে তিনি আত্মাহুতি দেন। ¦ e
+55 ¦ gki.civ ¦ ‘From each according to his ability, to each according to his needs’—উক্তিটি কার? ¦ Tagore ;; Descartes ;; Tolstoy ;; Karl Marx ¦ d ¦ কার্ল মার্ক্স ১৮৭৫ সালে ‘Critique of the Gotha Programme’-এ কথাটি লেখেন।
+58 ¦ en.syn ¦ Which one is opposite in meaning to purchase? ¦ Procure ;; Sell ;; Procedure ;; Buy ¦ b ¦ purchase (কেনা) ↔ sell (বেচা)। ¦ e

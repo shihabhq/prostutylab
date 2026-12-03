@@ -243,14 +243,15 @@ const spell = [
   ["occurrence", ["occurence", "occurance", "ocurrence"]], ["receive", ["recieve", "receeve", "receve"]], ["embarrass", ["embarass", "embarras", "embarress"]],
   ["government", ["goverment", "govenment", "governmant"]], ["environment", ["enviroment", "enviornment", "envirnment"]], ["beautiful", ["beatiful", "beutiful", "beautifull"]],
   ["accommodation", ["accomodation", "acommodation", "accomadation"]], ["recommend", ["reccomend", "recomend", "recommand"]], ["address", ["adress", "addres", "adres"]],
-  ["calendar", ["calender", "calandar", "calendor"]], ["conscience", ["conscence", "consience", "concience"]], ["library", ["libary", "librery", "liberary"]],
+  ["calendar", ["calander", "calandar", "calendor"]], ["conscience", ["conscence", "consience", "concience"]], ["library", ["libary", "librery", "liberary"]],
   ["maintenance", ["maintainance", "maintenence", "maintanance"]], ["privilege", ["privelege", "priviledge", "privilage"]], ["restaurant", ["restarant", "resturant", "restaurent"]],
   ["successful", ["succesful", "successfull", "sucessful"]], ["tomorrow", ["tommorow", "tomorow", "tommorrow"]], ["until", ["untill", "untl", "unitl"]],
-  ["weird", ["wierd", "weerd", "wired"]], ["achievement", ["acheivement", "achievment", "achivement"]], ["believe", ["beleive", "belive", "beleave"]], ["foreign", ["foriegn", "forign", "foreing"]],
+  ["weird", ["wierd", "weerd", "weired"]], ["achievement", ["acheivement", "achievment", "achivement"]], ["believe", ["beleive", "belive", "beleave"]], ["foreign", ["foriegn", "forign", "foreing"]],
   ["guarantee", ["garantee", "guarentee", "gaurantee"]], ["parliament", ["parlament", "parliment", "parlimant"]], ["secretary", ["secratary", "secretery", "secretry"]],
 ];
+const SPELL_MEANING = { necessary: "প্রয়োজনীয়", separate: "আলাদা", definitely: "নিশ্চিতভাবে", occurrence: "ঘটনা", receive: "গ্রহণ করা", embarrass: "বিব্রত করা", government: "সরকার", environment: "পরিবেশ", beautiful: "সুন্দর", accommodation: "আবাসন", recommend: "সুপারিশ করা", address: "ঠিকানা", calendar: "বর্ষপঞ্জি", conscience: "বিবেক", library: "গ্রন্থাগার", maintenance: "রক্ষণাবেক্ষণ", privilege: "বিশেষ সুবিধা", restaurant: "রেস্তোরাঁ", successful: "সফল", tomorrow: "আগামীকাল", until: "যতক্ষণ না", weird: "অদ্ভুত", achievement: "অর্জন", believe: "বিশ্বাস করা", foreign: "বিদেশি", guarantee: "নিশ্চয়তা", parliament: "সংসদ", secretary: "সচিব" };
 for (const [ok, bad] of spell) {
-  add("english/vocabulary/spelling", mcq({ stem: `Which spelling is correct? (${ok[0]}${"_".repeat(ok.length - 2)}${ok.at(-1)}, ${ok.length} letters)`, answer: ok, wrong: bad, explain: `সঠিক বানান: ${ok}।`, flag: "m" }));
+  add("english/vocabulary/spelling", mcq({ stem: `‘${SPELL_MEANING[ok]}’ অর্থের শব্দটির শুদ্ধ বানান কোনটি?`, answer: ok, wrong: bad, explain: `সঠিক বানান: ${ok}।`, flag: "m" }));
 }
 
 // ---------- Voice and narration ----------
