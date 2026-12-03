@@ -1,5 +1,5 @@
 // Past admission questions. Each .txt file is one paper: a header (@slug, @title, @label, @year, @batch) and one question per line:
-//   no ¦ alias ¦ stem ¦ option ;; option ;; ... ¦ correct letter ¦ explanation [¦ flags: P public sample, e/m/h difficulty]
+//   no ¦ alias ¦ stem ¦ option ;; option ;; ... ¦ correct letter ¦ explanation [¦ flags: P public sample, e/m/h difficulty] [¦ @source]
 // Solutions are written by ProstutyLab. The same question set in two papers is stored once and shared.
 import { readdirSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -23,6 +23,16 @@ export function aliasToKey(alias) {
   return `${SUBJECT[s]}/${TOPIC[s][t]}`;
 }
 
+// Per-question source, e.g. "@RU C 22" = RU, C unit, session 2022-23 (for collections that mix papers).
+const UNI = { DU: "ঢাবি", JU: "জাবি", RU: "রাবি", CU: "চবি", KU: "খুবি", JNU: "জবি", IU: "ইবি", BU: "ববি", COU: "কুবি", BRUR: "বেরোবি", SUST: "শাবিপ্রবি", HSTU: "হাবিপ্রবি", MBSTU: "মাভাবিপ্রবি", NSTU: "নোবিপ্রবি", PSTU: "পবিপ্রবি", PUST: "পাবিপ্রবি", JUST: "যবিপ্রবি", BSMRSTU: "গোপালগঞ্জ বিপ্রবি", BAU: "বাকৃবি", SAU: "শেকৃবি", BUET: "বুয়েট", KUET: "কুয়েট", RUET: "রুয়েট", CUET: "চুয়েট", BUTEX: "বুটেক্স", MIST: "এমআইএসটি", BUP: "বিইউপি", GST: "গুচ্ছ", MAT: "মেডিকেল", DAT: "ডেন্টাল", "7C": "ঢাবি ৭ কলেজ", AGRI: "কৃষি গুচ্ছ", CKRUET: "প্রকৌশল গুচ্ছ" };
+const bn = (s) => String(s).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[d]);
+function source(code) {
+  const m = code.match(/^@(\w+)(?: ([A-Z]\d?))? (\d\d)$/);
+  if (!m || !UNI[m[1]]) throw new Error(`bad source ${code}`);
+  const y = Number(m[3]), year = y > 50 ? 1900 + y : 2000 + y;
+  return { label: `${UNI[m[1]]}${m[2] ? ` ${m[2]} ইউনিট` : ""} ${bn(year)}-${bn(String((year + 1) % 100).padStart(2, "0"))}`, year };
+}
+
 const DIFF = { e: "easy", m: "medium", h: "hard" };
 const dir = fileURLToPath(new URL(".", import.meta.url));
 
@@ -34,10 +44,11 @@ export const papers = readdirSync(dir).filter((f) => f.endsWith(".txt")).sort().
     const h = line.match(/^@(\w+) (.+)$/);
     if (h) { p[h[1]] = h[2].trim(); return; }
     const c = line.split(" ¦ ").map((x) => x.trim());
+    const src = c.at(-1).startsWith("@") ? source(c.pop()) : {};
     if (c.length < 6 || c.length > 7 || !/^[a-f]$/.test(c[4])) throw new Error(`${file}:${i + 1} malformed question line`);
     const flags = c[6] ?? "";
     p.items.push({ no: c[0], key: aliasToKey(c[1]), stem: c[2], options: c[3].split(" ;; ").map((x) => x.trim()), correct: c[4].charCodeAt(0) - 97,
-      explanation: c[5], public: flags.includes("P"), difficulty: DIFF[[...flags].find((x) => DIFF[x]) ?? "m"] });
+      explanation: c[5], ...src, public: flags.includes("P"), difficulty: DIFF[[...flags].find((x) => DIFF[x]) ?? "m"] });
   });
   return p;
 });

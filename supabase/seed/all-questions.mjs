@@ -57,7 +57,7 @@ export const papers = rawPapers.map((p) => ({
     if (!keyByHash.has(h)) {
       const seedKey = `past/${p.slug}#${item.no}`;
       keyByHash.set(h, seedKey);
-      pastQuestions.push({ ...item, seedKey, sourceKind: "past_paper", sourceLabel: p.label, sourceYear: Number(p.year) });
+      pastQuestions.push({ ...item, seedKey, sourceKind: "past_paper", sourceLabel: item.label ?? p.label, sourceYear: item.year ?? Number(p.year) });
     }
     return keyByHash.get(h);
   }))],

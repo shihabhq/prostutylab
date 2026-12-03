@@ -269,9 +269,9 @@ try {
   }
 
   for (const p of papers) {
-    if (!batchId[p.batch]) throw new Error(`${p.slug}: unknown batch ${p.batch}`);
+    if (p.batch ? !batchId[p.batch] : !p.access) throw new Error(`${p.slug}: unknown batch ${p.batch}`);
     await upsertSet({ slug: `past-${p.slug}`, title: `${p.title} — প্রশ্ন ও সমাধান`, kind: "past_paper", access: p.access ?? "batch", status: "published", selection: "fixed",
-      batch: batchId[p.batch], ids: p.seedKeys.map((k) => idBySeedKey.get(k)) });
+      batch: p.batch ? batchId[p.batch] : null, subject: p.batch ? null : subjId[keyToSubject.get(p.seedKeys[0])], ids: p.seedKeys.map((k) => idBySeedKey.get(k)) });
   }
 
   // ---- posts ----
