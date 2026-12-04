@@ -41,7 +41,10 @@ Last updated at the end of the first full build. Legend: ✅ done and verified �
 - [x] Worker route tested (auth, claim, failure handling). A real delivery to an inbox was not sent from this session
 
 ## Phase 8: Content and assets ⚠️
-- [x] Taxonomy (10 subjects, 46 chapters, 50 topics, all with questions), **1,670** original questions (all `seed_ai` / `needs_review`; correct-option positions balanced): Physics ~392, Chemistry ~291, Higher Math ~309, Biology, English, GK. Most numeric questions are computed in code (`supabase/seed/gen/*`); the rest are hand-written. 7 batches, 7 scheduled exams, 53 practice sets, 4 guides, 2 prep hubs, plan, settings. Validator: `npm run validate-questions`
+- [x] Question bank: **8,405** questions over 96 topics, every one with a Bengali explanation, 510 public samples. Physics 1,636, Chemistry 1,293, Biology 1,116, Higher Math 1,089, English 1,026, GK Bangladesh 871, Bangla 673, GK International 484, ICT 143, Mental ability 74. 6,735 are past admission/BCS questions (`supabase/seed/past/*.txt`, 103 papers and collections, labelled with university and year); the rest are original. All are `needs_review`. Validator: `npm run validate-questions`
+- [x] 10 batches, including BUET, JU C unit and medical (prices are placeholders)
+- [ ] Source PDFs (`learning/`, git-ignored) not yet worked through: Joykoli BUET Math, CU C unit, Physics Bichitra, Jobayer's GK, English Preparation; partly: Bangla Bichitra, English Bichitra, BUET Physics, Bangla Preparation
+- [ ] Model tests whose dates have passed need new dates in the admin (DU science 1, HSC 1, JU A 1)
 - [ ] Question bank still needs staff review (`needs_review`) and more volume per subject; use admin bulk import or add generators. Buying a subscription now opens WhatsApp directly (no popup); batches still use the purchase-request modal. Admin → Settings must have the WhatsApp number set.
 - [ ] ⚠️ Image generation: the Gemini key is valid but the free tier returns a quota error for image models. Banners use the SVG pattern; prompts are in `docs/image-prompts.md`
 
