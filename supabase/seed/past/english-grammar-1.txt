@@ -1,0 +1,87 @@
+@slug english-grammar-1
+@title ভর্তি পরীক্ষার Parts of Speech, Noun ও Pronoun
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.gram ¦ The verb form of the noun 'humanity' is: ¦ human ;; humane ;; humanitarian ;; humanize ¦ d ¦ -ize যোগ করলে verb হয়। ¦ e ¦ @DU E 21
+2 ¦ en.gram ¦ The noun of 'bore' (verb) is: ¦ boring ;; bores ;; bored ;; boredom ¦ d ¦ -dom দিয়ে noun হয়: boredom মানে বিরক্তি। ¦ e ¦ @DU A 20
+3 ¦ en.gram ¦ The noun of 'excite' is: ¦ excitable ;; exciting ;; excited ;; excitement ¦ d ¦ -ment দিয়ে noun হয়। ¦ e ¦ @DU A 19
+4 ¦ en.gram ¦ The word category of 'foment' is: ¦ adjective ;; verb ;; noun ;; adverb ¦ b ¦ Foment মানে (অশান্তি) উসকে দেওয়া, একটি verb। ¦ m ¦ @DU A 19
+5 ¦ en.gram ¦ Which word is usually not used as a verb? ¦ Lose ;; Rise ;; Loose ;; Flood ¦ c ¦ Loose সাধারণত adjective, মানে ঢিলা। হারানো অর্থে verb lose। ¦ m ¦ @DU D 18
+6 ¦ en.gram ¦ The word 'tormentor' is: ¦ a noun ;; an adjective ;; a verb ;; an adverb ¦ a ¦ -or দিয়ে ব্যক্তি বোঝায়: যে যন্ত্রণা দেয়। ¦ e ¦ @DU D 18
+7 ¦ en.gram ¦ The verb form of the noun 'origin' is: ¦ original ;; originally ;; origination ;; originate ¦ d ¦ -ate দিয়ে verb হয়। ¦ e ¦ @DU B 17
+8 ¦ en.gram ¦ What is the noun form of the word 'pronounce'? ¦ pronunciation ;; pronounciation ;; pronountiation ;; pronounciasion ¦ a ¦ Noun এ nounce থেকে o পড়ে গিয়ে nunciation হয়। ¦ Pm ¦ @DU A 17
+9 ¦ en.gram ¦ The noun of 'deter' is: ¦ deterrence ;; deterrential ;; detention ;; detour ¦ a ¦ Deter মানে নিবৃত্ত করা, noun deterrence। Detention আসে detain থেকে। ¦ m ¦ @DU D 17
+10 ¦ en.gram ¦ The noun form of 'arrive' is: ¦ arrival ;; arriving ;; arrived ;; arrives ¦ a ¦ -al দিয়ে noun হয়। ¦ e ¦ @DU A 17
+11 ¦ en.gram ¦ What is the verb form of the word 'acquisition'? ¦ acquiesce ;; acquisite ;; acquire ;; acquirement ¦ c ¦ Acquire মানে অর্জন করা। ¦ e ¦ @DU A 16
+12 ¦ en.gram ¦ What is the noun form of the word 'defer' (to postpone)? ¦ deference ;; deferment ;; difference ;; deferrant ¦ b ¦ স্থগিত অর্থে deferment। Deference মানে শ্রদ্ধা। ¦ h ¦ @DU A 16
+13 ¦ en.gram ¦ The word 'reminisce' is: ¦ a verb ;; an adjective ;; a noun ;; an adverb ¦ a ¦ Reminisce মানে স্মৃতিচারণ করা; noun reminiscence। ¦ m ¦ @DU B 15
+14 ¦ en.gram ¦ The noun of 'predict' is: ¦ predictable ;; predicting ;; prediction ;; predicted ¦ c ¦ -ion দিয়ে noun হয়। ¦ e ¦ @DU B 13
+15 ¦ en.gram ¦ The noun form of 'grand' is: ¦ grandless ;; grandsome ;; grandeur ;; grandly ¦ c ¦ Grandeur মানে জাঁকজমক। ¦ m ¦ @DU A 11
+16 ¦ en.gram ¦ What is the noun of the verb 'depart'? ¦ Departed ;; Department ;; Departing ;; Departure ¦ d ¦ প্রস্থান অর্থে departure। Department মানে বিভাগ। ¦ e ¦ @DU C 97
+17 ¦ en.gram ¦ The plural form of 'basis' is: ¦ basises ;; basies ;; bases ;; basiss ¦ c ¦ -is শেষে থাকলে plural এ -es: basis, bases। ¦ e ¦ @DU D 94
+18 ¦ en.gram ¦ What is the singular form of 'data'? ¦ Dative ;; Datuc ;; Datum ;; Datas ¦ c ¦ Latin -um এর plural -a: datum, data। ¦ e ¦ @JU E 22
+19 ¦ en.gram ¦ Which word is plural in form? ¦ Medium ;; Media ;; Phenomenon ;; Basis ¦ b ¦ Media হলো medium এর plural। ¦ e ¦ @JU E 22
+20 ¦ en.gram ¦ What is the masculine gender of 'mare'? ¦ Mermaid ;; Bear ;; Stallion ;; Dog ¦ c ¦ Mare মাদি ঘোড়া, stallion পুরুষ ঘোড়া। ¦ m ¦ @JU B 21
+21 ¦ en.gram ¦ What is the plural form of 'appendix' (in a book)? ¦ Appendixe ;; Appendixs ;; Appendics ;; Appendices ¦ d ¦ -ix শেষে থাকলে plural এ -ices। ¦ m ¦ @JU B 18
+22 ¦ en.gram ¦ In English grammar, — deals with the arrangement of words and phrases to create well-formed sentences. ¦ Syntax ;; Morphology ;; Semantics ;; Etymology ¦ a ¦ বাক্যে শব্দ সাজানোর নিয়ম syntax। Morphology শব্দের গঠন নিয়ে। ¦ Pm ¦ @JU B 18
+23 ¦ en.gram ¦ The feminine gender of 'drone' is: ¦ Bee ;; Ewe ;; Goose ;; Hind ¦ a ¦ Drone পুরুষ মৌমাছি। ¦ m ¦ @RU B 22
+24 ¦ en.gram ¦ Which one is in feminine gender form? ¦ nun ;; boar ;; drone ;; emperor ¦ a ¦ Nun এর masculine monk। ¦ e ¦ @RU A 21
+25 ¦ en.gram ¦ What is the plural form of the word 'radius'? ¦ radio ;; radium ;; radial ;; radii ¦ d ¦ -us শেষে থাকলে plural এ -i। ¦ e ¦ @RU A 21
+26 ¦ en.gram ¦ That's the gentleman — I spoke about the job. ¦ whom ;; to who ;; of whom ;; to whom ¦ d ¦ Speak to someone; preposition এর পরে whom। ¦ m ¦ @DU C 22
+27 ¦ en.gram ¦ Whose book is that? ¦ It's of Mita's. ;; It's Mitas. ;; It's Mita's. ;; Its Mita's. ¦ c ¦ It's = It is; মালিকানা বোঝাতে Mita's। ¦ e ¦ @DU A 20
+28 ¦ en.gram ¦ As for —, I prefer to let people make up — minds. ¦ myself, each other's ;; me, their own ;; my, theirs ;; mine, one another ¦ b ¦ Preposition এর পরে me; minds এর আগে their own। ¦ m ¦ @DU A 19
+29 ¦ en.gram ¦ Rahim found a laptop in the classroom, but could not determine — it belonged to. ¦ who ;; whose ;; who's ;; who is ¦ a ¦ It belonged to কার, তাই who (বা whom)। ¦ m ¦ @DU A 17
+30 ¦ en.gram ¦ It is these poisonous products — can cause the symptoms of flu. ¦ who ;; that ;; how ;; what ¦ b ¦ It is … that দিয়ে জোর দেওয়া হয়। ¦ e ¦ @DU A 17
+31 ¦ en.gram ¦ In 'Sheela works for a company that makes furniture', the word 'that' is: ¦ a demonstrative pronoun ;; a distributive pronoun ;; a relative pronoun ;; a personal pronoun ¦ c ¦ That এখানে company কে নির্দেশ করে দুটি clause জুড়েছে। ¦ e ¦ @DU A 17
+32 ¦ en.gram ¦ Salma could not tell — books were left on the table. ¦ whose ;; who's ;; who ;; who is ¦ a ¦ কার বই: whose + noun। ¦ e ¦ @DU A 16
+33 ¦ en.gram ¦ Choose the correct sentence. ¦ The announcer awarded the prize to Jamil and myself. ;; The announcer awarded the prize to Jamil and me. ;; The announcer awarded the prize to Jamil and I. ;; The announcer awarded the prize to I and Jamil. ¦ b ¦ Preposition to এর পরে objective form me। ¦ Pm ¦ @DU B 16
+34 ¦ en.gram ¦ — among you are from Class XII? ¦ Which ;; Who ;; Whom ;; Whose ¦ b ¦ Verb are এর subject হিসেবে who। ¦ e ¦ @DU D 16
+35 ¦ en.gram ¦ The first half of the game belonged to us and the second half to —. ¦ them ;; they ;; their ;; those ¦ a ¦ To এর পরে objective form। ¦ e ¦ @DU D 16
+36 ¦ en.gram ¦ Leap years, — have 366 days, contain an extra day in February. ¦ that ;; when ;; where ;; which ¦ d ¦ কমার পরের বাড়তি তথ্যে that বসে না, which বসে। ¦ m ¦ @DU D 15
+37 ¦ en.gram ¦ The U.S. Congress restored the Medal of Honor to a woman — name few of us have heard. ¦ which ;; who ;; whose ;; whom ¦ c ¦ যার নাম: whose name। ¦ e ¦ @DU A 14
+38 ¦ en.gram ¦ Control —, Sabah! Everything is fine, so don't start crying. ¦ yourself ;; you ;; me ;; herself ¦ a ¦ কর্তা ও কর্ম একই হলে reflexive pronoun। ¦ e ¦ @DU B 14
+39 ¦ en.gram ¦ A snake can eat and digest animals much larger than —. ¦ it ;; itself ;; its ;; it has ¦ b ¦ সাপ নিজের চেয়ে বড় প্রাণী: itself। ¦ m ¦ @DU B 13
+40 ¦ en.gram ¦ There is really no difference between you and —. ¦ I ;; we ;; mine ;; me ¦ d ¦ Between এর পরে objective form। ¦ Pe ¦ @DU D 10
+41 ¦ en.gram ¦ The fact — money orders can usually be easily cashed has made them a popular form of payment. ¦ of ;; that ;; is that ;; which is ¦ b ¦ The fact that + পূর্ণ clause। ¦ m ¦ @DU C 09
+42 ¦ en.gram ¦ Choose the correct sentence. ¦ Neither of these two women are to be trusted. ;; Neither of these two women is to be trusted. ;; Neither of these two woman are to be trusted. ;; Neither of these two woman is to be trusted. ¦ b ¦ Neither of + plural noun + singular verb। ¦ m ¦ @DU C 08
+43 ¦ en.gram ¦ Life is a succession of lessons — must be lived to be understood. ¦ then ;; those ;; which ;; these ¦ c ¦ Lessons কে নির্দেশ করে relative pronoun which। ¦ e ¦ @DU D 07
+44 ¦ en.gram ¦ It was — who first noticed the difference. (formal English) ¦ me ;; I ;; myself ;; mine ¦ b ¦ It was এর পরে subjective form I। ¦ m ¦ @DU C 99
+45 ¦ en.gram ¦ The pronoun agrees with its antecedent in: ¦ The family does their best to make a living. ;; The family do its best to make a living. ;; The family are doing its best to make a living. ;; The family does its best to make a living. ¦ d ¦ Family একক হিসেবে: does … its। ¦ m ¦ @DU B 97
+46 ¦ en.gram ¦ The mobile set — I bought yesterday is out of order now. ¦ that ;; whom ;; what ;; whose ¦ a ¦ বস্তুর relative pronoun that। ¦ e ¦ @JU C 22
+47 ¦ en.gram ¦ Which one of the following words is an example of a distributive pronoun? ¦ Such ;; Either ;; That ;; Any ¦ b ¦ Each, either, neither distributive pronoun। ¦ e ¦ @JU E 22
+48 ¦ en.gram ¦ My uncle has three sons, — work in the same office. ¦ all of them ;; all of whom ;; they all ;; who all ¦ b ¦ দুটি clause জুড়তে relative pronoun লাগবে: all of whom। ¦ Pm ¦ @JU B 21
+49 ¦ en.gram ¦ The students studied in a classroom — windows were never opened. ¦ that ;; which ;; where ;; whose ¦ d ¦ যার জানালা: whose windows। ¦ e ¦ @JU D 18
+50 ¦ en.gram ¦ It is you who — to blame. ¦ am ;; is ;; was ;; are ¦ d ¦ Who এর antecedent you, তাই are। ¦ e ¦ @JU 14
+51 ¦ en.gram ¦ This isn't my book. It's —. ¦ of my sister ;; my sister's ;; of my sisters ;; my sisters ¦ b ¦ My sister's এর পরে book উহ্য। ¦ e ¦ @RU A 22
+52 ¦ en.gram ¦ Which sentence uses the word 'his' as a pronoun? ¦ His is a unique problem. ;; This is his area. ;; His father is here. ;; I know his name. ¦ a ¦ বাকিগুলোতে his এর পরে noun আছে, তাই সেটি adjective। ¦ h ¦ @RU A 22
+53 ¦ en.gram ¦ Which sentence contains a reflexive pronoun as object? ¦ He made the cake. ;; He took his sister to the park. ;; They are going to the beach. ;; I see myself in the mirror. ¦ d ¦ কর্তা I, কর্ম myself। ¦ e ¦ @RU B 22
+54 ¦ en.gram ¦ Which sentence contains an indefinite pronoun? ¦ Someone left their umbrella on the train. ;; She saw a beautiful butterfly in the garden. ;; They visited the art museum last weekend. ;; The cat slept on the windowsill. ¦ a ¦ Someone নির্দিষ্ট কাউকে বোঝায় না। ¦ e ¦ @RU B 22
+55 ¦ en.gram ¦ If anybody wants to talk to me, tell — to call back later. ¦ her ;; me ;; him only ;; them ¦ d ¦ Anybody এর লিঙ্গ অজানা, তাই them। ¦ m ¦ @RU B 20
+56 ¦ en.gram ¦ Honesty is a noble virtue. The man — possesses this uncommon quality is the happiest man in the world. ¦ who ;; whom ;; whose ;; which ¦ a ¦ Possesses এর subject হিসেবে who। ¦ e ¦ @RU B 19
+57 ¦ en.gram ¦ Both of you should do — duty. ¦ his ;; their ;; your ;; one's ¦ c ¦ Both of you মানে দ্বিতীয় পুরুষ, তাই your। ¦ e ¦ @RU B 15
+58 ¦ en.gram ¦ Select the correct sentence. ¦ The man was tall who came to my office. ;; The man came to my office who was tall. ;; The man who came to my office was tall. ;; My office who came was tall. ¦ c ¦ Relative clause তার antecedent এর ঠিক পরে বসে। ¦ m ¦ @RU 14
+59 ¦ en.gram ¦ My classmates introduced me — the professor — we loved most. ¦ with, whom ;; to, whose ;; with, that ;; to, whom ¦ d ¦ Introduce … to; loved এর object whom। ¦ m ¦ @CU A 22
+60 ¦ en.gram ¦ There are thirty people in the room. Twenty are from Asia, and — are from — countries. ¦ others, other's ;; the others, the other ;; the others, other ;; the others, the others' ¦ c ¦ বাকি সবাই: the others। Noun এর আগে other। ¦ m ¦ @CU B 21
+61 ¦ en.gram ¦ The new teacher spoke so softly — we had to ask her to speak louder. ¦ and ;; that ;; what ;; who ¦ b ¦ So … that। ¦ e ¦ @CU A 18
+62 ¦ en.gram ¦ No one is completely sure — causes booms and depressions in free economies. ¦ how ;; whom ;; what ;; when ¦ c ¦ Causes এর subject হিসেবে what। ¦ m ¦ @CU 16
+63 ¦ en.gram ¦ Fifty percent of the land — cultivated. ¦ are ;; is ;; were ;; had ¦ b ¦ Percent of এর পরের noun land একবচন। ¦ e ¦ @CU 14
+64 ¦ en.gram ¦ Humans are the only factors in the ecosystem — are responsible for the changes in the ecology. ¦ which ;; whom ;; what ;; how ¦ a ¦ Antecedent factors, তাই which। ¦ m ¦ @CU 14
+65 ¦ en.gram ¦ Mr. Zaman prides himself on his son's success. The word 'himself' is a: ¦ reflexive pronoun ;; relative pronoun ;; reciprocal pronoun ;; indefinite pronoun ¦ a ¦ কর্তা ও কর্ম একই ব্যক্তি। ¦ e ¦ @CU F 13
+66 ¦ en.gram ¦ Most Americans don't object — them by their first names. ¦ that I call ;; to calling ;; for calling ;; call ¦ b ¦ Object to + -ing। ¦ m ¦ @CU 12
+67 ¦ en.gram ¦ 'One hardly knows what to do.' Here the word 'one' is an example of: ¦ a distributive pronoun ;; an indefinite pronoun ;; a demonstrative pronoun ;; a relative pronoun ¦ b ¦ One এখানে যেকোনো মানুষকে বোঝায়। ¦ m ¦ @GST B 20
+68 ¦ en.gram ¦ Identify the correct expression. ¦ It's up to we students. ;; It's up to us students. ;; It's up to students us. ;; It's up to students we. ¦ b ¦ To এর পরে us, তারপর students। ¦ m ¦ @IU A 18
+69 ¦ en.gram ¦ The room was empty. There — there. ¦ wasn't nobody ;; was anybody ;; was nobody ;; was somebody ¦ c ¦ Wasn't nobody double negative, তাই ভুল। ¦ e ¦ @JKKNIU B 18
+70 ¦ en.gram ¦ Do you know anyone — could help me fix my computer? ¦ where ;; which ;; who ;; whose ¦ c ¦ Anyone ব্যক্তি, তাই who। ¦ e ¦ @JKKNIU B 18
+71 ¦ en.gram ¦ Nobody likes her: she talks about — all the time. ¦ her ;; hers ;; herself ;; self ¦ c ¦ সে নিজের কথাই বলে: herself। ¦ e ¦ @JNU 14
+72 ¦ en.gram ¦ They came to an old building — walls were made of rocks. ¦ which ;; whose ;; who ;; that's ¦ b ¦ যার দেয়াল: whose walls। ¦ e ¦ @NSTU B 13
+73 ¦ en.gram ¦ — children need most is affection. ¦ That ;; Why ;; When ;; What ¦ d ¦ What এখানে 'যা' অর্থে noun clause শুরু করেছে। ¦ m ¦ @BU C 13
+74 ¦ en.gram ¦ Every student in the classroom understood the lecture —. ¦ except me ;; except I ;; excepting I ;; expecting me ¦ a ¦ Except এর পরে objective form। ¦ e ¦ @JNU C 10
+75 ¦ en.gram ¦ The committee has met and —. ¦ they have reached a decision ;; it has formulated themselves some opinions ;; its decision was reached at ;; it has reached a decision ¦ d ¦ Committee কে has দিয়ে একক ধরা হয়েছে, তাই it has। ¦ m ¦ @SUST B 08
+76 ¦ en.gram ¦ What kind of pronoun are 'who', 'what' and 'which' when they join two clauses? ¦ demonstrative ;; personal ;; relative ;; reflexive ¦ c ¦ দুই clause জুড়লে relative pronoun। ¦ e ¦ @MAT 22
+77 ¦ en.gram ¦ 'There is no mother but loves her child.' Here 'but' is: ¦ a conjunction ;; an adjective ;; a negative relative pronoun ;; an adverb ¦ c ¦ But এখানে who does not অর্থে। ¦ Ph ¦ @MAT 22
+78 ¦ en.gram ¦ I wish we did not have to use — car for the trip to your reunion. ¦ ourselves ;; our ;; us ;; we ¦ b ¦ Car এর আগে possessive our। ¦ e ¦ @DAT 21
+79 ¦ en.gram ¦ Which of the following is a correct example of a demonstrative pronoun? ¦ This is my coat. ;; These shirts have been ironed properly. ;; This dress belongs to me. ;; Did you see that crazy driver? ¦ a ¦ বাকিগুলোতে these, this, that এর পরে noun আছে, তাই সেগুলো adjective। ¦ h ¦ @DAT 21
+80 ¦ en.gram ¦ One should be careful about — duty. ¦ his ;; her ;; the ;; one's ¦ d ¦ One এর possessive one's। ¦ e ¦ @NUR 21
+81 ¦ en.gram ¦ 'This is the book of which I told you.' Here 'which' is used as a: ¦ distributive pronoun ;; reflexive pronoun ;; reciprocal pronoun ;; relative pronoun ¦ d ¦ Book কে নির্দেশ করে দুই clause জুড়েছে। ¦ e ¦ @CKRUET 21
+82 ¦ en.gram ¦ She insisted on — leaving the house. ¦ he ;; him ;; himself ;; his ¦ d ¦ Gerund এর আগে possessive his। ¦ m ¦ @BCS 45

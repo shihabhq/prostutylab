@@ -1,0 +1,76 @@
+@slug english-grammar-3
+@title ভর্তি পরীক্ষার শব্দের রূপান্তর
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.gram ¦ The noun of the word 'appreciative' is: ¦ appreciate ;; appreciable ;; appreciation ;; appreciatively ¦ c ¦ -ion দিয়ে noun হয়। ¦ e ¦ @JU C 18
+2 ¦ en.gram ¦ The noun of the word 'transcend' is: ¦ Transcendent ;; Transcending ;; Transcendence ;; Transcendental ¦ c ¦ -ence দিয়ে noun হয়। ¦ m ¦ @RU B 21
+3 ¦ en.gram ¦ The verb form of the word 'poor' is: ¦ Improvised ;; Impoverish ;; Impoorify ;; Impooren ¦ b ¦ Impoverish মানে দরিদ্র করা। ¦ Pm ¦ @RU B 21
+4 ¦ en.gram ¦ Find the noun form of 'wide'. ¦ widely ;; widen ;; wider ;; width ¦ d ¦ wide, widen (verb), width (noun)। ¦ e ¦ @RU C 21
+5 ¦ en.gram ¦ The noun form of 'retrieve' is: ¦ retriever dog ;; retribution ;; retrieved ;; retrieval ¦ d ¦ Retrieval মানে উদ্ধার। ¦ m ¦ @RU C 20
+6 ¦ en.gram ¦ The noun form of 'universal' is: ¦ universalty ;; university ;; unversiality ;; universality ¦ d ¦ Universality মানে সর্বজনীনতা। University আলাদা শব্দ। ¦ m ¦ @RU A 18
+7 ¦ en.gram ¦ What is the adjective form of 'money'? ¦ moneytary ;; monetary ;; economical ;; moneyly ¦ b ¦ Monetary মানে আর্থিক। ¦ m ¦ @RU 17
+8 ¦ en.gram ¦ The verb form of 'education' is: ¦ Educator ;; Educate ;; Educative ;; Educational ¦ b ¦ -ate দিয়ে verb। ¦ e ¦ @RU A 17
+9 ¦ en.gram ¦ What part of speech is 'readiness'? ¦ Verb ;; Adjective ;; Adverb ;; Noun ¦ d ¦ -ness দিয়ে noun হয়। ¦ e ¦ @RU 17
+10 ¦ en.gram ¦ Verb of the word 'full' is: ¦ filled ;; fulfillment ;; fill ;; fully ¦ c ¦ Fill মানে পূর্ণ করা। ¦ e ¦ @RU 15
+11 ¦ en.gram ¦ The adjective form of 'cow' is: ¦ bovine ;; equine ;; oxen ;; canine ¦ a ¦ Bovine গরুর, equine ঘোড়ার, canine কুকুরের। ¦ Pm ¦ @RU 15
+12 ¦ en.gram ¦ The noun of 'imagine' is: ¦ imagination ;; imaginary ;; imaginable ;; imaginatively ¦ a ¦ -tion দিয়ে noun। ¦ e ¦ @RU A 15
+13 ¦ en.gram ¦ The verb of 'hard' is: ¦ harder ;; hardy ;; hardly ;; harden ¦ d ¦ -en দিয়ে verb। ¦ e ¦ @RU A 15
+14 ¦ en.gram ¦ Change the word 'little' into a verb. ¦ enlittle ;; belittle ;; littening ;; enlitten ¦ b ¦ Belittle মানে তুচ্ছ করা। ¦ m ¦ @RU 14
+15 ¦ en.gram ¦ What is the noun form of the word 'urgent'? ¦ urgence ;; urgentness ;; urination ;; urgency ¦ d ¦ -ent থেকে -ency। ¦ e ¦ @RU 14
+16 ¦ en.gram ¦ The adjective form of 'reluctance' is: ¦ reluct ;; reluctive ;; reluctant ;; relucted ¦ c ¦ -ance থেকে -ant। ¦ e ¦ @RU 13
+17 ¦ en.gram ¦ The correct adjective form of the word 'adjective' is: ¦ adjectivish ;; adjectival ;; adjectiving ;; adject ¦ b ¦ যেমন adjectival clause। ¦ m ¦ @RU A 13
+18 ¦ en.gram ¦ Which one is an adverb? ¦ good ;; well ;; bad ;; nice ¦ b ¦ Good এর adverb well। ¦ e ¦ @RU A 12
+19 ¦ en.gram ¦ The word 'propel' is: ¦ a noun ;; a verb ;; an adjective ;; an adverb ¦ b ¦ Propel মানে সামনে চালিত করা। ¦ e ¦ @RU D 12
+20 ¦ en.gram ¦ The correct verb form of the word 'valid' is: ¦ validify ;; validize ;; validate ;; envalidate ¦ c ¦ Validate মানে বৈধ করা। ¦ e ¦ @RU 11
+21 ¦ en.gram ¦ The adjective form of 'moon' is: ¦ linear ;; loner ;; lunar ;; solar ¦ c ¦ Lunar চাঁদের, solar সূর্যের। ¦ e ¦ @RU B 11
+22 ¦ en.gram ¦ The noun of the word 'virtuous' is: ¦ virtual ;; virtuosity ;; virtue ;; virtuoso ¦ c ¦ Virtue মানে সদ্‌গুণ। ¦ m ¦ @RU B 11
+23 ¦ en.gram ¦ The verb of 'length' is: ¦ lengthwise ;; lengthen ;; long ;; longitude ¦ b ¦ -en দিয়ে verb। ¦ e ¦ @RU B 11
+24 ¦ en.gram ¦ The verb form of 'social' is: ¦ society ;; socialize ;; sociology ;; societal ¦ b ¦ -ize দিয়ে verb। ¦ e ¦ @CU D 19
+25 ¦ en.gram ¦ The verb of 'saturation' is: ¦ satyr ;; saturate ;; saturn ;; satirize ¦ b ¦ Saturate মানে সম্পৃক্ত করা। ¦ e ¦ @CU 10
+26 ¦ en.gram ¦ The word 'manly' is: ¦ a noun ;; a verb ;; an adjective ;; a pronoun ¦ c ¦ Noun + ly সাধারণত adjective হয়। ¦ Pm ¦ @CU A 06
+27 ¦ en.gram ¦ The word 'enlarge' is a: ¦ Noun ;; Adjective ;; Adverb ;; Verb ¦ d ¦ en- যোগ করে adjective থেকে verb। ¦ e ¦ @CU A 03
+28 ¦ en.gram ¦ Choose the noun form of the verb 'combine'. ¦ combined ;; combining ;; combination ;; combinable ¦ c ¦ -tion দিয়ে noun। ¦ e ¦ @CU D 02
+29 ¦ en.gram ¦ Which word is normally not used as a verb? ¦ Trust ;; Ruin ;; Fault ;; Suicide ¦ d ¦ আত্মহত্যা করা বোঝাতে commit suicide বলা হয়। ¦ m ¦ @GST B 22
+30 ¦ en.gram ¦ 'The post must be manned immediately.' Here the word 'manned' is: ¦ a noun ;; a verb ;; an adverb ;; a preposition ¦ b ¦ Man এখানে verb, মানে লোক নিয়োগ করা। ¦ m ¦ @KU B 19
+31 ¦ en.gram ¦ The adjective of 'rigidity' is: ¦ rigor ;; rigid ;; rigorous ;; rigidness ¦ b ¦ Rigid মানে অনমনীয়। ¦ e ¦ @IU B 19
+32 ¦ en.gram ¦ In 'Wind the watch', the word 'wind' is: ¦ a verb ;; a noun ;; an adjective ;; an interjection ¦ a ¦ Wind মানে এখানে চাবি দেওয়া, উচ্চারণ ওয়াইন্ড। ¦ m ¦ @COU B 19
+33 ¦ en.gram ¦ What is the verb of 'bath'? ¦ bathe ;; bathen ;; bathy ;; bathroom ¦ a ¦ Bathe মানে গোসল করা। ¦ e ¦ @IU C 18
+34 ¦ en.gram ¦ What is the noun of 'terminate'? ¦ terminal ;; terminating ;; termination ;; terminable ¦ c ¦ Termination মানে সমাপ্তি। ¦ e ¦ @IU B 18
+35 ¦ en.gram ¦ Which one is a noun? ¦ Dimly ;; Fellowship ;; Horticultural ;; Happily ¦ b ¦ -ship দিয়ে noun। ¦ e ¦ @JKKNIU D 18
+36 ¦ en.gram ¦ The term 'Alas' is an example of: ¦ preposition ;; interjection ;; conjunction ;; adverb ¦ b ¦ হঠাৎ আবেগ প্রকাশ করে interjection। ¦ e ¦ @JKKNIU D 18
+37 ¦ en.gram ¦ The verb form of 'danger' is: ¦ Dangerous ;; Endanger ;; Dangerously ;; Dangerize ¦ b ¦ en- দিয়ে verb। ¦ e ¦ @JKKNIU C 18
+38 ¦ en.gram ¦ Which one is an adverb? ¦ Economy ;; Economical ;; Economics ;; Economically ¦ d ¦ Adjective + ly। ¦ e ¦ @JKKNIU C 18
+39 ¦ en.gram ¦ The adjective of 'sea' is: ¦ Marine ;; Navy ;; Ocean ;; Shipping ¦ a ¦ Marine মানে সামুদ্রিক। ¦ m ¦ @JKKNIU B 18
+40 ¦ en.gram ¦ What is the noun of 'dense'? ¦ density ;; densitiness ;; densely ;; densify ¦ a ¦ Density মানে ঘনত্ব। ¦ e ¦ @JKKNIU 18
+41 ¦ en.gram ¦ What is the noun form of the word 'coward' meaning lack of courage? ¦ cowardice ;; cowardness ;; cowardy ;; cowardful ¦ a ¦ Cowardice মানে কাপুরুষতা। ¦ m ¦ @JNU E 17
+42 ¦ en.gram ¦ 'Unless you work hard, you will not succeed.' Here 'unless' is used as: ¦ conjunction ;; noun ;; pronoun ;; adjective ¦ a ¦ দুটি clause জুড়েছে। ¦ e ¦ @KU A 17
+43 ¦ en.gram ¦ 'We want more men like him.' Here 'more' is: ¦ an adjective ;; an adverb ;; a preposition ;; a conjunction ¦ a ¦ More এখানে men কে বিশেষিত করেছে। ¦ m ¦ @BRUR A 17
+44 ¦ en.gram ¦ Choose the correct noun of the word 'baffling'. ¦ baffle ;; bafflement ;; baffly ;; embaffle ¦ b ¦ -ment দিয়ে noun: হতভম্ব ভাব। ¦ m ¦ @JKKNIU 17
+45 ¦ en.gram ¦ Let us winter in Malaysia. Identify the part of speech of 'winter'. ¦ Noun ;; Pronoun ;; Verb ;; Adverb ¦ c ¦ Winter মানে এখানে শীতকাল কাটানো। ¦ Pm ¦ @PSTU B 17
+46 ¦ en.gram ¦ The word 'productivity' is: ¦ an adjective ;; an adverb ;; a verb ;; a noun ¦ d ¦ -ity দিয়ে noun। ¦ e ¦ @JNU B 16
+47 ¦ en.gram ¦ The word 'idolize' is: ¦ a noun ;; a verb ;; an adverb ;; an adjective ¦ b ¦ -ize দিয়ে verb। ¦ e ¦ @JNU 14
+48 ¦ en.gram ¦ What is the verb form of 'person'? ¦ personed ;; emperson ;; personify ;; personal ¦ c ¦ Personify মানে ব্যক্তিরূপ দেওয়া। ¦ e ¦ @BU 14
+49 ¦ en.gram ¦ What is the verb of 'error'? ¦ Errand ;; Errant ;; Err ;; Erratic ¦ c ¦ To err is human. ¦ e ¦ @BRUR 13
+50 ¦ en.gram ¦ The noun form of the word 'hate' is: ¦ Hatred ;; Hateful ;; Hated ;; Hatefully ¦ a ¦ Hatred মানে ঘৃণা। ¦ e ¦ @MBSTU E 13
+51 ¦ en.gram ¦ The word 'proportionate' is usually: ¦ a noun ;; an adverb ;; an adjective ;; a preposition ¦ c ¦ Proportionate মানে সমানুপাতিক। ¦ m ¦ @JNU B 12
+52 ¦ en.gram ¦ The verb form of 'necessity' is: ¦ Necessarily ;; Necessitate ;; Necessary ;; Necessities ¦ b ¦ -ate দিয়ে verb। ¦ e ¦ @BRUR F 12
+53 ¦ en.gram ¦ What is the noun form of the word 'retard'? ¦ retarded ;; retardition ;; retardation ;; retired ¦ c ¦ Retardation মানে মন্দন। ¦ m ¦ @BRUR D 12
+54 ¦ en.gram ¦ What is the noun of the word 'extreme'? ¦ extremity ;; extremely ;; extremest ;; extremise ¦ a ¦ -ity দিয়ে noun। ¦ e ¦ @BRUR E 12
+55 ¦ en.gram ¦ The noun form of 'dismiss' is: ¦ dismissness ;; dismissal ;; dismissively ;; dismissary ¦ b ¦ -al দিয়ে noun। ¦ e ¦ @KU A 11
+56 ¦ en.gram ¦ The word 'unparalleled' is: ¦ a noun ;; an adjective ;; a verb ;; an adverb ¦ b ¦ Unparalleled মানে অতুলনীয়। ¦ e ¦ @JNU D 10
+57 ¦ en.gram ¦ The verb of the word 'response' is: ¦ responsible ;; responsibility ;; respond ;; respondent ¦ c ¦ Respond মানে সাড়া দেওয়া। ¦ e ¦ @JNU D 10
+58 ¦ en.gram ¦ What is the verb form of 'poverty'? ¦ povert ;; povertive ;; poverty stricken ;; impoverish ¦ d ¦ Impoverish মানে দরিদ্র করা। ¦ m ¦ @SUST B 08
+59 ¦ en.gram ¦ Which is the verb of the word 'bitter'? ¦ Bitterity ;; Bitterify ;; Bitterness ;; Embitter ¦ d ¦ em- দিয়ে verb। ¦ m ¦ @PUST A 06
+60 ¦ en.gram ¦ Which of the following is a noun? ¦ practise ;; advise ;; guise ;; auspicious ¦ c ¦ Guise মানে ছদ্মরূপ। ব্রিটিশ বানানে practise ও advise verb। ¦ h ¦ @SUST C 04
+61 ¦ en.gram ¦ What is the noun form of the word 'beneficial'? ¦ beneficiary only ;; beneficent ;; beneficially ;; benefit ¦ d ¦ Benefit মানে সুবিধা। ¦ e ¦ @MAT 21
+62 ¦ en.gram ¦ Which one of the following is not a noun? ¦ Childhood ;; Purity ;; Loneliness ;; Fairly ¦ d ¦ Fairly adverb। ¦ e ¦ @MAT 19
+63 ¦ en.gram ¦ 'All spoke in his favour.' Here the word 'All' is: ¦ a noun ;; an adverb ;; a pronoun ;; an adjective ¦ c ¦ All এখানে একা বসে সবাইকে বোঝায়। ¦ m ¦ @MAT 17
+64 ¦ en.gram ¦ 'The doctor took the round in the hospital.' Here 'round' is: ¦ an adjective ;; a noun ;; a verb ;; an adverb ¦ b ¦ The এর পরে বসে object হয়েছে। ¦ m ¦ @MAT 17
+65 ¦ en.gram ¦ Which adjective : verb pair is not correct? ¦ False : Falsify ;; Weak : Weakly ;; Sure : Ensure ;; Able : Enable ¦ b ¦ Weak এর verb weaken। ¦ m ¦ @MAT 12
+66 ¦ en.gram ¦ Past participle form of the word 'cost' is: ¦ costem ;; costen ;; cost ;; costly ¦ c ¦ cost, cost, cost। ¦ e ¦ @NUR 22
+67 ¦ en.gram ¦ Verb of the word 'apology' is: ¦ apological ;; apologify ;; enapology ;; apologize ¦ d ¦ -ize দিয়ে verb। ¦ e ¦ @NUR 21
+68 ¦ en.gram ¦ 'I shall help you provided you obey me.' Here the word 'provided' is: ¦ an adverb ;; an adjective ;; a conjunction ;; a verb ¦ c ¦ Provided মানে এই শর্তে যে, দুটি clause জুড়েছে। ¦ Pm ¦ @BCS 41
+69 ¦ en.gram ¦ 'The sun went down.' The word 'down' is used here as: ¦ a preposition ;; an adverb ;; a noun ;; a conjunction ¦ b ¦ এর পরে কোনো object নেই, went কে বিশেষিত করেছে। ¦ m ¦ @BCS 38
+70 ¦ en.gram ¦ 'Frailty, thy name is woman.' Here 'Frailty' is: ¦ a noun ;; an adjective ;; an adverb ;; a verb ¦ a ¦ Frail এর noun frailty, মানে দুর্বলতা। ¦ m ¦ @BCS 37
+71 ¦ en.gram ¦ 'The day of my sister's marriage is drawing near.' The word 'near' is: ¦ an adjective ;; a verb ;; a preposition ;; an adverb ¦ d ¦ Drawing কে বিশেষিত করেছে। ¦ m ¦ @BCS 25

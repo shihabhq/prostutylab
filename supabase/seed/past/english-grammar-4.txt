@@ -1,0 +1,92 @@
+@slug english-grammar-4
+@title ভর্তি পরীক্ষার Determiner, Number, Gender ও Degree
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.gram ¦ I must acknowledge I have — notion of what it means to be pleasant to everyone. ¦ much ;; several ;; little ;; many ¦ c ¦ Notion এখানে অগণনযোগ্য ভাব; প্রায় ধারণা নেই অর্থে little। ¦ m ¦ @DU D 21
+2 ¦ en.gram ¦ We have not been given — update on the patient's condition. ¦ some ;; none ;; any ;; much of ¦ c ¦ নেতিবাচক বাক্যে any। ¦ e ¦ @DU B 19
+3 ¦ en.gram ¦ One and a half million people drive rickshaws for a living, plus — hundred thousand who own and repair them. ¦ few ;; a few ;; little ;; a little ¦ b ¦ কয়েক লাখ: a few hundred thousand। ¦ m ¦ @DU A 17
+4 ¦ en.gram ¦ Which of the following is not an abstract noun? ¦ Goodness ;; Family ;; Bravery ;; Childhood ¦ b ¦ Family collective noun। ¦ e ¦ @DU B 17
+5 ¦ en.gram ¦ According to some studies, dolphins, whales and — other sea creatures use highly sophisticated navigation systems. ¦ any ;; a little ;; many ;; much ¦ c ¦ Creatures গণনযোগ্য plural। ¦ e ¦ @DU A 16
+6 ¦ en.gram ¦ I'd like — information, please. ¦ an ;; some ;; few ;; many ¦ b ¦ Information অগণনযোগ্য। ¦ e ¦ @DU A 12
+7 ¦ en.gram ¦ There is — milk in the bottle. ¦ very few ;; many ;; a little ;; several ¦ c ¦ Milk অগণনযোগ্য। ¦ e ¦ @DU A 12
+8 ¦ en.gram ¦ There is — hope of his recovery. ¦ many ;; little ;; few ;; a few ¦ b ¦ Hope অগণনযোগ্য; আশা প্রায় নেই। ¦ e ¦ @DU B 10
+9 ¦ en.gram ¦ My house is — comfortable than my father's. ¦ very ;; much ;; so ;; more ¦ d ¦ Than থাকলে comparative। ¦ e ¦ @DU B 09
+10 ¦ en.gram ¦ There is — on the roads today. ¦ too many traffic ;; very much traffics ;; too much traffic ;; few traffics ¦ c ¦ Traffic অগণনযোগ্য। ¦ Pe ¦ @DU B 05
+11 ¦ en.gram ¦ Choose the correct sentence. ¦ We take a decisions based on some information. ;; We take decisions based on some information. ;; We take decisions based on some informations. ;; We take a decision based on some informations. ¦ b ¦ Decisions এর আগে a বসে না; information এর plural নেই। ¦ m ¦ @DU C 03
+12 ¦ en.gram ¦ — can be grown on arid land. ¦ Only little crop ;; Only a little crops ;; Only few crop ;; Only a few crops ¦ d ¦ Only a few + plural countable noun। ¦ m ¦ @DU B 02
+13 ¦ en.gram ¦ I don't have — spare time these days. ¦ many ;; much ;; few ;; several ¦ b ¦ Time অগণনযোগ্য, নেতিবাচক বাক্যে much। ¦ e ¦ @DU B 01
+14 ¦ en.gram ¦ Choose the correct sentence. ¦ Less people gets American visas nowadays. ;; Less people get an American visas nowadays. ;; Few people gets American visas nowadays. ;; Fewer people get American visas nowadays. ¦ d ¦ People গণনযোগ্য, তাই fewer … get। ¦ m ¦ @DU D 01
+15 ¦ en.gram ¦ 'Stephen King's thrillers are always a gripping read.' Here the word 'read' is: ¦ a verb ;; an adjective ;; a noun ;; an adverb ¦ c ¦ a + adjective এর পরে noun বসে। ¦ m ¦ @GST C 22
+16 ¦ en.gram ¦ Which word is both a noun and a verb? ¦ believe ;; void ;; advice ;; instruct ¦ b ¦ Void মানে শূন্যতা, আবার বাতিল করাও। ¦ h ¦ @GST A 21
+17 ¦ en.gram ¦ 'Wisdom is better than strength.' Here 'strength' is: ¦ a proper noun ;; an abstract noun ;; a verbal noun ;; a collective noun ¦ b ¦ Strength গুণের নাম। ¦ e ¦ @GST B 21
+18 ¦ en.gram ¦ 'I have no objection to walking.' The word 'walking' is an example of: ¦ an infinitive ;; a gerund ;; a participle ;; an adverb ¦ b ¦ Preposition to এর পরে gerund। ¦ m ¦ @KU B 19
+19 ¦ en.gram ¦ 'They have little money' means: ¦ They have no money at all. ;; They have almost no money. ;; They have enough money. ;; They have quite some money. ¦ b ¦ Little মানে প্রায় নেই; a little মানে অল্প কিছু আছে। ¦ Pe ¦ @JKKNIU D 18
+20 ¦ en.gram ¦ There is — sugar in the house, so we have to go out and buy —. ¦ some, any ;; no, some ;; a, none ;; any, them ¦ b ¦ ঘরে চিনি নেই, কিছু কিনতে হবে। ¦ e ¦ @BSMRSTU F 18
+21 ¦ en.gram ¦ 'The police dispersed the crowd.' Here the word 'crowd' is a: ¦ proper noun ;; common noun ;; collective noun ;; abstract noun ¦ c ¦ মানুষের সমষ্টি। ¦ e ¦ @JNU E 17
+22 ¦ en.gram ¦ He gave me some good —. ¦ advice ;; advises ;; advices ;; advising ¦ a ¦ Advice অগণনযোগ্য noun। ¦ e ¦ @JNU D 16
+23 ¦ en.gram ¦ What type of noun is the word 'infancy'? ¦ Common ;; Abstract ;; Material ;; Collective ¦ b ¦ Infancy মানে শৈশব অবস্থা। ¦ e ¦ @KU B 16
+24 ¦ en.gram ¦ Last year, Matt earned — his brother, who has a better position. ¦ twice as much as ;; twice more than ;; twice as more as ;; twice as many as ¦ a ¦ আয়ের পরিমাণে twice as much as। ¦ m ¦ @JNU D 15
+25 ¦ en.gram ¦ Which of the following nouns is made up of two nouns? ¦ Happiness ;; Classroom ;; Childhood ;; Obscurity ¦ b ¦ Class + room। ¦ e ¦ @JNU 14
+26 ¦ en.gram ¦ — is not the only thing that tourists want to see. ¦ A scenery ;; Sceneries ;; Scenery ;; The sceneries ¦ c ¦ Scenery অগণনযোগ্য। ¦ m ¦ @NSTU B 13
+27 ¦ en.gram ¦ Choose the correct sentence. ¦ Many a man ruin this career in laziness. ;; Many a man ruins his career by laziness. ;; Many men ruins his career in laziness. ;; Many a man ruin his career by laziness. ¦ b ¦ Many a man এর verb ও pronoun singular। ¦ m ¦ @MBSTU B 12
+28 ¦ en.gram ¦ We enjoyed our holiday. We had — good time. ¦ so ;; such a ;; such ;; very ¦ b ¦ Such a + adjective + singular noun। ¦ e ¦ @MBSTU D 12
+29 ¦ en.gram ¦ What is the masculine gender of 'duck'? ¦ cock ;; colt ;; drake ;; drone ¦ c ¦ Drake পুরুষ হাঁস। ¦ e ¦ @RU A 21
+30 ¦ en.gram ¦ What is the singular of 'leaves' (of a tree)? ¦ leave ;; leaf ;; leafs ;; leafe ¦ b ¦ -f শেষে থাকলে plural এ -ves। ¦ e ¦ @RU A 21
+31 ¦ en.gram ¦ What is the plural of the word 'syllabus'? ¦ syllabub ;; syllabi ;; syllabuse ;; syllaba ¦ b ¦ Syllabi, syllabuses ও শুদ্ধ। ¦ e ¦ @RU A 21
+32 ¦ en.gram ¦ The feminine gender of 'stag' is: ¦ Staggess ;; Ewe ;; Hind ;; Deeress ¦ c ¦ Stag পুরুষ হরিণ, hind স্ত্রী হরিণ। ¦ m ¦ @RU B 21
+33 ¦ en.gram ¦ Which of the following does not change in plural form? ¦ Crab ;; Deer ;; Horse ;; Lobster ¦ b ¦ Deer এর plural deer। ¦ e ¦ @RU B 21
+34 ¦ en.gram ¦ A gander is a male —. ¦ goose ;; horse ;; duck ;; rhinoceros ¦ a ¦ Gander পুরুষ রাজহাঁস। ¦ m ¦ @RU A 20
+35 ¦ en.gram ¦ Which expression is correct? ¦ ten cattles ;; one cattle ;; ten head of cattles ;; ten head of cattle ¦ d ¦ Cattle নিজেই plural, গুনতে head of বলা হয়। ¦ h ¦ @RU A 19
+36 ¦ en.gram ¦ One of the common — that girls are pursuing higher studies now. ¦ phenomena is ;; phenomenon is ;; phenomena are ;; phenomenon are ¦ a ¦ One of the + plural noun + singular verb। ¦ m ¦ @CU A 20
+37 ¦ en.gram ¦ Which of the following is a plural noun? ¦ Mathematics ;; Crisis ;; Criteria ;; Molasses ¦ c ¦ Criteria এর singular criterion। ¦ m ¦ @GST B 22
+38 ¦ en.gram ¦ The plural number of 'fungus' is: ¦ fungose ;; fungii ;; fungi ;; fungas ¦ c ¦ -us থেকে -i। ¦ e ¦ @IU B 19
+39 ¦ en.gram ¦ The plural of 'thesis' is: ¦ thesises ;; theses ;; theseses ;; thesi ¦ b ¦ -is থেকে -es। ¦ e ¦ @IU B 18
+40 ¦ en.gram ¦ 'Alumni' is the plural form of: ¦ Alumnus ;; Aluminous ;; Aluminium ;; Alumna only ¦ a ¦ Alumnus মানে প্রাক্তন ছাত্র। ¦ m ¦ @COU B 18
+41 ¦ en.gram ¦ What is the masculine gender of 'nun'? ¦ Monck ;; Monk ;; Nan ;; Nunce ¦ b ¦ Monk মানে সন্ন্যাসী। ¦ e ¦ @JKKNIU D 18
+42 ¦ en.gram ¦ Which one is in singular number? ¦ spectra ;; phenomena ;; criteria ;; analysis ¦ d ¦ Analysis এর plural analyses। ¦ m ¦ @BRUR D 16
+43 ¦ en.gram ¦ The plural of 'step-mother' is: ¦ step-mothers ;; steps-mother ;; steps-mothers ;; step-motheres ¦ a ¦ মূল noun mother এ s যোগ হয়। ¦ m ¦ @IU B 13
+44 ¦ en.gram ¦ The plural of 'brother-in-law' is: ¦ brother-laws ;; brother-in-laws ;; brothers-in-laws ;; brothers-in-law ¦ d ¦ মূল noun brother এ s যোগ হয়। ¦ Pe ¦ @COU C 13
+45 ¦ en.gram ¦ Find out the right plural form of 'focus'. ¦ focu ;; focices ;; foci ;; focis ¦ c ¦ Foci, focuses ও শুদ্ধ। ¦ m ¦ @BSMRSTU B 13
+46 ¦ en.gram ¦ An unmarried woman is called a: ¦ seamstress ;; bachelor ;; widow ;; spinster ¦ d ¦ Bachelor এর feminine spinster। ¦ e ¦ @JNU A 12
+47 ¦ en.gram ¦ Which one is singular? ¦ agenda ;; hypothesis ;; media ;; foci ¦ b ¦ Hypothesis এর plural hypotheses। ¦ m ¦ @CKRUET 22
+48 ¦ en.gram ¦ Write the feminine gender of 'sire'. ¦ Giantess ;; Sorn ;; Dame ;; Hind ¦ c ¦ Sire এর feminine dame। ¦ h ¦ @CKRUET 22
+49 ¦ en.gram ¦ Find out the correct gender pair. ¦ Bull – duck ;; Stag – mare ;; Swain – ewe ;; Stallion – mare ¦ d ¦ পুরুষ ও স্ত্রী ঘোড়া। ¦ m ¦ @KUET 15
+50 ¦ en.gram ¦ The Disney amusement park in Japan is — Florida or California. ¦ the largest than the ones in ;; larger than the ones in ;; larger the ones in ;; the largest of the ones in ¦ b ¦ Comparative + than + the ones in। ¦ m ¦ @DU A 16
+51 ¦ en.gram ¦ Which of the following sentences is correct? ¦ More you read, less you understand. ;; The more you read, less you understand. ;; The more you read, the less you understand. ;; More you read, the less you understand. ¦ c ¦ The + comparative …, the + comparative। ¦ Pe ¦ @DU D 16
+52 ¦ en.gram ¦ I think I've made our position very —. ¦ clarified ;; clear ;; clearly ;; cleared ¦ b ¦ Make + object + adjective। ¦ m ¦ @DU D 15
+53 ¦ en.gram ¦ It is now — expensive to repair the damage which has been done. ¦ very much ;; too much ;; many ;; too ¦ d ¦ Too + adjective + to। ¦ e ¦ @DU A 13
+54 ¦ en.gram ¦ The government has introduced —. ¦ a children's clothes tax ;; a tax on children clothes ;; a children clothes's tax ;; a tax on children's clothes ¦ d ¦ শিশুদের পোশাকের ওপর কর। ¦ m ¦ @DU A 11
+55 ¦ en.gram ¦ The longer I live here, —. ¦ I like the more ;; the more I like it ;; the more do I like it ;; I like it more ¦ b ¦ The + comparative + subject + verb। ¦ m ¦ @DU D 10
+56 ¦ en.gram ¦ Computers that once took up entire rooms are now — to put on desktops and into wrist watches. ¦ small enough ;; smaller than ;; as small as ;; so small ¦ a ¦ Adjective + enough + to। ¦ e ¦ @DU D 09
+57 ¦ en.gram ¦ 'The greater the demand, —.' ¦ higher the price ;; the higher the price ;; the high the price ;; lower the price ¦ b ¦ The + comparative জোড়া। ¦ e ¦ @DU B 05
+58 ¦ en.gram ¦ When your body does not get —, it cannot make the glucose it needs. ¦ food as enough ;; food enoughly ;; enough the food ;; enough food ¦ d ¦ Enough + noun। ¦ e ¦ @DU C 04
+59 ¦ en.gram ¦ 'A square thing does not fit into a round hole.' The word 'round' is used here as: ¦ Pronoun ;; Preposition ;; Adjective ;; Adverb ¦ c ¦ Hole কে বিশেষিত করেছে। ¦ e ¦ @JU A 22
+60 ¦ en.gram ¦ The adjective of 'calamity' is: ¦ calaminous ;; calamine ;; calumny ;; calamitous ¦ d ¦ Calamitous মানে বিপর্যয়কর। ¦ m ¦ @RU A 22
+61 ¦ en.gram ¦ 'He is a fast learner.' Here 'fast' is: ¦ a noun ;; an adjective ;; an adverb ;; a conjunction ¦ b ¦ Learner কে বিশেষিত করেছে। ¦ e ¦ @RU C 21
+62 ¦ en.gram ¦ His cooking is — than I remember, and also tastier! ¦ more spicy than ;; more spicier ;; spicier ;; spiciest ¦ c ¦ -y থেকে -ier; more বাড়তি। ¦ e ¦ @RU B 20
+63 ¦ en.gram ¦ The adjective form of 'confidence' is: ¦ confidental ;; confidencial ;; confident ;; confide ¦ c ¦ -ence থেকে -ent। ¦ e ¦ @RU A 19
+64 ¦ en.gram ¦ What is the adjective form of the word 'home'? ¦ home-likely ;; homeful ;; homely ;; homage ¦ c ¦ Noun + ly দিয়ে adjective। ¦ e ¦ @RU 14
+65 ¦ en.gram ¦ What is the superlative degree of 'costly'? ¦ costier ;; costly ;; costliest ;; costlyest ¦ c ¦ -y থেকে -iest। ¦ e ¦ @RU A 12
+66 ¦ en.gram ¦ Ball-point pens require — than fountain pens do. ¦ the thicker ink ;; an ink and thicker ;; the ink is thicker ;; a thicker ink ¦ d ¦ Require এর object: a thicker ink। ¦ m ¦ @CU A 22
+67 ¦ en.gram ¦ You will have to choose — the two evils. ¦ the lesser of ;; the less of ;; the less than ;; lesser than ¦ a ¦ দুটির মধ্যে The + comparative + of। ¦ m ¦ @CU A 22
+68 ¦ en.gram ¦ My research report is much bigger — my friend. ¦ than ;; then ;; that than ;; than that of ¦ d ¦ Report এর সাথে report এর তুলনা: that of my friend। ¦ Pm ¦ @CU B 22
+69 ¦ en.gram ¦ Of the four dresses, I like the red one —. ¦ better ;; the better ;; more ;; the best ¦ d ¦ চারটির মধ্যে superlative। ¦ e ¦ @CU B 22
+70 ¦ en.gram ¦ This chair is — the other. ¦ comfortable than ;; more comfortable than ;; more comfortable then ;; much comfortable than ¦ b ¦ More + adjective + than। ¦ e ¦ @CU B 22
+71 ¦ en.gram ¦ Technology is not always — to humans. ¦ benefit ;; benefited ;; beneficial ;; beneficiary ¦ c ¦ Beneficial to মানে উপকারী। ¦ e ¦ @CU B 19
+72 ¦ en.gram ¦ Of the two office clerks, one is experienced and —. ¦ the others are not ;; another is inexperienced ;; the other is not ;; other lacks experience ¦ c ¦ দুটির অন্যটি: the other। ¦ m ¦ @CU D 19
+73 ¦ en.gram ¦ Choose the sentence that is not correct. ¦ Who is the best of the boys? ;; Who is the best among three boys? ;; Who is the best boy of the group? ;; Who is the better among three boys? ¦ d ¦ তিনজনের মধ্যে superlative লাগে। ¦ e ¦ @IU 14
+74 ¦ en.gram ¦ Choose the comparative form of: 'He is as clever as a fox.' ¦ He is cleverer than a fox. ;; A fox is cleverer than him. ;; A fox is clever as him. ;; A fox is not cleverer than he. ¦ d ¦ As … as এর comparative রূপে subject বদলে not + comparative হয়। ¦ h ¦ @JNU B 13
+75 ¦ en.gram ¦ Which one is not an adjective? ¦ Cute ;; Lute ;; Mute ;; Acute ¦ b ¦ Lute একটি বাদ্যযন্ত্র। ¦ m ¦ @KU E 12
+76 ¦ en.gram ¦ Cuba is — sugar-growing areas in the world. ¦ one of the larger ;; one of largest ;; one of the largest ;; largest ¦ c ¦ One of the + superlative + plural noun। ¦ e ¦ @BSMRSTU C 11
+77 ¦ en.gram ¦ Jobed's luck couldn't have been — than Abed's. ¦ worst ;; worse ;; worser ;; bad ¦ b ¦ bad, worse, worst। ¦ e ¦ @JUST 02
+78 ¦ en.gram ¦ Which is the correct sentence? ¦ The Nile is longest river in Africa. ;; Nile is longest river in the Africa. ;; The Nile is the longest river in Africa. ;; Nile is longest river in Africa. ¦ c ¦ নদীর নাম ও superlative এর আগে the, মহাদেশের আগে নয়। ¦ Pe ¦ @7C 20
+79 ¦ en.gram ¦ 'He was wise enough to accept the offer.' Here 'enough' is: ¦ an adjective ;; a preposition ;; a conjunction ;; an adverb ¦ d ¦ Adjective wise কে বিশেষিত করেছে। ¦ m ¦ @MAT 18
+80 ¦ en.gram ¦ 'All flowers are nice to look at.' Here 'nice' is: ¦ an adjective ;; a noun ;; an adverb ;; a pronoun ¦ a ¦ Be verb এর পরে বসে flowers কে বিশেষিত করেছে। ¦ e ¦ @NUR 22
+81 ¦ en.gram ¦ Dhaka is becoming one of the — cities in Asia. ¦ more busy ;; busy ;; busiest ;; most busiest ¦ c ¦ One of the + superlative। ¦ e ¦ @BCS 28
+82 ¦ en.gram ¦ Prices for bicycles can run — Tk. 2,000.00. ¦ as high as ;; so high as ;; as high to ;; as high for ¦ a ¦ As high as মানে এত পর্যন্ত। ¦ e ¦ @BCS 18
+83 ¦ en.gram ¦ The verb form of the word 'prison' is: ¦ enprison ;; inprison ;; imprison ;; imprisonment ¦ c ¦ p এর আগে im- বসে। ¦ e ¦ @DU A 22
+84 ¦ en.gram ¦ The doctor suggested that the patient — weight. ¦ should losing ;; loss ;; lose ;; would lost ¦ c ¦ Suggest that এর পরে verb এর মূল রূপ। ¦ Pe ¦ @DU C 22
+85 ¦ en.gram ¦ Let the task — done as directed. ¦ is ;; to be ;; was ;; be ¦ d ¦ Let + object + be + past participle। ¦ e ¦ @DU C 20
+86 ¦ en.gram ¦ The past participle form of the verb 'lie' (to rest) is: ¦ laid ;; lain ;; lay ;; lying ¦ b ¦ lie, lay, lain। ¦ m ¦ @DU C 20
+87 ¦ en.gram ¦ What kind of verb is 'went' in the sentence 'The dog went mad'? ¦ Transitive verb ;; Causative verb ;; Factitive verb ;; Copulative verb ¦ d ¦ Went এখানে dog কে mad এর সাথে জুড়েছে। ¦ h ¦ @DU C 98
