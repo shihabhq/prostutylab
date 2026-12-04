@@ -1,0 +1,135 @@
+@slug mental-ability-admission-1
+@title মানসিক দক্ষতা: ভর্তি পরীক্ষার প্রশ্ন ১
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ mn.anal ¦ একজন মহিলা একজন পুরুষকে দেখিয়ে বললেন, ‘তিনি আমার বাবার একমাত্র কন্যার স্বামী।’ মহিলাটি পুরুষটির কে? ¦ স্ত্রী ;; বোন ;; মা ;; খালা ¦ a ¦ বাবার একমাত্র কন্যা মহিলাটি নিজেই। ¦ P ¦ @CU D 20
+2 ¦ mn.anal ¦ A হলো B-এর পুত্র, D হলো B-এর কন্যা এবং C হলো D-এর কন্যা। C, A-এর কে? ¦ পুত্র ;; পিতা ;; ভাগ্নি ;; দাদি ¦ c ¦ A ও D ভাই-বোন, বোনের মেয়ে ভাগ্নি। ¦ e ¦ @CU D 21
+3 ¦ mn.anal ¦ A হলো B-এর বোন, C হলো B-এর মাতা, D হলো C-এর পিতা। A কীভাবে D-এর সঙ্গে সম্পর্কিত? ¦ কন্যা ;; পিতামহী ;; মাতা ;; নাতনি ¦ d ¦ মায়ের বাবার কাছে A নাতনি। ¦ e ¦ @CU D 20
+4 ¦ mn.anal ¦ একজন পুরুষ একজন মহিলাকে দেখিয়ে বললেন, ‘তার বাবা আমার বাবার একমাত্র পুত্র।’ পুরুষটি মহিলাটির কে? ¦ ভাই ;; পুত্র ;; দাদা ;; বাবা ¦ d ¦ পুরুষটির বাবার একমাত্র পুত্র তিনি নিজেই। ¦ ¦ @CU D 20
+5 ¦ mn.anal ¦ A হলো B-এর ভাই, B হলো D-এর পুত্র এবং D হলো C-এর পুত্র। A, C-এর কে? ¦ পুত্র ;; পিতা ;; নাতি ;; দাদা ¦ c ¦ C হলো A-এর দাদা। ¦ e ¦ @CU D 20
+6 ¦ mn.anal ¦ A, B-এর ছবি দেখিয়ে বলল, ‘সে আমার পিতামহের একমাত্র পুত্রের স্ত্রীর মেয়ে।’ B-এর মা A-এর কে? ¦ খালা ;; ফুপু ;; মা ;; চাচি ¦ c ¦ পিতামহের একমাত্র পুত্র A-এর বাবা, তাঁর স্ত্রী A-এর মা। ¦ ¦ @JU D 22
+7 ¦ mn.anal ¦ ক, খ-এর পুত্র। খ ও গ পরস্পর বোন। ঘ হচ্ছে গ-এর মা। চ, ঘ-এর পুত্র। চ, ক-এর কে? ¦ ভাই ;; ভাগ্নে ;; চাচা ;; মামা ¦ d ¦ চ ও খ ভাই-বোন, মায়ের ভাই মামা। ¦ ¦ @JU D 22
+8 ¦ mn.anal ¦ A-এর ছেলে B-এর বিয়ে হয়েছে C-এর সঙ্গে। C-এর বোন D-এর বিয়ে হয়েছে B-এর ভাই E-এর সঙ্গে। D, A-এর কে? ¦ বোন ;; পুত্রবধূ ;; শ্যালিকা ;; চাচাতো বোন ¦ b ¦ E-ও A-এর ছেলে। ¦ ¦ @JU D 22
+9 ¦ mn.anal ¦ A ও B দুই ভাই, C ও D দুই বোন। A-এর ছেলে D-এর ভাই। B, C-এর কে? ¦ ভাগ্নে ;; চাচা ;; পিতা ;; মামা ¦ b ¦ C ও D হলো A-এর মেয়ে। ¦ ¦ @JU D 22
+10 ¦ mn.anal ¦ A হয় B-এর চাচা, C হয় A-এর পুত্র, D হয় A-এর কন্যা। D ও B-এর সম্পর্ক কী? ¦ চাচাতো ভাইবোন ;; মামাতো ভাইবোন ;; ফুফাতো ভাইবোন ;; খালাতো ভাইবোন ¦ a ¦ চাচার মেয়ে চাচাতো বোন। ¦ e ¦ @JU B 20
+11 ¦ mn.anal ¦ Pointing to Surma in a photograph, Faria said, “Her daughter’s father is the son-in-law of my mother.” How is Faria related to Surma? ¦ Mother ;; Aunt ;; Sister ;; Daughter-in-law ¦ c ¦ সুরমার স্বামী ফারিয়ার মায়ের জামাতা, তাই সুরমা ফারিয়ার বোন। ¦ ¦ @JU F 19
+12 ¦ mn.anal ¦ Shirley is poorer than Tony but richer than Mark. Tony is poorer than Henry. Who is the poorest? ¦ Shirley ;; Tony ;; Mark ;; Henry ¦ c ¦ Henry > Tony > Shirley > Mark। ¦ e ¦ @JU F 20
+13 ¦ mn.anal ¦ খালা-ভাগ্নি সম্পর্কের সঙ্গে সাদৃশ্যপূর্ণ কোনটি? ¦ চাচা-ভাতিজা ;; স্বামী-স্ত্রী ;; ভাই-বোন ;; মা-ছেলে ¦ a ¦ দুটিতেই মা বা বাবার সহোদর এবং সহোদরের সন্তান। ¦ ¦ @CU D 22
+14 ¦ mn.anal ¦ Pandemic : Death :: War : ? ¦ Flood ;; Destruction ;; Deliberation ;; Fervor ¦ b ¦ মহামারির ফল মৃত্যু, যুদ্ধের ফল ধ্বংস। ¦ e ¦ @CU D 22
+15 ¦ mn.anal ¦ Parliament : Law :: University : ? ¦ Contact ;; Prosperity ;; Education ;; Uphering ¦ c ¦ সংসদ আইন দেয়, বিশ্ববিদ্যালয় শিক্ষা দেয়। ¦ e ¦ @CU D 22
+16 ¦ mn.anal ¦ Environment : Pollution :: Body : ? ¦ Disease ;; Prohibition ;; Perfection ;; Adulthood ¦ a ¦ দূষণ পরিবেশকে, রোগ শরীরকে নষ্ট করে। ¦ e ¦ @CU D 22
+17 ¦ mn.anal ¦ Bank : Savings :: Depot : ? ¦ Windows ;; Carnivals ;; Containers ;; Longing ¦ c ¦ ব্যাংকে সঞ্চয় ও ডিপোতে কনটেইনার রাখা হয়। ¦ e ¦ @CU D 22
+18 ¦ mn.anal ¦ Argument : Debate :: Fight : ? ¦ Hit ;; Controversy ;; Contest ;; Quarrel ¦ d ¦ জোড়ার শব্দ দুটি সমার্থক। ¦ e ¦ @CU D 22
+19 ¦ mn.anal ¦ সমাজতন্ত্র : পুঁজিবাদ :: উদারনীতিবাদ : ? ¦ সমষ্টিবাদ ;; সমানাধিকারবাদ ;; ভোগবাদ ;; রক্ষণশীলবাদ ¦ d ¦ জোড়ার শব্দ দুটি বিপরীত ধারণা। ¦ ¦ @CU D 22
+20 ¦ mn.anal ¦ King : Abdication :: Officer : ? ¦ Innovation ;; Controversy ;; Resignation ;; Propriety ¦ c ¦ রাজা সিংহাসন ত্যাগ করেন, কর্মকর্তা পদত্যাগ করেন। ¦ ¦ @CU D 22
+21 ¦ mn.anal ¦ Hotel : Manager :: College : ? ¦ Waiter ;; Dignitary ;; Anchor ;; Principal ¦ d ¦ প্রতিষ্ঠান ও তার প্রধান। ¦ e ¦ @CU D 22
+22 ¦ mn.anal ¦ APPROPRIATE শব্দের বর্ণ দিয়ে কোন শব্দ গঠন করা যায়? ¦ PROPERTY ;; IRISH ;; REPORT ;; REPUTATION ¦ c ¦ REPORT-এর সব বর্ণ মূল শব্দে আছে; বাকিগুলোতে Y, S, H বা U নেই। ¦ ¦ @CU D 22
+23 ¦ mn.anal ¦ BEHAVIOURAL শব্দের বর্ণ দিয়ে কোন শব্দ গঠন করা যায়? ¦ VIRUS ;; NERVOUS ;; HEAVEN ;; VARIABLE ¦ d ¦ V, A, R, I, A, B, L, E সবই আছে। ¦ ¦ @CU D 22
+24 ¦ mn.anal ¦ REASONABLE শব্দের বর্ণ দিয়ে কোন শব্দ গঠন করা যায়? ¦ ARSENAL ;; LEMONS ;; BOSNIA ;; SOYABEAN ¦ a ¦ মূল শব্দে M, I ও Y নেই। ¦ ¦ @CU D 22
+25 ¦ mn.anal ¦ Preparation : Result :: Baking : ? ¦ Juice ;; Cake ;; Maze ;; Carrot ¦ b ¦ কাজ ও তার ফল। ¦ e ¦ @CU D 21
+26 ¦ mn.anal ¦ Dream : Reality :: Hatred : ? ¦ Ambition ;; Contempt ;; Bother ;; Affection ¦ d ¦ বিপরীতার্থক জোড়া। ¦ ¦ @CU D 21
+27 ¦ mn.anal ¦ Vowels : 5 :: Consonants : ? ¦ 0 ;; 21 ;; 26 ;; 50 ¦ b ¦ 26 − 5। ¦ e ¦ @CU D 21
+28 ¦ mn.anal ¦ সার্ক : দক্ষিণ এশিয়া :: আসিয়ান : ? ¦ এশিয়া ;; ইউরোপ ;; দক্ষিণ-পূর্ব এশিয়া ;; ইউরেশিয়া ¦ c ¦ জোট ও তার অঞ্চল। ¦ e ¦ @CU D 20
+29 ¦ mn.anal ¦ Cardiograph : Heart :: Thermometer : ? ¦ Scale ;; Pulse rate ;; Breath ;; Temperature ¦ d ¦ যন্ত্র ও যা মাপা হয়। ¦ e ¦ @CU D 20
+30 ¦ mn.anal ¦ Boxing : Ring :: Cricket : ? ¦ Pitch ;; Track ;; Court ;; Dock ¦ a ¦ খেলা ও খেলার জায়গা। ¦ e ¦ @CU D 20
+31 ¦ mn.anal ¦ Quotation : Quotation Marks :: Picture : ? ¦ Caption ;; Frame ;; Print ;; Outline ¦ b ¦ উদ্ধৃতিকে চিহ্ন, ছবিকে ফ্রেম ঘিরে রাখে। ¦ ¦ @CU D 19
+32 ¦ mn.anal ¦ Perseverance : Success :: Curiosity : ? ¦ Investigation ;; Research ;; Hypothesis ;; Knowledge ¦ d ¦ গুণ ও তার অর্জন। ¦ ¦ @CU D 19
+33 ¦ mn.anal ¦ Row : Boat :: Drive : ? ¦ City ;; Road ;; Highway ;; Car ¦ d ¦ কাজ ও যে যান চালানো হয়। ¦ e ¦ @CU D 19
+34 ¦ mn.anal ¦ Architect : Building :: Sculptor : ? ¦ Museum ;; Statue ;; Chisel ;; Stone ¦ b ¦ স্রষ্টা ও সৃষ্টি। ¦ e ¦ @CU D 18
+35 ¦ mn.anal ¦ Bridge : River :: ? : ? ¦ Mountain : Rails ;; Subway : Underground ;; Tunnel : Mountain ;; Water : Rock ¦ c ¦ সেতু দিয়ে নদী ও সুড়ঙ্গ দিয়ে পাহাড় পার হওয়া যায়। ¦ ¦ @CU D 18
+36 ¦ mn.anal ¦ Left : Right :: Horizontal : ? ¦ Below ;; Middle ;; Down ;; Vertical ¦ d ¦ বিপরীত দিক। ¦ e ¦ @CU D 18
+37 ¦ mn.anal ¦ Tree : Leaf :: Flower : ? ¦ Petal ;; Vase ;; Garden ;; Gardener ¦ a ¦ সমগ্র ও অংশ। ¦ e ¦ @CU D 18
+38 ¦ mn.anal ¦ Cricket : Pitch :: ? : ? ¦ Ship : Deck ;; Boat : Harbour ;; Wrestling : Track ;; Boxing : Ring ¦ d ¦ খেলা ও তার নির্দিষ্ট জায়গা। ¦ ¦ @CU D 18
+39 ¦ mn.anal ¦ Peace : Chaos :: ? : ? ¦ Creation : Manufacture ;; Creation : Destruction ;; Creation : Build ;; Creation : Construction ¦ b ¦ বিপরীতার্থক জোড়া। ¦ ¦ @CU ঘ 17
+40 ¦ mn.anal ¦ Horse : Mare :: ? : ? ¦ Fox : Vixen ;; Duck : Geese ;; Dog : Puppy ;; Donkey : Pony ¦ a ¦ পুরুষ ও স্ত্রী প্রাণী। ¦ ¦ @CU ঘ 17
+41 ¦ mn.anal ¦ Son : Nuclear :: ? : Extended ¦ Father ;; Brother ;; Cousin ;; Daughter ¦ c ¦ একক পরিবারে ছেলে, যৌথ পরিবারে চাচাতো ভাইবোনও থাকে। ¦ ¦ @JU B 20
+42 ¦ mn.anal ¦ Flow : River :: Stagnant : ? ¦ Rain ;; Stream ;; Pool ;; Canal ¦ c ¦ নদীর পানি বহমান, ডোবার পানি স্থির। ¦ ¦ @JU B 20
+43 ¦ mn.anal ¦ Fossils : Creatures :: Mummies : ? ¦ Egypt ;; Humans ;; Animals ;; Martyrs ¦ b ¦ মমি মানুষের সংরক্ষিত দেহ। ¦ ¦ @JU B 20
+44 ¦ mn.anal ¦ Pigeon : Peace :: White Flag : ? ¦ Victory ;; Surrender ;; War ;; Liberty ¦ b ¦ প্রতীক ও তার অর্থ। ¦ e ¦ @JU F 19
+45 ¦ mn.anal ¦ Pearl : Necklace :: Flower : ? ¦ Garden ;; Bouquet ;; Petal ;; Plant ¦ b ¦ মুক্তা গেঁথে হার, ফুল গেঁথে তোড়া। ¦ e ¦ @JU F 19
+46 ¦ mn.anal ¦ প্রাণী : অক্সিজেন :: উদ্ভিদ : ? (সালোকসংশ্লেষণে গৃহীত গ্যাস) ¦ অক্সিজেন ;; নাইট্রোজেন ;; হাইড্রোজেন ;; কার্বন ডাইঅক্সাইড ¦ d ¦ যে গ্যাস গ্রহণ করে। ¦ e ¦ @JKKNIU D 18
+47 ¦ mn.anal ¦ Oil : Refine :: Water : ? ¦ Colour ;; Recycle ;; Filter ;; Boil ¦ c ¦ তেল পরিশোধন, পানি ছাঁকন। ¦ ¦ @COU 12
+48 ¦ mn.anal ¦ Fish : Water :: Tiger : ? ¦ Deer ;; Forest ;; Zoo ;; Flesh ¦ b ¦ প্রাণী ও বাসস্থান। ¦ e ¦ @BRUR 14
+49 ¦ mn.anal ¦ বরফের সঙ্গে পানির যে সম্পর্ক, পানির সঙ্গে কার সে সম্পর্ক? ¦ মেঘ ;; চা ;; বাষ্প ;; স্যুপ ¦ c ¦ তাপে বরফ পানি হয়, পানি বাষ্প হয়। ¦ e ¦ @CU D 22
+50 ¦ mn.anal ¦ ZA, XC, VE, ___ শূন্যস্থানে কী বসবে? ¦ TG ;; OP ;; MN ;; KL ¦ a ¦ প্রথম বর্ণ দুই ঘর পিছায়, দ্বিতীয়টি দুই ঘর এগোয়। ¦ P ¦ @JU D 22
+51 ¦ mn.anal ¦ VACATE-কে AVACET লিখলে LITERATE-কে কী লেখা হবে? ¦ ILETARTE ;; ILETARET ;; ILTEARET ;; ILETRATE ¦ b ¦ পাশাপাশি দুই বর্ণ স্থান বদলায়। ¦ ¦ @JU D 21
+52 ¦ mn.anal ¦ BREAD = RBEDA হলে কোনটি সঠিক? ¦ SHARE = HSARE ;; SHARE = HSAER ;; CHEAT = HCEAT ;; CHEAT = HCATE ¦ b ¦ প্রথম দুটি ও শেষ দুটি বর্ণ স্থান বদলায়। ¦ ¦ @JU D 21
+53 ¦ mn.anal ¦ কোন শব্দটি ভিন্ন? ¦ Conflict ;; Cognition ;; Violence ;; Turmoil ¦ b ¦ Cognition = বোধ; বাকিগুলো দ্বন্দ্ব বোঝায়। ¦ ¦ @CU D 22
+54 ¦ mn.anal ¦ কোনটি ভিন্ন? ¦ Hard drive ;; Pen drive ;; CD-ROM ;; Keyboard ¦ d ¦ বাকিগুলো তথ্য জমা রাখে। ¦ e ¦ @CU D 22
+55 ¦ mn.anal ¦ কোন শব্দটি ভিন্ন? ¦ Aberration ;; Deviation ;; Variation ;; Conformity ¦ d ¦ Conformity = সামঞ্জস্য, বাকিগুলো বিচ্যুতি। ¦ ¦ @CU D 22
+56 ¦ mn.anal ¦ কোন শব্দটি ভিন্ন? ¦ Sagacious ;; Foolish ;; Wise ;; Judicious ¦ b ¦ বাকিগুলোর অর্থ বিচক্ষণ। ¦ e ¦ @CU D 22
+57 ¦ mn.anal ¦ কোন শব্দটি ভিন্ন? ¦ Mercy ;; Intelligence ;; Talent ;; Wit ¦ a ¦ বাকিগুলো মেধা বোঝায়। ¦ e ¦ @CU D 21
+58 ¦ mn.anal ¦ কোন শব্দটি ভিন্ন? ¦ Crazy ;; Insane ;; Mad ;; Deft ¦ d ¦ Deft = দক্ষ। ¦ e ¦ @CU D 21
+59 ¦ mn.anal ¦ কোন জোড়াটি ভিন্ন? ¦ Friend : Buddy ;; Enemy : Confederate ;; Clear : Vague ;; Free : Captive ¦ a ¦ সমার্থক; বাকিগুলো বিপরীতার্থক। ¦ ¦ @CU D 21
+60 ¦ mn.anal ¦ Apprentice : Master :: Pupil : ? ¦ Employer ;; Teacher ;; Loyal ;; Young ¦ b ¦ শিক্ষানবিশ ওস্তাদের কাছে, ছাত্র শিক্ষকের কাছে শেখে। ¦ e ¦ @CU D 21
+61 ¦ mn.anal ¦ কোন জোড়াটি ভিন্ন? ¦ 4 : 16 ;; 6 : 36 ;; 7 : 98 ;; 3 : 9 ¦ c ¦ বাকিগুলোতে দ্বিতীয়টি প্রথমটির বর্গ। ¦ e ¦ @CU D 18
+62 ¦ mn.anal ¦ কোনটি ভিন্ন? ¦ Dollar ;; Euro ;; Pound ;; Ounce ¦ d ¦ Ounce মুদ্রা নয়। ¦ e ¦ @CU D 18
+63 ¦ mn.anal ¦ কোনটি ভিন্ন? ¦ Carrot ;; Potato ;; Radish ;; Brinjal ¦ d ¦ বাকিগুলো মাটির নিচে জন্মে। ¦ e ¦ @CU D 18
+64 ¦ mn.anal ¦ কোন শব্দটি ভিন্ন? ¦ Ally ;; Antagonist ;; Opponent ;; Adversary ¦ a ¦ Ally = মিত্র, বাকিরা প্রতিপক্ষ। ¦ e ¦ @CU D 18
+65 ¦ mn.anal ¦ কোন জোড়াটি ভিন্ন? ¦ Night : Day ;; White : Black ;; Moon : Mars ;; Light : Dark ¦ c ¦ বাকিগুলো বিপরীত জোড়া। ¦ e ¦ @CU ঘ 17
+66 ¦ mn.anal ¦ কোন জোড়াটি ভিন্ন? ¦ Fish and Aquarium ;; Bird and Nest ;; Student and Teacher ;; Criminal and Prison ¦ c ¦ বাকিগুলোতে দ্বিতীয়টি থাকার জায়গা। ¦ ¦ @CU ঘ 17
+67 ¦ mn.anal ¦ কোনটি ভিন্নধর্মী? ¦ অ্যালুমিনিয়াম ;; আয়রন ;; কপার ;; মার্কারি ¦ d ¦ সাধারণ তাপমাত্রায় তরল ধাতু। ¦ e ¦ @JU D 22
+68 ¦ mn.anal ¦ কোনটি বেমানান? ¦ ইনফ্লুয়েঞ্জা ;; স্কার্ভি ;; রিকেটস ;; রাতকানা ¦ a ¦ ইনফ্লুয়েঞ্জা ভাইরাসজনিত, বাকিগুলো ভিটামিনের অভাবে হয়। ¦ P ¦ @JU D 22
+69 ¦ mn.anal ¦ কোনটি বেমানান? ¦ Internet Explorer ;; Chrome ;; Google ;; Firefox ¦ c ¦ Google সার্চ ইঞ্জিন, বাকিগুলো ব্রাউজার। ¦ e ¦ @JU D 22
+70 ¦ mn.anal ¦ কোনটি অসামঞ্জস্যপূর্ণ? ¦ কিলোমিটার ;; কিলোগ্রাম ;; মাইল ;; গজ ¦ b ¦ বাকিগুলো দৈর্ঘ্যের একক। ¦ e ¦ @JU D 22
+71 ¦ mn.anal ¦ কোনটি অন্যগুলো থেকে আলাদা? ¦ মোজাম্বিক ;; কঙ্গো ;; মালাগাছি ;; সুরিনাম ¦ d ¦ সুরিনাম দক্ষিণ আমেরিকায়, বাকিগুলো আফ্রিকায়। ¦ ¦ @JU B 18
+72 ¦ mn.anal ¦ কোনটি পৃথক? ¦ Leopard ;; Hyena ;; Lion ;; Elephant ¦ d ¦ হাতি তৃণভোজী। ¦ e ¦ @JU B 18
+73 ¦ mn.anal ¦ কোনটি পৃথক? ¦ নিউইয়র্ক ;; অটোয়া ;; প্যারিস ;; ক্যানবেরা ¦ a ¦ বাকিগুলো রাজধানী। ¦ e ¦ @JU B 18
+74 ¦ mn.anal ¦ কোনটি পৃথক? ¦ Noun ;; Preposition ;; Adverb ;; Punctuation ¦ d ¦ Punctuation part of speech নয়। ¦ e ¦ @JU B 18
+75 ¦ mn.anal ¦ কোনটি পৃথক? ¦ EFGH ;; QRST ;; IJKL ;; UVWX ¦ b ¦ শুধু এটিতে vowel নেই। ¦ ¦ @JU ঘ 17
+76 ¦ mn.anal ¦ কোনজন অন্যদের থেকে আলাদা? ¦ মুহাম্মদ ইউনূস ;; ফজলে হাসান আবেদ ;; অমর্ত্য সেন ;; রবীন্দ্রনাথ ঠাকুর ¦ b ¦ বাকিরা নোবেল পুরস্কার পেয়েছেন। ¦ ¦ @JU 15
+77 ¦ mn.anal ¦ উৎপত্তিস্থল হিসেবে কোনটি আলাদা? ¦ পেঁয়াজ ;; টমেটো ;; আলু ;; গাজর ¦ b ¦ টমেটো মাটির উপরে জন্মে। ¦ e ¦ @JKKNIU 16
+78 ¦ mn.anal ¦ কামাল রুহানের চেয়ে খাটো কিন্তু আনিকার চেয়ে লম্বা। রুবায়েত রুহানের চেয়ে খাটো কিন্তু কামালের চেয়ে লম্বা। সবচেয়ে লম্বা কে? ¦ কামাল ;; রুহান ;; আনিকা ;; রুবায়েত ¦ b ¦ রুহান > রুবায়েত > কামাল > আনিকা। ¦ e ¦ @CU C 15
+79 ¦ mn.anal ¦ P, Q-এর চেয়ে লম্বা এবং R, S-এর চেয়ে লম্বা। Q, R-এর চেয়ে লম্বা হলে সবচেয়ে লম্বা কে? ¦ P ;; Q ;; R ;; S ¦ a ¦ P > Q > R > S। ¦ e ¦ @JU D 21
+80 ¦ mn.anal ¦ A > B, B > C এবং C > D হলে কোনটি ভুল? ¦ A > D ;; A > C ;; B < D ;; D < A ¦ c ¦ A > B > C > D। ¦ e ¦ @JU D 21
+81 ¦ mn.anal ¦ M, S থেকে লম্বা; A, M থেকে লম্বা; R, A থেকে লম্বা; P সবার চেয়ে লম্বা। উচ্চতার ক্রমে দাঁড়ালে মাঝখানে কে? ¦ M ;; S ;; R ;; A ¦ d ¦ P > R > A > M > S। ¦ ¦ @JU B 20
+82 ¦ mn.anal ¦ Z, M থেকে লম্বা কিন্তু R থেকে খাটো। N, K থেকে লম্বা কিন্তু M থেকে খাটো। সবচেয়ে লম্বা কে? ¦ R ;; Z ;; M ;; K ¦ a ¦ R > Z > M > N > K। ¦ e ¦ @JU B 20
+83 ¦ mn.anal ¦ R বয়সে S থেকে ছোট কিন্তু T থেকে বড়। T, G থেকে বড়। M, T-এর চেয়ে বড় কিন্তু R-এর চেয়ে ছোট। সর্বকনিষ্ঠ কে? ¦ T ;; G ;; S ;; M ¦ b ¦ S > R > M > T > G। ¦ ¦ @JU B 20
+84 ¦ mn.anal ¦ শিমুল মুরাদের পিছনে কিন্তু সুমনের আগে দৌড় শেষ করে। মারুফ সুমনের পিছনে কিন্তু রিপনের আগে শেষ করে। প্রথম কে? ¦ সুমন ;; শিমুল ;; মুরাদ ;; মারুফ ¦ c ¦ মুরাদ, শিমুল, সুমন, মারুফ, রিপন। ¦ e ¦ @JU 18
+85 ¦ mn.anal ¦ ৬ তলা ভবনের প্রতি তলায় R টি কক্ষ ও প্রতি কক্ষে C টি চেয়ার থাকলে মোট চেয়ার কত? ¦ 6R + C ;; 6R + 6C ;; 6/RC ;; 6RC ¦ d ¦ 6 × R × C। ¦ e ¦ @JU 13
+86 ¦ mn.anal ¦ এক সারিতে মিতা আমিরের ডানে তৃতীয়। রবি মিতার বামে পঞ্চম এবং বাম প্রান্ত থেকে ২০তম। আমির ডান প্রান্ত থেকে ১৭তম হলে মোট কতজন? ¦ 37 ;; 38 ;; 39 ;; 41 ¦ b ¦ মিতা বাম থেকে ২৫তম, আমির ২২তম; 22 + 17 − 1। ¦ h ¦ @KU 11
+87 ¦ mn.anal ¦ সেলিম গত পরশু অনুষ্ঠানে গিয়ে দেখল সে তিন দিন দেরি করেছে। আগামী পরশু শনিবার হলে অনুষ্ঠান কী বারে ছিল? ¦ শুক্রবার ;; শনিবার ;; রবিবার ;; সোমবার ¦ b ¦ আজ বৃহস্পতিবার, গত পরশু মঙ্গলবার; তিন দিন আগে শনিবার। ¦ ¦ @KU 11
+88 ¦ mn.anal ¦ এক দম্পতির সাত ছেলে এবং প্রত্যেক ছেলের একজন বোন আছে। পরিবারে মোট কতজন? ¦ 7 ;; 9 ;; 10 ;; 16 ¦ c ¦ বোন একজনই: 2 + 7 + 1। ¦ P ¦ @KU 09
+89 ¦ mn.anal ¦ E, B-এর চেয়ে; A, E-এর চেয়ে; C, E-এর চেয়ে; D, A-এর চেয়ে শক্তিশালী। সবচেয়ে দুর্বল কে? ¦ E ;; C ;; D ;; B ¦ d ¦ সবাই E-এর সমান বা বেশি, E > B। ¦ ¦ @KU 09
+90 ¦ mn.anal ¦ Mr. Baker, Mr. Butcher ও Mr. Builder একজন baker, একজন butcher ও একজন builder; কারও পেশা নামের সঙ্গে মেলে না। Mr. Builder butcher নন। কোনটি নিশ্চিত? ¦ Mr. Baker is a baker ;; Mr. Butcher is a baker ;; Mr. Builder is a baker ;; Mr. Builder is a builder ¦ c ¦ বাকি থাকে শুধু baker। ¦ ¦ @KU 08
+91 ¦ mn.anal ¦ এখন জুন মাস হলে ১০০ মাস পর কী মাস হবে? ¦ অক্টোবর ;; ডিসেম্বর ;; জুন ;; ফেব্রুয়ারি ¦ a ¦ ১০০ = ৮×১২ + ৪। ¦ ¦ @JU B 20
+92 ¦ mn.anal ¦ The day before yesterday was Saturday. Which day will it be the day after tomorrow? ¦ Tuesday ;; Wednesday ;; Thursday ;; Friday ¦ b ¦ আজ সোমবার। ¦ e ¦ @JU F 19
+93 ¦ mn.anal ¦ Manna went to the movies nine days ago. He goes to the movies only on Thursday. Which day is today? ¦ Saturday ;; Sunday ;; Friday ;; Monday ¦ a ¦ বৃহস্পতিবার + ৯ দিন। ¦ ¦ @JU F 19
+94 ¦ mn.anal ¦ ২০১৫ সালের ১ জানুয়ারি বৃহস্পতিবার হলে ওই বছরের ৩১ মে কী বার? ¦ শুক্রবার ;; শনিবার ;; রবিবার ;; বৃহস্পতিবার ¦ c ¦ ব্যবধান ১৫০ দিন, ভাগশেষ ৩। ¦ ¦ @JU D 18
+95 ¦ mn.anal ¦ ২০১৩ সালের ১ জানুয়ারি মঙ্গলবার হলে ওই বছরের ৩০ সেপ্টেম্বর কী বার? ¦ সোমবার ;; বুধবার ;; বৃহস্পতিবার ;; শনিবার ¦ a ¦ ব্যবধান ২৭২ দিন, ভাগশেষ ৬। ¦ ¦ @JU D 18
+96 ¦ mn.anal ¦ The day before the day before yesterday is three days after Saturday. What day is it today? ¦ Friday ;; Monday ;; Tuesday ;; Saturday ¦ a ¦ তিন দিন আগে মঙ্গলবার ছিল। ¦ h ¦ @JU G 18
+97 ¦ mn.anal ¦ তোমার খালুর জন্ম ১.০৮.১৯৭৪ হলে ২৩.০৯.২০১৮ তারিখে তাঁর বয়স কত? ¦ ৪৪ বছর ২ মাস ২২ দিন ;; ৪৪ বছর ১ মাস ২২ দিন ;; ৪৪ বছর ২ মাস ১২ দিন ;; ৪৪ বছর ১ মাস ১২ দিন ¦ b ¦ দিন, মাস, বছর আলাদা বিয়োগ করো। ¦ ¦ @JU D 18
+98 ¦ mn.anal ¦ ১৭ দিন আগে সোনিয়া বলেছিল তার জন্মদিন আগামীকাল। আজ ২৩ তারিখ হলে জন্মদিন কত তারিখে? ¦ ৫ ;; ৬ ;; ৭ ;; ১৮ ¦ c ¦ ২৩ − ১৭ + ১। ¦ e ¦ @IU 13
+99 ¦ mn.anal ¦ ২০০৯ সালের ২৮ আগস্ট শুক্রবার ছিল। ওই বছরের ১ অক্টোবর কী বার? ¦ বুধবার ;; বৃহস্পতিবার ;; শুক্রবার ;; শনিবার ¦ b ¦ ৩৪ দিন, ভাগশেষ ৬। ¦ ¦ @JKKNIU ঘ 16
+100 ¦ mn.anal ¦ If the first day of a non-leap year was Friday, which day was the last day of that year? ¦ Wednesday ;; Thursday ;; Friday ;; Sunday ¦ c ¦ ৩৬৫ = ৫২×৭ + ১। ¦ e ¦ @COU 15
+101 ¦ mn.anal ¦ As tomorrow is to yesterday, so Tuesday is to ___. ¦ Thursday ;; Wednesday ;; Sunday ;; Saturday ¦ c ¦ দুই দিনের ব্যবধান। ¦ e ¦ @COU 15
+102 ¦ mn.anal ¦ ৩টার সময় ঘণ্টার কাঁটা পূর্বদিকে থাকলে মিনিটের কাঁটা কোন দিকে? ¦ পশ্চিম ;; উত্তর ;; পূর্ব ;; দক্ষিণ ¦ b ¦ ১২ আছে ৩-এর এক সমকোণ আগে। ¦ ¦ @JU D 21
+103 ¦ mn.anal ¦ ৮টা বাজলে ঘণ্টা ও মিনিটের কাঁটার মধ্যবর্তী কোণ কত? ¦ 60° ;; 120° ;; 150° ;; 220° ¦ b ¦ ৪ ঘর × 30°। ¦ e ¦ @JU D 19
+104 ¦ mn.anal ¦ ১ ঘণ্টা ২০ মিনিট ৪ ঘণ্টার কত অংশ? ¦ 1/8 ;; 1/7 ;; 1/3 ;; 2/3 ¦ c ¦ 80/240। ¦ e ¦ @JU D 19
+105 ¦ mn.anal ¦ How many degrees are between the hands of a clock at 2:40? ¦ 140° ;; 145° ;; 150° ;; 160° ¦ d ¦ |11×40 − 60×2|/2। ¦ ¦ @JU 13
+106 ¦ mn.anal ¦ How many degrees does a minute hand move in 20 minutes? ¦ 90° ;; 105° ;; 110° ;; 120° ¦ d ¦ 20×6°। ¦ e ¦ @JU E 15
+107 ¦ mn.anal ¦ ১০:৫০ থেকে ১১:১৪ পর্যন্ত এক ঘণ্টার কত অংশ অতিক্রান্ত হয়? ¦ 3/4 ;; 2/3 ;; 2/5 ;; 1/6 ¦ c ¦ 24/60। ¦ e ¦ @BRUR 15
+108 ¦ mn.anal ¦ ঘড়িতে ১টা ৫ মিনিট বাজলে আয়নায় কত দেখাবে? ¦ ১০:৫৫ ;; ১১:০৫ ;; ১১:৫৫ ;; ৫:০১ ¦ a ¦ ১১:৬০ থেকে ১:০৫ বিয়োগ। ¦ ¦ @IU 15
+109 ¦ mn.anal ¦ ঘড়িতে ১২:১৫ বাজলে কাঁটা দুটির মধ্যে কোণ কত? ¦ 82.5° ;; 88.5° ;; 90° ;; 92.5° ¦ a ¦ মিনিটের কাঁটা 90°, ঘণ্টার কাঁটা 7.5°। ¦ ¦ @JKKNIU 18
+110 ¦ mn.anal ¦ TRAIN-এর কোড RTIAN ও PLANE-এর LPNAE হলে TRUCK-এর কোড কী? ¦ RTKUC ;; RUTCK ;; RTUCK ;; RTCUK ¦ d ¦ জোড়ায় জোড়ায় বর্ণ স্থান বদলায়। ¦ ¦ @CU D 22
+111 ¦ mn.anal ¦ STAR-এর কোড TUBS ও MOON-এর NPPO হলে MALE-এর কোড কী? ¦ ELAM ;; NBMF ;; LZKD ;; AMEL ¦ b ¦ প্রতি বর্ণের পরেরটি। ¦ e ¦ @CU D 21
+112 ¦ mn.anal ¦ DHAKA-এর কোড EIBLB হলে SYLHET-এর কোড কী? ¦ TZMIFU ;; MZIFTU ;; FITUZM ;; TMIUTZ ¦ a ¦ প্রতি বর্ণের পরেরটি। ¦ e ¦ @CU D 20
+113 ¦ mn.anal ¦ PUSH-এর কোড 1234 ও ROUGH-এর 65274 হলে SOUP-এর কোড কী? ¦ 3521 ;; 1253 ;; 5312 ;; 1352 ¦ a ¦ S=3, O=5, U=2, P=1। ¦ ¦ @CU 18
+114 ¦ mn.anal ¦ APPLE-এর কোড 25563 ও RUNG-এর 7148 হলে PURPLE-এর কোড কী? ¦ 176351 ;; 763512 ;; 173652 ;; 517563 ¦ d ¦ P=5, U=1, R=7, P=5, L=6, E=3। ¦ ¦ @CU D 18
+115 ¦ mn.anal ¦ BIOLOGY-এর কোড HOURUME হলে PHYSICS-এর কোড কী? ¦ UMEXOIX ;; VNEYOIY ;; MENROUR ;; NMEPOIP ¦ b ¦ প্রতি বর্ণ ৬ ঘর এগোয়। ¦ h ¦ @JU D 22
+116 ¦ mn.anal ¦ KITE = 45 হলে WILD = ? ¦ 29 ;; 40 ;; 48 ;; 72 ¦ c ¦ বর্ণমালার ক্রম যোগ: 23 + 9 + 12 + 4। ¦ ¦ @JU D 22
+117 ¦ mn.anal ¦ EXAMPLE-এর কোড LEHTWSL হলে ZAYHALNF কোন শব্দের কোড? ¦ STRATEGY ;; CAMPAIGN ;; COMPOSED ;; LEVERAGE ¦ a ¦ ৭ ঘর এগিয়ে কোড, তাই ৭ ঘর পিছাও। ¦ h ¦ @JU D 22
+118 ¦ mn.anal ¦ MOBILE-এর কোড QSFMPI হলে WSYRH কোন শব্দের কোড? ¦ GRIEF ;; CLOWN ;; MURKY ;; SOUND ¦ d ¦ ৪ ঘর এগোয়। ¦ ¦ @JU D 22
+119 ¦ mn.anal ¦ BYRON-এর কোড 74 হলে SHELLY-এর কোড কী? ¦ 78 ;; 79 ;; 80 ;; 81 ¦ d ¦ 19 + 8 + 5 + 12 + 12 + 25। ¦ ¦ @JU D 22
+120 ¦ mn.anal ¦ GROWTH-এর কোড BMJROC হলে KGVXZN কোন শব্দের কোড? ¦ PLACES ;; CRISES ;; GLARED ;; AROUND ¦ a ¦ কোডে ৫ ঘর পিছায়। ¦ ¦ @JU D 22
+121 ¦ mn.anal ¦ A, 1A, 111A, 311A, এরপর কী? ¦ 31112A ;; 13211A ;; 13211B ;; 31221A ¦ b ¦ আগের পদ পড়ে লেখা: একটি ৩, দুটি ১, একটি A। ¦ h ¦ @JU 22
+122 ¦ mn.anal ¦ ইংরেজি বর্ণমালার ১৮তম অক্ষরের বামদিকে ১০ম অক্ষর কোনটি? ¦ F ;; H ;; J ;; S ¦ b ¦ 18 − 10 = ৮ম। ¦ e ¦ @JU D 22
+123 ¦ mn.anal ¦ ABC = 36 ও ACID = 289 হলে DEAF = ? ¦ 78 ;; 16 ;; 256 ;; 265 ¦ c ¦ ক্রমের যোগফলের বর্গ: 16²। ¦ ¦ @JU D 21
+124 ¦ mn.anal ¦ BAD = 21 ও EGG = 123 হলে CAT = ? ¦ 24 ;; 25 ;; 401 ;; 410 ¦ d ¦ ক্রমের বর্গের যোগ: 9 + 1 + 400। ¦ h ¦ @JU D 21
+125 ¦ mn.anal ¦ Z = 52 ও AND = 38 হলে KEY = ? ¦ 40 ;; 41 ;; 80 ;; 82 ¦ d ¦ ক্রমের যোগফলের দ্বিগুণ। ¦ ¦ @JU D 21
+126 ¦ mn.anal ¦ CAT = 24267 হলে BUT = ? ¦ 2517 ;; 2567 ;; 22120 ;; 25122 ¦ b ¦ উল্টো ক্রম: B=25, U=6, T=7। ¦ h ¦ @JU D 21
+127 ¦ mn.anal ¦ O = 12 ও SUN = 27 হলে NOT = ? ¦ 32 ;; 33 ;; 36 ;; 49 ¦ a ¦ উল্টো ক্রম: 13 + 12 + 7। ¦ ¦ @JU D 21
+128 ¦ mn.anal ¦ C মানে +, D মানে ×, B মানে ÷, A মানে − হলে 330B6A32C45D12 = ? ¦ 525 ;; 543 ;; 558 ;; 563 ¦ d ¦ 55 − 32 + 540। ¦ ¦ @JU B 20
+129 ¦ mn.anal ¦ P মানে +, Q মানে ×, R মানে ÷, S মানে − হলে 18Q12P4R5S6 = ? ¦ 210.8 ;; 213.8 ;; 216.8 ;; 243.8 ¦ a ¦ 216 + 0.8 − 6। ¦ ¦ @JU B 20
+130 ¦ mn.anal ¦ 12593 সাজিয়ে 35291 এবং 29684 সাজিয়ে 46982 হলে 72936 সাজিয়ে কত? ¦ 23769 ;; 37692 ;; 69237 ;; 63972 ¦ c ¦ ১ম-৫ম এবং ২য়-৩য় অঙ্ক স্থান বদলায়। ¦ ¦ @JU B 20
