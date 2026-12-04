@@ -32,6 +32,7 @@ const bump = (k, n = 1) => (stats[k] = (stats[k] ?? 0) + n);
 
 try {
   await q("begin");
+  await q("set local statement_timeout = '15min'"); // the full load is large; this applies to this transaction only
 
   // ---- taxonomy ----
   const catId = {};
