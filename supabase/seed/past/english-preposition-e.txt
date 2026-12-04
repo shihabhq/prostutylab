@@ -1,0 +1,74 @@
+@slug english-preposition-e
+@title ভর্তি পরীক্ষার Preposition যুক্ত Phrase
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.prep ¦ The government dealers deal — sugar according — law. ¦ in, to ;; of, on ;; with, in ;; to, of ¦ a ¦ Deal in পণ্য; according to। ¦ m ¦ @RU 09
+2 ¦ en.prep ¦ Many people in this country have no roof — their heads. ¦ on ;; above to ;; over ;; upon ¦ c ¦ A roof over one's head মানে থাকার জায়গা। ¦ m ¦ @BSMRSTU 11
+3 ¦ en.prep ¦ He was — a loss — words. ¦ in, by ;; with, for ;; at, for ;; at, in ¦ c ¦ At a loss for words মানে বাক্‌রুদ্ধ। ¦ m ¦ @JNU C 07
+4 ¦ en.prep ¦ The appointment is — my disposal. ¦ under ;; in ;; at ;; with ¦ c ¦ At one's disposal মানে হাতে থাকা। ¦ m ¦ @IU B 07
+5 ¦ en.prep ¦ Jerry agreed to repair it — his own cost. ¦ with ;; at ;; by ;; from ¦ b ¦ At one's own cost মানে নিজের খরচে। ¦ m ¦ @RU 05
+6 ¦ en.prep ¦ The teacher asked the students to do the exercise — the bottom of the page. ¦ on ;; at ;; in ;; with ¦ b ¦ At the bottom of। ¦ e ¦ @CU 07
+7 ¦ en.prep ¦ Alam couldn't decide where to go for his holiday. He didn't go anywhere — the end. ¦ at ;; to ;; for ;; in ¦ d ¦ In the end মানে শেষ পর্যন্ত। ¦ m ¦ @BRUR A 16
+8 ¦ en.prep ¦ I am going away — the end of the month. ¦ in ;; at ;; for ;; into ¦ b ¦ At the end of + noun। ¦ e ¦ @DU A 05
+9 ¦ en.prep ¦ I was horrified — the sight of so much distress. ¦ about ;; at ;; for ;; with ¦ b ¦ At the sight of মানে দেখে। ¦ e ¦ @JNU D 07
+10 ¦ en.prep ¦ I wake up much later — weekends. ¦ in ;; for ;; to ;; at ¦ d ¦ ব্রিটিশ ইংরেজিতে at weekends। ¦ m ¦ @PUST C 14
+11 ¦ en.prep ¦ He lost his father — an early age. ¦ to ;; for ;; of ;; at ¦ d ¦ At an early age। ¦ e ¦ @JU 10
+12 ¦ en.prep ¦ He sleeps during the day and works — night. ¦ at ;; at the ;; on ;; on the ¦ a ¦ At night, কিন্তু in the morning। ¦ e ¦ @HSTU F 14
+13 ¦ en.prep ¦ I shall be — home all evening. ¦ within ;; of ;; at ;; out ¦ c ¦ At home মানে বাড়িতে। ¦ e ¦ @IU G 13
+14 ¦ en.prep ¦ His integrity was — question. ¦ at ;; beyond ;; to ;; off ¦ b ¦ Beyond question মানে প্রশ্নাতীত। ¦ m ¦ @JNU B 06
+15 ¦ en.prep ¦ The prices of essential commodities have already gone up — the purchasing capacity of the common people. ¦ to ;; beyond ;; under ;; none ¦ b ¦ Beyond one's capacity মানে সাধ্যের বাইরে। ¦ e ¦ @JU B5 13
+16 ¦ en.prep ¦ This book is — far the best one he has ever written. ¦ on ;; in ;; by ;; at ¦ c ¦ Superlative এর আগে by far মানে নিঃসন্দেহে। ¦ Pe ¦ @CU A 12
+17 ¦ en.prep ¦ You should not sleep — day. ¦ at ;; on ;; by ;; of ¦ c ¦ By day মানে দিনের বেলা। ¦ m ¦ @JNU A 09
+18 ¦ en.prep ¦ Return the camera — hand. ¦ by ;; at ;; in to ;; of ¦ a ¦ By hand মানে হাতে হাতে। ¦ m ¦ @HSTU A 10
+19 ¦ en.prep ¦ She is a Bangladeshi — marriage. ¦ by ;; for ;; with ;; to ¦ a ¦ By marriage মানে বিবাহসূত্রে। ¦ e ¦ @HSTU B 12
+20 ¦ en.prep ¦ A drowning person — a straw. ¦ catches ;; catches for ;; catches at ;; catches after ¦ c ¦ Catch at মানে ধরার চেষ্টা করা। ¦ e ¦ @CU B1 13
+21 ¦ en.prep ¦ All my efforts to bring about a compromise ended — smoke. ¦ with ;; in ;; off ;; through ¦ b ¦ End in smoke মানে ব্যর্থ হওয়া। ¦ m ¦ @DU B 14
+22 ¦ en.prep ¦ I caught sight — the man. ¦ at ;; with ;; for ;; of ¦ d ¦ Catch sight of মানে হঠাৎ দেখা। ¦ e ¦ @NSTU C 15
+23 ¦ en.prep ¦ I am fed up — this exercise. ¦ to do ;; with doing ;; to doing ;; for doing ¦ b ¦ Fed up with + verb-ing মানে বিরক্ত। ¦ m ¦ @JU A4 13
+24 ¦ en.prep ¦ Is there anything — sale at the mall this week? ¦ for to ;; in ;; on ;; by ¦ c ¦ দোকানে ছাড়ে বিক্রি হলে on sale। ¦ m ¦ @BU 13
+25 ¦ en.prep ¦ Please don't get mad — me. ¦ on ;; at ;; of ;; in ¦ b ¦ Mad at মানে রাগান্বিত। ¦ e ¦ @JU 13
+26 ¦ en.prep ¦ I decided to go — with my friend as I needed some exercise. ¦ to a walk ;; for a walk ;; for a walking ;; walk ¦ b ¦ Go for a walk। ¦ Pe ¦ @BCS 24
+27 ¦ en.prep ¦ He is good — nothing. ¦ for ;; in ;; on ;; of ¦ a ¦ Good for nothing মানে অকর্মণ্য। ¦ e ¦ @RU 07
+28 ¦ en.prep ¦ I had a glance — the girl. ¦ to ;; with ;; at ;; on ¦ c ¦ Glance at মানে এক পলক দেখা। ¦ e ¦ @JU F 12
+29 ¦ en.prep ¦ Money is required for research — advance. ¦ for ;; of ;; by ;; in ¦ d ¦ In advance মানে আগাম। ¦ e ¦ @JU 09
+30 ¦ en.prep ¦ School children — general are lively and sportive. ¦ for ;; of ;; by ;; in ¦ d ¦ In general মানে সাধারণত। ¦ e ¦ @CU H 11
+31 ¦ en.prep ¦ She said nothing — reply. ¦ to ;; by ;; in ;; on ¦ c ¦ In reply মানে জবাবে। ¦ e ¦ @HSTU B 12
+32 ¦ en.prep ¦ The hotel is on a small island — the middle of the lake. ¦ at ;; by ;; with ;; in ¦ d ¦ In the middle of। ¦ e ¦ @BU 12
+33 ¦ en.prep ¦ The groom arrived at the community centre exactly — time. ¦ of ;; for ;; by ;; on ¦ d ¦ Exactly on time মানে ঠিক নির্ধারিত সময়ে। ¦ m ¦ @DU A 12
+34 ¦ en.prep ¦ The driver stopped the car just — time to avoid collision. ¦ at ;; by ;; of ;; in ¦ d ¦ Just in time মানে শেষ মুহূর্তে, তবে সময় থাকতেই। ¦ Pm ¦ @DU B 10
+35 ¦ en.prep ¦ The train arrives exactly at midday. It's always —. ¦ in time for ;; before time ;; on time ;; late ¦ c ¦ On time মানে ঠিক সময়ে। ¦ e ¦ @DU A 06
+36 ¦ en.prep ¦ Though the bus was slow, I was — for class. ¦ in time ;; before time ;; at time ;; out of time ¦ a ¦ In time for মানে শুরু হওয়ার আগেই। ¦ m ¦ @DU D 03
+37 ¦ en.prep ¦ The work was finished — time and — budget. ¦ off, on ;; in, with ;; within, with ;; on, within ¦ d ¦ On time and within budget। ¦ m ¦ @DU A 18
+38 ¦ en.prep ¦ Do not judge a book — its cover. ¦ for ;; with ;; by ;; on ¦ c ¦ Judge by মানে দেখে বিচার করা। ¦ e ¦ @RU E2 17
+39 ¦ en.prep ¦ The culprit was kept — custody. ¦ on ;; to ;; with ;; in ¦ d ¦ In custody মানে হেফাজতে। ¦ e ¦ @CU B 08
+40 ¦ en.prep ¦ Certain formulae have to be learnt — heart. ¦ in ;; with ;; by ;; within ¦ c ¦ Learn by heart মানে মুখস্থ করা। ¦ e ¦ @CU B1 12
+41 ¦ en.prep ¦ Trespassers will be liable — prosecution. ¦ to ;; with ;; for ;; under ¦ a ¦ Liable to prosecution মানে মামলাযোগ্য। ¦ m ¦ @DU B 07
+42 ¦ en.prep ¦ She failed to gain admission to the faculty — her choice. ¦ with ;; of ;; in ;; to ¦ b ¦ Of one's choice মানে পছন্দের। ¦ e ¦ @RU E 12
+43 ¦ en.prep ¦ His father brought a car — hire. ¦ under ;; in ;; on ;; by ¦ c ¦ On hire মানে ভাড়ায়। ¦ m ¦ @KU 07
+44 ¦ en.prep ¦ I saw him — my way — school. ¦ in, for ;; on, for ;; on, to ;; at, to ¦ c ¦ On my way to। ¦ Pe ¦ @JU C 11
+45 ¦ en.prep ¦ There is a newspaper shop — my way to the office. ¦ through ;; on ;; in ;; of ¦ b ¦ On one's way মানে পথে। ¦ e ¦ @JNU C 06
+46 ¦ en.prep ¦ It's nice to have a place — your own. ¦ of ;; for ;; at ;; by ¦ a ¦ Of one's own মানে নিজের। ¦ e ¦ @JU D5 13
+47 ¦ en.prep ¦ He goes to school —. ¦ on foot ;; by walking ;; on their foot ;; by foot ¦ a ¦ হেঁটে যাওয়া: on foot। ¦ Pe ¦ @DU A 06
+48 ¦ en.prep ¦ I'm sorry. I didn't mean to annoy you. I didn't do it —. ¦ in purpose ;; at purpose ;; for purpose ;; on purpose ¦ d ¦ On purpose মানে ইচ্ছা করে। ¦ e ¦ @SUST B 14
+49 ¦ en.prep ¦ I avoided going by car — purpose. ¦ in ;; for ;; by ;; on ¦ d ¦ On purpose মানে ইচ্ছাকৃতভাবে। ¦ e ¦ @KU E 10
+50 ¦ en.prep ¦ He is over head and ears — debt. ¦ at ;; with ;; in ;; from ¦ c ¦ Over head and ears in debt মানে ঋণে জর্জরিত। ¦ m ¦ @BSMRSTU E 12
+51 ¦ en.prep ¦ I will take leave — him. ¦ for ;; with ;; of ;; to ¦ c ¦ Take leave of মানে বিদায় নেওয়া। ¦ m ¦ @JU C 14
+52 ¦ en.prep ¦ Some writers sink — oblivion in course of time. ¦ on ;; from ;; under ;; into ¦ d ¦ Sink into oblivion মানে বিস্মৃত হয়ে যাওয়া। ¦ m ¦ @BCS 33
+53 ¦ en.prep ¦ The food is not — my taste. ¦ off ;; to ;; with ;; at ¦ b ¦ To one's taste মানে রুচিমতো। ¦ m ¦ @KU B 08
+54 ¦ en.prep ¦ The fruit is sweet — the taste. ¦ for ;; of ;; by ;; to ¦ d ¦ Sweet to the taste। ¦ m ¦ @CU F1 15
+55 ¦ en.prep ¦ They wouldn't let my sister in the theatre because she was — age. ¦ below to ;; small ;; under ;; young ¦ c ¦ Under age মানে অপ্রাপ্তবয়স্ক। ¦ m ¦ @DU B 06
+56 ¦ en.prep ¦ The case is — trial. ¦ on to ;; at ;; under ;; for ¦ c ¦ Under trial মানে বিচারাধীন। ¦ m ¦ @BRUR B 14
+57 ¦ en.prep ¦ I shall do it — pleasure. ¦ in ;; at ;; with ;; to ¦ c ¦ With pleasure মানে সানন্দে। ¦ e ¦ @MAT 02
+58 ¦ en.prep ¦ Copy this letter word — word. ¦ by ;; to ;; for ;; on ¦ c ¦ Word for word মানে হুবহু। ¦ m ¦ @COU A 18
+59 ¦ en.prep ¦ I was annoyed — him for being late. ¦ at to ;; with ;; in ;; into ¦ b ¦ ব্যক্তির ওপর বিরক্ত: annoyed with। ¦ e ¦ @RU D 13
+60 ¦ en.prep ¦ He was shocked — his father's sudden death. ¦ at ;; for ;; to ;; with ¦ a ¦ ঘটনায় মর্মাহত: shocked at। ¦ m ¦ @IU D 11
+61 ¦ en.prep ¦ I was disappointed — your performance. ¦ to ;; of to ;; on ;; at ¦ d ¦ কাজে হতাশ: disappointed at। ¦ m ¦ @RU I 17
+62 ¦ en.prep ¦ I am in need — money. ¦ of ;; for ;; from ;; at ¦ a ¦ In need of মানে প্রয়োজন থাকা। ¦ e ¦ @IU D 15
+63 ¦ en.prep ¦ He has paid the penalty — his crimes — five years in prison. ¦ for, with ;; for, for ;; about, at ;; with, in ¦ a ¦ Pay for অপরাধ, with যা দিয়ে মূল্য চুকিয়েছে। ¦ Pm ¦ @BCS 22
+64 ¦ en.prep ¦ — is it difficult — dispose — waste? ¦ Where, to, for ;; Where, for, such ;; Why, with, in ;; Why, to, of ¦ d ¦ Difficult to + verb; dispose of মানে অপসারণ করা। ¦ m ¦ @DU B 12
+65 ¦ en.prep ¦ I hope the train is running — time. ¦ in to ;; on ;; by ;; at ¦ b ¦ On time মানে সময়মতো। ¦ e ¦ @BU A 15
+66 ¦ en.prep ¦ — discovery of fire, our ancestors used to eat uncooked food. ¦ A prior to ;; Prior to the ;; Prior the ;; The prior ¦ b ¦ Prior to মানে আগে। ¦ m ¦ @BU C 15
+67 ¦ en.prep ¦ — discovery of insulin, it was not possible — treat diabetes. ¦ Prior to the, to ;; With the, of ;; At the, for ;; Not finding the, of ¦ a ¦ Prior to the discovery; possible to + verb। ¦ m ¦ @MAT 01
+68 ¦ en.prep ¦ The applicants are selected — admission on the results — a competitive examination. ¦ for, off ;; for, of ;; to, of ;; for, to ¦ b ¦ Selected for; results of। ¦ m ¦ @RU E 13
+69 ¦ en.prep ¦ A number — accidents are due — rash driving. ¦ of, to ;; to, in ;; over, in ;; of, at ¦ a ¦ A number of; due to মানে কারণে। ¦ m ¦ @CU C1 13

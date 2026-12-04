@@ -1,0 +1,138 @@
+@slug english-preposition-c
+@title ভর্তি পরীক্ষার Appropriate Preposition (I–S)
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.prep ¦ The people grew impatient — the burden of heavy taxation. ¦ at ;; below ;; for ;; under ¦ a ¦ কোনো কারণে অসহিষ্ণু: impatient at। ¦ h ¦ @RU D 14
+2 ¦ en.prep ¦ A new tax was imposed — cigarettes. ¦ in ;; on ;; at ;; for ¦ b ¦ Impose on মানে আরোপ করা। ¦ e ¦ @HSTU A 11
+3 ¦ en.prep ¦ Do not impute motives — him. ¦ to ;; in ;; on ;; against ¦ a ¦ Impute to মানে আরোপ করা। ¦ m ¦ @JUST B 12
+4 ¦ en.prep ¦ The rent is inclusive — water and electricity. ¦ with ;; in ;; of ;; before ¦ c ¦ Inclusive of মানে সহ। ¦ m ¦ @KU 10
+5 ¦ en.prep ¦ Now computer software is often incompatible — older computers. ¦ with ;; in ;; of ;; from ¦ a ¦ Incompatible with মানে মানানসই নয়। ¦ m ¦ @RU A 14
+6 ¦ en.prep ¦ You should not be indifferent — your son's misconduct. ¦ of ;; about to ;; to ;; for ¦ c ¦ Indifferent to মানে উদাসীন। ¦ m ¦ @JNU A 17
+7 ¦ en.prep ¦ Students nowadays spend more time with Facebook and show indifference — studies. ¦ to ;; in ;; from ;; of ¦ a ¦ Indifference to মানে উদাসীনতা। ¦ m ¦ @COU B 17
+8 ¦ en.prep ¦ Honesty is indispensable — success. ¦ about ;; for ;; at ;; off ¦ b ¦ Indispensable for (to) মানে অপরিহার্য। ¦ m ¦ @NSTU C 12
+9 ¦ en.prep ¦ You should not indulge —. ¦ to smoke ;; on smoking ;; in smoking ;; with smoke ¦ c ¦ Indulge in + verb-ing। ¦ m ¦ @JU C 11
+10 ¦ en.prep ¦ The principal succeeded in convincing the students not to indulge — politics. ¦ on ;; in ;; of ;; for ¦ b ¦ Indulge in মানে জড়িয়ে পড়া। ¦ m ¦ @DU D 96
+11 ¦ en.prep ¦ Bangladesh is not infected — the Ebola virus. ¦ to ;; on ;; with ;; over ¦ c ¦ Infected with মানে সংক্রমিত। ¦ e ¦ @IU G 14
+12 ¦ en.prep ¦ The Sundarban is infested — animals. ¦ in ;; of ;; for ;; with ¦ d ¦ Infested with মানে উপদ্রুত। ¦ m ¦ @RU 03
+13 ¦ en.prep ¦ Man is ignorant — his fate. ¦ in ;; of ;; on ;; to ¦ b ¦ Ignorant of মানে অজ্ঞ। ¦ e ¦ @RU D 13
+14 ¦ en.prep ¦ Which one is correct? ¦ I informed the matter to the police. ;; I informed the police of the matter. ;; I knew the police of the matter. ;; I informed of the matter to the police. ¦ b ¦ Inform someone of something। ¦ Pm ¦ @BRUR 10
+15 ¦ en.prep ¦ These policies are inimical — the interest of our society. ¦ for ;; from ;; to ;; about ¦ c ¦ Inimical to মানে ক্ষতিকর। ¦ m ¦ @BRUR A 15
+16 ¦ en.prep ¦ My parents insisted — my studying medicine when I passed out from the college. ¦ on ;; in ;; to ;; with ¦ a ¦ Insist on মানে জোর করা। ¦ e ¦ @SUST B 04
+17 ¦ en.prep ¦ He insisted — there. ¦ on my going ;; is to go ;; over going ;; to go ¦ a ¦ Insist on + possessive + verb-ing। ¦ Pm ¦ @BCS 36
+18 ¦ en.prep ¦ Which is the correct sentence? ¦ He insisted on seeing her. ;; He insisted in seeing her. ;; He insisted for seeing her. ;; He insisted to be seeing her. ¦ a ¦ Insist on + verb-ing। ¦ e ¦ @BCS 35
+19 ¦ en.prep ¦ He was invited — our party. ¦ of ;; on ;; to ;; with ¦ c ¦ Invited to। ¦ e ¦ @RU 08
+20 ¦ en.prep ¦ He invested all his money — RNSPIN shares. ¦ with ;; in ;; on ;; for ¦ b ¦ Invest money in। ¦ e ¦ @RU D 14
+21 ¦ en.prep ¦ The parliament invested the new organization — judicial authority. ¦ by ;; with ;; from ;; through ¦ b ¦ ক্ষমতা প্রদান করা: invest with। ¦ h ¦ @BSMRSTU G 18
+22 ¦ en.prep ¦ We must start an inquiry — the cause of the accident. ¦ in ;; into ;; on ;; at ¦ b ¦ Inquiry into মানে তদন্ত। ¦ m ¦ @MBSTU B 14
+23 ¦ en.prep ¦ He is intent — getting a good degree in Chemistry. ¦ to ;; for ;; on ;; from ¦ c ¦ Intent on মানে দৃঢ়সংকল্প। ¦ m ¦ @CU A 15
+24 ¦ en.prep ¦ My brother has no interest — music. ¦ for ;; in ;; with ;; at ¦ b ¦ Interest in। ¦ e ¦ @BCS 26
+25 ¦ en.prep ¦ Nobody is interested — buying my car. ¦ about ;; of ;; in ;; on ¦ c ¦ Interested in + verb-ing। ¦ e ¦ @CU B 09
+26 ¦ en.prep ¦ Why did you intrude — the room? ¦ upon ;; to ;; into ;; for ¦ c ¦ স্থানে জোর করে ঢোকা: intrude into; ব্যক্তি বা বিষয়ে intrude on। ¦ h ¦ @JNU A 13
+27 ¦ en.prep ¦ Wordsworth introduced the readers — a new kind of poetry. ¦ with ;; at ;; to ;; by ¦ c ¦ Introduce to মানে পরিচয় করানো। ¦ Pm ¦ @BCS 31
+28 ¦ en.prep ¦ The party in opposition generally inveighs — the justice department. ¦ with ;; against ;; for ;; in ¦ b ¦ Inveigh against মানে তীব্র সমালোচনা করা। ¦ h ¦ @RU D 11
+29 ¦ en.prep ¦ She was very irritated — his behaviour. ¦ from ;; of ;; for ;; at ¦ d ¦ Irritated at মানে বিরক্ত। ¦ m ¦ @RU B 13
+30 ¦ en.prep ¦ Don't jeer — me. ¦ at ;; for ;; by ;; from ¦ a ¦ Jeer at মানে টিটকারি দেওয়া। ¦ e ¦ @HSTU C 09
+31 ¦ en.prep ¦ He is jealous — my fame. ¦ on ;; for ;; of ;; with ¦ c ¦ Jealous of মানে ঈর্ষান্বিত। ¦ e ¦ @BCS 31
+32 ¦ en.prep ¦ A good judge never jumps — the conclusion. ¦ at ;; on ;; for ;; to ¦ d ¦ Jump to a conclusion মানে তড়িঘড়ি সিদ্ধান্ত নেওয়া। ¦ Pm ¦ @JU C2 15
+33 ¦ en.prep ¦ The court has no jurisdiction — foreign diplomats living in this country. ¦ in ;; for ;; of ;; over ¦ d ¦ Jurisdiction over মানে এখতিয়ার। ¦ m ¦ @BRUR A 13
+34 ¦ en.prep ¦ To learn English, you should first be keen — English. ¦ to ;; on ;; of ;; at ¦ b ¦ Keen on মানে আগ্রহী। ¦ e ¦ @JU C2 15
+35 ¦ en.prep ¦ Hard work is the key — success. ¦ in ;; at ;; to ;; of ¦ c ¦ Key to মানে চাবিকাঠি। ¦ e ¦ @DAT 97
+36 ¦ en.prep ¦ My mother is lacking — tact. ¦ of ;; for ;; at ;; in ¦ d ¦ Lacking in, কিন্তু noun হলে lack of। ¦ m ¦ @RU D 15
+37 ¦ en.prep ¦ The man lapsed — past memories. ¦ in ;; on ;; into ;; over ¦ c ¦ Lapse into মানে কোনো অবস্থায় ডুবে যাওয়া। ¦ m ¦ @RU B 14
+38 ¦ en.prep ¦ Yesterday she was late — school. ¦ from ;; for ;; to ;; in ¦ b ¦ Late for। ¦ e ¦ @HSTU A 15
+39 ¦ en.prep ¦ Don't laugh — disabled people. ¦ for ;; against ;; to ;; at ¦ d ¦ Laugh at মানে উপহাস করা। ¦ e ¦ @HSTU B 11
+40 ¦ en.prep ¦ We do not accept liability — any losses or damage. ¦ at ;; with ;; of ;; for ¦ d ¦ Liability for মানে দায়। ¦ m ¦ @CU C2 04
+41 ¦ en.prep ¦ Nowadays many villages are lit — electricity. ¦ in ;; by ;; from ;; on ¦ b ¦ বিদ্যুৎ দিয়ে আলোকিত: lit by। ¦ m ¦ @BCS 14
+42 ¦ en.prep ¦ He lives — his sister's money. ¦ with ;; for ;; on ;; at ¦ c ¦ Live on মানে কিছুর ওপর নির্ভর করে বাঁচা। ¦ e ¦ @DU C 15
+43 ¦ en.prep ¦ He lives — honest means. ¦ by ;; on ;; for ;; within ¦ a ¦ উপায় বোঝালে live by। ¦ m ¦ @MAT 05
+44 ¦ en.prep ¦ The intellectuals can no longer be said to live — the margins of society. ¦ against ;; beyond ;; inside ;; before ¦ b ¦ Beyond the margins মানে প্রান্তের বাইরে, সমাজবিচ্ছিন্ন হয়ে। ¦ h ¦ @BCS 20
+45 ¦ en.prep ¦ Marrying — daughters at an early age is a standard practice in many rural families in Bangladesh. ¦ with ;; off ;; of ;; to ¦ b ¦ Marry off মানে বিয়ে দিয়ে দেওয়া। ¦ m ¦ @DU D 18
+46 ¦ en.prep ¦ Be mindful — your duties. ¦ of ;; on ;; with ;; to ¦ a ¦ Mindful of মানে সচেতন। ¦ e ¦ @MAT 94
+47 ¦ en.prep ¦ His motive — the murder is not known. ¦ in ;; for ;; to ;; at ¦ b ¦ Motive for মানে উদ্দেশ্য। ¦ m ¦ @RU 10
+48 ¦ en.prep ¦ In space, the primary necessities — survival are air, food and water. ¦ in ;; to ;; for ;; by ¦ c ¦ Necessity for। ¦ m ¦ @DU B 98
+49 ¦ en.prep ¦ My best friend Mazhar is named — his great-grandfather. ¦ to ;; of ;; for ;; after ¦ d ¦ Named after মানে কারও নামে নাম রাখা। ¦ Pe ¦ @DU C 18
+50 ¦ en.prep ¦ His boss often found him negligent — work. ¦ of ;; in ;; at ;; with ¦ b ¦ Negligent in মানে অমনোযোগী। ¦ m ¦ @IU D 11
+51 ¦ en.prep ¦ I am obliged — you for your help. ¦ at ;; to ;; with ;; off ¦ b ¦ Obliged to ব্যক্তি, for কারণ। ¦ e ¦ @JKKNIU 14
+52 ¦ en.prep ¦ It occurred — my mind last evening. ¦ to ;; at ;; with ;; by ¦ a ¦ Occur to মানে মনে আসা। ¦ e ¦ @BRUR A 16
+53 ¦ en.prep ¦ I am in favour of fishing but opposed — hunting. ¦ of ;; by ;; to ;; at ¦ c ¦ Opposed to মানে বিরোধী। ¦ m ¦ @CU B1 12
+54 ¦ en.prep ¦ We opted — a reconciliation — the dispute. ¦ for, at ;; for, to ;; with, at ;; in, to ¦ b ¦ Opt for মানে বেছে নেওয়া; reconciliation to। ¦ h ¦ @DU B 05
+55 ¦ en.prep ¦ People believe that honey is a panacea — all diseases. ¦ to ;; for ;; against to ;; upon ¦ b ¦ Panacea for মানে সর্বরোগের ওষুধ। ¦ m ¦ @CU J 16
+56 ¦ en.prep ¦ His work partakes — the prose style of his time. ¦ on ;; of ;; at ;; up ¦ b ¦ Partake of মানে কিছুর বৈশিষ্ট্য থাকা। ¦ h ¦ @KU 10
+57 ¦ en.prep ¦ He parted — his friends in tears. ¦ against ;; from ;; of ;; beside ¦ b ¦ ব্যক্তির কাছ থেকে বিদায়: part from। ¦ Pm ¦ @BCS 24
+58 ¦ en.prep ¦ He is too miserly to part — his money. ¦ with ;; from ;; against ;; beside ¦ a ¦ জিনিস হাতছাড়া করা: part with। ¦ m ¦ @RU A 13
+59 ¦ en.prep ¦ He is partial — his son. ¦ about ;; with ;; for ;; to ¦ d ¦ Partial to মানে পক্ষপাতদুষ্ট। ¦ m ¦ @RU 05
+60 ¦ en.prep ¦ Five teams will — the tournament. ¦ participate with ;; participate in ;; participate ;; participate under ¦ b ¦ Participate in মানে অংশ নেওয়া। ¦ e ¦ @DU D 97
+61 ¦ en.prep ¦ He passed — but did not notice me. ¦ out ;; on ;; by ;; at ¦ c ¦ Pass by মানে পাশ দিয়ে চলে যাওয়া। ¦ e ¦ @DU D 07
+62 ¦ en.prep ¦ Priya has great passion — music. ¦ to ;; for ;; about ;; with ¦ b ¦ Passion for। ¦ e ¦ @RU B 18
+63 ¦ en.prep ¦ Pay attention — your study. ¦ at ;; in ;; to ;; on ¦ c ¦ Attention to। ¦ e ¦ @JUST A 12
+64 ¦ en.prep ¦ Pen — the first line. ¦ across ;; at ;; to ;; through ¦ d ¦ Pen through মানে কলম দিয়ে কেটে দেওয়া। ¦ m ¦ @RU 07
+65 ¦ en.prep ¦ The conservatives persist — their orthodox view. ¦ at ;; on ;; in ;; about ¦ c ¦ Persist in মানে অটল থাকা। ¦ m ¦ @JU A 16
+66 ¦ en.prep ¦ Give an example pertinent — the case. ¦ as ;; for ;; in ;; to ¦ d ¦ Pertinent to মানে প্রাসঙ্গিক। ¦ m ¦ @KU 16
+67 ¦ en.prep ¦ The police picked — the thief with a shot. ¦ of ;; off ;; out ;; in ¦ b ¦ Pick off মানে নিশানা করে গুলি করা। ¦ h ¦ @JU A 13
+68 ¦ en.prep ¦ He said that he was very pleased — my work. ¦ for ;; under ;; on ;; with ¦ d ¦ Pleased with মানে সন্তুষ্ট। ¦ e ¦ @JNU C 16
+69 ¦ en.prep ¦ He pleaded with me — justice. ¦ on ;; in ;; for ;; from ¦ c ¦ Plead for মানে মিনতি করা। ¦ m ¦ @RU 08
+70 ¦ en.prep ¦ The house of the suspected robber had been pointed — to the detective. ¦ in ;; up ;; out ;; on ¦ c ¦ Point out মানে দেখিয়ে দেওয়া। ¦ m ¦ @JNU D 05
+71 ¦ en.prep ¦ The writer was popular — young readers. ¦ at ;; upon ;; with ;; for ¦ c ¦ Popular with মানে কারও কাছে জনপ্রিয়। ¦ Pm ¦ @JNU E 14
+72 ¦ en.prep ¦ He is popular — all — his goodness. ¦ to, for ;; with, for ;; to, with ;; to, by ¦ b ¦ Popular with ব্যক্তি, for কারণ। ¦ m ¦ @NSTU C 11
+73 ¦ en.prep ¦ He poured the tea — the mug. ¦ into ;; on ;; at ;; of ¦ a ¦ Pour into মানে ভেতরে ঢালা। ¦ e ¦ @JNU C 15
+74 ¦ en.prep ¦ I'd — a blue bed cover — a green one. ¦ prefer, to ;; like, to ;; prefer, for ;; buy, in ¦ a ¦ Prefer এর পরে to, than নয়। ¦ Pe ¦ @DU B 12
+75 ¦ en.prep ¦ Many prefer donating money — distributing clothes. ¦ than ;; but ;; to ;; without ¦ c ¦ Prefer doing to doing। ¦ Pm ¦ @BCS 28
+76 ¦ en.prep ¦ Death is preferable — slavery. ¦ for ;; to ;; after ;; than ¦ b ¦ Preferable to, than বসে না। ¦ e ¦ @RU 09
+77 ¦ en.prep ¦ He — prefers — speak very little. ¦ doesn't, to ;; himself, to ;; himself, for ;; does, for ¦ b ¦ Prefer to + verb; himself জোর দিচ্ছে। ¦ m ¦ @DU A 12
+78 ¦ en.prep ¦ I don't have prejudice — poetry. ¦ over ;; on ;; against ;; for ¦ c ¦ Prejudice against মানে বিরূপ মনোভাব। ¦ m ¦ @CU B1 14
+79 ¦ en.prep ¦ I presented her — a book. ¦ with ;; by ;; for ;; in ¦ a ¦ Present someone with something। ¦ m ¦ @RU J 17
+80 ¦ en.prep ¦ Mukti took pride — her success. ¦ in ;; for ;; on ;; at ¦ a ¦ Take pride in, কিন্তু pride oneself on। ¦ Pm ¦ @IU G 13
+81 ¦ en.prep ¦ He prides himself — remaining calm in an emergency. ¦ in ;; of ;; for ;; upon ¦ d ¦ Pride oneself upon (on)। ¦ m ¦ @BUET 94
+82 ¦ en.prep ¦ This application must be rejected because it should have been submitted — the commencement of classes for the term. ¦ for ;; against ;; prior to ;; officially ¦ c ¦ Prior to মানে আগে। ¦ e ¦ @RU C 16
+83 ¦ en.prep ¦ The meeting was presided — by the Vice-Chancellor. ¦ at ;; over ;; of ;; on ¦ b ¦ Preside over মানে সভাপতিত্ব করা। ¦ e ¦ @HSTU B 12
+84 ¦ en.prep ¦ Virtue will prevail — evils one day. ¦ over ;; upon ;; on ;; with ¦ a ¦ জয়ী হওয়া: prevail over; রাজি করানো: prevail upon। ¦ h ¦ @KUET 12
+85 ¦ en.prep ¦ You are prone — idleness. ¦ for ;; to ;; with ;; after ¦ b ¦ Prone to মানে প্রবণ। ¦ e ¦ @CU A 09
+86 ¦ en.prep ¦ He is proud — his position. ¦ of ;; for ;; at ;; in ¦ a ¦ Proud of, কিন্তু pride in। ¦ e ¦ @IU G 14
+87 ¦ en.prep ¦ A bodyguard provides one — protection. ¦ with ;; on ;; at ;; to ¦ a ¦ Provide someone with something। ¦ m ¦ @JNU 07
+88 ¦ en.prep ¦ Roman is quick — Mathematics. ¦ for ;; at ;; on ;; over ¦ b ¦ Quick at figures বা Mathematics। ¦ m ¦ @HSTU A 10
+89 ¦ en.prep ¦ He provoked me — react — it. ¦ for, against ;; to, against ;; at, against ;; to, about ¦ b ¦ Provoke to + verb; react against। ¦ m ¦ @RU C 16
+90 ¦ en.prep ¦ He recommended the constitution — a review committee. ¦ off ;; in ;; to be ;; of ¦ d ¦ Constitution of a committee মানে কমিটি গঠন। ¦ h ¦ @RU 09
+91 ¦ en.prep ¦ Protracted illness has reduced him — a skeleton. ¦ into ;; in ;; to ;; from ¦ c ¦ Reduce to মানে কোনো অবস্থায় পরিণত করা। ¦ m ¦ @BU B 13
+92 ¦ en.prep ¦ He rejoiced — his success. ¦ for ;; to ;; with ;; at ¦ d ¦ Rejoice at মানে আনন্দিত হওয়া। ¦ m ¦ @RU 04
+93 ¦ en.prep ¦ We are related — each other — marriage. ¦ to, on ;; to, by ;; at, by ;; to, from ¦ b ¦ Related to ব্যক্তি, by marriage। ¦ m ¦ @JNU C 16
+94 ¦ en.prep ¦ Your remark is not relevant — the point. ¦ through ;; with ;; to ;; by ¦ c ¦ Relevant to মানে প্রাসঙ্গিক। ¦ e ¦ @NSTU C 11
+95 ¦ en.prep ¦ Apara reminded him — their rendezvous. ¦ of ;; to ;; for ;; by ¦ a ¦ Remind someone of something। ¦ e ¦ @JNU A 12
+96 ¦ en.prep ¦ My wife reminded me —. ¦ of my appointment ;; to go my appointment ;; to my appointment ;; my appointment ¦ a ¦ Remind + ব্যক্তি + of + বিষয়। ¦ m ¦ @BCS 24
+97 ¦ en.prep ¦ Tina is renowned — her oratory. ¦ with ;; of ;; in ;; for ¦ d ¦ Renowned for মানে বিখ্যাত। ¦ e ¦ @DU D 19
+98 ¦ en.prep ¦ He had to repent — what he had done. ¦ at ;; of ;; to ;; by ¦ b ¦ Repent of মানে অনুতপ্ত হওয়া। ¦ m ¦ @JUST D 16
+99 ¦ en.prep ¦ You are responsible — your immediate supervisor. ¦ of ;; to ;; with ;; into ¦ b ¦ Responsible to ব্যক্তি, for কাজ। ¦ m ¦ @DU 05
+100 ¦ en.prep ¦ Every driver must be held — his own actions. ¦ responsible for ;; blame to ;; liable to ;; responsible to ¦ a ¦ কাজের জন্য দায়ী: responsible for। ¦ Pm ¦ @BCS 27
+101 ¦ en.prep ¦ He needs some respite — worries. ¦ from ;; with ;; against ;; for ¦ a ¦ Respite from মানে বিরাম। ¦ m ¦ @BRUR F 16
+102 ¦ en.prep ¦ Today's economic recession has — titanic sufferings of the lower groups. ¦ resulted in ;; resulted with ;; resulted of ;; resulted on ¦ a ¦ Result in + ফল, result from + কারণ। ¦ Pm ¦ @CU D 11
+103 ¦ en.prep ¦ Some damage to human tissues may result — them to frequent X-rays. ¦ from exposure ;; the exposing ;; in exposing ;; from exposing ¦ d ¦ Result from + verb-ing + object। ¦ h ¦ @RU B 11
+104 ¦ en.prep ¦ The decision rests — you. ¦ on to ;; in ;; with ;; at ¦ c ¦ Rest with মানে কারও হাতে থাকা। ¦ m ¦ @RU 09
+105 ¦ en.prep ¦ He has retired — business and moved — private life completely. ¦ from, into ;; for, with ;; of, to ;; to, in ¦ a ¦ Retire from, move into। ¦ m ¦ @DU A 09
+106 ¦ en.prep ¦ He retired — loneliness in his old age. ¦ on ;; from ;; into ;; for ¦ c ¦ কোনো অবস্থায় চলে যাওয়া: retire into। ¦ m ¦ @BSMRSTU A 14
+107 ¦ en.prep ¦ Marcel is French. He has just returned — France after two years — Brazil. ¦ to, of ;; to, in ;; at, on ;; in, from ¦ b ¦ Return to দেশে; two years in Brazil। ¦ m ¦ @BU B 12
+108 ¦ en.prep ¦ There is no royal road — learning. ¦ for ;; to ;; by ;; from ¦ b ¦ Royal road to মানে সহজ পথ। ¦ e ¦ @IU G 14
+109 ¦ en.prep ¦ Bangladesh is rich — natural gas. ¦ in ;; upon ;; on ;; over ¦ a ¦ Rich in মানে সমৃদ্ধ। ¦ e ¦ @DU 16
+110 ¦ en.prep ¦ Teenagers are often rude — their elders. ¦ with ;; at ;; to ;; about ¦ c ¦ Rude to মানে অভদ্র। ¦ e ¦ @CU A 06
+111 ¦ en.prep ¦ Don't run — shadows. ¦ after ;; beside ;; against ;; at ¦ a ¦ Run after মানে পেছনে ছোটা। ¦ e ¦ @RU E 13
+112 ¦ en.prep ¦ The brakes failed and the bus ran — the wall of a house. ¦ in ;; into ;; up ;; from ¦ b ¦ Run into মানে ধাক্কা খাওয়া। ¦ e ¦ @JKKNIU 15
+113 ¦ en.prep ¦ This temple is sacred — Lord Vishnu. ¦ for ;; with ;; one ;; to ¦ d ¦ Sacred to। ¦ m ¦ @BSMRSTU F 14
+114 ¦ en.prep ¦ Manufacturers often sacrifice quality —. ¦ for a larger profit margin ;; for to earn more money ;; gaining more quantities of money ;; and deceive people ¦ a ¦ Sacrifice one thing for another। ¦ m ¦ @DU C 03
+115 ¦ en.prep ¦ I remain satisfied — what I get. ¦ of ;; by ;; with ;; for ¦ c ¦ Satisfied with। ¦ e ¦ @RU A 11
+116 ¦ en.prep ¦ Mita is sensitive — weather changes. ¦ for ;; at ;; about to ;; to ¦ d ¦ Sensitive to মানে সংবেদনশীল। ¦ e ¦ @RU D 13
+117 ¦ en.prep ¦ I felt shame — his conduct. ¦ on ;; by ;; in ;; at ¦ d ¦ Shame at মানে লজ্জা পাওয়া। ¦ h ¦ @SUST A 10
+118 ¦ en.prep ¦ I am really sick — this kind of behaviour. ¦ for ;; to ;; on ;; of ¦ d ¦ Sick of মানে বিরক্ত। ¦ e ¦ @KU 13
+119 ¦ en.prep ¦ He likes to read — his spare time but mainly he likes to skim — newspapers. ¦ in, through ;; at, on ;; on, to ;; in, for ¦ a ¦ In one's spare time; skim through মানে চোখ বোলানো। ¦ m ¦ @SUST B 10
+120 ¦ en.prep ¦ Do you know the solution — the problem? ¦ of ;; for ;; to ;; in ¦ c ¦ Solution to। ¦ Pe ¦ @DU B 09
+121 ¦ en.prep ¦ There is no easy — to this problem. ¦ result ;; exit ;; release ;; solution ¦ d ¦ Solution to a problem। ¦ e ¦ @BU 12
+122 ¦ en.prep ¦ Fortune never smiles — the lazy. ¦ on ;; over ;; with ;; round ¦ a ¦ Smile on মানে প্রসন্ন হওয়া। ¦ m ¦ @DU C 10
+123 ¦ en.prep ¦ My brother specializes — Economics. ¦ in ;; at ;; with ;; on ¦ a ¦ Specialize in মানে বিশেষজ্ঞ হওয়া। ¦ e ¦ @CU C1 06
+124 ¦ en.prep ¦ We sprinkled parsley — the tomatoes. ¦ at ;; in ;; on ;; of ¦ c ¦ Sprinkle on মানে ছিটিয়ে দেওয়া। ¦ e ¦ @JNU C 14
+125 ¦ en.prep ¦ A happy smile spread — her face. ¦ at ;; over ;; to ;; in ¦ b ¦ Spread over মানে ছড়িয়ে পড়া। ¦ e ¦ @KU 11
+126 ¦ en.prep ¦ He stared — me. ¦ in ;; to ;; with ;; at ¦ d ¦ Stare at মানে একদৃষ্টে তাকানো। ¦ e ¦ @RU 08
+127 ¦ en.prep ¦ Students spent a lot of money — gifts when they were on a study tour. ¦ for ;; on ;; in ;; by ¦ b ¦ Spend money on। ¦ m ¦ @RU D 16
+128 ¦ en.prep ¦ The government has stepped — measures to curb swine flu. ¦ on ;; in ;; out ;; up ¦ d ¦ Step up মানে জোরদার করা। ¦ m ¦ @JU D 18
+129 ¦ en.prep ¦ The locket of the necklace is studded — costly stones. ¦ in ;; with ;; on ;; at ¦ b ¦ Studded with মানে খচিত। ¦ m ¦ @RU E 11
+130 ¦ en.prep ¦ He was not arrested because he was not subject — the same restrictions. ¦ to ;; for ;; at ;; of ¦ a ¦ Subject to মানে আওতাভুক্ত। ¦ m ¦ @RU B 13
+131 ¦ en.prep ¦ He succeeded — the examination. ¦ to pass ;; in passing ;; to pass in ;; by passing ¦ b ¦ Succeed in + verb-ing। ¦ Pm ¦ @JU C 11
+132 ¦ en.prep ¦ He is suffering — fever. ¦ about ;; in ;; from ;; on ¦ c ¦ Suffer from মানে রোগে ভোগা। ¦ e ¦ @DU 02
+133 ¦ en.prep ¦ The Taj Mahal is surrounded — a beautiful garden. ¦ by ;; into ;; to ;; beside ¦ a ¦ Surrounded by মানে ঘেরা। ¦ e ¦ @JNU C 10

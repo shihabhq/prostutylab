@@ -1,0 +1,89 @@
+@slug english-phrasal-verb-b
+@title ভর্তি পরীক্ষার Phrasal Verb (L–T)
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.idiom ¦ After a long recession the economic situation is looking —. ¦ out ;; over ;; into ;; up ¦ d ¦ Look up মানে উন্নতি হওয়া। ¦ m ¦ @CU E 14
+2 ¦ en.idiom ¦ You can always look — her address in the directory if you have forgotten it. ¦ up ;; at ;; into ;; in ¦ a ¦ Look up মানে বই বা তালিকায় খুঁজে বের করা। ¦ e ¦ @DU C 02
+3 ¦ en.idiom ¦ Look —! A truck is heading towards us. ¦ out ;; for ;; up ;; into ¦ a ¦ Look out মানে সাবধান। ¦ e ¦ @BRUR F 12
+4 ¦ en.idiom ¦ 'Look out' means: ¦ carry on ;; be careful ;; give up ;; get on ¦ b ¦ Look out মানে সতর্ক হওয়া। ¦ e ¦ @SUST B 13
+5 ¦ en.idiom ¦ 'Look after' means to: ¦ take care of ;; look at ;; follow ;; try again ¦ a ¦ Look after মানে দেখাশোনা করা। ¦ e ¦ @DU A 12
+6 ¦ en.idiom ¦ As the boy's father fell sick, he had to look — him. ¦ for ;; in ;; after ;; at ¦ c ¦ Look after মানে যত্ন নেওয়া। ¦ e ¦ @JNU 05
+7 ¦ en.idiom ¦ Find out the appropriate phrase for the word 'examine'. ¦ look to ;; look down ;; look over ;; look after ¦ c ¦ Look over মানে পরীক্ষা করে দেখা। ¦ m ¦ @RU 08
+8 ¦ en.idiom ¦ The university professors will — the answer scripts of the admission test. ¦ look at to ;; look in ;; look over ;; look for ¦ c ¦ Look over মানে খাতা দেখা। ¦ m ¦ @RU G 12
+9 ¦ en.idiom ¦ 'Never — the poor.' ¦ look at ;; look after ;; look down ;; look down upon ¦ d ¦ Look down upon মানে অবজ্ঞা করা। ¦ e ¦ @IU F 05
+10 ¦ en.idiom ¦ 'I am looking — a good job.' ¦ for ;; into ;; after ;; up ¦ a ¦ Look for মানে খোঁজা। ¦ e ¦ @MAT 05
+11 ¦ en.idiom ¦ If you do not know the meaning of a word, look it — in a dictionary. ¦ on ;; up ;; to ;; for ¦ b ¦ Look up মানে অভিধানে খোঁজা। ¦ Pe ¦ @BU 12
+12 ¦ en.idiom ¦ We look at a thing, but look — a matter. ¦ up ;; to ;; in ;; into ¦ d ¦ Look into মানে তদন্ত করা। ¦ m ¦ @KU 00
+13 ¦ en.idiom ¦ The police are looking — the case. ¦ after ;; on ;; up ;; into ¦ d ¦ Look into মানে তদন্ত করা। ¦ Pe ¦ @BCS 26
+14 ¦ en.idiom ¦ Please look — these papers. ¦ over ;; up ;; on ;; by ¦ a ¦ Look over মানে দেখে দেওয়া। ¦ m ¦ @IU G 13
+15 ¦ en.idiom ¦ The police will soon — the murder. ¦ look in ;; look upon ;; look for ;; look into ¦ d ¦ Look into মানে তদন্ত করা। ¦ e ¦ @CU A 06
+16 ¦ en.idiom ¦ He could not find his pen, so he started — it. ¦ looking for ;; looking after ;; looking at ;; looking about ¦ a ¦ Look for মানে খোঁজা। ¦ e ¦ @DU B 01
+17 ¦ en.idiom ¦ The phrase 'look up to' most probably means: ¦ revere ;; search ;; glance ;; find ¦ a ¦ Look up to মানে শ্রদ্ধা করা। ¦ Pm ¦ @DU D 08
+18 ¦ en.idiom ¦ A leader must be one whom the people can: ¦ look up ;; look down ;; look on ;; look up to ¦ d ¦ Look up to মানে শ্রদ্ধা করা। ¦ m ¦ @SUST 07
+19 ¦ en.idiom ¦ Which is correct? ¦ See the word in the dictionary. ;; Look up the word in the dictionary. ;; Find up the word in the dictionary. ;; Pick up the word in the dictionary. ¦ b ¦ অভিধানে খোঁজা: look up। ¦ e ¦ @IU 04
+20 ¦ en.idiom ¦ I could not — the meaning of the passage. ¦ make of ;; make in ;; make up ;; make out ¦ d ¦ Make out মানে বুঝতে পারা। ¦ Pe ¦ @JNU D 15
+21 ¦ en.idiom ¦ We need to do more to — the poor flood victims. ¦ reach out to ;; live up to ;; put up with ;; make up for ¦ a ¦ Reach out to মানে সাহায্যের হাত বাড়ানো। ¦ m ¦ @DU A 14
+22 ¦ en.idiom ¦ Have you ever had to — an excuse for arriving late? ¦ doing up ;; do up ;; made up ;; make up ¦ d ¦ Make up মানে বানিয়ে বলা; had to এর পরে মূল verb। ¦ m ¦ @BU 14
+23 ¦ en.idiom ¦ I did not make out what you meant. Here 'make out' means: ¦ misunderstand ;; understand ;; create ;; take some parts out of something ¦ b ¦ Make out মানে বোঝা। ¦ e ¦ @BSMRSTU 11
+24 ¦ en.idiom ¦ Most women make — their faces. ¦ at ;; on ;; into ;; up ¦ d ¦ Make up মানে সাজানো। ¦ e ¦ @RU F 13
+25 ¦ en.idiom ¦ The team is — eleven players. ¦ made from ;; made up of ;; made up ;; made ¦ b ¦ Made up of মানে সদস্য নিয়ে গঠিত। ¦ Pm ¦ @BCS 24
+26 ¦ en.idiom ¦ I made — my mind — go there. ¦ in, to ;; in, for ;; up, to ;; for, to ¦ c ¦ Make up one's mind মানে মনস্থির করা। ¦ e ¦ @JU C 11
+27 ¦ en.idiom ¦ I cannot make — what you are aiming at. ¦ up ;; out ;; on ;; for ¦ b ¦ Make out মানে বোঝা। ¦ e ¦ @DU A 02
+28 ¦ en.idiom ¦ I cannot quite — out what is written on the board. ¦ make ;; read to ;; get ;; carry ¦ a ¦ Make out মানে পড়তে বা বুঝতে পারা। ¦ m ¦ @DU B 06
+29 ¦ en.idiom ¦ I had to — the loss. ¦ made up ;; make up for ;; make out ;; make of for ¦ b ¦ Make up for মানে পুষিয়ে নেওয়া। ¦ m ¦ @CU B8 12
+30 ¦ en.idiom ¦ We requested the chairperson to — the meeting until tomorrow. ¦ hang up ;; do over ;; put off ;; take off ¦ c ¦ Put off মানে স্থগিত করা। ¦ e ¦ @BU 14
+31 ¦ en.idiom ¦ I don't know how you can — so much noise. ¦ put on ;; put up with ;; put away ;; put back ¦ b ¦ Put up with মানে সহ্য করা। ¦ e ¦ @CU B2 14
+32 ¦ en.idiom ¦ Never — till tomorrow what you can do today. ¦ put off ;; put down ;; put up with ;; put up ¦ a ¦ Put off মানে ফেলে রাখা। ¦ Pe ¦ @DU A 13
+33 ¦ en.idiom ¦ Don't put — until tomorrow what you can do today. ¦ down ;; up ;; out ;; off ¦ d ¦ Put off মানে স্থগিত রাখা। ¦ e ¦ @CU D 11
+34 ¦ en.idiom ¦ 'Put up with' means: ¦ be patient for ;; complain ;; tolerate ;; hate ¦ c ¦ Put up with মানে সহ্য করা। ¦ e ¦ @JNU D 11
+35 ¦ en.idiom ¦ 'It is too difficult to tolerate bad temper for long.' Which phrase best replaces 'tolerate'? ¦ cope up with ;; put up with ;; stand up for ;; pull on with ¦ b ¦ Put up with মানে সহ্য করা। ¦ m ¦ @BCS 13
+36 ¦ en.idiom ¦ While living in poverty, the poet had to — a great deal of sufferings. ¦ see through ;; put up with ;; pass by ;; fall back ¦ b ¦ Put up with মানে সহ্য করা। ¦ m ¦ @BCS 31
+37 ¦ en.idiom ¦ As a neophyte he had to put up with the inconveniences. 'Put up with' means: ¦ adapt ;; adopt ;; adept ;; endure ¦ d ¦ Endure মানে সহ্য করা। ¦ m ¦ @CU C 17
+38 ¦ en.idiom ¦ The employees requested their M.D. to — the scheduled meeting until tomorrow. ¦ put on ;; put off ;; put out ;; put down ¦ b ¦ Put off মানে পিছিয়ে দেওয়া। ¦ e ¦ @CU C 17
+39 ¦ en.idiom ¦ Can you put me — for the weekend? ¦ in ;; up ;; away ;; down ¦ b ¦ Put someone up মানে থাকার জায়গা দেওয়া। ¦ m ¦ @JU E 14
+40 ¦ en.idiom ¦ 'Put somebody up.' Choose the correct meaning. ¦ tolerate him or her ;; lock him or her up ;; move him or her ill ;; provide him or her with board and lodging ¦ d ¦ Put somebody up মানে থাকতে দেওয়া। ¦ m ¦ @DU A 04
+41 ¦ en.idiom ¦ Our friends will — for two nights. ¦ provide after ;; put us up ;; provide us in ;; put us in ¦ b ¦ Put us up মানে আমাদের থাকতে দেবে। ¦ m ¦ @DU C 12
+42 ¦ en.idiom ¦ When they had their first child, they put — a large sum for his education. ¦ on ;; into ;; aside ;; up ¦ c ¦ Put aside মানে আলাদা করে জমানো। ¦ Pm ¦ @BCS 28
+43 ¦ en.idiom ¦ You must get into the mosque after taking your shoes —. ¦ on ;; off ;; without ;; with ¦ b ¦ Take off মানে খোলা। ¦ e ¦ @JNU D 09
+44 ¦ en.idiom ¦ — your shoes before entering the mosque. ¦ Put out ;; Put off ;; Put away to ;; Put on ¦ b ¦ Put off মানে এখানে খুলে ফেলা। ¦ m ¦ @BCS 26
+45 ¦ en.idiom ¦ 'Put something off' means: ¦ tolerate something ;; throw something away ;; postpone a meeting or an engagement ;; hide something ¦ c ¦ Put off মানে স্থগিত করা। ¦ e ¦ @DU A 08
+46 ¦ en.idiom ¦ He has been — a car. ¦ run out by ;; run down to ;; run into of ;; run over by ¦ d ¦ Run over মানে গাড়িচাপা দেওয়া; passive এ by বসে। ¦ m ¦ @RU D 17
+47 ¦ en.idiom ¦ The bus — him and killed him. ¦ hit over ;; ran over ;; ran at ;; ran across ¦ b ¦ Run over মানে চাপা দেওয়া। ¦ e ¦ @RU D 15
+48 ¦ en.idiom ¦ 'I ran into my teacher at the wedding last night.' 'Ran into' means: ¦ met ;; talked to ;; avoided ;; showed respect to ¦ a ¦ Run into মানে হঠাৎ দেখা হওয়া। ¦ m ¦ @JNU B 14
+49 ¦ en.idiom ¦ You should not run — debt. ¦ on ;; into ;; after ;; for ¦ b ¦ Run into debt মানে ঋণে পড়া। ¦ e ¦ @DAT 99
+50 ¦ en.idiom ¦ I could not finish the test because I ran — time. ¦ behind ;; after ;; before ;; out of ¦ d ¦ Run out of মানে ফুরিয়ে যাওয়া। ¦ Pe ¦ @CU D 11
+51 ¦ en.idiom ¦ Choose the correct sentence. ¦ He ran for debt. ;; He ran at debt. ;; He ran from debt. ;; He ran into debt. ¦ d ¦ Run into debt। ¦ e ¦ @DU A 09
+52 ¦ en.idiom ¦ His sister finally — patience and lost her temper. ¦ ran into ;; ran over ;; ran away from ;; ran out of ¦ d ¦ Run out of patience মানে ধৈর্য হারানো। ¦ m ¦ @BU A 13
+53 ¦ en.idiom ¦ If the supplies run out, man may have to fall back on the horse. Here 'run out' means: ¦ consume extravagantly ;; be used up ;; uncontrolled supply ;; become careless in using ¦ b ¦ Run out মানে ফুরিয়ে যাওয়া। ¦ m ¦ @NSTU D 13
+54 ¦ en.idiom ¦ The judge — my objection. ¦ set forth to ;; set down ;; set in ;; set off ¦ b ¦ Set down মানে লিখে নেওয়া। ¦ h ¦ @KU 11
+55 ¦ en.idiom ¦ The winter has set — very early this year. ¦ out ;; off ;; up ;; in ¦ d ¦ ঋতু শুরু হওয়া: set in। ¦ Pm ¦ @JU A 13
+56 ¦ en.idiom ¦ We went to the airport to see her —. ¦ of ;; after ;; off ;; by ¦ c ¦ See off মানে বিদায় জানানো। ¦ e ¦ @CU B 08
+57 ¦ en.idiom ¦ Everybody stood — him. ¦ on ;; by ;; to ;; in ¦ b ¦ Stand by মানে পাশে দাঁড়ানো। ¦ e ¦ @RU 03
+58 ¦ en.idiom ¦ Your argument does not stand — reason. ¦ to ;; on ;; over ;; upon ¦ a ¦ Stand to reason মানে যুক্তিসংগত হওয়া। ¦ m ¦ @DU A 02
+59 ¦ en.idiom ¦ He — playing the guitar and became very keen on it. ¦ take up ;; took up ;; take on ;; take in ¦ b ¦ Take up মানে নতুন অভ্যাস শুরু করা; became থাকায় অতীত। ¦ m ¦ @RU D 15
+60 ¦ en.idiom ¦ Our teacher is going to move and another teacher will have to — our class. ¦ take up to ;; take over ;; take on to ;; take in ¦ b ¦ Take over মানে দায়িত্ব নেওয়া। ¦ m ¦ @RU D 15
+61 ¦ en.idiom ¦ He took her — a spy. ¦ with ;; like ;; for ;; about ¦ c ¦ Take for মানে মনে করা। ¦ m ¦ @BCS 29
+62 ¦ en.idiom ¦ — the dirty dishes. ¦ Take up to ;; Take out to ;; Take off ;; Take away ¦ d ¦ Take away মানে সরিয়ে নেওয়া। ¦ e ¦ @RU D 10
+63 ¦ en.idiom ¦ Shilu — her mother more than her father. ¦ takes after ;; goes after ;; looks after ;; calls after ¦ a ¦ Take after মানে দেখতে বা স্বভাবে মিল থাকা। ¦ Pe ¦ @IU B 11
+64 ¦ en.idiom ¦ The doctor asked me to — my shirt. ¦ put out ;; take out ;; take off ;; fall out ¦ c ¦ Take off মানে খোলা। ¦ e ¦ @CU C 09
+65 ¦ en.idiom ¦ When an aeroplane leaves the ground, it: ¦ takes off ;; lifts out ;; jumps off ;; flies by ¦ a ¦ Take off মানে উড্ডয়ন করা। ¦ e ¦ @IU 05
+66 ¦ en.idiom ¦ The new government took — last year. ¦ over ;; after ;; upon ;; on to ¦ a ¦ Take over মানে ক্ষমতা নেওয়া। ¦ e ¦ @DU C 17
+67 ¦ en.idiom ¦ When the commander had a fatal injury, the second-in-command — the controls. ¦ took over ;; took after ;; took down ;; took in ¦ a ¦ Take over মানে দায়িত্ব নেওয়া। ¦ m ¦ @IU B 11
+68 ¦ en.idiom ¦ She took me — the hand and led me — the dais. ¦ at, over ;; in, on ;; on, from ;; by, to ¦ d ¦ Take by the hand; lead to। ¦ m ¦ @DU B 11
+69 ¦ en.idiom ¦ The child was easily taken — by a cock and bull story told by his father. ¦ in ;; up ;; for ;; after ¦ a ¦ Take in মানে বোকা বানানো। ¦ h ¦ @BU 14
+70 ¦ en.idiom ¦ I had no idea that he was lying to me. I was completely —. ¦ taken over ;; taken after ;; taken down ;; taken in ¦ d ¦ Taken in মানে প্রতারিত। ¦ Pm ¦ @SUST A 11
+71 ¦ en.idiom ¦ What is the meaning of 'take over for'? ¦ substitute for ;; appear for ;; leisure ;; close ¦ a ¦ Take over for মানে কারও বদলি হওয়া। ¦ m ¦ @IU H 17
+72 ¦ en.idiom ¦ 'Put on your shoes.' Here the opposite phrasal verb is: ¦ put out ;; take off ;; put away ;; take away ¦ b ¦ Put on এর বিপরীত take off। ¦ e ¦ @PUST A1 16
+73 ¦ en.idiom ¦ I took — walking, hoping — lose some weight. ¦ to, at ;; for, to ;; in, to ;; to, to ¦ d ¦ Take to মানে অভ্যাস গড়া; hope to + verb। ¦ m ¦ @DU B 06
+74 ¦ en.idiom ¦ Which one is correct? ¦ Please take out of your shoes. ;; Please take off your shoes. ;; Please take of your shoes. ;; Please take into your shoes. ¦ b ¦ জুতা খোলা: take off। ¦ e ¦ @RU 04
+75 ¦ en.idiom ¦ 'The English took them for Egyptians' means: ¦ The English considered them to be Egyptians. ;; The English took them to Egyptians. ;; The English were taken in by the Egyptians. ;; The English brought them as far as Egypt. ¦ a ¦ Take for মানে মনে করা। ¦ m ¦ @BCS 21
+76 ¦ en.idiom ¦ Don't worry, we'll have to wait a little longer because I am sure he'll — soon. ¦ turn up ;; turn in ;; turn into ;; turn down ¦ a ¦ Turn up মানে এসে পৌঁছানো। ¦ e ¦ @BSMRSTU F 15
+77 ¦ en.idiom ¦ Turn — the oven, I want to bake a pizza. ¦ out ;; on ;; up to ;; down ¦ b ¦ Turn on মানে চালু করা। ¦ e ¦ @JNU C 13
+78 ¦ en.idiom ¦ 'She applied for a promotion twice, but she was turned — both times' means she was rejected both times when the gap is filled by: ¦ down ;; over ;; out ;; after ¦ a ¦ Turn down মানে প্রত্যাখ্যান করা। ¦ m ¦ @JU D4 14
+79 ¦ en.idiom ¦ The captain left the boat because it —. ¦ turned down ;; turned up ;; turned over ;; turned bottom ¦ c ¦ Turn over মানে উল্টে যাওয়া। ¦ Pm ¦ @BCS 23
+80 ¦ en.idiom ¦ You may turn — the page and begin. ¦ at ;; on ;; over ;; in ¦ c ¦ Turn over the page মানে পাতা ওল্টানো। ¦ e ¦ @JNU C 07
+81 ¦ en.idiom ¦ He turned — today when we thought he had died. ¦ in ;; off ;; up ;; for ¦ c ¦ Turn up মানে হাজির হওয়া। ¦ e ¦ @JU 10
+82 ¦ en.idiom ¦ I need to find some chemical that will — the weeds in the garden. ¦ keep off from ;; keep out of ;; keep down ;; keep on ¦ c ¦ Keep down মানে বাড়তে না দেওয়া। ¦ h ¦ @CU D 17
+83 ¦ en.idiom ¦ 'Keep on walking until you reach your destination.' 'Keep on' means: ¦ turn the light ;; endure ;; continue ;; keep your clothes ¦ c ¦ Keep on মানে চালিয়ে যাওয়া। ¦ e ¦ @JU E 17
+84 ¦ en.idiom ¦ Instead of 'conceal' we can say: ¦ keep back ;; keep out ;; keep on ;; keep with ¦ a ¦ Keep back মানে গোপন রাখা। ¦ m ¦ @RU 10

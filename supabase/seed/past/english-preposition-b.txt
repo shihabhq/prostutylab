@@ -1,0 +1,90 @@
+@slug english-preposition-b
+@title ভর্তি পরীক্ষার Appropriate Preposition (C–H)
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.prep ¦ My friend is crazy — films. ¦ with ;; on ;; about ;; by ¦ c ¦ Crazy about মানে ভীষণ আগ্রহী। ¦ e ¦ @JNU C 08
+2 ¦ en.prep ¦ Munir does not crave — money. ¦ for ;; about ;; over ;; to ¦ a ¦ Crave for মানে আকুলভাবে চাওয়া। ¦ e ¦ @RU 03
+3 ¦ en.prep ¦ Credit Tk 5000 — my account. ¦ in ;; against ;; with ;; to ¦ d ¦ Credit an amount to an account। ¦ Pm ¦ @BCS 36
+4 ¦ en.prep ¦ Don't cry — anything without knowing its pros and cons. ¦ out ;; down ;; up ;; at ¦ b ¦ Cry down মানে নিন্দা করা। ¦ h ¦ @RU 05
+5 ¦ en.prep ¦ It is no use crying — the spilt milk. ¦ for ;; over ;; at ;; with ¦ b ¦ Cry over spilt milk মানে যা গেছে তা নিয়ে আক্ষেপ। ¦ e ¦ @IU B 14
+6 ¦ en.prep ¦ There is no cure — AIDS. ¦ to ;; of ;; on ;; for ¦ d ¦ Cure noun হলে for, verb হলে of। ¦ m ¦ @RU 08
+7 ¦ en.prep ¦ Rony has been cured — her disease. ¦ of ;; with ;; to ;; at ¦ a ¦ Cured of মানে আরোগ্য লাভ। ¦ m ¦ @KU 11
+8 ¦ en.prep ¦ The accident was my fault, so I had to pay for the damage — the other car. ¦ on ;; at ;; for ;; to ¦ d ¦ Damage to মানে কোনো কিছুর ক্ষতি। ¦ Pm ¦ @IU G 17
+9 ¦ en.prep ¦ The company deals — computer software. ¦ with ;; in ;; of ;; on ¦ b ¦ Deal in মানে কোনো পণ্যের ব্যবসা করা। ¦ e ¦ @BSMRSTU B 11
+10 ¦ en.prep ¦ He does not know how to deal — a gentleman. ¦ to ;; in ;; with ;; for ¦ c ¦ Deal with মানে ব্যবহার করা বা সামলানো। ¦ e ¦ @HSTU B 12
+11 ¦ en.prep ¦ He has dealt — the problem nicely. ¦ to ;; in ;; with ;; on ¦ c ¦ Deal with মানে সমাধান করা। ¦ e ¦ @DU B 04
+12 ¦ en.prep ¦ Selfie culture is a demonstration — modern superficiality. ¦ for ;; in ;; of ;; by ¦ c ¦ Demonstration of মানে কোনো কিছুর প্রকাশ। ¦ m ¦ @PUST C 15
+13 ¦ en.prep ¦ The train to Rajshahi departed — the platform. ¦ to ;; with ;; of ;; from ¦ d ¦ Depart from মানে ছেড়ে যাওয়া। ¦ e ¦ @DU D 15
+14 ¦ en.prep ¦ This is a plain departure — the established norm. ¦ from ;; at ;; on ;; after ¦ a ¦ Departure from মানে বিচ্যুতি। ¦ m ¦ @RU B 13
+15 ¦ en.prep ¦ The correct preposition after 'deprive' is: ¦ from ;; of ;; to ;; for ¦ b ¦ Deprive someone of something। ¦ e ¦ @RU E 18
+16 ¦ en.prep ¦ Teaching can be a tough job, particularly when you have to — aggressive and unruly students. ¦ cope on ;; deal with ;; handle to ;; work out ¦ b ¦ Deal with মানে সামলানো। Cope এর পরে with বসে। ¦ m ¦ @DU A 14
+17 ¦ en.prep ¦ It is derogatory — my position. ¦ at ;; with ;; to ;; of ¦ c ¦ Derogatory to মানে মর্যাদাহানিকর। ¦ m ¦ @RU 04
+18 ¦ en.prep ¦ Armed thieves descended — the harmless travellers. ¦ on ;; in ;; at ;; into ¦ a ¦ Descend on মানে হঠাৎ আক্রমণ করা। ¦ h ¦ @DU A 07
+19 ¦ en.prep ¦ The excitement is difficult to describe — the people who were not present. ¦ into ;; to ;; for ;; about ¦ b ¦ Describe to someone। ¦ m ¦ @RU B 14
+20 ¦ en.prep ¦ The students became detached — library work. ¦ in ;; from ;; with ;; at ¦ b ¦ Detached from মানে বিচ্ছিন্ন। ¦ e ¦ @RU 04
+21 ¦ en.prep ¦ Any deviation — the code of conduct will be punished. ¦ by ;; of ;; from ;; with ¦ c ¦ Deviation from মানে বিচ্যুতি। ¦ e ¦ @RU 06
+22 ¦ en.prep ¦ I cannot deviate — truth. ¦ for ;; from ;; on ;; to ¦ b ¦ Deviate from মানে সরে যাওয়া। ¦ e ¦ @IU G 12
+23 ¦ en.prep ¦ He is devoid — any logical argument. ¦ from ;; in ;; of ;; at ¦ c ¦ Devoid of মানে বর্জিত। ¦ m ¦ @SUST A 10
+24 ¦ en.prep ¦ Students should learn in an environment — pressure and with the freedom to choose what they want to learn. ¦ soaked in ;; deprived of ;; devoid of ;; regardless of ¦ c ¦ Devoid of pressure মানে চাপহীন। Deprived of ভালো কিছু থেকে বঞ্চিত বোঝায়। ¦ h ¦ @DU A 14
+25 ¦ en.prep ¦ He devotes much of his time — reading. ¦ in ;; of ;; about ;; to ¦ d ¦ Devote to মানে নিয়োজিত করা। ¦ e ¦ @RU C1 18
+26 ¦ en.prep ¦ Every man differs — opinion — each other. ¦ from, in ;; in, of ;; in, from ;; in, to ¦ c ¦ Differ in বিষয়, from কারও থেকে। ¦ m ¦ @CU G 12
+27 ¦ en.prep ¦ Then I differ — you in politics. ¦ in ;; to ;; by ;; with ¦ d ¦ কারও সাথে মতের অমিল: differ with। ¦ m ¦ @RU 07
+28 ¦ en.prep ¦ Did you have any difficulty — a visa? ¦ get ;; in getting ;; to have got ;; having to got ¦ b ¦ Difficulty in + verb-ing। ¦ Pm ¦ @CU E 12
+29 ¦ en.prep ¦ Jamal is not different — Kamal. ¦ from ;; with ;; in ;; on ¦ a ¦ Different from। ¦ e ¦ @DU D 09
+30 ¦ en.prep ¦ We must discourage people — throwing trash in public places. ¦ for ;; from ;; to ;; into ¦ b ¦ Discourage from + verb-ing। ¦ m ¦ @DU B 15
+31 ¦ en.prep ¦ Scientists announced this week the discovery — a new organism. ¦ about ;; around ;; of ;; for ¦ c ¦ Discovery of। ¦ e ¦ @BU A 14
+32 ¦ en.prep ¦ These slums are a disgrace — the civic authorities. ¦ to ;; on ;; for ;; by ¦ a ¦ Disgrace to মানে কারও জন্য কলঙ্ক। ¦ m ¦ @JU C2 15
+33 ¦ en.prep ¦ The master dispensed — the services of his servant. ¦ for ;; with ;; of ;; in ¦ b ¦ Dispense with মানে বাদ দেওয়া। ¦ m ¦ @CU B7 14
+34 ¦ en.prep ¦ It is important to distinguish — right and wrong. ¦ from ;; by ;; for ;; between ¦ d ¦ দুটির মধ্যে পার্থক্য: distinguish between। ¦ e ¦ @COU A 07
+35 ¦ en.prep ¦ The young man was enamoured — this beguiling woman. ¦ of ;; over ;; at ;; by ¦ a ¦ Enamoured of মানে প্রেমে মুগ্ধ। ¦ h ¦ @IU C 15
+36 ¦ en.prep ¦ Vice must end — misery. ¦ in ;; with ;; at ;; on ¦ a ¦ End in মানে পরিণতি হওয়া। ¦ m ¦ @IU B 14
+37 ¦ en.prep ¦ The match ended — a draw. ¦ in ;; with ;; at ;; over ¦ a ¦ End in a draw। ¦ e ¦ @CU B 08
+38 ¦ en.prep ¦ He is endowed — talents. ¦ with ;; over ;; of ;; on ¦ a ¦ Endowed with মানে গুণের অধিকারী। ¦ m ¦ @RU D 13
+39 ¦ en.prep ¦ The girl is engaged — my brother. ¦ with ;; by ;; at ;; to ¦ d ¦ বাগদান হলে engaged to, কাজে ব্যস্ত হলে engaged in। ¦ Pm ¦ @RU 08
+40 ¦ en.prep ¦ He has eminence — painting. ¦ on ;; at ;; in ;; for ¦ c ¦ কোনো ক্ষেত্রে খ্যাতি: eminence in। ¦ m ¦ @BRUR A 16
+41 ¦ en.prep ¦ The two countries entered — an agreement to increase bilateral trade. ¦ into ;; upon ;; in ;; no preposition ¦ a ¦ চুক্তিতে আসা: enter into। ঘরে ঢোকা বোঝালে preposition বসে না। ¦ Pm ¦ @RU D 15
+42 ¦ en.prep ¦ The children were entrusted — the care of their uncle. ¦ with ;; for ;; at ;; to ¦ d ¦ যার কাছে অর্পণ করা হয় তার আগে to। ¦ h ¦ @BCS 24
+43 ¦ en.prep ¦ Government has been entrusted — elected politicians. ¦ with ;; at ;; for ;; to ¦ d ¦ Entrusted to যার হাতে দেওয়া হয়েছে। ¦ h ¦ @BCS 22
+44 ¦ en.prep ¦ He has been entrusted — new responsibilities. ¦ for ;; with ;; to ;; at ¦ b ¦ যাকে দায়িত্ব দেওয়া হয় সে subject হলে entrusted with। ¦ Ph ¦ @DU D 06
+45 ¦ en.prep ¦ I am equal — rank — you. ¦ with, in ;; in, with ;; of, to ;; at, by ¦ b ¦ Equal in rank, with ব্যক্তি। ¦ m ¦ @IU B 07
+46 ¦ en.prep ¦ He was equal — the task. ¦ of ;; for ;; to ;; with ¦ c ¦ Equal to a task মানে কাজটির যোগ্য। ¦ m ¦ @RU 09
+47 ¦ en.prep ¦ Do not be envious — anyone's success. ¦ of ;; about ;; in ;; on ¦ a ¦ Envious of মানে ঈর্ষান্বিত। ¦ e ¦ @BRUR A 15
+48 ¦ en.prep ¦ Education is essential — democracy. ¦ over ;; to ;; with ;; about ¦ b ¦ Essential to মানে অপরিহার্য। ¦ e ¦ @IU 06
+49 ¦ en.prep ¦ There is still no way to wholly escape — the effects on the layers of gases enveloping the earth. ¦ in ;; of ;; from ;; at ¦ c ¦ Escape from মানে রেহাই পাওয়া। ¦ m ¦ @DU A 14
+50 ¦ en.prep ¦ The boy excels — painting. ¦ on ;; in ;; for ;; to ¦ b ¦ Excel in মানে পারদর্শী হওয়া। ¦ e ¦ @JU 12
+51 ¦ en.prep ¦ The place was quiet except — the chattering of a few birds. ¦ for ;; about ;; at ;; with ¦ a ¦ পুরো বক্তব্যের ব্যতিক্রম বোঝালে except for। ¦ m ¦ @CU E 04
+52 ¦ en.prep ¦ This is an exception — the rule. ¦ of ;; for ;; to ;; at ¦ c ¦ Exception to the rule। ¦ m ¦ @RU D 18
+53 ¦ en.prep ¦ The committee decided — make — exception — him. ¦ to, the, with ;; to, an, for ;; an, no, to ;; one, no, to ¦ b ¦ Decide to + verb; make an exception for। ¦ m ¦ @JNU D 10
+54 ¦ en.prep ¦ The king was exiled — the land. ¦ to ;; from ;; under ;; by ¦ b ¦ Exiled from মানে নির্বাসিত। ¦ m ¦ @HSTU C 11
+55 ¦ en.prep ¦ Can I exchange my dollars — pounds? ¦ by ;; from ;; for ;; in ¦ c ¦ Exchange one thing for another। ¦ e ¦ @BRUR E 14
+56 ¦ en.prep ¦ The government has extended a warm welcome — the visiting delegation. ¦ to ;; for ;; with ;; among ¦ a ¦ Extend a welcome to। ¦ m ¦ @DU C 11
+57 ¦ en.prep ¦ He exulted — me in my misfortune. ¦ with ;; for ;; over ;; of ¦ c ¦ কারও দুর্ভাগ্যে উল্লাস: exult over। ¦ h ¦ @MBSTU D 16
+58 ¦ en.prep ¦ The old man fell — a deep sleep. ¦ into ;; on ;; at ;; under ¦ a ¦ Fall into মানে কোনো অবস্থায় পড়া। ¦ e ¦ @RU 07
+59 ¦ en.prep ¦ He failed — English last year. ¦ with ;; in ;; to ;; of ¦ b ¦ বিষয়ে ফেল করলে fail in। ¦ e ¦ @RU 05
+60 ¦ en.prep ¦ Almost everyone fails — on the first try. ¦ in passing his driver's test ;; to his driver's test ;; to have passed his driver's test ;; passing his driver's test ¦ a ¦ Fail in + verb-ing, অথবা fail to + verb। ¦ m ¦ @BCS 18
+61 ¦ en.prep ¦ I think he is familiar — this. ¦ to ;; for ;; of ;; with ¦ d ¦ কোনো বিষয় জানলে familiar with, কারও কাছে পরিচিত হলে familiar to। ¦ Pm ¦ @DU C 18
+62 ¦ en.prep ¦ He fantasized — winning the lottery. ¦ about ;; for ;; in ;; with ¦ a ¦ Fantasize about মানে কল্পনা করা। ¦ m ¦ @BCS 21
+63 ¦ en.prep ¦ Will you favour us — an interview? ¦ in ;; of ;; for ;; with ¦ d ¦ Favour someone with something। ¦ h ¦ @RU 08
+64 ¦ en.prep ¦ If you want to join our club, you have to — a form and send it to the secretary. ¦ filled up ;; fill out ;; fill to ;; fill over ¦ b ¦ Fill out a form মানে ফরম পূরণ করা। ¦ m ¦ @CU C 17
+65 ¦ en.prep ¦ They gave me a form and told me to —. ¦ fill on ;; fill in it ;; fill on it ;; fill it in ¦ d ¦ Phrasal verb এর object pronoun হলে মাঝখানে বসে। ¦ Ph ¦ @DU B 07
+66 ¦ en.prep ¦ The Karnaphuli flows — the Bay of Bengal. ¦ onto ;; at ;; in ;; into ¦ d ¦ নদী সাগরে মিশলে flow into। ¦ e ¦ @BU B 12
+67 ¦ en.prep ¦ We are fond — taking different kinds of food. ¦ for ;; of ;; being ;; in ¦ b ¦ Fond of মানে অনুরাগী। ¦ e ¦ @IU 10
+68 ¦ en.prep ¦ The epic focuses — heroic deeds associated with war. ¦ along ;; to ;; on ;; at ¦ c ¦ Focus on মানে কেন্দ্রীভূত হওয়া। ¦ e ¦ @BSMRSTU F 14
+69 ¦ en.prep ¦ She has great fondness — classical music. ¦ of ;; for ;; in ;; over ¦ b ¦ Fond of, কিন্তু fondness for। ¦ Pm ¦ @JNU B 10
+70 ¦ en.prep ¦ I would frown — that sort of snobbish attitude. ¦ against ;; upon ;; down ;; with ¦ b ¦ Frown upon মানে অপছন্দ করা। ¦ m ¦ @DU B 03
+71 ¦ en.prep ¦ She is gifted — common sense. ¦ in ;; by ;; with ;; over ¦ c ¦ Gifted with মানে সহজাত গুণ থাকা। ¦ e ¦ @JU I 17
+72 ¦ en.prep ¦ The car skidded off the road and went — a tree. ¦ into ;; at ;; for ;; of ¦ a ¦ Go into মানে ধাক্কা খাওয়া। ¦ m ¦ @RU 09
+73 ¦ en.prep ¦ Let's go back — making noodles. ¦ to ;; about ;; at ;; one ¦ a ¦ Go back to + verb-ing। ¦ m ¦ @RU B 13
+74 ¦ en.prep ¦ She is very good — cooking. ¦ in ;; on ;; of ;; at ¦ d ¦ Good at মানে দক্ষ। ¦ Pe ¦ @CU A 12
+75 ¦ en.prep ¦ Be happy — what you have. ¦ within ;; off ;; which ;; with ¦ d ¦ Happy with মানে সন্তুষ্ট। ¦ e ¦ @RU 06
+76 ¦ en.prep ¦ Priya was surprised — the result and happy — it. ¦ by, with ;; out, in ;; with, by ;; in, out ¦ a ¦ Surprised by (at), happy with। ¦ m ¦ @KU 11
+77 ¦ en.prep ¦ One should not hanker — fame. ¦ of ;; on ;; over ;; after ¦ d ¦ Hanker after মানে লালায়িত হওয়া। ¦ m ¦ @RU A2 18
+78 ¦ en.prep ¦ I am grateful — you — your kindness. ¦ of, about ;; towards, over ;; to, for ;; at, from ¦ c ¦ Grateful to ব্যক্তি, for কারণ। ¦ Pe ¦ @JNU A 09
+79 ¦ en.prep ¦ The postman handed — the letter. ¦ at ;; of ;; to ;; over ¦ d ¦ Hand over মানে হস্তান্তর করা। ¦ e ¦ @HSTU B 11
+80 ¦ en.prep ¦ After stopping at Dubai, the ship — Taiwan. ¦ made to ;; passed up ;; went over ;; headed for ¦ d ¦ Head for মানে কোনো দিকে রওনা হওয়া। ¦ m ¦ @BU A 15
+81 ¦ en.prep ¦ Let us hope — the best. ¦ for ;; to ;; of ;; by ¦ a ¦ Hope for। ¦ e ¦ @RU 13
+82 ¦ en.prep ¦ I am hopeful — winning. ¦ on ;; of ;; to ;; in ¦ b ¦ Hope for, কিন্তু hopeful of। ¦ m ¦ @JU G 13
+83 ¦ en.prep ¦ My aunt is hospitable — all. ¦ to ;; in ;; for ;; off ¦ a ¦ Hospitable to মানে অতিথিপরায়ণ। ¦ e ¦ @COU B 16
+84 ¦ en.prep ¦ Nature is sometimes hostile — us. ¦ on ;; to ;; upon ;; above ¦ b ¦ Hostile to মানে বৈরী। ¦ e ¦ @MBSTU C 16
+85 ¦ en.prep ¦ The man who is hungry — money and honour may prove an antisocial element. ¦ upon ;; from ;; for ;; by ¦ c ¦ Hungry for মানে লোভী। ¦ m ¦ @RU B 16
