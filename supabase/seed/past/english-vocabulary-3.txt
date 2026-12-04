@@ -1,0 +1,64 @@
+@slug english-vocabulary-3
+@title ভর্তি পরীক্ষার Synonym ও Antonym (চবি ও জাবি)
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.syn ¦ The word closest in meaning to 'consequence' is: ¦ indifference ;; cause ;; impulse ;; outcome ¦ d ¦ Consequence মানে ফলাফল। ¦ e ¦ @CU B 21
+2 ¦ en.syn ¦ The word 'legacy' means most nearly the same as: ¦ legend ;; bequest ;; prize ;; debt ¦ b ¦ দুটিই উত্তরাধিকারসূত্রে রেখে যাওয়া সম্পদ বোঝায়। ¦ m ¦ @CU B 21
+3 ¦ en.syn ¦ Quite a few countries are reluctant to extradite the criminals to Bangladesh. Here 'extradite' means: ¦ to send back ;; to punish ;; to detain ;; to welcome ¦ a ¦ Extradite মানে আসামিকে বিচারের জন্য অন্য দেশে হস্তান্তর করা। ¦ m ¦ @CU D 21
+4 ¦ en.syn ¦ The word 'altruistic' is closest in meaning to: ¦ benevolent ;; selfish ;; imaginary ;; austere ¦ a ¦ Altruistic মানে পরোপকারী। ¦ m ¦ @CU B 21
+5 ¦ en.syn ¦ The word 'brittle' is closest in meaning to: ¦ cruel ;; fragile ;; strong ;; strange ¦ b ¦ দুটিই ভঙ্গুর। ¦ e ¦ @CU B 21
+6 ¦ en.syn ¦ The word 'foresaw' is nearest in meaning to: ¦ prevailed ;; prevented ;; postponed ;; predicted ¦ d ¦ Foresee মানে আগে থেকে বুঝতে পারা। ¦ e ¦ @CU B 21
+7 ¦ en.syn ¦ The children were frolicking in the park. 'Frolicking' means: ¦ gloating ;; sulking ;; quarrelling ;; running playfully ¦ d ¦ Frolic মানে আনন্দে ছোটাছুটি করা। ¦ m ¦ @CU C 21
+8 ¦ en.syn ¦ The word 'carcinogenic' means most nearly the same as: ¦ trouble-making ;; colour-retaining ;; cancer-causing ;; cancer-fighting ¦ c ¦ Carcinogenic মানে ক্যান্সার সৃষ্টিকারী। ¦ Pm ¦ @CU C 21
+9 ¦ en.syn ¦ As a result of the accident, the police revoked his driver's licence. 'Revoked' means: ¦ reconsidered ;; renewed ;; cancelled ;; investigated ¦ c ¦ Revoke মানে বাতিল করা। ¦ m ¦ @CU C 21
+10 ¦ en.syn ¦ He made one or two furtive phone calls. 'Furtive' means: ¦ open ;; secretive ;; loud ;; honest ¦ b ¦ Furtive মানে গোপন, চোরা। ¦ m ¦ @CU C 21
+11 ¦ en.syn ¦ Most students abhor lengthy exams at the end of the year. 'Abhor' means: ¦ regret ;; nullify ;; love ;; detest ¦ d ¦ Abhor ও detest মানে তীব্রভাবে অপছন্দ করা। ¦ m ¦ @CU C 21
+12 ¦ en.syn ¦ Scott seized the opportunity to present his proposal to the director. 'Seized' means: ¦ realized ;; grasped ;; rendered ;; delivered ¦ b ¦ Seize the opportunity মানে সুযোগ লুফে নেওয়া। ¦ e ¦ @CU C 21
+13 ¦ en.syn ¦ It is imperative that they arrive on time for the lecture. 'Imperative' means: ¦ necessary ;; suggested ;; hoped ;; delayed ¦ a ¦ Imperative মানে অত্যাবশ্যক। ¦ m ¦ @CU C 21
+14 ¦ en.syn ¦ We need to streamline the archiving process, for too many files are getting lost. 'Streamline' means: ¦ to complicate the process ;; to simplify the process ;; to stop the process ;; to hide the process ¦ b ¦ Streamline মানে সহজ ও কার্যকর করা। ¦ m ¦ @CU C 21
+15 ¦ en.syn ¦ All members of the association adhere to a strict code of practice. 'Adhere to' means: ¦ disobey ;; follow ;; neglect ;; adore ¦ b ¦ Adhere to মানে মেনে চলা। ¦ e ¦ @CU C 21
+16 ¦ en.syn ¦ The synonym of 'dearth' is: ¦ scarcity ;; abundance ;; death ;; mediocrity ¦ a ¦ Dearth মানে অভাব, ঘাটতি। ¦ m ¦ @CU D 21
+17 ¦ en.syn ¦ The opposite meaning of 'volatile' is: ¦ restless ;; probable ;; unstable ;; stable ¦ d ¦ Volatile অস্থির, stable স্থির। ¦ e ¦ @CU D 21
+18 ¦ en.syn ¦ The synonym of 'pamphlet' is: ¦ opening ;; censor ;; poster ;; brochure ¦ d ¦ Pamphlet ও brochure দুটিই ছোট পুস্তিকা। ¦ e ¦ @CU A 20
+19 ¦ en.syn ¦ The word 'contagious' is closest in meaning to: ¦ continuous ;; fatal ;; visible ;; transmissible ¦ d ¦ Contagious মানে ছোঁয়াচে। ¦ e ¦ @CU B 20
+20 ¦ en.syn ¦ In certain types of quartz, bands of colour form an irregular pattern. Here 'bands' means: ¦ shades ;; grains ;; drops ;; stripes ¦ d ¦ Band মানে ডোরা। ¦ m ¦ @CU B 19
+21 ¦ en.syn ¦ The synonym of 'arduous' is: ¦ easy ;; laborious ;; simple ;; straight ¦ b ¦ Arduous মানে কষ্টসাধ্য। ¦ m ¦ @CU B 19
+22 ¦ en.syn ¦ The antonym of 'feasible' is: ¦ constant ;; possible ;; impractical ;; convenient ¦ c ¦ Feasible মানে বাস্তবায়নযোগ্য। ¦ m ¦ @CU D 19
+23 ¦ en.syn ¦ 'Hibernation' is close in meaning to: ¦ activity ;; migration ;; liveliness ;; dormancy ¦ d ¦ Hibernation শীতনিদ্রা, dormancy সুপ্তাবস্থা। ¦ m ¦ @CU A 18
+24 ¦ en.syn ¦ The word 'indigenous' means: ¦ alien ;; foreign ;; exotic ;; native ¦ d ¦ Indigenous মানে স্থানীয়, আদিবাসী। ¦ e ¦ @CU A 18
+25 ¦ en.syn ¦ The antonym of 'opaque' is: ¦ obscure ;; dark ;; hazy ;; transparent ¦ d ¦ Opaque অস্বচ্ছ, transparent স্বচ্ছ। ¦ e ¦ @CU A 17
+26 ¦ en.syn ¦ Preposterous means: ¦ absurd ;; wonderful ;; dedicated ;; scientific ¦ a ¦ Preposterous মানে হাস্যকর রকম অযৌক্তিক। ¦ h ¦ @CU 16
+27 ¦ en.syn ¦ The word 'flagrant' is similar to: ¦ fragrant ;; glaring ;; pleasant ;; vibrant ¦ b ¦ Flagrant মানে প্রকাশ্য ও জাজ্বল্যমান (অন্যায়)। Fragrant সুগন্ধি। ¦ h ¦ @JU E 21
+28 ¦ en.syn ¦ The word 'grumble' is similar to: ¦ to complain ;; to fight ;; to praise ;; to cheer ¦ a ¦ Grumble মানে বিড়বিড় করে অভিযোগ করা। ¦ e ¦ @JU E 21
+29 ¦ en.syn ¦ The word 'quiescent' is opposite to: ¦ weak ;; active ;; unconcerned ;; dormant ¦ b ¦ Quiescent মানে নিষ্ক্রিয়, শান্ত। ¦ h ¦ @JU E 21
+30 ¦ en.syn ¦ The word 'approbate' is opposite to: ¦ ingratitude ;; approve ;; condemn ;; master ¦ c ¦ Approbate অনুমোদন করা, condemn নিন্দা করা। ¦ h ¦ @JU E 21
+31 ¦ en.syn ¦ Select the word that most nearly means 'proffer'. ¦ predict ;; tender ;; refuse ;; profit ¦ b ¦ Proffer ও tender (verb) মানে পেশ করা। ¦ h ¦ @JU B 20
+32 ¦ en.syn ¦ The most nearly opposite word of 'banal' is: ¦ sincere ;; wealthy ;; trustworthy ;; extraordinary ¦ d ¦ Banal মানে গতানুগতিক, মামুলি। ¦ m ¦ @JU B 20
+33 ¦ en.syn ¦ The antonym of the word 'delicate' is: ¦ subtle ;; fragile ;; weak ;; strong ¦ d ¦ Delicate নাজুক, strong শক্ত। ¦ e ¦ @JU C 20
+34 ¦ en.syn ¦ The antonym of 'harbinger' is: ¦ herald ;; educator ;; messenger ;; follower ¦ d ¦ Harbinger মানে অগ্রদূত। ¦ h ¦ @JU E 19
+35 ¦ en.syn ¦ The antonym of 'equivocal' is: ¦ universal ;; mistaken ;; quaint ;; clear ¦ d ¦ Equivocal মানে দ্ব্যর্থক। ¦ m ¦ @JU E 19
+36 ¦ en.syn ¦ The synonym of 'baleful' is: ¦ joyful ;; accusing ;; sinister ;; helpful ¦ c ¦ Baleful মানে অশুভ, ভয়ংকর। ¦ h ¦ @JU E 19
+37 ¦ en.syn ¦ The word 'counterfeit' (verb) means: ¦ replicate fraudulently ;; draw a blueprint ;; prove genuine ;; move in the opposite direction ¦ a ¦ Counterfeit মানে জাল করা। ¦ m ¦ @JU C 19
+38 ¦ en.syn ¦ Which of the following is the antonym of 'boisterous'? ¦ calm ;; bright ;; cheerful ;; noisy ¦ a ¦ Boisterous মানে হৈচৈপূর্ণ। ¦ m ¦ @JU C 19
+39 ¦ en.syn ¦ The synonym of 'habitual' is: ¦ inveterate ;; occasional ;; diatribe ;; odious ¦ a ¦ Inveterate মানে দীর্ঘদিনের অভ্যাসে বদ্ধমূল। ¦ h ¦ @JU H 18
+40 ¦ en.syn ¦ What is the meaning of the word 'adept'? ¦ careful ;; proficient ;; awkward ;; adjustable ¦ b ¦ Adept মানে দক্ষ। Adapt এর সাথে গুলিয়ো না। ¦ Pm ¦ @JU H 18
+41 ¦ en.syn ¦ The antonym of the word 'anomaly' is: ¦ advance ;; norm ;; exception ;; abnormality ¦ b ¦ Anomaly ব্যতিক্রম, norm স্বাভাবিক নিয়ম। ¦ m ¦ @JU H 18
+42 ¦ en.syn ¦ Choose the word most nearly opposite in meaning to 'debonair'. ¦ awkward ;; windy ;; balmy ;; charming ¦ a ¦ Debonair মানে মার্জিত ও আকর্ষণীয়। ¦ h ¦ @JU 18
+43 ¦ en.syn ¦ The antonym of 'repel' is: ¦ attend ;; concentrate ;; continue ;; attract ¦ d ¦ Repel দূরে ঠেলা, attract টানা। ¦ e ¦ @JU G 18
+44 ¦ en.syn ¦ The antonym of 'enervate' is: ¦ weaken ;; arrange ;; agree ;; strengthen ¦ d ¦ Enervate মানে দুর্বল করা। Energize এর মতো শোনালেও অর্থ উল্টো। ¦ h ¦ @JU G 18
+45 ¦ en.syn ¦ The synonym of 'monetary' is: ¦ fiscal ;; boring ;; fascinating ;; stationary ¦ a ¦ দুটিই অর্থসংক্রান্ত। ¦ m ¦ @JU G 18
+46 ¦ en.syn ¦ The synonym of 'nascent' is: ¦ ignorant ;; loyal ;; incipient ;; unnamed ¦ c ¦ দুটিই সবে শুরু হয়েছে এমন। ¦ h ¦ @JU G 18
+47 ¦ en.syn ¦ The synonym of 'construe' is: ¦ erect ;; build ;; interpret ;; reserve ¦ c ¦ Construe মানে অর্থ করা বা ব্যাখ্যা করা। ¦ h ¦ @JU E 18
+48 ¦ en.syn ¦ The synonym of 'lambaste' is: ¦ entomb ;; cease ;; forbear ;; reprimand ¦ d ¦ Lambaste মানে কড়া সমালোচনা করা। ¦ h ¦ @JU E 18
+49 ¦ en.syn ¦ Mr. Serlin has decided to abnegate his family's claim on the property. 'Abnegate' means: ¦ tackle ;; renounce ;; reinforce ;; delegate ¦ b ¦ Abnegate মানে ত্যাগ করা। ¦ h ¦ @JU E 18
+50 ¦ en.syn ¦ The synonym of 'vituperate' is: ¦ abuse ;; appreciate ;; encourage ;; copy ¦ a ¦ Vituperate মানে গালমন্দ করা। ¦ h ¦ @JU E 18
+51 ¦ en.syn ¦ Choose the word nearest in opposite meaning to 'ductile'. ¦ docile ;; pliable ;; stiff ;; supple ¦ c ¦ Ductile নমনীয়, stiff অনমনীয়। ¦ m ¦ @JU E 18
+52 ¦ en.syn ¦ The synonym of 'genesis' is: ¦ generalization ;; beginning ;; generosity ;; ending ¦ b ¦ Genesis মানে উৎপত্তি। ¦ e ¦ @JU D 18
+53 ¦ en.syn ¦ The synonym of 'sedentary' is: ¦ joyful ;; luxurious ;; energetic ;; inactive ¦ d ¦ Sedentary মানে বসে কাটানো, কম নড়াচড়ার। ¦ m ¦ @JU D 18
+54 ¦ en.syn ¦ The synonym of 'deleterious' is: ¦ useful ;; harmful ;; harmless ;; delicious ¦ b ¦ Deleterious মানে ক্ষতিকর। ¦ m ¦ @JU D 18
+55 ¦ en.syn ¦ The synonym of 'stamina' is: ¦ weakness ;; staying together ;; staying power ;; speed ¦ c ¦ Stamina মানে দীর্ঘক্ষণ টিকে থাকার শক্তি। ¦ e ¦ @JU C 18
+56 ¦ en.syn ¦ The antonym of 'pristine' is: ¦ pure ;; sullied ;; abundant ;; wide ¦ b ¦ Pristine নির্মল, sullied কলুষিত। ¦ h ¦ @JU C 18
+57 ¦ en.syn ¦ The synonym of 'abstain' is: ¦ ascertain ;; obtain ;; refrain ;; maintain ¦ c ¦ দুটিই বিরত থাকা। ¦ e ¦ @JU B 18
+58 ¦ en.syn ¦ Which one is the correct antonym of 'keen'? ¦ sharp ;; eager ;; acute ;; indifferent ¦ d ¦ Keen আগ্রহী, indifferent উদাসীন। ¦ m ¦ @JU B 18
+59 ¦ en.syn ¦ We need to review the protocol on testing the weapons. Here the word 'protocol' means: ¦ record of rules ;; list of weapons ;; laboratory ;; problems ¦ a ¦ এখানে protocol মানে চুক্তির নিয়মাবলির দলিল। ¦ m ¦ @JU B 18

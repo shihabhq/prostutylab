@@ -1,0 +1,69 @@
+@slug english-vocabulary-4
+@title ভর্তি পরীক্ষার Synonym ও Antonym (রাবি, গুচ্ছ, মেডিকেল)
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.syn ¦ The synonym of the word 'introvert' is: ¦ easygoing ;; extrovert ;; withdrawn ;; outgoing ¦ c ¦ Introvert মানে অন্তর্মুখী, withdrawn মানে নিজেকে গুটিয়ে রাখা। ¦ m ¦ @RU A 22
+2 ¦ en.syn ¦ The synonym of 'nostalgia' is: ¦ wickedness ;; kindness ;; wistfulness ;; vexation ¦ c ¦ Nostalgia মানে স্মৃতিকাতরতা। ¦ m ¦ @RU A 22
+3 ¦ en.syn ¦ 'View' may have many meanings, but it does not mean: ¦ scene ;; opinion ;; consider ;; prejudice ¦ d ¦ View মানে দৃশ্য, মতামত বা বিবেচনা করা। Prejudice মানে পক্ষপাত। ¦ m ¦ @RU A 22
+4 ¦ en.syn ¦ Which pair of words is synonymous? ¦ waste, trash ;; reduce, rubbish ;; recycle, destroy ;; conserve, consume ¦ a ¦ Waste ও trash দুটিই আবর্জনা। ¦ e ¦ @RU A 22
+5 ¦ en.syn ¦ The word 'inordinate' means: ¦ progressive ;; dismissive ;; excessive ;; successive ¦ c ¦ Inordinate মানে মাত্রাতিরিক্ত। ¦ h ¦ @RU A 22
+6 ¦ en.syn ¦ 'The English' means: ¦ English language ;; English people ;; English countries ;; English literature ¦ b ¦ The + জাতীয়তাবাচক adjective পুরো জাতিকে বোঝায়। ভাষা বোঝাতে the বসে না। ¦ Pm ¦ @RU A 22
+7 ¦ en.syn ¦ 'A picture is worth a thousand words.' It means: ¦ Pictures are more beautiful than words. ;; Pictures take more space than words. ;; Pictures are more expensive than words. ;; Pictures express better than words. ¦ d ¦ অনেক কথার চেয়ে একটি ছবি ভালো বোঝায়। ¦ e ¦ @RU A 22
+8 ¦ en.syn ¦ She sat there hopefully waiting for the phone to ring. The word 'hopefully' expresses: ¦ fear ;; request ;; expectation ;; anger ¦ c ¦ আশা নিয়ে, অর্থাৎ প্রত্যাশা। ¦ e ¦ @RU A 22
+9 ¦ en.syn ¦ 'Culinary' is connected with: ¦ cooking ;; cultivation ;; colour ;; medicine ¦ a ¦ Culinary মানে রান্নাবিষয়ক। ¦ e ¦ @RU A 22
+10 ¦ en.syn ¦ Netizens are: ¦ people suffering from net-phobia ;; regular and keen net users ;; fishermen using nets ;; people without internet ¦ b ¦ Internet ও citizen মিলিয়ে netizen। ¦ e ¦ @RU A 22
+11 ¦ en.syn ¦ 'I was hoping you could lend me some money.' The expression 'I was hoping' conveys: ¦ an order ;; an anxiety ;; a request ;; a refusal ¦ c ¦ Past continuous এখানে বিনয়ী অনুরোধ বোঝায়। ¦ m ¦ @RU A 22
+12 ¦ en.syn ¦ The synonym of 'affluent' is: ¦ impecunious ;; prosperous ;; destitute ;; indigent ¦ b ¦ Affluent মানে ধনী। ¦ m ¦ @RU B 22
+13 ¦ en.syn ¦ Which of the following is a synonym for 'skeptical'? ¦ doubtful ;; gullible ;; naive ;; trusting ¦ a ¦ Skeptical মানে সন্দিহান। ¦ e ¦ @RU B 22
+14 ¦ en.syn ¦ Deforestation means: ¦ planting different trees ;; dividing the forest ;; clearing a wide area of trees ;; selling fruit ¦ c ¦ Deforestation মানে বন উজাড় করা। ¦ e ¦ @RU C 22
+15 ¦ en.syn ¦ Which of the following is an antonym for 'benevolent'? ¦ benign ;; generous ;; caring ;; malevolent ¦ d ¦ Bene- মানে ভালো, male- মানে মন্দ। ¦ Pe ¦ @RU B 22
+16 ¦ en.syn ¦ Which of the following is an antonym for 'expand'? ¦ amplify ;; scale down ;; bolster ;; open ¦ b ¦ Expand বাড়ানো, scale down কমানো। ¦ e ¦ @RU B 22
+17 ¦ en.syn ¦ Brevity is the quality of being: ¦ concise ;; beautiful ;; exciting ;; brave ¦ a ¦ Brevity মানে সংক্ষিপ্ততা। ¦ m ¦ @RU A 21
+18 ¦ en.syn ¦ 'Habitation' is synonymous with: ¦ building of habits ;; dwelling ;; evacuation ;; cultivation ¦ b ¦ Habitation মানে বসবাস বা বাসস্থান। ¦ m ¦ @RU A 21
+19 ¦ en.syn ¦ A synonym for 'pacify' is: ¦ suppress ;; placate ;; purify ;; provoke ¦ b ¦ দুটিই শান্ত করা। ¦ m ¦ @RU A 21
+20 ¦ en.syn ¦ To articulate means to: ¦ speak clearly and distinctly ;; create works of art ;; transform one form of art into another ;; write articles ¦ a ¦ Articulate মানে স্পষ্টভাবে বলা। ¦ m ¦ @RU A 21
+21 ¦ en.syn ¦ Thank you for your hospitality. The word 'hospitality' means: ¦ place of treatment ;; medical care ;; hospital facilities ;; friendly and generous behaviour ¦ d ¦ Hospitality মানে আতিথেয়তা। ¦ e ¦ @RU A 21
+22 ¦ en.syn ¦ Red tape means: ¦ excessive official rules that create delay ;; a kind of ribbon ;; office decoration ;; a danger signal ¦ a ¦ Red tape মানে আমলাতান্ত্রিক জটিলতা। ¦ m ¦ @RU A 21
+23 ¦ en.syn ¦ A travelogue is: ¦ a travel guide ;; a travel map ;; a piece of writing about travel ;; a kind of travel sickness ¦ c ¦ Travelogue মানে ভ্রমণকাহিনি। ¦ e ¦ @RU A 21
+24 ¦ en.syn ¦ An antonym of 'feeble' is: ¦ meek ;; gentle ;; strong ;; frail ¦ c ¦ Feeble মানে দুর্বল। ¦ e ¦ @RU A 21
+25 ¦ en.syn ¦ The word 'reluctant' is opposed to: ¦ ignorant ;; willing ;; incompetent ;; hesitant ¦ b ¦ Reluctant অনিচ্ছুক, willing ইচ্ছুক। ¦ e ¦ @RU A 21
+26 ¦ en.syn ¦ Which is not a synonym of 'antithesis'? ¦ contrary ;; opposite ;; reverse ;; equivalent ¦ d ¦ Antithesis মানে সম্পূর্ণ বিপরীত, equivalent মানে সমতুল্য। ¦ m ¦ @RU B 21
+27 ¦ en.syn ¦ 'Apolitical' is similar to: ¦ extremely political ;; terrorist ;; not interested in politics ;; subversive ¦ c ¦ উপসর্গ a- এখানে 'নেই' বোঝায়। ¦ m ¦ @RU B 21
+28 ¦ en.syn ¦ The antonym of 'sluggish' is: ¦ lethargic ;; heavy ;; alert ;; stagnant ¦ c ¦ Sluggish মানে মন্থর, নিস্তেজ। ¦ m ¦ @RU B 21
+29 ¦ en.syn ¦ The antonym of the word 'empathy' is: ¦ appreciation ;; sympathy ;; warmth ;; apathy ¦ d ¦ Empathy সহমর্মিতা, apathy অনুভূতিহীনতা। ¦ m ¦ @RU B 21
+30 ¦ en.syn ¦ Choose the right meaning of 'indiscriminate'. ¦ releasing one of criminal charges ;; bringing charges against someone ;; done without careful judgement ;; showing good taste ¦ c ¦ Indiscriminate মানে বাছবিচারহীন। ¦ m ¦ @RU C 21
+31 ¦ en.syn ¦ The appropriate meaning of 'seasoned' in 'a seasoned politician' is: ¦ experienced ;; of a particular season ;; clean ;; affected by the weather ¦ a ¦ Seasoned মানে অভিজ্ঞ। ¦ m ¦ @RU C 21
+32 ¦ en.syn ¦ An antonym of 'oddity' is: ¦ normality ;; unusualness ;; uncommonness ;; strangeness ¦ a ¦ Oddity মানে অদ্ভুত ব্যাপার। ¦ e ¦ @RU C 21
+33 ¦ en.syn ¦ Which of the following is a synonym for 'reticent'? ¦ reserved ;; confident ;; unrestrained ;; communicative ¦ a ¦ Reticent মানে স্বল্পভাষী, চাপা স্বভাবের। ¦ h ¦ @RU A 20
+34 ¦ en.syn ¦ Which is not the meaning of 'myriad'? ¦ numerous ;; countless ;; mythical ;; innumerable ¦ c ¦ Myriad মানে অসংখ্য, mythical মানে পৌরাণিক। ¦ m ¦ @RU A 20
+35 ¦ en.syn ¦ Nazrul songs contain revolutionary fervour. The meaning of 'fervour' is: ¦ fever ;; favour ;; zeal ;; shock ¦ c ¦ Fervour মানে উদ্দীপনা। ¦ m ¦ @RU A 20
+36 ¦ en.syn ¦ What is the proper antonym of the word 'imminent'? ¦ pending ;; eminent ;; distant ;; forthcoming ¦ c ¦ Imminent আসন্ন, distant দূরবর্তী। ¦ m ¦ @RU B 20
+37 ¦ en.syn ¦ Which of the following words is not related to crying? ¦ weeping ;; stinking ;; lamenting ;; sobbing ¦ b ¦ Stinking মানে দুর্গন্ধ ছড়ানো। ¦ e ¦ @RU B 20
+38 ¦ en.syn ¦ What is the correct synonym of the word 'acme'? ¦ bottom ;; warmth ;; zenith ;; panacea ¦ c ¦ দুটিই শীর্ষবিন্দু। ¦ h ¦ @RU B 20
+39 ¦ en.syn ¦ It hardly rains here. Here 'hardly' can be replaced by: ¦ heavily ;; often ;; frequently ;; scarcely ¦ d ¦ দুটিই 'প্রায় না' বোঝায়। ¦ e ¦ @RU B 20
+40 ¦ en.syn ¦ The word 'perpetrate' means to: ¦ commit a crime ;; protest against injustice ;; protect from cruelty ;; perform humanitarian service ¦ a ¦ Perpetrate মানে অপরাধ সংঘটন করা। ¦ m ¦ @GST A 22
+41 ¦ en.syn ¦ Choose the appropriate antonym for 'abundant'. ¦ ample ;; overflowing ;; scarce ;; copious ¦ c ¦ Abundant প্রচুর, scarce দুষ্প্রাপ্য। ¦ e ¦ @GST A 22
+42 ¦ en.syn ¦ What does the word 'haggling' mean? ¦ bargaining persistently over the cost of something ;; settling a dispute ;; whispering ;; buying on credit ¦ a ¦ Haggling মানে দর কষাকষি। ¦ m ¦ @GST B 22
+43 ¦ en.syn ¦ What is the meaning of 'etiquette'? ¦ discourtesy ;; immorality ;; courtesy ;; rudeness ¦ c ¦ Etiquette মানে শিষ্টাচার। ¦ e ¦ @GST B 22
+44 ¦ en.syn ¦ To handle customers, you need an affable manager. A synonym of 'affable' is: ¦ smart ;; lazy ;; sharp ;; friendly ¦ d ¦ Affable মানে অমায়িক। ¦ m ¦ @GST C 22
+45 ¦ en.syn ¦ Choose the right antonym for 'credible'. ¦ believable ;; doubtful ;; generous ;; reliable ¦ b ¦ Credible মানে বিশ্বাসযোগ্য। ¦ e ¦ @GST B 22
+46 ¦ en.syn ¦ A word similar to 'ecstasy' is: ¦ plight ;; misery ;; increment ;; bliss ¦ d ¦ Ecstasy ও bliss দুটিই পরম আনন্দ। ¦ m ¦ @GST A 21
+47 ¦ en.syn ¦ Select the right antonym for the word 'cowardly'. ¦ cowering ;; panicky ;; daring ;; placid ¦ c ¦ Cowardly ভীরু, daring সাহসী। ¦ e ¦ @GST A 21
+48 ¦ en.syn ¦ The word 'emancipation' means: ¦ manifestation ;; liberation ;; participation ;; expectation ¦ b ¦ Emancipation মানে মুক্তি। ¦ m ¦ @GST B 21
+49 ¦ en.syn ¦ What is an antonym for 'inherent'? ¦ inborn ;; internal ;; natural ;; acquired ¦ d ¦ Inherent সহজাত, acquired অর্জিত। ¦ m ¦ @GST C 21
+50 ¦ en.syn ¦ The word 'arable' means: ¦ arid ;; cultivable ;; available ;; wet ¦ b ¦ Arable land মানে আবাদি জমি। ¦ m ¦ @GST B 20
+51 ¦ en.syn ¦ What is the synonym of 'resentment'? ¦ affection ;; fear ;; indignation ;; panic ¦ c ¦ দুটিই ক্ষোভ। ¦ m ¦ @GST B 20
+52 ¦ en.syn ¦ What is the antonym for 'timid'? ¦ weak ;; shy ;; doubtful ;; bold ¦ d ¦ Timid ভীতু, bold সাহসী। ¦ e ¦ @GST B 20
+53 ¦ en.syn ¦ A similar word to 'propulsion' is: ¦ energy ;; compulsion ;; flight ;; thrust ¦ d ¦ দুটিই সামনে ঠেলার বল। ¦ m ¦ @GST A 20
+54 ¦ en.syn ¦ What does the word 'spouse' mean? ¦ parents ;; sibling ;; husband or wife ;; cousin ¦ c ¦ Spouse স্বামী বা স্ত্রী যেকোনো একজন। ¦ e ¦ @IU C 19
+55 ¦ en.syn ¦ What does 'candid' mean? ¦ smart ;; shy ;; arrogant ;; outspoken ¦ d ¦ Candid মানে অকপট, স্পষ্টভাষী। ¦ m ¦ @KU B 19
+56 ¦ en.syn ¦ The antonym of 'juvenile' is: ¦ young ;; adolescent ;; childlike ;; adult ¦ d ¦ Juvenile কিশোর, adult প্রাপ্তবয়স্ক। ¦ e ¦ @KU B 19
+57 ¦ en.syn ¦ The word 'recalcitrant' is closest to: ¦ mutinous ;; compliant ;; docile ;; amenable ¦ a ¦ দুটিই অবাধ্য, বিদ্রোহী। বাকি তিনটি বাধ্য। ¦ h ¦ @MAT 22
+58 ¦ en.syn ¦ The synonym of 'trivial' is: ¦ intellectual ;; uncertain ;; unbelievable ;; insignificant ¦ d ¦ Trivial মানে তুচ্ছ। ¦ e ¦ @DAT 22
+59 ¦ en.syn ¦ A synonym for 'polite' is: ¦ rich ;; courteous ;; blunt ;; brilliant ¦ b ¦ দুটিই ভদ্র। ¦ e ¦ @MAT 21
+60 ¦ en.syn ¦ Choose the correct synonym for the word 'cheerful'. ¦ dull ;; apathetic ;; buoyant ;; miserable ¦ c ¦ Buoyant এর এক অর্থ উৎফুল্ল। ¦ m ¦ @DAT 21
+61 ¦ en.syn ¦ Synonyms for 'ability' are all of the following except: ¦ talent ;; competency ;; skill ;; avail ¦ d ¦ Avail মানে কাজে লাগা বা লাগানো। ¦ m ¦ @MAT 19
+62 ¦ en.syn ¦ The antonym of 'refractory' is: ¦ stubborn ;; obedient ;; intractable ;; unruly ¦ b ¦ Refractory মানে একগুঁয়ে, অবাধ্য। ¦ h ¦ @MAT 19
+63 ¦ en.syn ¦ The synonym of the word 'inadvertent' is: ¦ unintentional ;; inadequate ;; inert ;; deliberate ¦ a ¦ Inadvertent মানে অনিচ্ছাকৃত। ¦ m ¦ @CKRUET 22
+64 ¦ en.syn ¦ The synonym of the word 'perpetual' is: ¦ stable ;; continuous ;; static ;; temporary ¦ b ¦ Perpetual মানে অবিরাম, চিরস্থায়ী। ¦ m ¦ @CKRUET 21

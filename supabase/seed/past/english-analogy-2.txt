@@ -1,0 +1,29 @@
+@slug english-analogy-2
+@title ভর্তি পরীক্ষার Analogy: শূন্যস্থান পূরণ
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.word ¦ Dogs bark. Horses —. ¦ neigh ;; bleat ;; hiss ;; croak ¦ a ¦ ঘোড়ার ডাক neigh। Bleat ছাগল-ভেড়ার, hiss সাপের, croak ব্যাঙের। ¦ Pe ¦ @CU D 21
+2 ¦ en.word ¦ SHOE : FOOT :: GLOVE : — ¦ Arm ;; Elbow ;; Hand ;; Head ¦ c ¦ জুতা পায়ে, দস্তানা হাতে পরা হয়। ¦ e ¦ @CU B 12
+3 ¦ en.word ¦ FISH : WATER :: TIGER : — ¦ Deer ;; Forest ;; Zoo ;; Flesh ¦ b ¦ মাছের আবাস পানি, বাঘের আবাস বন। ¦ e ¦ @CU B 12
+4 ¦ en.word ¦ Tomorrow is to Yesterday as Sunday is to —. ¦ Thursday ;; Monday ;; Friday ;; Saturday ¦ c ¦ Tomorrow থেকে yesterday দুই দিন আগে। Sunday এর দুই দিন আগে Friday। ¦ m ¦ @CU B 12
+5 ¦ en.word ¦ Microphone : Loud :: Microscope : — ¦ Elongate ;; Magnify ;; Investigate ;; Examine ¦ b ¦ Microphone শব্দ জোরালো করে, microscope ছোট বস্তু বড় করে দেখায়। ¦ m ¦ @JU B 21
+6 ¦ en.word ¦ Elated is to despondent as enlightened is to —. ¦ aware ;; miserable ;; ignorant ;; tolerant ¦ c ¦ জোড়াগুলো বিপরীতার্থক। Enlightened এর বিপরীত ignorant। ¦ m ¦ @JU B 21
+7 ¦ en.word ¦ Gerrymander : divide :: filibuster : — ¦ bend ;; punish ;; delay ;; rush ¦ c ¦ Filibuster মানে দীর্ঘ বক্তৃতা দিয়ে আইন পাস বিলম্বিত করা। ¦ h ¦ @JU C 21
+8 ¦ en.word ¦ Quixotic : pragmatic :: murky : — ¦ rapid ;; cloudy ;; clear ;; friendly ¦ c ¦ বিপরীতার্থক জোড়া। Murky (ঘোলাটে) এর বিপরীত clear। ¦ m ¦ @JU C 21
+9 ¦ en.word ¦ Obscene : coarse :: obtuse : — ¦ subject ;; obstinate ;; obscure ;; stupid ¦ d ¦ সমার্থক জোড়া। Obtuse মানে স্থূলবুদ্ধি, stupid। ¦ h ¦ @JU C 21
+10 ¦ en.word ¦ Fecund : infertile :: — : fleet ¦ rapid ;; slow ;; fertilizer ;; damp ¦ b ¦ Fleet (বিশেষণ) মানে দ্রুতগামী, বিপরীত slow। ¦ h ¦ @JU C 21
+11 ¦ en.word ¦ Ransom : captive :: — : service ¦ prisoner ;; gratuity ;; military ;; restaurant ¦ b ¦ বন্দির জন্য দেওয়া হয় ransom, সেবার জন্য দেওয়া হয় gratuity (বকশিশ)। ¦ h ¦ @JU C 21
+12 ¦ en.word ¦ Paw : Cat :: Hoof : — ¦ Lamb ;; Elephant ;; Lion ;; Horse ¦ d ¦ ঘোড়ার পায়ে hoof (খুর) থাকে। ¦ e ¦ @JU C 19
+13 ¦ en.word ¦ Venerate : Worship :: Extol : — ¦ Glorify ;; Homage ;; Blame ;; Recommend ¦ a ¦ Extol মানে উচ্চ প্রশংসা করা, glorify। ¦ h ¦ @JU 18
+14 ¦ en.word ¦ Vaunt : Boast :: Skewer : — ¦ Flaunt ;; Criticize ;; Prepare ;; Avoid ¦ b ¦ Skewer এর আলংকারিক অর্থ তীব্র সমালোচনা করা। ¦ h ¦ @JU E 18
+15 ¦ en.word ¦ Diva : Opera :: Thespian : — ¦ Play ;; Novel ;; Painting ;; Orchestra ¦ a ¦ Thespian মানে নাটকের অভিনেতা। ¦ h ¦ @JU G 18
+16 ¦ en.word ¦ Melt : Liquid :: Freeze : — ¦ Ice cream ;; Condense ;; Solid ;; Vapour ¦ c ¦ গললে তরল, জমলে কঠিন। ¦ e ¦ @JU E 12
+17 ¦ en.word ¦ Insect : Disease :: War : — ¦ Army ;; Defeat ;; Arsenal ;; Destruction ¦ d ¦ কীটপতঙ্গ রোগ ঘটায়, যুদ্ধ ধ্বংস ঘটায়। ¦ e ¦ @RU A 22
+18 ¦ en.word ¦ Farmers : Harvest :: Students : — ¦ Degree ;; Holiday ;; Classroom ;; Uniform ¦ a ¦ কৃষকের পরিশ্রমের ফল ফসল, শিক্ষার্থীর পরিশ্রমের ফল degree। ¦ m ¦ @RU 14
+19 ¦ en.word ¦ Criminal : Offence :: Judge : — ¦ Jail ;; Execution ;; Robe ;; Judgment ¦ d ¦ অপরাধী করে অপরাধ, বিচারক দেন রায়। ¦ m ¦ @RU 14
+20 ¦ en.word ¦ Tooth : Gum :: Hair : — ¦ Dimple ;; Scalp ;; Cheek ;; Elbow ¦ b ¦ দাঁত থাকে মাড়িতে, চুল থাকে scalp এ। ¦ e ¦ @RU 13
+21 ¦ en.word ¦ Judge : Court :: Doctor : — ¦ Medicine ;; Nurse ;; Hospital ;; Patient ¦ c ¦ বিচারকের কর্মস্থল আদালত, চিকিৎসকের হাসপাতাল। ¦ e ¦ @RU D 05
+22 ¦ en.word ¦ Fish : fin :: bird : — ¦ beak ;; feather ;; wing ;; claw ¦ c ¦ মাছ fin দিয়ে চলে, পাখি wing দিয়ে ওড়ে। ¦ e ¦ @IU C 19
+23 ¦ en.word ¦ Food : hunger :: Water : — ¦ Desire ;; Dehydrate ;; Heat ;; Thirst ¦ d ¦ খাবার ক্ষুধা মেটায়, পানি তৃষ্ণা মেটায়। ¦ e ¦ @HSTU D 14
+24 ¦ en.word ¦ Police : Crime :: Doctor : — ¦ Death ;; Hospital ;; Illness ;; Nurse ¦ c ¦ পুলিশ অপরাধ দমন করে, চিকিৎসক অসুস্থতা সারান। ¦ e ¦ @HSTU D 14

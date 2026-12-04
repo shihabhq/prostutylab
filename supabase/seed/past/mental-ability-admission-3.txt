@@ -1,0 +1,25 @@
+@slug mental-ability-admission-3
+@title ভর্তি পরীক্ষার মানসিক দক্ষতা: দিক, ঘড়ি ও গণনা
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ mn.anal ¦ আয়নায় একটি ঘড়িতে পৌনে নয়টা সময় দেখাচ্ছে। প্রকৃত সময় কত? ¦ ৯:৩০ ;; ৩:১৫ ;; ১:১৫ ;; ১১:১৫ ¦ b ¦ ১১:৬০ থেকে আয়নার সময় বাদ দিতে হয়: ১১:৬০ − ৮:৪৫ = ৩:১৫। ¦ Pe ¦ @CU 16
+2 ¦ mn.anal ¦ HOTPOT শব্দটি আয়নায় দেখলে কোন অক্ষরটি উল্টো দেখা যাবে? ¦ P ;; H ;; T ;; O ¦ a ¦ H, O, T ডানে-বামে প্রতিসম, P নয়। ¦ e ¦ @JU B 20
+3 ¦ mn.anal ¦ ঘড়িতে যখন ১:০৫ বাজে, আয়নায় তখন কত দেখায়? ¦ ৫:০১ ;; ১:৫০ ;; ১০:৫৫ ;; ৫:১০ ¦ c ¦ ১১:৬০ − ১:০৫ = ১০:৫৫। ¦ e ¦ @IU 15
+4 ¦ mn.anal ¦ আয়নায় যদি দেখা যায় ঘড়িতে ০৭:১০ বাজে, তাহলে প্রকৃত সময় কত? ¦ ০৪:১০ ;; ০৪:৫০ ;; ০৫:৫০ ;; ০৫:১০ ¦ b ¦ ১১:৬০ − ৭:১০ = ৪:৫০। ¦ e ¦ @JKKNIU 18
+5 ¦ mn.anal ¦ একটি অনুষ্ঠানে প্রত্যেকে প্রত্যেকের সাথে একবার করমর্দন করে। মোট ৬৬টি করমর্দন হলে সেখানে লোকসংখ্যা কত? ¦ ১৮ ;; ৯ ;; ১২ ;; ১৫ ¦ c ¦ n(n − 1) ÷ 2 = 66, n(n − 1) = 132 = 12 × 11। ¦ m ¦ @CU D 15
+6 ¦ mn.anal ¦ Shohan had 15 hens. All but 6 died. How many live hens are left? ¦ 0 ;; 15 ;; 6 ;; 9 ¦ c ¦ All but 6 মানে ৬টি ছাড়া বাকি সব। বেঁচে আছে ৬টি। ¦ e ¦ @JU 13
+7 ¦ mn.anal ¦ এশিয়া কাপ ক্রিকেটে ছয়টি দল পরস্পরের সাথে একবার করে খেলার পর দুটি সেমিফাইনাল ও একটি ফাইনাল হলো। মোট কয়টি ম্যাচ হলো? ¦ ১৮ ;; ১৫ ;; ১২ ;; ১৬ ¦ a ¦ ৬ × ৫ ÷ ২ = ১৫, সঙ্গে ৩টি নকআউট ম্যাচ। ¦ m ¦ @JU 18
+8 ¦ mn.anal ¦ At the end of a banquet 10 people shake hands with each other once. How many handshakes will there be in total? ¦ 100 ;; 90 ;; 50 ;; 45 ¦ d ¦ 10 × 9 ÷ 2 = 45। ¦ e ¦ @JU G 18
+9 ¦ mn.anal ¦ এশিয়া কাপ ফুটবলে ষোলটি দল নক আউট পদ্ধতিতে ফাইনাল পর্যন্ত খেললে মোট কয়টি ম্যাচ অনুষ্ঠিত হবে? ¦ ১৫ ;; ১৬ ;; ১২ ;; ৮ ¦ a ¦ প্রতি ম্যাচে একটি দল বাদ পড়ে। ১৫টি দল বাদ পড়তে ১৫টি ম্যাচ। ¦ m ¦ @JU 18
+10 ¦ mn.anal ¦ At a conference, 12 members shook hands with each other before and after the meeting. How many handshakes occurred in total? ¦ 100 ;; 132 ;; 66 ;; 144 ¦ b ¦ একবারে 12 × 11 ÷ 2 = 66, দুবারে 132। ¦ m ¦ @JU 18
+11 ¦ mn.anal ¦ সভা শেষে সদস্যরা সবাই একে অপরের সাথে হাত মেলালেন। মোট ৬ বার হাত মেলানো হলে কতজন সদস্য ছিলেন? ¦ 3 ;; 4 ;; 5 ;; 6 ¦ b ¦ 4 × 3 ÷ 2 = 6। ¦ e ¦ @JU 12
+12 ¦ mn.anal ¦ During a chess tournament, each of six players will play with every other player exactly once. How many matches will be played? ¦ 12 ;; 15 ;; 18 ;; 30 ¦ b ¦ 6 × 5 ÷ 2 = 15। ¦ e ¦ @BUP 16
+13 ¦ mn.anal ¦ ময়ূর ও হরিণ একত্রে ৮০টি। তাদের পায়ের সংখ্যা ২০০টি হলে হরিণের সংখ্যা কত? ¦ 20 ;; 40 ;; 60 ;; 80 ¦ a ¦ সবগুলো দুপেয়ে হলে পা ১৬০। বাড়তি ৪০টি পা ২০টি হরিণের। ¦ Pe ¦ @JU D 19
+14 ¦ mn.anal ¦ একটি লোকের কিছু মুরগি এবং গরু আছে। যদি তাদের মাথার সংখ্যা 48 এবং পায়ের সংখ্যা 140 হয়, তাহলে মুরগির সংখ্যা কত? ¦ 24 ;; 25 ;; 26 ;; 27 ¦ c ¦ 140 − 96 = 44, গরু 22টি। মুরগি 26টি। ¦ e ¦ @RU 18
+15 ¦ mn.anal ¦ ফারহানা দক্ষিণ দিকে ৩০ মিটার হেঁটে ডানে ঘুরে আরো ৪০ মিটার হাঁটলো। সে শুরুর স্থান থেকে কত দূরে? ¦ ৭০ মিটার ;; ৪০ মিটার ;; ১০০ মিটার ;; ৫০ মিটার ¦ d ¦ $\sqrt{30^2+40^2}=50$ মিটার। ¦ e ¦ @JU D 21
+16 ¦ mn.anal ¦ আনিস উত্তর দিকে ২০০ মিটার হেঁটে ডানে ঘুরে ১০০ মিটার হাঁটলো। এরপর বামে ঘুরে ৫০ মিটার, আবার বামে ঘুরে ১০০ মিটার হাঁটলো। সে শুরুর স্থান থেকে কত দূরে? ¦ ৩০০ মিটার ;; ২৫০ মিটার ;; ৪৫০ মিটার ;; ৪০০ মিটার ¦ b ¦ পূর্ব-পশ্চিমের ১০০ মিটার কাটাকাটি যায়। উত্তরে ২০০ + ৫০ = ২৫০ মিটার। ¦ Pm ¦ @CU D 20
+17 ¦ mn.anal ¦ Mary walked 8 miles from P to Q and then 6 miles from Q to R, turning at a right angle at Q. If Taha walked directly from P to R, by what percent did Mary's distance exceed Taha's? ¦ 30% ;; 40% ;; 60% ;; 80% ¦ b ¦ Taha হেঁটেছে 10 মাইল, Mary 14। বেশি 4 ÷ 10 = 40%। ¦ m ¦ @JU G 20
+18 ¦ mn.anal ¦ দুই ব্যক্তি একই স্থান থেকে পরস্পর বিপরীত দিকে ৪ মিটার গেল, অতঃপর দুজনেই নিজের বামে ঘুরে ৩ মিটার গেল। তাদের মধ্যকার দূরত্ব কত? ¦ ৭ মিটার ;; ১৪ মিটার ;; ১০ মিটার ;; ৬ মিটার ¦ c ¦ এক দিকে ব্যবধান 8, লম্ব দিকে 6। $\sqrt{64+36}=10$। ¦ m ¦ @BSMRSTU 18
+19 ¦ mn.anal ¦ A person travels 12 km due north, then 15 km due east, after that 15 km due west and then 15 km due south. How far is she from the starting point? ¦ 6 km ;; 10 km ;; 3 km ;; 60 km ¦ c ¦ পূর্ব-পশ্চিম কাটাকাটি যায়। উত্তরে 12, দক্ষিণে 15: দূরত্ব 3 km। ¦ m ¦ @COU 16
+20 ¦ mn.anal ¦ Five men were sitting in a row. D is to the left of C, B is to the right of E, A is to the right of C and B is to the left of D. If E is the last man on the left, who is in the middle? ¦ A ;; B ;; C ;; D ¦ d ¦ ক্রমটি E, B, D, C, A। মাঝে D। ¦ m ¦ @COU 15

@@ -1,0 +1,60 @@
+@slug english-vocabulary-1
+@title ভর্তি পরীক্ষার Synonym ও Antonym (ঢাবি)
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.syn ¦ Which of the following is not a synonym for 'speculate'? ¦ guess ;; figure out ;; wonder ;; abstain ¦ d ¦ Speculate মানে অনুমান করা, abstain মানে বিরত থাকা। ¦ m ¦ @DU A 22
+2 ¦ en.syn ¦ Choose the correct synonym of 'indifferent'. ¦ similar ;; contrasting ;; apathetic ;; concerning ¦ c ¦ Indifferent ও apathetic দুটিই উদাসীন। ¦ e ¦ @DU C 22
+3 ¦ en.syn ¦ What is the antonym of 'pernicious'? ¦ mellifluous ;; onerous ;; beneficial ;; spurious ¦ c ¦ Pernicious মানে ক্ষতিকর, বিপরীত beneficial (উপকারী)। ¦ m ¦ @DU A 22
+4 ¦ en.syn ¦ Choose the correct antonym of 'notable'. ¦ insignificant ;; remarkable ;; illustrious ;; impartial ¦ a ¦ Notable মানে উল্লেখযোগ্য, বিপরীত insignificant (তুচ্ছ)। ¦ e ¦ @DU C 22
+5 ¦ en.syn ¦ The synonym of 'conspicuous' is: ¦ noticeable ;; hidden ;; complex ;; together ¦ a ¦ Conspicuous মানে সহজে চোখে পড়ে এমন। ¦ e ¦ @DU A 21
+6 ¦ en.syn ¦ The expression 'in defiance' means: ¦ protesting ;; defining ;; agreeing ;; nodding ¦ a ¦ Defiance মানে প্রকাশ্য অবাধ্যতা বা বিরোধিতা। ¦ m ¦ @DU B 21
+7 ¦ en.syn ¦ The synonym of 'intrepid' is: ¦ fearless ;; coward ;; indifferent ;; unmindful ¦ a ¦ Intrepid মানে নির্ভীক। ¦ e ¦ @DU C 21
+8 ¦ en.syn ¦ What is the meaning of the word 'chilling' (as in 'a chilling story')? ¦ cool ;; frightening ;; relaxing ;; warming ¦ b ¦ Chilling মানে গা শিউরে ওঠার মতো ভয়ানক। ¦ m ¦ @DU D 21
+9 ¦ en.syn ¦ What is the antonym of 'adverse'? ¦ unseemly ;; misplaced ;; favourable ;; inapt ¦ c ¦ Adverse মানে প্রতিকূল, favourable মানে অনুকূল। ¦ e ¦ @DU D 21
+10 ¦ en.syn ¦ Identify the correct synonym of the word 'hypothetical'. ¦ assumed ;; definite ;; practical ;; clinical ¦ a ¦ Hypothetical মানে অনুমান করা, কাল্পনিক। ¦ m ¦ @DU E 21
+11 ¦ en.syn ¦ The synonym of 'incompatible' is: ¦ disqualified ;; incomprehensible ;; unsuitable ;; incompetent ¦ c ¦ Incompatible মানে একসঙ্গে খাপ খায় না এমন। ¦ m ¦ @DU A 20
+12 ¦ en.syn ¦ The antonym of 'malign' is: ¦ hostile ;; bad ;; benign ;; harmful ¦ c ¦ Malign মানে ক্ষতিকর, benign মানে নিরীহ বা সদয়। ¦ m ¦ @DU A 20
+13 ¦ en.syn ¦ — is not a synonym of the word 'snarl' (noun). ¦ confusion ;; intricacy ;; disarray ;; disentangle ¦ d ¦ Snarl মানে জট; disentangle মানে জট খোলা। ¦ h ¦ @DU B 20
+14 ¦ en.syn ¦ He is intimidated by his boss. Choose the word closest in meaning to 'intimidated'. ¦ frightened ;; promoted ;; disliked ;; encouraged ¦ a ¦ Intimidated মানে ভয় দেখানো হয়েছে এমন। ¦ e ¦ @DU C 20
+15 ¦ en.syn ¦ What is the antonym of 'latent'? ¦ lurking ;; hidden ;; obvious ;; concealed ¦ c ¦ Latent মানে সুপ্ত, obvious মানে স্পষ্ট। ¦ m ¦ @DU A 19
+16 ¦ en.syn ¦ The correct antonym of 'spurious' is: ¦ cautious ;; fantastic ;; modest ;; genuine ¦ d ¦ Spurious মানে নকল, genuine মানে খাঁটি। ¦ m ¦ @DU D 19
+17 ¦ en.syn ¦ A synonym of 'accentuate' is: ¦ emphasize ;; express ;; foretell ;; include ¦ a ¦ Accentuate মানে জোর দেওয়া। ¦ m ¦ @DU A 18
+18 ¦ en.syn ¦ The troops mustered in front of the garrison. Here the word 'muster' means: ¦ to find courage ;; to salute ;; to gather ;; to march ¦ c ¦ Muster মানে জড়ো হওয়া। ¦ m ¦ @DU A 18
+19 ¦ en.syn ¦ The word 'genre' stands for: ¦ typical religious varieties ;; categories of creative forms ;; associated variants ;; subclasses of folk music ¦ b ¦ Genre মানে সাহিত্য, শিল্প বা সংগীতের ধরন। ¦ m ¦ @DU B 18
+20 ¦ en.syn ¦ 'Blandishment' is related to: ¦ honeyed words ;; abusive talk ;; declamatory speech ;; modest reply ¦ a ¦ Blandishment মানে মিষ্টি কথা বা চাটুবাক্য। ¦ h ¦ @DU B 18
+21 ¦ en.syn ¦ 'Dreams are disguised fulfillments of repressed wishes.' The best synonym for 'repressed' is: ¦ subdued ;; encouraged ;; liberated ;; accomplished ¦ a ¦ Repressed মানে অবদমিত, subdued। ¦ m ¦ @DU B 18
+22 ¦ en.syn ¦ 'Sarcasm' is: ¦ a belief in everything that is ;; a special kind of body movement ;; a belief that nothing is of any value ;; an ironical remark or comment ¦ d ¦ Sarcasm মানে বিদ্রূপাত্মক উক্তি। ¦ Pe ¦ @DU B 18
+23 ¦ en.syn ¦ The synonym of 'belligerent' is: ¦ friendly ;; flexible ;; pugnacious ;; repugnant ¦ c ¦ Belligerent ও pugnacious দুটিই লড়াকু, ঝগড়াটে। ¦ h ¦ @DU B 18
+24 ¦ en.syn ¦ The antonym of the word 'equanimity' is: ¦ agitation ;; aplomb ;; ataraxy ;; assurance ¦ a ¦ Equanimity মানে মনের স্থিরতা, agitation মানে অস্থিরতা। ¦ h ¦ @DU B 18
+25 ¦ en.syn ¦ The sagacity of Mohsin is known to all. Here 'sagacity' means: ¦ good looks ;; hypocrisy ;; wisdom ;; sportiness ¦ c ¦ Sagacity মানে বিচক্ষণতা। ¦ m ¦ @DU B 18
+26 ¦ en.syn ¦ The word 'euphemism' means: ¦ stating one thing like another ;; description of a disagreeable thing by an agreeable name ;; contrast of words in the same sentence ;; a statement made emphatic by overstatement ¦ b ¦ অপ্রীতিকর কিছুকে কোমলভাবে বলা euphemism, যেমন die এর বদলে pass away। ¦ Pm ¦ @DU C 18
+27 ¦ en.syn ¦ What does the word 'unwind' mean? ¦ stopping the wind ;; to be wild ;; to relax ;; to relate ¦ c ¦ Unwind মানে চাপমুক্ত হয়ে বিশ্রাম নেওয়া। ¦ e ¦ @DU D 18
+28 ¦ en.syn ¦ 'Primeval' means: ¦ very ancient ;; peak time ;; most important ;; main example ¦ a ¦ Primeval মানে আদিম, অতি প্রাচীন। ¦ m ¦ @DU D 18
+29 ¦ en.syn ¦ The opposite of 'accidental' is: ¦ intentional ;; occupational ;; sensational ;; chaotic ¦ a ¦ Accidental আকস্মিক, intentional ইচ্ছাকৃত। ¦ e ¦ @DU D 18
+30 ¦ en.syn ¦ Choose the odd word from the list. ¦ Cyclone ;; Earthquake ;; Diverge ;; Tsunami ¦ c ¦ বাকি তিনটি প্রাকৃতিক দুর্যোগ। Diverge একটি verb, মানে ভিন্ন পথে যাওয়া। ¦ e ¦ @DU D 18
+31 ¦ en.syn ¦ 'Tertiary education' refers to — education. ¦ school level ;; primary level ;; pre-school level ;; university level ¦ d ¦ Primary ও secondary এর পরের স্তর tertiary, অর্থাৎ উচ্চশিক্ষা। ¦ e ¦ @DU D 18
+32 ¦ en.syn ¦ What is the antonym of 'tranquil'? ¦ serene ;; calm ;; agitated ;; placid ¦ c ¦ Tranquil শান্ত, agitated বিক্ষুব্ধ। ¦ e ¦ @DU A 17
+33 ¦ en.syn ¦ A synonym of 'prolong' is: ¦ redeem ;; protract ;; curtail ;; reduce ¦ b ¦ Protract মানে দীর্ঘায়িত করা। ¦ m ¦ @DU A 17
+34 ¦ en.syn ¦ The synonym of 'energetic' is: ¦ sprightly ;; hasty ;; humble ;; extreme ¦ a ¦ Sprightly মানে প্রাণচঞ্চল। ¦ m ¦ @DU B 17
+35 ¦ en.syn ¦ The antonym of 'elegant' is: ¦ eulogy ;; pendant ;; awkward ;; egoistical ¦ c ¦ Elegant মার্জিত, awkward বেমানান। ¦ m ¦ @DU B 17
+36 ¦ en.syn ¦ The antonym of 'harmonious' is: ¦ discordant ;; disrespectful ;; amicable ;; ruthless ¦ a ¦ Discordant মানে বেসুরো, অমিল। ¦ m ¦ @DU C 17
+37 ¦ en.syn ¦ The antonym of 'vulnerable' is: ¦ defenceless ;; illiterate ;; poor ;; guarded ¦ d ¦ Vulnerable অরক্ষিত, guarded সুরক্ষিত। ¦ m ¦ @DU D 17
+38 ¦ en.syn ¦ Choose the word that is most opposite to 'repulsion'. ¦ repugnance ;; aversion ;; destitution ;; attraction ¦ d ¦ Repulsion বিকর্ষণ, attraction আকর্ষণ। ¦ e ¦ @DU E 17
+39 ¦ en.syn ¦ An antonym of 'altruism' is: ¦ honesty ;; philanthropy ;; tolerance ;; selfishness ¦ d ¦ Altruism পরার্থপরতা, selfishness স্বার্থপরতা। ¦ Pe ¦ @DU A 16
+40 ¦ en.syn ¦ A synonym of 'sanguine' is: ¦ confident ;; restless ;; hopeless ;; bloody ¦ a ¦ Sanguine মানে আশাবাদী, আত্মবিশ্বাসী। ¦ m ¦ @DU A 16
+41 ¦ en.syn ¦ What is the synonym of 'exhausted'? ¦ plenty ;; stored ;; animated ;; drained ¦ d ¦ দুটিই নিঃশেষিত বা খুব ক্লান্ত। ¦ e ¦ @DU B 16
+42 ¦ en.syn ¦ Find a synonym of the word 'tenacious'. ¦ patient ;; hardworking ;; firm ;; slippery ¦ c ¦ Tenacious মানে দৃঢ়ভাবে আঁকড়ে থাকে এমন। ¦ m ¦ @DU B 16
+43 ¦ en.syn ¦ The synonym of 'sever' is: ¦ cut ;; mischief ;; unite ;; extreme ¦ a ¦ Sever মানে কেটে আলাদা করা। Severe এর সাথে গুলিয়ো না। ¦ m ¦ @DU C 16
+44 ¦ en.syn ¦ The antonym of 'divulge' is: ¦ reveal ;; reprimand ;; admonish ;; conceal ¦ d ¦ Divulge ফাঁস করা, conceal গোপন করা। ¦ m ¦ @DU C 16
+45 ¦ en.syn ¦ 'Sweet are the uses of adversity.' Here 'adversity' means: ¦ university ;; publicity ;; uncertainty ;; hardship ¦ d ¦ Adversity মানে দুঃসময়, কষ্ট। ¦ e ¦ @DU D 16
+46 ¦ en.syn ¦ What is the antonym of 'turbulence'? ¦ disorder ;; tranquility ;; disturbance ;; rupture ¦ b ¦ Turbulence উত্তাল অবস্থা, tranquility প্রশান্তি। ¦ e ¦ @DU D 16
+47 ¦ en.syn ¦ The synonym of 'tumult' is: ¦ commotion ;; composure ;; calm ;; tranquility ¦ a ¦ Tumult মানে হট্টগোল। ¦ m ¦ @DU D 15
+48 ¦ en.syn ¦ The antonym of 'sombre' is: ¦ sleepy ;; bright ;; drab ;; dismal ¦ b ¦ Sombre বিষণ্ন বা অন্ধকারময়, bright উজ্জ্বল। ¦ m ¦ @DU D 15
+49 ¦ en.syn ¦ A portable refrigeration system enables doctors to transport vaccines safely. A synonym of 'portable' is: ¦ mobile ;; molecular ;; potential ;; mortal ¦ a ¦ Portable মানে সহজে বহনযোগ্য। ¦ e ¦ @DU A 15
+50 ¦ en.syn ¦ 'He hardly works.' In this statement 'hardly' means: ¦ very hard ;; rarely ;; perhaps ;; remarkably ¦ b ¦ Hardly নেতিবাচক: প্রায় করেই না। Hard মানে কঠোরভাবে। ¦ Pe ¦ @DU C 15
+51 ¦ en.syn ¦ Find the antonym of the word 'infatuation'. ¦ fascination ;; love ;; interest ;; apathy ¦ d ¦ Infatuation মোহ, apathy অনাগ্রহ। ¦ m ¦ @DU C 15
+52 ¦ en.syn ¦ An antonym of 'eerie' is: ¦ bizarre ;; ordinary ;; supercilious ;; weird ¦ b ¦ Eerie মানে গা ছমছমে, অদ্ভুত। বিপরীত ordinary। ¦ m ¦ @DU B 15
+53 ¦ en.syn ¦ A 'dirge' is a song to be sung at: ¦ weddings ;; reunions ;; funerals ;; harvests ¦ c ¦ Dirge মানে শোকসংগীত। ¦ m ¦ @DU B 15
+54 ¦ en.syn ¦ An antonym of 'precursor' is: ¦ pioneer ;; predecessor ;; forerunner ;; successor ¦ d ¦ Precursor অগ্রদূত, successor উত্তরসূরি। ¦ m ¦ @DU A 15
+55 ¦ en.syn ¦ Find the synonym of 'collapse'. ¦ miracle ;; debacle ;; wonder ;; rise ¦ b ¦ Debacle মানে হঠাৎ সম্পূর্ণ ব্যর্থতা বা ধস। ¦ h ¦ @DU C 15

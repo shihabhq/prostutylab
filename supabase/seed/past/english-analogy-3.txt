@@ -1,0 +1,29 @@
+@slug english-analogy-3
+@title BCS ও ভর্তি পরীক্ষার Analogy
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.word ¦ Choose the similar pair. PROCTOR : SUPERVISE ¦ Prodigal : Squander ;; Profiteer : Consume ;; Prodigy : Wonder ;; Prophet : Rule ¦ a ¦ Proctor এর কাজ তদারকি, prodigal এর স্বভাব অপচয় করা। ¦ h ¦ @IU F 10
+2 ¦ en.word ¦ Doctor : Patient :: Politician : — ¦ Voter ;; Money ;; Chair ;; Microphone ¦ a ¦ ডাক্তার রোগীর, রাজনীতিবিদ ভোটারের প্রতি দায়বদ্ধ। ¦ e ¦ @IU G 10
+3 ¦ en.word ¦ Choose the similar pair. ANTIBIOTIC : INFECTION ¦ Hormone : Modification ;; Enzyme : Digestion ;; Narcotic : Dependency ;; Coagulant : Bleeding ¦ d ¦ Antibiotic সংক্রমণ থামায়, coagulant রক্তপাত থামায়। ¦ h ¦ @PUST B 10
+4 ¦ en.word ¦ Choose the similar pair. CURIOSITY : KNOW ¦ Temptation : Conquer ;; Starvation : Eat ;; Wanderlust : Travel ;; Humour : Laugh ¦ c ¦ জানার ইচ্ছা curiosity, ভ্রমণের ইচ্ছা wanderlust। ¦ m ¦ @PUST B 10
+5 ¦ en.word ¦ Choose the similar pair. CURRENT : ELECTRICITY ¦ Gauge : Measurement ;; Forge : Metal ;; Beam : Light ;; Curve : Circle ¦ c ¦ বিদ্যুতের প্রবাহ current, আলোর প্রবাহ beam। ¦ m ¦ @KU C 09
+6 ¦ en.word ¦ Choose the similar pair. PEDIATRICS : CHILDREN ¦ Neurology : Psychologists ;; Pathology : Medicine ;; Meteorology : Forecasts ;; Dermatology : Skin ¦ d ¦ Pediatrics শিশুর, dermatology ত্বকের চিকিৎসা। ¦ m ¦ @PUST A 09
+7 ¦ en.word ¦ Choose the similar pair. FROWN : DISPLEASURE ¦ Blush : Pallor ;; Snore : Relief ;; Sneer : Contempt ;; Smile : Anger ¦ c ¦ ভ্রুকুটি অসন্তোষ, sneer অবজ্ঞা প্রকাশ করে। ¦ m ¦ @KU C 08
+8 ¦ en.word ¦ Choose the similar pair. FISH : AQUARIUM ¦ Plant : Greenhouse ;; Keeper : Zoo ;; Tree : Wood ;; Star : Telescope ¦ a ¦ মাছ রাখা হয় aquarium এ, উদ্ভিদ greenhouse এ। ¦ e ¦ @KU B 97
+9 ¦ en.word ¦ Botany is to plants as Zoology is to: ¦ flowers ;; rivers ;; mountains ;; animals ¦ d ¦ Zoology প্রাণী নিয়ে বিজ্ঞান। ¦ Pe ¦ @BCS 34
+10 ¦ en.word ¦ Tiger : Zoology :: Mars : — ¦ Astrology ;; Cryptology ;; Astronomy ;; Telescopy ¦ c ¦ গ্রহ-নক্ষত্রের বিজ্ঞান astronomy। Astrology জ্যোতিষশাস্ত্র। ¦ e ¦ @BCS 34
+11 ¦ en.word ¦ Choose the similar pair. WORDS : WRITER ¦ Laws : Policeman ;; Batter : Baker ;; Chalk : Blackboard ;; Joy : Emotion ¦ b ¦ লেখকের উপকরণ words, baker এর উপকরণ batter (ময়দার গোলা)। ¦ m ¦ @BCS 33
+12 ¦ en.word ¦ Choose the similar pair. PATRON : SUPPORT ¦ Spouse : Divorce ;; Artist : Imitation ;; Counselor : Advice ;; Restaurant : Customer ¦ c ¦ Patron দেন সহায়তা, counselor দেন পরামর্শ। ¦ m ¦ @BCS 33
+13 ¦ en.word ¦ Choose the similar pair. HEART : HUMAN ¦ Wall : Brick ;; Hand : Child ;; Kitchen : House ;; Engine : Car ¦ d ¦ হৃৎপিণ্ড মানুষকে সচল রাখে, engine গাড়িকে। ¦ m ¦ @BCS 33
+14 ¦ en.word ¦ 'Sky' is to 'bird' as 'water' is to: ¦ feather ;; fish ;; boat ;; lotus ¦ b ¦ পাখি আকাশে, মাছ পানিতে বিচরণ করে। ¦ e ¦ @BCS 29
+15 ¦ en.word ¦ 'Good' is to 'bad' as 'white' is to: ¦ dark ;; black ;; grey ;; ebony ¦ b ¦ White এর বিপরীত black। ¦ e ¦ @BCS 29
+16 ¦ en.word ¦ Break : Repair :: Wound : — ¦ Heal ;; Hurt ;; Fix ;; Plaster ¦ a ¦ ভাঙা জিনিস repair করা হয়, ক্ষত heal হয়। ¦ e ¦ @BCS 28
+17 ¦ en.word ¦ 'Light' is to 'dark' as 'cold' is to: ¦ hot ;; heat ;; cool ;; winter ¦ a ¦ Cold এর বিপরীত বিশেষণ hot। Heat বিশেষ্য। ¦ e ¦ @BCS 28
+18 ¦ en.word ¦ Choose the similar pair. SUBMISSION : YIELDING ¦ Subjection : Liberation ;; Restrain : Indulge ;; Compliant : Acquiescent ;; Restriction : Relaxation ¦ c ¦ জোড়াটি সমার্থক। ¦ m ¦ @BCS 22
+19 ¦ en.word ¦ Choose the similar pair. VACILLATE : HESITATE ¦ Persevere : Waver ;; Impulsive : Deliberate ;; Obstinate : Accommodating ;; Irresolute : Indecisive ¦ d ¦ জোড়াটি সমার্থক: দ্বিধা করা। ¦ h ¦ @BCS 22
+20 ¦ en.word ¦ Choose the similar pair. ASSERT : DISSENT ¦ Affirm : Object ;; Reject : Disapprove ;; Acknowledge : Recognize ;; Endorse : Ratify ¦ a ¦ জোড়াটি বিপরীতার্থক। ¦ h ¦ @BCS 22
+21 ¦ en.word ¦ Choose the similar pair. EAGER : INDIFFERENT ¦ Concerned : Careful ;; Anxious : Nervous ;; Enthusiastic : Halfhearted ;; Devoted : Dedicated ¦ c ¦ জোড়াটি বিপরীতার্থক। ¦ m ¦ @BCS 22
+22 ¦ en.word ¦ Choose the similar pair. LENGTHEN : PROLONG ¦ Stretch : Extend ;; Distance : Reduce ;; Draw out : Shorten ;; Reach out : Cut short ¦ a ¦ জোড়াটি সমার্থক। ¦ e ¦ @BCS 22
+23 ¦ en.word ¦ Choose the similar pair. DELAY : EXPEDITE ¦ Related : Connected ;; Block : Obstruct ;; Drag : Procrastinate ;; Detain : Dispatch ¦ d ¦ জোড়াটি বিপরীতার্থক: দেরি করানো ও দ্রুত পাঠানো। ¦ h ¦ @BCS 20
+24 ¦ en.word ¦ Choose the similar pair. STARE : GLANCE ¦ Gulp : Sip ;; Eat : Chew ;; Dislike : Scorn ;; Participate : Observe ¦ a ¦ Glance হলো stare এর হালকা রূপ, sip হলো gulp এর হালকা রূপ। ¦ Pm ¦ @BCS 18

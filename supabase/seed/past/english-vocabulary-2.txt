@@ -1,0 +1,49 @@
+@slug english-vocabulary-2
+@title ভর্তি পরীক্ষার Synonym ও Antonym (জাবি)
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.syn ¦ What is the synonym of 'buoyant'? ¦ floating ;; sinking ;; hidden ;; belated ¦ a ¦ Buoyant মানে ভাসমান, উৎফুল্লও হয়। ¦ m ¦ @JU A 22
+2 ¦ en.syn ¦ What is the synonym of 'comprehensive'? ¦ inclusive ;; clarity ;; candid ;; banal ¦ a ¦ Comprehensive মানে সবকিছু অন্তর্ভুক্ত আছে এমন। ¦ e ¦ @JU A 22
+3 ¦ en.syn ¦ What is the synonym of 'abolish'? ¦ nullify ;; detest ;; despise ;; admire ¦ a ¦ Abolish মানে বাতিল বা বিলোপ করা। ¦ e ¦ @JU A 22
+4 ¦ en.syn ¦ What is the synonym of 'abundant'? ¦ plentiful ;; renounced ;; potent ;; scarce ¦ a ¦ Abundant মানে প্রচুর। ¦ e ¦ @JU A 22
+5 ¦ en.syn ¦ What is the synonym of 'anomaly'? ¦ irregularity ;; agent ;; abstract ;; precision ¦ a ¦ Anomaly মানে ব্যতিক্রম, অনিয়ম। ¦ m ¦ @JU A 22
+6 ¦ en.syn ¦ The synonym of the word 'serene' is: ¦ quiet ;; meek ;; rowdy ;; delicate ¦ a ¦ Serene মানে শান্ত, নির্মল। ¦ e ¦ @JU B 22
+7 ¦ en.syn ¦ A synonym of the word 'extinction' is: ¦ existence ;; appearance ;; vanishing ;; prevailing ¦ c ¦ Extinction মানে বিলুপ্তি। ¦ e ¦ @JU C 22
+8 ¦ en.syn ¦ A synonym of 'flourish' is: ¦ decrease ;; damage ;; thrive ;; throb ¦ c ¦ Flourish ও thrive মানে সমৃদ্ধ হওয়া। ¦ e ¦ @JU C 22
+9 ¦ en.syn ¦ Which one is the correct synonym of 'ambiguous'? ¦ equivocal ;; accurate ;; conspicuous ;; certain ¦ a ¦ দুটিরই অর্থ দ্ব্যর্থক। ¦ Pm ¦ @JU D 22
+10 ¦ en.syn ¦ The word 'ebullient' means: ¦ excited and enthusiastic ;; calm and collected ;; sad and depressed ;; angry and frustrated ¦ a ¦ Ebullient মানে উচ্ছ্বসিত। ¦ h ¦ @JU D 22
+11 ¦ en.syn ¦ The word 'poignant' means: ¦ sad and moving ;; funny and entertaining ;; exciting and stimulating ;; boring and tedious ¦ a ¦ Poignant মানে মর্মস্পর্শী। ¦ m ¦ @JU D 22
+12 ¦ en.syn ¦ The word 'ineffable' means: ¦ unable to be expressed in words ;; easily expressed in words ;; frequently expressed in words ;; not worth expressing in words ¦ a ¦ Ineffable মানে অবর্ণনীয়। ¦ h ¦ @JU D 22
+13 ¦ en.syn ¦ The word 'apoplectic' means: ¦ extremely angry ;; scared and anxious ;; confused and bewildered ;; happy and joyful ¦ a ¦ Apoplectic মানে রাগে ফেটে পড়া অবস্থা। ¦ h ¦ @JU D 22
+14 ¦ en.syn ¦ The word 'recalcitrant' means: ¦ obedient and compliant ;; disobedient and uncooperative ;; helpful and cooperative ;; passive and submissive ¦ b ¦ Recalcitrant মানে একগুঁয়ে, অবাধ্য। ¦ h ¦ @JU D 22
+15 ¦ en.syn ¦ The correct synonym for 'contented' is: ¦ unhappy ;; annoyed ;; sad ;; satisfied ¦ d ¦ Contented মানে সন্তুষ্ট। ¦ e ¦ @JU D 22
+16 ¦ en.syn ¦ Select the synonym for 'serendipity'. ¦ fortuity ;; misfortune ;; serenity ;; tranquility ¦ a ¦ Serendipity মানে হঠাৎ সৌভাগ্যক্রমে ভালো কিছু পাওয়া। ¦ m ¦ @JU D 22
+17 ¦ en.syn ¦ The word 'awestruck' means: ¦ feeling a sense of wonder ;; feeling bored ;; feeling frustrated ;; feeling sleepy ¦ a ¦ Awestruck মানে বিস্ময়ে অভিভূত। ¦ e ¦ @JU D 22
+18 ¦ en.syn ¦ An antonym of 'flout' is: ¦ disregard ;; approve ;; break ;; change ¦ b ¦ Flout মানে নিয়ম প্রকাশ্যে অমান্য করা। বিপরীতের কাছাকাছি approve। ¦ m ¦ @JU E 22
+19 ¦ en.syn ¦ Which one of the following is the synonym of 'synopsis'? ¦ index ;; mixture ;; content ;; summary ¦ d ¦ Synopsis মানে সারসংক্ষেপ। ¦ e ¦ @JU E 22
+20 ¦ en.syn ¦ The word 'lucrative' means: ¦ good looking ;; oily ;; professional ;; profitable ¦ d ¦ Lucrative মানে লাভজনক। ¦ e ¦ @JU E 22
+21 ¦ en.syn ¦ Indicate the synonym of the word 'auspicious'. ¦ supernatural ;; suspicious ;; fortunate ;; fearful ¦ c ¦ Auspicious মানে শুভ। ¦ m ¦ @JU E 22
+22 ¦ en.syn ¦ Which one of the following is the antonym of 'animus'? ¦ enmity ;; amity ;; malevolence ;; rancor ¦ b ¦ Animus বিদ্বেষ, amity বন্ধুত্ব। ¦ h ¦ @JU E 22
+23 ¦ en.syn ¦ The synonym of the word 'propel' is: ¦ drive ;; burst ;; jettison ;; acclimatize ¦ a ¦ Propel মানে সামনে চালিত করা। ¦ m ¦ @JU B 21
+24 ¦ en.syn ¦ The synonym of the word 'germinate' is: ¦ decay ;; wither ;; plough ;; sprout ¦ d ¦ Germinate মানে অঙ্কুরিত হওয়া। ¦ e ¦ @JU B 21
+25 ¦ en.syn ¦ The synonym of the word 'recuperate' is: ¦ rehabilitate ;; reimburse ;; recover ;; relocate ¦ c ¦ Recuperate মানে অসুস্থতা থেকে সেরে ওঠা। ¦ m ¦ @JU B 21
+26 ¦ en.syn ¦ The synonym of the word 'augury' is: ¦ prophecy ;; intention ;; astronomy ;; history ¦ a ¦ Augury মানে পূর্বলক্ষণ বা ভবিষ্যদ্বাণী। ¦ h ¦ @JU B 21
+27 ¦ en.syn ¦ The synonym of the word 'delectable' is: ¦ noble ;; detestable ;; delicious ;; delicate ¦ c ¦ Delectable মানে সুস্বাদু। ¦ m ¦ @JU B 21
+28 ¦ en.syn ¦ The verb 'succumb' means: ¦ achieve ;; submit ;; win ;; conquer ¦ b ¦ Succumb মানে হার মানা। ¦ m ¦ @JU B 21
+29 ¦ en.syn ¦ The opposite word of 'profusion' is: ¦ aspersion ;; aversion ;; scarcity ;; confusion ¦ c ¦ Profusion প্রাচুর্য, scarcity স্বল্পতা। ¦ m ¦ @JU B 21
+30 ¦ en.syn ¦ What kind of man is quite the opposite type of 'supercilious'? ¦ affable ;; disdainful ;; haughty ;; wicked ¦ a ¦ Supercilious উদ্ধত, affable অমায়িক। ¦ h ¦ @JU B 21
+31 ¦ en.syn ¦ Which of these words is closest in meaning to the word 'chimera'? ¦ chimney ;; protest ;; illusion ;; panache ¦ c ¦ Chimera মানে অলীক কল্পনা। ¦ h ¦ @JU C 21
+32 ¦ en.syn ¦ Which of these words is closest in meaning to 'qualm'? ¦ calmness ;; impunity ;; persistence ;; scruple ¦ d ¦ দুটিই বিবেকের দ্বিধা বোঝায়। ¦ h ¦ @JU C 21
+33 ¦ en.syn ¦ What is the meaning of 'forsaken'? ¦ abandoned ;; revengeful ;; fantastic ;; ecstatic ¦ a ¦ Forsaken মানে পরিত্যক্ত। ¦ m ¦ @JU C 21
+34 ¦ en.syn ¦ What is a pun? ¦ play with rhymes ;; play with words ;; play with numbers ;; play with farce ¦ b ¦ একটি শব্দের একাধিক অর্থ বা ধ্বনিমিল নিয়ে রসিকতা pun। ¦ Pe ¦ @JU C 21
+35 ¦ en.syn ¦ Nancy concurred with her boss about the new direction the company was taking. What is an antonym of 'concur'? ¦ disagree ;; agree ;; surrender ;; confess ¦ a ¦ Concur মানে একমত হওয়া। ¦ e ¦ @JU C 21
+36 ¦ en.syn ¦ Robert's amiable mother was always trying to help people. What is an antonym of 'amiable'? ¦ friendly ;; generous ;; disagreeable ;; likeable ¦ c ¦ Amiable মানে বন্ধুসুলভ। ¦ m ¦ @JU C 21
+37 ¦ en.syn ¦ Which one is the correct synonym for 'intractable'? ¦ refractory ;; blameless ;; tedious ;; incompatible ¦ a ¦ দুটিই সহজে বশ মানানো যায় না এমন। ¦ h ¦ @JU D 21
+38 ¦ en.syn ¦ Which one is the correct synonym for 'impecunious'? ¦ irreverent ;; intangible ;; penniless ;; faultless ¦ c ¦ Impecunious মানে কপর্দকহীন। ¦ h ¦ @JU D 21
+39 ¦ en.syn ¦ Which one is the correct synonym for 'impeccable'? ¦ violent ;; unchangeable ;; calm ;; faultless ¦ d ¦ Impeccable মানে নিখুঁত। ¦ m ¦ @JU D 21
+40 ¦ en.syn ¦ Which one is the correct synonym for 'palatial'? ¦ magnificent ;; agreeable ;; petty ;; bossy ¦ a ¦ Palatial মানে প্রাসাদের মতো জাঁকালো। ¦ m ¦ @JU D 21
+41 ¦ en.syn ¦ Which one is the correct synonym for 'subterfuge'? ¦ evasion ;; honesty ;; delicacy ;; solidity ¦ a ¦ Subterfuge মানে এড়ানোর ছল বা কৌশল। ¦ h ¦ @JU D 21
+42 ¦ en.syn ¦ Which one is the correct synonym for 'plethora'? ¦ overabundance ;; pedestal ;; shortage ;; peace ¦ a ¦ Plethora মানে অতিরিক্ত প্রাচুর্য। ¦ m ¦ @JU D 21
+43 ¦ en.syn ¦ The word 'precipitous' is similar to: ¦ very steep ;; calm ;; gradual ;; exact ¦ a ¦ Precipitous মানে খাড়া। ¦ h ¦ @JU E 21
+44 ¦ en.syn ¦ The word 'congregate' is similar to: ¦ hurry ;; disturb ;; scatter ;; gather ¦ d ¦ Congregate মানে একত্র হওয়া। ¦ m ¦ @JU E 21
