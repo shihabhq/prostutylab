@@ -1,0 +1,20 @@
+@slug ju-c-2011-12-a
+@title জাবি C ইউনিট ২০১১-১২ (প্রশ্নপত্র ১)
+@label জাবি C ইউনিট ২০১১-১২
+@year 2011
+@batch ju-c-unit-prep
+26 ¦ en.syn ¦ What does ‘‘traditional’’ mean? ¦ national ;; conventional ;; conservative ;; old ¦ b ¦ traditional = প্রথাগত, conventional-ও তাই। ¦ e
+31 ¦ en.spell ¦ In a dictionary, which of these comes first? ¦ Draught ;; Dramaturgy ;; Dramatize ;; Drummer ¦ c ¦ প্রথম পাঁচ অক্ষর Drama এক হলে পরের t-ও এক, তারপর i আসে u-এর আগে।
+32 ¦ en.spell ¦ Choose the correct spelling: ¦ extempore ;; extrampore ;; extremepore ;; extempure ¦ a ¦ extempore = পূর্বপ্রস্তুতি ছাড়া। ¦ e
+33 ¦ en.syn ¦ Find out the synonym of ‘‘extract.’’ ¦ extra ;; remove ;; maximize ;; extend ¦ b ¦ extract = বের করে নেওয়া, remove।
+34 ¦ en.gram ¦ Translate into English: আমরা বিমানটিকে অবতরণ করতে দেখেছিলাম। ¦ We were looking at the airplane landing. ;; We looked at the airplane while landing. ;; We saw the airplane landing. ;; We have seen the airplane to land. ¦ c ¦ see + object + verb-ing: চলমান কাজ দেখা।
+35 ¦ en.idiom ¦ Translate into Bangla. ‘‘I am sick of him.’’ ¦ আমি তার কারণে অসুস্থ ;; সে আমাকে রোগগ্রস্ত করে দিয়েছে ;; তাকে আমার অসহ্য লাগে ;; সে যে অসুস্থ আমি তা জানি ¦ c ¦ be sick of = বিরক্ত হয়ে যাওয়া।
+36 ¦ en.prep ¦ I made ___ my mind ___ go there. ¦ in, to ;; in, for ;; up, to ;; for, to ¦ c ¦ make up one’s mind + to + verb = মনস্থির করা। ¦ e
+37 ¦ en.prep ¦ She contributed Tk. 1000 ___ the relief fund. ¦ for ;; on ;; to ;; with ¦ c ¦ contribute to। ¦ e
+38 ¦ en.art ¦ Which of these is correct? ¦ He learned English when he was in USA. ;; He learned the English when he was in USA. ;; He learned English when he was in the USA. ;; He learned English when he was in an USA. ¦ c ¦ দেশের নাম হিসেবে the USA, সঙ্গে the বাধ্যতামূলক।
+39 ¦ en.gram ¦ Which of these is correct? ¦ If I had been a bird, I will fly to the moon. ;; If I will be a bird, I will fly to the moon. ;; If I were a bird, I would fly to the moon. ;; If I am a bird, I would fly to the moon. ¦ c ¦ অবাস্তব কল্পনা: If + were, would + verb।
+40 ¦ en.sva ¦ Which of these is correct? ¦ Focus groups of this project is unreliable ;; Focus groups of this project are unreliable ;; Focus groups of this projects are unreliable ;; Focus group of this project are unreliable. ¦ b ¦ subject ‘Focus groups’ plural; this-এর পরে project singular।
+41 ¦ en.gram ¦ I don’t know ___ ¦ whom he will marry ;; whom will he marry ;; whom he will marry? ;; whom he marry will. ¦ a ¦ indirect question-এ subject আগে, verb পরে, শেষে প্রশ্নবোধক চিহ্ন নেই।
+44 ¦ en.tense ¦ The fire ___ to spread at 9.30 p.m. ¦ starts ;; started ;; was started ;; has started ¦ b ¦ অতীতের নির্দিষ্ট সময় উল্লেখ থাকলে past simple। ¦ e
+46 ¦ en.word ¦ You should spend your time ___. ¦ productive ;; producer ;; productively ;; production ¦ c ¦ spend verb-কে বর্ণনা করতে adverb লাগে। ¦ e
+48 ¦ en.gram ¦ ‘‘Continuous as the stars..... They stretched’’ (from ‘‘I wandered lonely as a cloud’’) is an example of: ¦ metaphor ;; metonymy ;; simile ;; personification ¦ c ¦ as দিয়ে তুলনা, তাই simile।

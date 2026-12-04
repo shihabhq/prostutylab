@@ -1,0 +1,47 @@
+@slug english-admission-2022-2
+@title ইংরেজি: ভর্তি পরীক্ষার প্রশ্ন ২০২২-২৩ (২)
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.idiom ¦ What is the meaning of ‘storm in a teacup’? ¦ a burning issue about the country ;; great excitement about something trivial ;; a topical issue of immense significance ;; lack of excitement about something important ¦ b ¦ তুচ্ছ বিষয় নিয়ে বড় হইচই। ¦ ¦ @DU C 22
+2 ¦ en.gram ¦ That’s the gentleman ___ I spoke about the job. ¦ whom ;; to who ;; of whom ;; to whom ¦ d ¦ speak to somebody, preposition-এর পরে whom। ¦ ¦ @DU C 22
+3 ¦ en.sva ¦ Three-fourth of the earth’s surface ___. ¦ are covered by water ;; is covered by water ;; covers the water ;; covering by water ¦ b ¦ ভগ্নাংশের পরে singular noun থাকলে verb singular। ¦ ¦ @DU C 22
+4 ¦ en.gram ¦ The doctor suggested that the patient ___ weight. ¦ should losing ;; loss ;; lose ;; would lost ¦ c ¦ suggest that-এর পরে verb-এর base form। ¦ ¦ @DU C 22
+5 ¦ en.syn ¦ Choose the correct synonym of ‘indifferent’. ¦ similar ;; contrasting ;; apathetic ;; concerning ¦ c ¦ indifferent = উদাসীন। ¦ ¦ @DU C 22
+6 ¦ en.syn ¦ Choose the correct antonym of ‘notable’. ¦ insignificant ;; remarkable ;; illustrious ;; impartial ¦ a ¦ notable = উল্লেখযোগ্য। ¦ e ¦ @DU C 22
+7 ¦ en.syn ¦ Antonym of ‘ABATE’ is ___. ¦ tighten ;; increase ;; abandon ;; diminish ¦ b ¦ abate = কমে যাওয়া। ¦ ¦ @JU B 22
+8 ¦ en.syn ¦ What is the antonym of ‘timid’? ¦ dashing ;; outgoing ;; bold ;; chivalrous ¦ c ¦ timid = ভীরু, bold = সাহসী। ¦ e ¦ @JU B 22
+9 ¦ en.word ¦ The word similar in meaning to ‘hyperbole’ is ___. ¦ understatement ;; critique ;; exaggeration ;; distortion ¦ c ¦ hyperbole = অতিরঞ্জন। ¦ ¦ @CU B 22
+10 ¦ en.idiom ¦ The phrase ‘with flying colours’ means ___. ¦ smartly ;; victoriously ;; promptly ;; colourfully ¦ b ¦ সাফল্যের সঙ্গে। ¦ ¦ @CU B 22
+11 ¦ en.gram ¦ My research report is much bigger ___ my friend. ¦ than ;; then ;; than that ;; than that of ¦ d ¦ report-এর তুলনা report-এর সঙ্গে, তাই that of। ¦ P ¦ @CU B 22
+12 ¦ en.gram ¦ Of the four dresses, I like the red one ___. ¦ better ;; the better ;; good ;; the best ¦ d ¦ দুইয়ের বেশির তুলনায় superlative। ¦ e ¦ @CU B 22
+13 ¦ en.ows ¦ A person who is unaffected by emotions is called ___. ¦ stoic ;; pessimist ;; optimist ;; henpecked ¦ a ¦ stoic = সুখ-দুঃখে অবিচল। ¦ ¦ @CU B 22
+14 ¦ en.voice ¦ The passive voice of ‘She made me do the arduous job’ is ___. ¦ I was made do the arduous job by her. ;; I was made do the arduous job. ;; I was made to do the arduous job by her. ;; I had been made to do the arduous job by her. ¦ c ¦ make-এর active-এ to নেই, passive-এ to ফিরে আসে। ¦ ¦ @CU B 22
+15 ¦ en.syn ¦ The antonym of ‘scanty’ is ___. ¦ ample ;; limited ;; small ;; diminutive ¦ a ¦ scanty = স্বল্প, ample = প্রচুর। ¦ e ¦ @CU B 22
+16 ¦ en.gram ¦ California relies heavily on income from fruit crops, and ___. ¦ Florida is as well ;; Florida too does it ;; Florida also ;; so does Florida ¦ d ¦ relies present simple, তাই so does। ¦ ¦ @CU B 22
+17 ¦ en.gram ¦ This chair is ___ the other. ¦ comfortable than ;; more comfortable than ;; more comfortable then ;; much comfortable than ¦ b ¦ দুটির তুলনায় comparative + than। ¦ e ¦ @CU B 22
+18 ¦ en.idiom ¦ You can lead a horse to water, ___ make it drink. ¦ you can’t ;; and you can’t ;; but you can’t ;; then you can’t ¦ c ¦ সুযোগ দেওয়া যায়, জোর করা যায় না। ¦ e ¦ @CU B 22
+19 ¦ en.prep ¦ It was far ___ my means. ¦ from ;; to ;; beyond ;; by ¦ c ¦ beyond one’s means = সাধ্যের বাইরে। ¦ ¦ @7C B 22
+20 ¦ en.prep ¦ I am tired ___ the monotonous job. ¦ on ;; about ;; for ;; of ¦ d ¦ tired of = বিরক্ত। ¦ e ¦ @7C B 22
+21 ¦ en.idiom ¦ I don’t know how the landlady ___ the frequent complaints of her tenant. ¦ makes herself ;; comes up with ;; puts up with ;; comes in ¦ c ¦ put up with = সহ্য করা। ¦ ¦ @7C B 22
+22 ¦ en.syn ¦ The antonym of ‘shallow’ is ___. ¦ light ;; thick ;; serious ;; deep ¦ d ¦ shallow = অগভীর। ¦ e ¦ @7C B 22
+23 ¦ en.syn ¦ ‘Lucid’ means ___. ¦ unclear ;; confusing ;; clear ;; incorrect ¦ c ¦ lucid = স্পষ্ট, সহজবোধ্য। ¦ ¦ @7C B 22
+24 ¦ en.syn ¦ The antonym for the word ‘inevitable’ is ___. ¦ vital ;; fearful ;; invisible ;; avoidable ¦ d ¦ inevitable = অনিবার্য। ¦ ¦ @7C B 22
+25 ¦ en.gram ¦ Choose the correct sentence. ¦ Neither James nor John was able to solve the puzzle. ;; Neither James nor John were able to solve the puzzle. ;; Neither James nor John have able to solve the puzzle. ;; Neither James nor John able to solve the puzzle. ¦ a ¦ neither… nor-এ কাছের subject John, singular। ¦ ¦ @7C B 22
+26 ¦ en.gram ¦ ‘The boy’s first outcry was a rueful laugh.’ Here, ‘a rueful laugh’ is an example of ___. ¦ hyperbole ;; paradox ;; oxymoron ;; simile ¦ c ¦ পাশাপাশি দুটি বিপরীত অর্থের শব্দ। ¦ h ¦ @7C B 22
+27 ¦ en.idiom ¦ ‘Once in a blue moon’ means ___. ¦ very rarely ;; always ;; nearly ;; in a moonlit night ¦ a ¦ কদাচিৎ। ¦ e ¦ @7C B 22
+28 ¦ en.word ¦ The word ‘beauty’ is ___. ¦ a verb ;; a noun ;; an adjective ;; an adverb ¦ b ¦ adjective: beautiful, verb: beautify। ¦ e ¦ @7C B 22
+29 ¦ en.idiom ¦ ‘To shed crocodile tears’ means ___. ¦ to be honest ;; to shed tears of false affection ;; to cry loudly ;; to be brave ¦ b ¦ মায়াকান্না। ¦ e ¦ @7C B 22
+30 ¦ en.syn ¦ The word ‘gratify’ can be replaced by ___. ¦ satisfy ;; comfort ;; disturb ;; beautify ¦ a ¦ gratify = সন্তুষ্ট করা। ¦ ¦ @7C B 22
+31 ¦ en.voice ¦ Change into passive: Do not laugh at the poor. ¦ Let not the poor be laughed at. ;; Let the poor be not laughing at. ;; The poor is not laughed. ;; Let not the poor should be laughed at. ¦ a ¦ Negative imperative: Let not + object + be + V3; at থেকে যায়। ¦ ¦ @7C B 22
+32 ¦ en.spell ¦ Choose the correct spelling. ¦ Sophistocated ;; Sopisticated ;; Sophisticated ;; Sophistecated ¦ c ¦ ph এবং -isticated। ¦ e ¦ @7C B 22
+33 ¦ en.prep ¦ Choose the correct sentence. ¦ He is in the committee. ;; He is on the committee. ;; He is with the committee. ;; He is at the committee. ¦ b ¦ on the committee = কমিটির সদস্য। ¦ ¦ @7C B 22
+34 ¦ en.gram ¦ ‘He is idle but intelligent.’ The complex form of the sentence is ___. ¦ Although he is idle, he is intelligent. ;; In spite of his idleness, he is intelligent. ;; Due to his idleness, he is intelligent. ;; Being idle, he is intelligent. ¦ a ¦ although দিয়ে subordinate clause। ¦ ¦ @7C B 22
+35 ¦ en.gram ¦ Is there ___ food for me in the fridge? ¦ many ;; few ;; any ;; several ¦ c ¦ food uncountable, প্রশ্নে any। ¦ e ¦ @7C C 22
+36 ¦ en.word ¦ I left the stadium early as the cricket game was very ___. ¦ bored ;; bore ;; boredom ;; boring ¦ d ¦ অনুভূতি জাগায় যা, তাতে -ing। ¦ e ¦ @7C C 22
+37 ¦ en.prep ¦ She congratulated me ___ my success. ¦ on ;; about ;; at ;; by ¦ a ¦ congratulate somebody on something। ¦ e ¦ @7C C 22
+38 ¦ en.prep ¦ My grandfather has no interest ___ digital technology. ¦ for ;; with ;; at ;; in ¦ d ¦ interest in। ¦ e ¦ @7C C 22
+39 ¦ en.word ¦ What is the noun of the verb ‘depart’? ¦ departed ;; departing ;; departs ;; departure ¦ d ¦ departure = প্রস্থান। ¦ e ¦ @7C C 22
+40 ¦ en.tense ¦ My sister once ___ as a school teacher. ¦ working ;; work ;; works ;; worked ¦ d ¦ once (একসময়) অতীত বোঝায়। ¦ e ¦ @7C C 22
+41 ¦ en.spell ¦ Choose the correct spelling. ¦ Indigencous ;; Indeginous ;; Indigenous ;; Indigenius ¦ c ¦ indigenous = দেশীয়, আদি। ¦ ¦ @7C C 22
+43 ¦ en.idiom ¦ The idiom ‘hit upon’ means ___. ¦ get injured ;; fall down ;; get excited ;; find ¦ d ¦ hit upon = হঠাৎ খুঁজে পাওয়া। ¦ ¦ @CKRUET 22
