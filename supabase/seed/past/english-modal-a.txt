@@ -1,0 +1,149 @@
+@slug english-modal-a
+@title ভর্তি পরীক্ষার Infinitive ও Modal
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.gram ¦ Nutrition experts advise — too much refined food. ¦ us not to eat ;; to not eating ;; us not eating ;; us that don't eat ¦ a ¦ Advise + ব্যক্তি + not to + verb। ¦ m ¦ @BSMRSTU E 15
+2 ¦ en.gram ¦ The professor instructed the students — the essay without preparing an outline first. ¦ to not writing ;; not to write ;; do not write ;; to no write ¦ b ¦ Not বসে to এর আগে। ¦ Pe ¦ @RU B 15
+3 ¦ en.gram ¦ The dentist told me — more careful while brushing teeth. ¦ to be ;; being ;; be ;; to being ¦ a ¦ Tell + ব্যক্তি + to + verb। ¦ e ¦ @CU D 13
+4 ¦ en.gram ¦ The doctor advised us — smoke. ¦ to no ;; not ;; do not ;; not to ¦ d ¦ Not to + verb। ¦ e ¦ @CU A2 14
+5 ¦ en.gram ¦ He advised me — smoking. ¦ giving up ;; to give up ;; in giving up ;; from giving up ¦ b ¦ Advise + ব্যক্তি + to + verb। ¦ Pe ¦ @BCS 25
+6 ¦ en.gram ¦ I want the letter — now. ¦ delivered ;; deliver ;; has deliver ;; has been delivering ¦ a ¦ Want + বস্তু + past participle। ¦ m ¦ @JU E3 13
+7 ¦ en.gram ¦ Dad wants his egg —. ¦ boiling ;; to boil ;; boiled ;; has boiled ¦ c ¦ Want + বস্তু + past participle। ¦ e ¦ @BU 13
+8 ¦ en.gram ¦ Fast-food restaurants have become popular in our country because many working people want —. ¦ to eat quickly and cheaply ;; eat quickly and cheaply ;; eating quickly and cheaply ;; eaten quickly and cheaply ¦ a ¦ Want + to + verb। ¦ e ¦ @CU E 07
+9 ¦ en.gram ¦ Mukta knows — sing. ¦ well to ;; to ;; herself to ;; how to ¦ d ¦ Know how to + verb। ¦ Pe ¦ @BU D 11
+10 ¦ en.gram ¦ The miscreant seems — the wallet. ¦ to stealing ;; to have stolen ;; to has stolen ;; having stolen ¦ b ¦ আগে ঘটা কাজের অনুমানে to have + past participle। ¦ m ¦ @JKKNIU 16
+11 ¦ en.gram ¦ He seems to — since morning. ¦ have read ;; reading ;; be reading ;; have been reading ¦ d ¦ Since থাকায় have been reading। ¦ m ¦ @JKKNIU 12
+12 ¦ en.gram ¦ The accident is thought — by leaves on the railway line. ¦ to have caused ;; to have been causing ;; to have been caused ;; be caused ¦ c ¦ দুর্ঘটনাটি ঘটানো হয়েছে, তাই passive। ¦ h ¦ @BSMRSTU F 15
+13 ¦ en.gram ¦ The Parthenon is said — erected in the age of Pericles. ¦ to become ;; to have begun ;; to have been ;; to had begun ¦ c ¦ To have been + past participle। ¦ m ¦ @BCS 21
+14 ¦ en.gram ¦ I am sorry — you last night. ¦ to disturbing ;; to had disturbed ;; to have disturbed ;; by disturbing ¦ c ¦ আগের কাজের জন্য দুঃখে to have disturbed। ¦ m ¦ @JNU E 14
+15 ¦ en.gram ¦ A lot — to the house before we can move in. ¦ needs be doing ;; needs done ;; needs doing ;; needs to do ¦ c ¦ Need + verb-ing এখানে passive অর্থ দেয়। ¦ m ¦ @CU D 11
+16 ¦ en.gram ¦ The grass is very long. It needs —. ¦ cut ;; cutting ;; to cut ;; to be needs ¦ b ¦ Need + verb-ing: কাটা দরকার। ¦ Pe ¦ @IU 06
+17 ¦ en.gram ¦ These shoes need —. ¦ mend ;; mending ;; to mend ;; that they should be mended ¦ b ¦ Need + verb-ing। ¦ e ¦ @CU D 01
+18 ¦ en.gram ¦ Do you — the bell ringing? ¦ hear ;; can hear ;; hearing ;; heard ¦ a ¦ Do + মূল verb। ¦ e ¦ @DU A 03
+19 ¦ en.gram ¦ Don't — mountains out of molehills. ¦ make ;; made ;; making ;; having make ¦ a ¦ তিলকে তাল কোরো না; Don't + মূল verb। ¦ e ¦ @DU A 03
+20 ¦ en.gram ¦ I am looking for someone who — play the piano. ¦ can be able to ;; is able ;; be able to ;; can ¦ d ¦ Can ও able to একসঙ্গে বসে না। ¦ Pe ¦ @BCS 24
+21 ¦ en.gram ¦ I do not know where — gone so early in the morning. ¦ would he have ;; he was ;; had he ;; he could have ¦ d ¦ Indirect question এ subject আগে; could have gone। ¦ m ¦ @CU D 12
+22 ¦ en.gram ¦ You shouldn't leave small objects lying around. Such objects — be swallowed by children. ¦ may ;; must ;; need ;; mustn't ¦ a ¦ সম্ভাবনা বোঝাতে may। ¦ e ¦ @BSMRSTU E 15
+23 ¦ en.gram ¦ She — your letter; maybe that's why she hasn't replied. ¦ should have got ;; should get ;; might not have got ;; might not get ¦ c ¦ অতীতের সম্ভাবনায় might have + past participle। ¦ m ¦ @CU D 07
+24 ¦ en.gram ¦ 'The sky is cloudy. It might rain.' Here 'might' refers to the —. ¦ present tense ;; past tense ;; future ;; present perfect ¦ c ¦ সামনে বৃষ্টি হতে পারে, তাই ভবিষ্যৎ। ¦ m ¦ @SUST B 11
+25 ¦ en.gram ¦ Drivers — stop when the traffic lights are red. ¦ needs ;; may ;; would ;; must ¦ d ¦ বাধ্যবাধকতায় must। ¦ e ¦ @BSMRSTU G 15
+26 ¦ en.gram ¦ It's a hospital. You — smoke. ¦ needn't ;; mustn't ;; don't have to ;; wouldn't ¦ b ¦ নিষেধে mustn't। ¦ Pe ¦ @BSMRSTU D 15
+27 ¦ en.gram ¦ His dress and appearance say that he — all his wealth years back. ¦ must lose ;; must lost ;; must be lost ;; must have lost ¦ d ¦ অতীতের নিশ্চিত অনুমানে must have + past participle। ¦ m ¦ @BU 15
+28 ¦ en.gram ¦ You must — of Helen Keller. ¦ hear ;; have heard ;; heard ;; hearing ¦ b ¦ Must have heard মানে নিশ্চয়ই শুনেছ। ¦ m ¦ @BU 12
+29 ¦ en.gram ¦ I have lost my purse. I — it somewhere. ¦ must be dropping ;; must have dropped ;; must be dropped ;; must drop ¦ b ¦ অতীতের নিশ্চিত অনুমান। ¦ Pm ¦ @CU C1 15
+30 ¦ en.gram ¦ The streets are wet; it — last night. ¦ had rained ;; must have rained ;; has rained ;; would have rained ¦ b ¦ ভেজা রাস্তা দেখে নিশ্চিত অনুমান। ¦ Pe ¦ @CU D 14
+31 ¦ en.gram ¦ Suel's score on the test is the highest in the class; she — studied regularly. ¦ should have ;; can't have ;; must have ;; mustn't have ¦ c ¦ নিশ্চিত অনুমানে must have। ¦ m ¦ @CU E 02
+32 ¦ en.gram ¦ There is plenty of time. You — hurry. ¦ mustn't ;; may not ;; don't have to ;; cannot ¦ c ¦ দরকার নেই বোঝাতে don't have to। ¦ e ¦ @JU 11
+33 ¦ en.gram ¦ There are plenty of tomatoes in the fridge. You — buy any. ¦ needn't ;; mustn't ;; may not ;; couldn't ¦ a ¦ Needn't মানে দরকার নেই। ¦ e ¦ @BSMRSTU G 15
+34 ¦ en.gram ¦ How — you break the rule? ¦ dares ;; dared to ;; daring ;; dare ¦ d ¦ How dare you মানে কোন সাহসে তুমি। ¦ m ¦ @CU E 03
+35 ¦ en.gram ¦ All citizens — their taxes. ¦ should be paid ;; must be paid ;; would be paid ;; have to pay ¦ d ¦ নাগরিকরা নিজেরা কর দেয়, তাই active। ¦ m ¦ @RU D 10
+36 ¦ en.gram ¦ Which of the following is correct? ¦ He doesn't need wait for me. ;; He need not to wait for me. ;; He need not wait for me. ;; He is not need to wait for me. ¦ c ¦ Need not + to ছাড়া verb। ¦ Pm ¦ @CU D 11
+37 ¦ en.gram ¦ Choose the correct sentence. ¦ He dare not go there. ;; He dare not to go there. ;; He dares not going there. ;; He daring not go there. ¦ a ¦ Dare not + to ছাড়া verb। ¦ m ¦ @JU G 13
+38 ¦ en.gram ¦ You should not — spoken so harshly. ¦ had ;; be ;; have had ;; have ¦ d ¦ Should have + past participle। ¦ e ¦ @JNU A 13
+39 ¦ en.gram ¦ Before you entered the classroom, you — the teacher's permission. ¦ should seek ;; seek ;; have sought ;; should have sought ¦ d ¦ অতীতে উচিত ছিল: should have + past participle। ¦ m ¦ @DU A 12
+40 ¦ en.gram ¦ My cousins did not help when I was in deep trouble. But they —. ¦ should have help me then ;; should help me then ;; should have helped me then ;; ought to help me then ¦ c ¦ Should have helped মানে সাহায্য করা উচিত ছিল। ¦ m ¦ @CU D 11
+41 ¦ en.gram ¦ Applicants — the ability to work well in a multicultural environment and — to work to deadlines. ¦ must have, were able ;; should have, be able ;; could have, have able ;; have had, had been able ¦ b ¦ Should এর পরে have ও be দুটিই মূল রূপে। ¦ m ¦ @KU 11
+42 ¦ en.gram ¦ — you have any further questions, please contact us at the address above. ¦ Would ;; Will ;; Could ;; Should ¦ d ¦ Should you have = If you have। ¦ Pm ¦ @BU D 11
+43 ¦ en.gram ¦ She ought not — him, but she did. ¦ to have told ;; to tell ;; to be telling ;; to be told ¦ a ¦ বলা উচিত হয়নি, কিন্তু বলেছে। ¦ m ¦ @CU E 05
+44 ¦ en.gram ¦ You — harder. Then you wouldn't have failed the test. ¦ should have studied ;; must have studied ;; should study ;; must study ¦ a ¦ অতীতের আক্ষেপে should have। ¦ m ¦ @CU D 07
+45 ¦ en.gram ¦ You — her; it was a secret. ¦ must have told ;; could have told ;; shouldn't have told ;; might have told ¦ c ¦ বলা উচিত হয়নি। ¦ e ¦ @CU D 07
+46 ¦ en.gram ¦ You — to me. Now I'll never believe you again. ¦ wouldn't have lied ;; can't have lied ;; shouldn't have lied ;; mustn't have lied ¦ c ¦ মিথ্যা বলা উচিত হয়নি। ¦ e ¦ @CU D 07
+47 ¦ en.gram ¦ I explained everything to him lest he — misunderstand me. ¦ would ;; could ;; should ;; can ¦ c ¦ Lest + should। ¦ Pe ¦ @CU E 06
+48 ¦ en.gram ¦ He ran fast lest he — miss the train. ¦ can ;; could ;; should ;; would ¦ c ¦ Lest + should। ¦ e ¦ @BCS 26
+49 ¦ en.gram ¦ Take the umbrella lest it — rain. ¦ may ;; could ;; would ;; should ¦ d ¦ Lest + should। ¦ e ¦ @KU 13
+50 ¦ en.gram ¦ 'Had better' in a sentence expresses —. ¦ advice for the future ;; advice for the past ;; request for the future ;; request for the past ¦ a ¦ Had better দেখতে অতীত হলেও সামনের জন্য পরামর্শ। ¦ m ¦ @BSMRSTU D 15
+51 ¦ en.gram ¦ 'You had better leave the place' expresses —. ¦ request ;; command ;; advice ;; greeting ¦ c ¦ Had better মানে করাই ভালো। ¦ e ¦ @JKKNIU A 13
+52 ¦ en.gram ¦ He had better — that medicine regularly. ¦ takes ;; take ;; took ;; to take ¦ b ¦ Had better + মূল verb। ¦ Pe ¦ @BSMRSTU F 14
+53 ¦ en.gram ¦ We had better — the schedule of the examination. ¦ to check ;; checked ;; checking ;; check ¦ d ¦ Had better + মূল verb। ¦ e ¦ @JNU D 12
+54 ¦ en.gram ¦ You had better — or you will miss the train. ¦ hurry ;; hurried ;; hurrying ;; hurries ¦ a ¦ Had better + মূল verb। ¦ e ¦ @CU D 12
+55 ¦ en.gram ¦ Travellers — their reservations well in advance if they want to fly during the Eid holidays. ¦ had better to get ;; had to get better ;; had better get ;; had better got ¦ c ¦ Had better + মূল verb। ¦ Pe ¦ @BCS 18
+56 ¦ en.gram ¦ In order to avoid earthquake hazards, civil engineers had better — soil before making high-rise buildings. ¦ to test ;; tested ;; test ;; testing ¦ c ¦ Had better + মূল verb। ¦ e ¦ @CU D 12
+57 ¦ en.gram ¦ If you don't want to miss the bus, you — finish your tea soon. ¦ would rather ;; had better ;; used to ;; would ¦ b ¦ সতর্ক করতে had better। ¦ m ¦ @CU C3 16
+58 ¦ en.gram ¦ You had better —. ¦ to have your hair cut ;; to have cut your hair ;; had your hair cut ;; have your hair cut ¦ d ¦ Had better + have your hair cut। ¦ h ¦ @CU E 05
+59 ¦ en.gram ¦ The boy from the village said, "I — starve than beg." ¦ better ;; rather ;; would rather ;; would better ¦ c ¦ Would rather … than মানে বরং। ¦ Pe ¦ @BCS 13
+60 ¦ en.gram ¦ I — rather go by car. ¦ shall ;; will ;; might ;; would ¦ d ¦ Would rather। ¦ e ¦ @RU 10
+61 ¦ en.gram ¦ I would — he accepted the offer. ¦ like ;; rather ;; think ;; however ¦ b ¦ Would rather + subject + past form। ¦ m ¦ @BU 15
+62 ¦ en.gram ¦ I would rather that my sister — English fluently. ¦ speaks ;; speaking ;; spoke ;; has spoken ¦ c ¦ Would rather + subject + past form। ¦ Pm ¦ @CU D3 15
+63 ¦ en.gram ¦ A student should tell the hall provost if — live with his roommate again next year. ¦ he'd rather not ;; he won't rather ;; he'll rather not ;; he'd rather didn't ¦ a ¦ Would rather not + মূল verb। ¦ m ¦ @CU D 14
+64 ¦ en.gram ¦ What is the meaning of "I am used to living alone"? ¦ I live alone and I am habituated to it. ;; I would like to live alone. ;; I lived alone in the past. ;; I will live alone in the future. ¦ a ¦ Be used to + verb-ing মানে অভ্যস্ত। ¦ Pe ¦ @COU B 15
+65 ¦ en.gram ¦ I am used to — coffee in the morning now. ¦ drinks ;; drank ;; drinking ;; drink ¦ c ¦ Be used to + verb-ing। ¦ e ¦ @DU D 16
+66 ¦ en.gram ¦ I'm used — in crowded places. ¦ to study ;; to studying ;; studying ;; the study ¦ b ¦ Be used to + verb-ing। ¦ e ¦ @CU D3 15
+67 ¦ en.gram ¦ We went to Rajshahi last month to see the house where we — in the 1960s. ¦ will live ;; live ;; are living ;; used to live ¦ d ¦ অতীতের অভ্যাসে used to + verb। ¦ m ¦ @DU B 14
+68 ¦ en.gram ¦ We — a cat, but one day it just disappeared. ¦ would have ;; have ;; used to have ;; do have ¦ c ¦ অতীতে ছিল, এখন নেই: used to। ¦ Pm ¦ @DU A 14
+69 ¦ en.gram ¦ People — believe that the world was flat. ¦ use to ;; used to ;; were used to ;; have used to ¦ b ¦ অতীতের বিশ্বাস। ¦ e ¦ @CU D 13
+70 ¦ en.gram ¦ We — football every day when we were young. ¦ use to play ;; were used to play ;; used to play ;; are playing ¦ c ¦ অতীতের অভ্যাসে used to। ¦ e ¦ @CU G 15
+71 ¦ en.gram ¦ When I was young, I used to — stamps. ¦ collecting ;; collected ;; collect ;; collects ¦ c ¦ Used to + মূল verb। ¦ e ¦ @JNU D 09
+72 ¦ en.gram ¦ She got used to — in the morning. ¦ walking ;; walk ;; walked ;; have walked ¦ a ¦ Get used to + verb-ing। ¦ e ¦ @BRUR 08
+73 ¦ en.gram ¦ She finally got used to — our food. ¦ eating ;; eat ;; have eaten ;; be eating ¦ a ¦ Get used to + verb-ing। ¦ e ¦ @COU C 15
+74 ¦ en.gram ¦ Most Bangladeshis — rice every day. ¦ are used to eat ;; used to eating ;; use to eat ;; are used to eating ¦ d ¦ Are used to + verb-ing। ¦ m ¦ @JNU 09
+75 ¦ en.gram ¦ It is difficult to get used — outdoors after having a comfortable bed to lie on. ¦ to have slept ;; to sleep ;; having slept ;; to sleeping ¦ d ¦ Get used to + verb-ing। ¦ m ¦ @CU B1 12
+76 ¦ en.gram ¦ Radio, which — be a good source of entertainment, has lost its appeal. ¦ was to ;; use to ;; used to ;; is to ¦ c ¦ আগে ছিল, এখন নেই। ¦ m ¦ @BRUR D 17
+77 ¦ en.gram ¦ We — spend summer at the seaside when I was a child. ¦ use to ;; used to ;; would use to ;; did use to ¦ b ¦ অতীতের অভ্যাসে used to। ¦ e ¦ @CU D 11
+78 ¦ en.gram ¦ Very few of us — long distances. ¦ used to walking ;; are used to walk ;; are used to walking ;; use to walking ¦ c ¦ Are used to + verb-ing। ¦ m ¦ @CU D 11
+79 ¦ en.gram ¦ Look at those black clouds. It — rain. ¦ would ;; is going to ;; shall ;; needs ¦ b ¦ চিহ্ন দেখে ভবিষ্যৎ অনুমানে be going to। ¦ Pe ¦ @BRUR E 12
+80 ¦ en.gram ¦ The train — arrive at 11.30 but it was an hour late. ¦ supposed to ;; is supposed to ;; was supposed to ;; will be supposed to ¦ c ¦ Was supposed to মানে কথা ছিল। ¦ m ¦ @JNU C 14
+81 ¦ en.gram ¦ We saw him at New Market when he was supposed — at office. ¦ being ;; go ;; to be ;; attend ¦ c ¦ Supposed to + verb। ¦ e ¦ @BU B 13
+82 ¦ en.gram ¦ — that I could be a young man again! ¦ Were ;; Had ;; Might ;; Would ¦ d ¦ Would that দিয়ে অপূর্ণ ইচ্ছা প্রকাশ পায়। ¦ m ¦ @CU 03
+83 ¦ en.gram ¦ The news — by the BBC several times a day. ¦ broadcast ;; broadcasting ;; is broadcast ;; been broadcasting ¦ c ¦ Broadcast এর past participle একই; passive। ¦ m ¦ @CU B2 15
+84 ¦ en.gram ¦ Choose the correct passive sentence. ¦ The meeting is to be reschedule. ;; The meeting is to be rescheduled. ;; The meeting is to rescheduled. ;; The meeting to be rescheduled. ¦ b ¦ Is to be + past participle। ¦ m ¦ @DU B 15
+85 ¦ en.gram ¦ Last night I came to my house to find that the door —. ¦ had been broken ;; was breaking ;; has been broken ;; is broken ¦ a ¦ আসার আগেই ভাঙা হয়েছে। ¦ m ¦ @BU 15
+86 ¦ en.gram ¦ That room can't be used now. It — for a meeting today. ¦ uses ;; used ;; is being used ;; was used ¦ c ¦ এখন ব্যবহৃত হচ্ছে। ¦ e ¦ @CU G 15
+87 ¦ en.gram ¦ In today's globalized world, indigenous culture — by foreign culture. ¦ is assault ;; is assaulting ;; is to assault ;; is being assaulted ¦ d ¦ আক্রান্ত হচ্ছে: is being + past participle। ¦ m ¦ @CU D 10
+88 ¦ en.gram ¦ The criminal — last night. ¦ had arrested ;; is arrested ;; was arrested ;; must be arrested ¦ c ¦ Last night ও passive। ¦ e ¦ @CU D 10
+89 ¦ en.gram ¦ Wars — by human greed. ¦ caused ;; are causing ;; are caused ;; have caused ¦ c ¦ By থাকায় passive। ¦ e ¦ @CU C 09
+90 ¦ en.gram ¦ In all ages, the weak — by the strong. ¦ are oppressed ;; is oppressed ;; are being oppressed ;; is being oppressed ¦ a ¦ The weak plural; চিরকালের সত্য। ¦ m ¦ @CU D 09
+91 ¦ en.gram ¦ Two boys and two girls — found involved in the plot. ¦ have ;; have been ;; was ;; being ¦ b ¦ Plural subject এর passive। ¦ e ¦ @BSMRSTU 11
+92 ¦ en.gram ¦ There is somebody walking behind us. I think we are —. ¦ being followed ;; following ;; follow ;; being following ¦ a ¦ আমাদের অনুসরণ করা হচ্ছে। ¦ Pe ¦ @JNU A 09
+93 ¦ en.gram ¦ The match — on Saturday. ¦ is going to play ;; is going to be played ;; has playing ;; is going to be playing ¦ b ¦ ম্যাচ খেলা হবে, passive। ¦ m ¦ @BU D 14
+94 ¦ en.gram ¦ In the past a large quantity of jute — from Bangladesh. ¦ were exported ;; exported ;; was exported ;; were being exported ¦ c ¦ A quantity of + uncountable হলে singular। ¦ m ¦ @DU B 07
+95 ¦ en.gram ¦ In 1962, the story of Helen Keller's life — into a film, The Miracle Worker. ¦ made ;; had made ;; was made ;; has been made ¦ c ¦ নির্দিষ্ট অতীত ও passive। ¦ e ¦ @BU B 12
+96 ¦ en.gram ¦ Jagannath School was — in 1868. ¦ founded ;; found ;; finding ;; founding ¦ a ¦ Found মানে প্রতিষ্ঠা করা; past participle founded। ¦ Pm ¦ @JNU D 09
+97 ¦ en.gram ¦ The parcel — tomorrow. ¦ will be delivered ;; will deliver ;; will be delivering ;; will have delivery ¦ a ¦ পার্সেল পৌঁছে দেওয়া হবে। ¦ e ¦ @DU D 02
+98 ¦ en.gram ¦ A new house — at the corner of the road. ¦ been built ;; is being built ;; building ;; is building ¦ b ¦ বাড়ি তৈরি হচ্ছে, passive। ¦ e ¦ @DU D 02
+99 ¦ en.gram ¦ Ancient Greek — in some schools. ¦ still being taught ;; is still taught ;; still teaches ;; is still taughting ¦ b ¦ এখনও শেখানো হয়। ¦ e ¦ @CU B1 10
+100 ¦ en.gram ¦ Very few countries in the world — by monarchs. ¦ now rule ;; now ruling ;; are now ruled ;; now ruled ¦ c ¦ শাসিত হয়: are ruled। ¦ e ¦ @CU C 09
+101 ¦ en.gram ¦ She cannot go along here because the road is —. ¦ been repaired ;; repaired to ;; repair ;; being repaired ¦ d ¦ রাস্তা মেরামত হচ্ছে। ¦ e ¦ @RU 09
+102 ¦ en.gram ¦ Now the internet — all over the world. ¦ is using ;; has used ;; has been using ;; is being used ¦ d ¦ ব্যবহৃত হচ্ছে: passive। ¦ e ¦ @CU F 17
+103 ¦ en.gram ¦ — you do me a favour, please? ¦ Are ;; Was ;; Would ;; Were ¦ c ¦ বিনীত অনুরোধে would। ¦ e ¦ @CU G 15
+104 ¦ en.gram ¦ But for your help we — in trouble. ¦ have been ;; had been ;; were being ;; would have been ¦ d ¦ But for + would have + past participle। ¦ m ¦ @CU D 10
+105 ¦ en.gram ¦ But for your help, I would — in my attempt. ¦ not failing ;; failed ;; have failed ;; not failed ¦ c ¦ তোমার সাহায্য না পেলে ব্যর্থ হতাম। ¦ m ¦ @CU E 10
+106 ¦ en.gram ¦ — Barishal by bus yesterday? ¦ Did Jashim went ;; Had Jashim go ;; Was Jashim go ;; Did Jashim go to ¦ d ¦ Did + subject + মূল verb। ¦ e ¦ @DU D 19
+107 ¦ en.gram ¦ When he woke up, —. ¦ it rains ;; it is raining ;; it was raining ;; it has been raining ¦ c ¦ জেগে ওঠার সময় বৃষ্টি চলছিল। ¦ e ¦ @CU A 19
+108 ¦ en.gram ¦ Three people — in an accident last night. ¦ injured ;; had injured ;; were injured ;; are injured ¦ c ¦ আহত হয়েছে: were injured। ¦ e ¦ @CU A 19
+109 ¦ en.gram ¦ We — hire a rickshaw. It's already too late. ¦ have ;; would rather to ;; had better ;; had though ¦ c ¦ Had better মানে করাই ভালো। ¦ m ¦ @RU B 19
+110 ¦ en.gram ¦ Lina called a repairer to fix her reading desk. The person came and fixed it. We can say: ¦ Lina fixed her reading desk. ;; Lina had her reading desk repaired. ;; Lina repaired her reading desk. ;; Lina could not fix her reading desk. ¦ b ¦ অন্যকে দিয়ে করানো: had … repaired। ¦ Pm ¦ @KU B 19
+111 ¦ en.gram ¦ When I asked him — the keys, Bob said he had no idea where they were. ¦ if did he see ;; if he had seen ;; could he see ;; that he had seen ¦ b ¦ Indirect question এ if + subject + verb। ¦ m ¦ @RU B 19
+112 ¦ en.gram ¦ I am used — that television show all the time, as it always helps me to know about the contemporary issues of the world. ¦ to watch ;; watching ;; to watching ;; to be watched ¦ c ¦ Be used to + verb-ing। ¦ e ¦ @BSMRSTU E 19
+113 ¦ en.gram ¦ Where — when you met him? ¦ does he live ;; was he living ;; was he live ;; is he living ¦ b ¦ দেখা হওয়ার সময় চলমান। ¦ e ¦ @DU A 18
+114 ¦ en.gram ¦ My father — live in Gazipur. ¦ use to ;; was use to ;; used to ;; was used to ¦ c ¦ আগে থাকতেন: used to। ¦ e ¦ @DU A 18
+115 ¦ en.gram ¦ The train — late three times this week. ¦ is ;; has been ;; have been ;; is being ¦ b ¦ This week ও কতবার: present perfect। ¦ m ¦ @DU A 18
+116 ¦ en.gram ¦ How many times — not to do that? ¦ have I told you ;; have I told ;; haven't I told ;; I have told you ¦ a ¦ Have + subject + told you। ¦ e ¦ @DU A 18
+117 ¦ en.gram ¦ It — hardly an understatement to say that online searching — changed dramatically with the development of the Web. ¦ is, was ;; has been, have ;; is, has ;; was, have ¦ c ¦ বর্তমান প্রসঙ্গ: is, has changed। ¦ m ¦ @DU A 18
+118 ¦ en.gram ¦ By the time they arrive, —. ¦ he'll have left ;; he'll leave ;; he leaves ;; he left ¦ a ¦ By the time + present, future perfect। ¦ Pm ¦ @DU A 18
+119 ¦ en.gram ¦ Which would you — have, ice or coffee? ¦ rather ;; prefer ;; could ;; better ¦ a ¦ Would rather + মূল verb। ¦ m ¦ @DU A 18
+120 ¦ en.gram ¦ I wish I — those words. But now it's too late. ¦ not having said ;; never said ;; have never said ;; had never said ¦ d ¦ অতীতের আক্ষেপে past perfect। ¦ m ¦ @DU D 18
+121 ¦ en.gram ¦ We must get the house — before mother comes. ¦ clean up ;; cleaned ;; to be cleaned ;; cleaning ¦ b ¦ Get + বস্তু + past participle। ¦ m ¦ @COU B 18
+122 ¦ en.gram ¦ We — about this matter; it is useless to go on discussing. ¦ spoke up ;; had spoken ;; have spoken ;; are speaking ¦ c ¦ কথা হয়ে গেছে, তার ফল এখন। ¦ m ¦ @BSMRSTU F 18
+123 ¦ en.gram ¦ — the game for several years, she understood all of its challenges. ¦ Playing to ;; Having played ;; Because she play ;; To play ¦ b ¦ আগে শেষ হওয়া কাজে having + past participle। ¦ m ¦ @RU D 18
+124 ¦ en.gram ¦ The babysitter — awake until the child's parents got home. ¦ remained ;; will remain ;; remains ;; has remained ¦ a ¦ Got অতীত, তাই remained। ¦ e ¦ @RU D 18
+125 ¦ en.gram ¦ Choose the correct sentence. ¦ What are you doing for the last four hours? ;; What have you been doing for the last four hours? ;; What did you doing for the last four hours? ;; What are you done for the last four hours? ¦ b ¦ For the last + perfect continuous। ¦ m ¦ @RU E 18
+126 ¦ en.gram ¦ I had once seen him — during a debate with a nationalist leader. ¦ shouted ;; shouts ;; to shout ;; shout ¦ d ¦ See + object + মূল verb। ¦ m ¦ @BSMRSTU F 18
+127 ¦ en.gram ¦ I saw Steve a week ago. He said that — me, but he didn't. ¦ he phones ;; he'll phone ;; he is going to phone ;; he would phone ¦ d ¦ Said অতীত, তাই will হয় would। ¦ m ¦ @BSMRSTU E 18
+128 ¦ en.gram ¦ He avoided me because — afraid to face the truth. ¦ he is ;; he was ;; he has been ;; he will be ¦ b ¦ Avoided অতীত, তাই was। ¦ e ¦ @BSMRSTU E 18
+129 ¦ en.gram ¦ I don't know the answer. If I — the answer, I'd tell you. ¦ would know ;; know ;; have known ;; knew ¦ d ¦ If + past simple, would। ¦ e ¦ @BSMRSTU E 18
+130 ¦ en.gram ¦ She got her servant — her in the household work. ¦ help ;; to help ;; helping ;; helped ¦ b ¦ Get + ব্যক্তি + to + verb। ¦ e ¦ @BSMRSTU D 18
+131 ¦ en.gram ¦ If you are suffering from fever, you — a doctor. ¦ will consulting ;; had better consult ;; had consulted ;; had better consulted ¦ b ¦ Had better + মূল verb। ¦ e ¦ @KU B 18
+132 ¦ en.gram ¦ The art of cooking — in ancient India. ¦ is perfected ;; will perfect ;; were perfected ;; was perfected ¦ d ¦ Art singular; অতীত passive। ¦ m ¦ @DU C 17
+133 ¦ en.gram ¦ The museum — painting by S. M. Sultan. ¦ did not have any ;; did not have no ;; did not have hardly ;; did not had any ¦ a ¦ Not এর সঙ্গে any বসে। ¦ m ¦ @DU B 17
+134 ¦ en.gram ¦ Although she — a part of the excavation team, she was not allowed to actively — in the field. ¦ is, working ;; is, worked ;; was, working ;; was, work ¦ d ¦ অতীত, আর to + work। ¦ m ¦ @DU A 17
+135 ¦ en.gram ¦ I could not — laughing. ¦ but ;; assist ;; help ;; though ¦ c ¦ Could not help + verb-ing। ¦ e ¦ @DU A 17
+136 ¦ en.gram ¦ There are many helpless people. I wish —. ¦ I could help them ;; I can help them ;; I could have help them ;; I should help them ¦ a ¦ Wish + could। ¦ e ¦ @DU B 19
+137 ¦ en.gram ¦ — unless the government brings about necessary changes in the laws and creates an environment of zero tolerance towards child violence of any sort. ¦ The situation may not improved ;; The situation do not improve ;; The situation will not improve ;; The situation is not improve ¦ c ¦ Unless + present, মূল অংশে will। ¦ m ¦ @DU A 17
+138 ¦ en.gram ¦ What does global warming have — overpopulation? ¦ to do ;; to do with ;; made ;; made up ¦ b ¦ Have to do with মানে সম্পর্ক থাকা। ¦ m ¦ @DU A 17
+139 ¦ en.gram ¦ To check for acidity one had better — litmus paper. ¦ use ;; using ;; useful ;; to use ¦ a ¦ Had better + মূল verb। ¦ e ¦ @DU A 15
+140 ¦ en.gram ¦ I want to have it — within a week. ¦ to do ;; do ;; done ;; doing ¦ c ¦ Have + বস্তু + past participle। ¦ e ¦ @JU H 17
+141 ¦ en.gram ¦ He said that he — the computer course next year. ¦ will complete ;; completes ;; completed ;; would complete ¦ d ¦ Said অতীত, তাই would। ¦ e ¦ @BSMRSTU A 16
+142 ¦ en.gram ¦ Mr. Dulal called while you — lunch. ¦ take ;; took ;; was taking ;; were taking ¦ d ¦ You were taking। ¦ e ¦ @IU G 17
+143 ¦ en.gram ¦ I have to get the tailor — my suit before my admission test. ¦ fixed ;; to fixing ;; to fix ;; fix ¦ c ¦ Get + ব্যক্তি + to + verb। ¦ m ¦ @IU C 17
+144 ¦ en.gram ¦ She said her biology professor was so boring that several of the students — in the class, and some — about their plans for the weekend. ¦ slept, talks ;; were sleeping, were talking ;; had slept, talk ;; sleep, had talked ¦ b ¦ ক্লাস চলাকালীন চলমান কাজ। ¦ m ¦ @BSMRSTU D 17
