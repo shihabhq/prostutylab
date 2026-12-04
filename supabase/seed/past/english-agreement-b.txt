@@ -1,0 +1,102 @@
+@slug english-agreement-b
+@title ভর্তি পরীক্ষার Subject-Verb Agreement ২
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.sva ¦ Each member of the large family — his own set of priorities. ¦ have ;; is ;; has ;; are ¦ c ¦ Each + singular verb। ¦ e ¦ @DU D 15
+2 ¦ en.sva ¦ Each of the students who filled out the admission form — the test. ¦ have appeared at ;; has appeared at ;; are appearing at ;; were appearing at ¦ b ¦ Each of + plural noun + singular verb। ¦ m ¦ @DU D 14
+3 ¦ en.sva ¦ One of the crucial problems — traffic jam. ¦ is ;; are ;; were ;; being ¦ a ¦ Subject হলো one। ¦ e ¦ @CU G 15
+4 ¦ en.sva ¦ One of my friends — a student. ¦ is ;; are ;; have ;; being ¦ a ¦ Subject হলো one। ¦ e ¦ @DU D 98
+5 ¦ en.sva ¦ Each of the Olympic athletes — for months, even years. ¦ have been training ;; were training ;; has been training ;; been training ¦ c ¦ Each singular; for থাকায় perfect continuous। ¦ m ¦ @JKKNIU C 15
+6 ¦ en.sva ¦ One of the common —. ¦ phenomenon is that most people are doing crimes now ;; phenomena is that most people are committing crimes now ;; phenomena are that most people are committing crimes now ;; phenomenon are that most people committed crimes now ¦ b ¦ One of + plural noun + singular verb। ¦ h ¦ @CU B1 14
+7 ¦ en.sva ¦ One of my best — getting a PhD today. ¦ friend are ;; friends are ;; friends is ;; friend is ¦ c ¦ One of + plural noun + singular verb। ¦ Pe ¦ @JU E 14
+8 ¦ en.sva ¦ At least one of the students — full marks every time. ¦ get ;; are getting ;; gets ;; have got ¦ c ¦ Subject হলো one। ¦ e ¦ @BCS 24
+9 ¦ en.sva ¦ Neither of the students — turned in the term papers to the teacher yet. ¦ is ;; has ;; have ;; was ¦ b ¦ Neither of singular; yet থাকায় perfect। ¦ m ¦ @CU D 12
+10 ¦ en.sva ¦ Neither of the two boys — selected. ¦ were ;; are ;; was ;; have ¦ c ¦ Neither of + singular verb। ¦ e ¦ @RU B 16
+11 ¦ en.sva ¦ Each of the girls — the class regularly. ¦ attended ;; attends ;; attending ;; attend ¦ b ¦ Each singular; regularly থাকায় present simple। ¦ e ¦ @BRUR 08
+12 ¦ en.sva ¦ They each — informed last night. ¦ are ;; was ;; were ;; has been ¦ c ¦ They আগে থাকলে plural verb। ¦ h ¦ @BU A 15
+13 ¦ en.sva ¦ He is one of the boys —. ¦ who has written the letter ;; who is written the letter ;; who is being written the letter ;; who have written the letter ¦ d ¦ Who বোঝাচ্ছে boys কে, plural। ¦ Pm ¦ @CU E 15
+14 ¦ en.sva ¦ She is one of the students who always — late. ¦ come ;; comes ;; has come ;; arrives ¦ a ¦ Who বোঝাচ্ছে students কে। ¦ m ¦ @RU B 13
+15 ¦ en.sva ¦ He is one of those who — not smoke. ¦ do ;; does ;; is ;; has ¦ a ¦ Who বোঝাচ্ছে those কে। ¦ m ¦ @JKKNIU A 12
+16 ¦ en.sva ¦ Three-fourths of the work — finished. ¦ have been ;; were ;; are ;; has been ¦ d ¦ Work অগণনযোগ্য, singular verb। ¦ Pe ¦ @BCS 23
+17 ¦ en.sva ¦ One-third of the students — present in the class. ¦ is ;; are ;; remains ;; was ¦ b ¦ Students গণনযোগ্য, plural verb। ¦ e ¦ @DU D 14
+18 ¦ en.sva ¦ Three-fourths of the novel —. ¦ was read ;; were read ;; have read ;; been read ¦ a ¦ Novel একটি, singular verb। ¦ e ¦ @NSTU C 16
+19 ¦ en.sva ¦ Three-fourths of the assignment —. ¦ have been finished ;; has been finished ;; have been finish ;; have finished ¦ b ¦ Assignment একটি, singular verb। ¦ e ¦ @CU A 16
+20 ¦ en.sva ¦ Choose the correct sentence. ¦ Two-thirds of the students is present in the class today. ;; Two-third of the students is present in the class today. ;; Two-thirds of the students are present in the class today. ;; Two-thirds of the student is present in the class today. ¦ c ¦ Two-thirds এ s লাগে; students plural। ¦ m ¦ @IU G 12
+21 ¦ en.sva ¦ Identify the correct sentence. ¦ Three-fourths of the people are absent. ;; Three-fourth of the people are absent. ;; Three-fourths of the people is absent. ;; Three-fourth of the people is absent. ¦ a ¦ People plural। ¦ e ¦ @BSMRSTU F 19
+22 ¦ en.sva ¦ Choose the correct sentence. ¦ Two-third of the crops are damaged. ;; Two-third of the crop is damaged. ;; Two-thirds of the crops are damaged. ;; Two-thirds of the crop are damaged. ¦ c ¦ Crops plural, তাই are। ¦ m ¦ @MBSTU D 16
+23 ¦ en.sva ¦ Fifty percent of the land — cultivated. ¦ are ;; is ;; were ;; have been ¦ b ¦ Land অগণনযোগ্য। ¦ e ¦ @CU C1 14
+24 ¦ en.sva ¦ Ten thousand dollars — a lot of money. ¦ are ;; is ;; were ;; have ¦ b ¦ একটি মোট পরিমাণ, singular। ¦ Pe ¦ @DU C 14
+25 ¦ en.sva ¦ Forty yards — a good distance. ¦ are ;; were ;; is ;; have ¦ c ¦ একটি দূরত্ব, singular। ¦ e ¦ @DU A 02
+26 ¦ en.sva ¦ Fifty thousand dollars — a big amount of money. ¦ is ;; are ;; have ;; were ¦ a ¦ একটি মোট পরিমাণ। ¦ e ¦ @DU D 98
+27 ¦ en.sva ¦ Buying clothes — often a very time-consuming practice. ¦ are ;; were ;; have ;; is ¦ d ¦ Gerund subject singular। ¦ Pe ¦ @CU E 08
+28 ¦ en.sva ¦ Reading novels — my favourite pastime. ¦ is ;; are ;; were ;; are being ¦ a ¦ Gerund subject singular। ¦ e ¦ @CU G 16
+29 ¦ en.sva ¦ Studying lots of books — a person knowledgeable and wise. ¦ makes ;; make ;; are made ;; making ¦ a ¦ Subject হলো studying। ¦ e ¦ @COU A 16
+30 ¦ en.sva ¦ What you say — true. ¦ do ;; does ;; is ;; are ¦ c ¦ Noun clause subject singular। ¦ e ¦ @NSTU C 16
+31 ¦ en.sva ¦ In those days there — no steamships. ¦ were ;; was ;; would ;; are ¦ a ¦ Steamships plural, অতীত কাল। ¦ e ¦ @JNU C 09
+32 ¦ en.sva ¦ No news — good news. ¦ is ;; are ;; have ;; were ¦ a ¦ News singular। ¦ e ¦ @JNU D 09
+33 ¦ en.sva ¦ Which of the following is a correct sentence? ¦ There is no lessons today. ;; There are no lessons today. ;; There are no lesson today. ;; There have no lessons today. ¦ b ¦ Lessons plural, তাই are। ¦ e ¦ @DU C 00
+34 ¦ en.sva ¦ A lot of news in these papers — unreliable. ¦ are ;; were ;; is ;; be ¦ c ¦ News singular। ¦ m ¦ @CU E 05
+35 ¦ en.sva ¦ There — a lot of people here waiting for the leader. ¦ is ;; has ;; have ;; are ¦ d ¦ People plural। ¦ e ¦ @JU C 16
+36 ¦ en.sva ¦ It is you who — to blame. ¦ was ;; are ;; is ;; has ¦ b ¦ Who বোঝাচ্ছে you কে। ¦ Pm ¦ @JU F 14
+37 ¦ en.sva ¦ Choose the correct sentence. ¦ It is you who is to play. ;; It is you who are to leave. ;; It is you who is late. ;; It is you who has won the prize. ¦ b ¦ Who এর আগে you, তাই are বা have। ¦ m ¦ @DU A 12
+38 ¦ en.sva ¦ Everybody who — a fever must go home immediately. ¦ have ;; having ;; has ;; are ¦ c ¦ Everybody singular। ¦ e ¦ @JNU C 12
+39 ¦ en.sva ¦ A reward has been announced for the employees who — hard. ¦ have worked ;; has worked ;; will be work ;; was working ¦ a ¦ Who বোঝাচ্ছে employees কে। ¦ m ¦ @BCS 21
+40 ¦ en.sva ¦ Choose the correct sentence from the following. ¦ It are the students who have decorated the room. ;; It is the students who has decorated the room. ;; It is the students who have decorated the room. ;; It are the students who has decorated the room. ¦ c ¦ It এর পরে is; who বোঝাচ্ছে students কে। ¦ m ¦ @JU C 16
+41 ¦ en.sva ¦ Find the correct sentence. ¦ More than two people is killed in the fighting. ;; More than two people were killed in the fighting. ;; More than two people was killed in the fighting. ;; More than two people has killed in the fighting. ¦ b ¦ More than two plural। ¦ e ¦ @IU 06
+42 ¦ en.sva ¦ The number of students seeking admission —. ¦ have increased ;; have been increased ;; are increased ;; has increased ¦ d ¦ The number of singular, a number of plural। ¦ Pm ¦ @DU A 07
+43 ¦ en.sva ¦ The number of people who came to the concert — disappointing. ¦ are ;; is ;; were ;; have been ¦ b ¦ The number of singular। ¦ m ¦ @SUST A 13
+44 ¦ en.sva ¦ Here — the book and bag that I lost last week. ¦ are ;; is ;; was ;; has been ¦ a ¦ Book ও bag দুটি জিনিস, তাই plural। ¦ m ¦ @CU D3 16
+45 ¦ en.sva ¦ There — some changes recently. ¦ are ;; has been ;; have been ;; had been ¦ c ¦ Recently থাকায় present perfect; changes plural। ¦ m ¦ @NSTU D 15
+46 ¦ en.sva ¦ Many goats are grazing and a few sheep — sleeping in the field. ¦ is ;; are ;; has been ;; was ¦ b ¦ Few sheep plural। ¦ e ¦ @RU 07
+47 ¦ en.sva ¦ All the books have been sold. There — left. ¦ are none ;; is any ;; none ;; not any ¦ a ¦ None বোঝাচ্ছে books কে, plural। ¦ m ¦ @CU G 16
+48 ¦ en.sva ¦ None — helpless because they can always try. ¦ are ;; is ;; were ;; was ¦ a ¦ They থাকায় none এখানে plural। ¦ h ¦ @RU D 12
+49 ¦ en.sva ¦ Choose the correct sentence. ¦ Everybody have gone there. ;; Everybody has gone there. ;; Everybody are gone there. ;; Everybody has went there. ¦ b ¦ Everybody singular; has + gone। ¦ Pe ¦ @BCS 26
+50 ¦ en.sva ¦ Everybody — flowers. ¦ love ;; loves ;; like ;; loving ¦ b ¦ Everybody singular। ¦ e ¦ @IU D 17
+51 ¦ en.sva ¦ Everybody wants to go to the cinema but nobody — willing to pay for the tickets. What shall we do? ¦ are seeming ;; seem ;; seems ;; are seem ¦ c ¦ Nobody singular; seem continuous হয় না। ¦ m ¦ @CU E 04
+52 ¦ en.sva ¦ Neither of my brothers is handsome, but both — to be flattered. ¦ likes ;; like ;; liking ;; were liked ¦ b ¦ Both plural। ¦ m ¦ @DU A 09
+53 ¦ en.sva ¦ Both of the mice — underfed. ¦ is ;; are ;; was ;; has ¦ b ¦ Both plural। ¦ e ¦ @RU 09
+54 ¦ en.sva ¦ Every member of my family — here tonight. ¦ be ;; are ;; is ;; were ¦ c ¦ Every singular। ¦ e ¦ @RU B 18
+55 ¦ en.sva ¦ The principal and chairman — present at the last meeting. ¦ is ;; was ;; have ;; were ¦ b ¦ একটি the, একই ব্যক্তি; অতীত কাল। ¦ m ¦ @HSTU C 15
+56 ¦ en.sva ¦ My family and I — well. ¦ am ;; is ;; are ;; was ¦ c ¦ And দিয়ে যুক্ত, plural। ¦ e ¦ @RU 09
+57 ¦ en.sva ¦ Slow and steady — the race. ¦ will won ;; win ;; wins ;; have won ¦ c ¦ একটি গুণের মতো ধরা হয়, singular। ¦ Pe ¦ @BCS 36
+58 ¦ en.sva ¦ Each of the suspected men — arrested. ¦ had ;; have ;; was ;; were ¦ c ¦ Each singular, passive। ¦ e ¦ @KU B 19
+59 ¦ en.sva ¦ The Honourable Prime Minister with all her cabinet members — the function just now. ¦ have attended ;; are attending to ;; have been attended ;; has attended ¦ d ¦ Subject singular; just now এখানে perfect। ¦ m ¦ @KU B 19
+60 ¦ en.sva ¦ I, who — your friend, will help you in all possible ways. ¦ am ;; are ;; is ;; were ¦ a ¦ Who বোঝাচ্ছে I কে। ¦ m ¦ @DU 18
+61 ¦ en.sva ¦ Which one is the correct sentence? ¦ Two hours is a long time. ;; Two hour is a long time. ;; Two hour are a long time. ;; Two hours have long time. ¦ a ¦ একটি সময়কাল, singular। ¦ e ¦ @RU A1 18
+62 ¦ en.sva ¦ The wealthy — not always happy. ¦ am ;; is ;; are ;; be ¦ c ¦ The + adjective plural। ¦ e ¦ @BSMRSTU F 18
+63 ¦ en.sva ¦ Two-thirds of the city —. ¦ have been inundated ;; has been inundated ;; have inundated ;; were inundated ¦ b ¦ City একটি, singular; passive। ¦ m ¦ @CU A 18
+64 ¦ en.sva ¦ The Vice-Chancellor and Dean of the Science Faculty — signed the paper. ¦ is ;; are ;; has ;; have ¦ c ¦ একটি the, একই ব্যক্তি। ¦ m ¦ @BSMRSTU D 18
+65 ¦ en.sva ¦ The influence of diverse branches of science —. ¦ have captured widespread attention ;; has captured widespread attention ;; have had captured widespread attention ;; are captured widespread attention ¦ b ¦ Subject হলো influence। ¦ m ¦ @CU A 18
+66 ¦ en.sva ¦ Select the correct sentence. ¦ The rich does not last for ever. ;; Riches does not last for ever. ;; Rich do not last for ever. ;; Riches do not last for ever. ¦ d ¦ Riches মানে সম্পদ, plural verb। ¦ h ¦ @BSMRSTU D 18
+67 ¦ en.sva ¦ A bouquet of yellow roses — colour and fragrance to the room. ¦ lend ;; have lent ;; are lending ;; lends ¦ d ¦ Subject হলো bouquet। ¦ m ¦ @BSMRSTU D 18
+68 ¦ en.sva ¦ Neither Bulbul nor his parents — come. ¦ have ;; has ;; has to ;; was ¦ a ¦ কাছের subject parents, plural। ¦ e ¦ @JKKNIU D 18
+69 ¦ en.sva ¦ Which of the following is written in correct form? ¦ Each of the girl is responsible for it. ;; Each of the girls are responsible for it. ;; Each of the girls is responsible for it. ;; Each of the girl are responsible for it. ¦ c ¦ Each of + plural noun + singular verb। ¦ e ¦ @BSMRSTU G 18
+70 ¦ en.sva ¦ Neither the teacher nor the students — to use this book again. ¦ wants ;; want ;; wanting ;; is wanting ¦ b ¦ কাছের subject students। ¦ e ¦ @DU D 17
+71 ¦ en.sva ¦ Refrigerating meats — the spread of bacteria. ¦ slows ;; slowing ;; to slow ;; are slowed ¦ a ¦ Gerund subject singular। ¦ m ¦ @RU D 17
+72 ¦ en.sva ¦ Every leaf and every flower — fallen off the tree. ¦ has ;; have ;; are ;; were ¦ a ¦ Every … and every singular। ¦ m ¦ @COU B 17
+73 ¦ en.sva ¦ Either my shoes or your coat — always on the floor. ¦ is ;; are ;; were ;; have ¦ a ¦ কাছের subject coat। ¦ m ¦ @JNU B 17
+74 ¦ en.sva ¦ The inmates of the juvenile home — well by their caretakers. ¦ were not being treated ;; were not treating ;; have not being treated ;; was not being treated ¦ a ¦ Inmates plural, passive। ¦ m ¦ @JNU B 17
+75 ¦ en.sva ¦ Much of the machinery on these farms — unusable. ¦ is ;; are ;; have ;; were ¦ a ¦ Machinery অগণনযোগ্য। ¦ m ¦ @CU C 17
+76 ¦ en.sva ¦ Now a good number of courses — the Internet. ¦ are offered in ;; offer on ;; is offering in ;; are offered on ¦ d ¦ A good number of plural, passive; on the Internet। ¦ m ¦ @CU D 11
+77 ¦ en.sva ¦ Identify the incorrect sentence. ¦ The news is true. ;; Neither of the two men was very strong. ;; The United States has a big navy. ;; Fifty thousand dollars are a large sum. ¦ d ¦ মোট পরিমাণ singular, is হবে। ¦ m ¦ @BSMRSTU E 13
+78 ¦ en.sva ¦ The movie, including the previews, — about two hours to watch. ¦ need ;; takes ;; have fixed ;; have required ¦ b ¦ Subject হলো movie। ¦ m ¦ @DU B 13
+79 ¦ en.sva ¦ The secretary as well as the members — to submit the proposal to the Minister. ¦ need ;; needs ;; have ;; are likely ¦ b ¦ Subject হলো secretary। ¦ m ¦ @DU B 14
+80 ¦ en.sva ¦ Which of the following sentences is not correct? ¦ Fire and water does not agree. ;; Every boy and girl was ready. ;; You and I have done our duty. ;; The majority is against any compromise. ¦ a ¦ Fire ও water আলাদা, do not হবে। ¦ m ¦ @JU 09
+81 ¦ en.sva ¦ Twenty divided by ten — two. ¦ are ;; were ;; make ;; is ¦ d ¦ গাণিতিক হিসাব singular। ¦ e ¦ @NSTU B 13
+82 ¦ en.sva ¦ His furniture, including a dining table and six chairs, — being sold. ¦ are ;; is ;; will ;; have ¦ b ¦ Furniture অগণনযোগ্য। ¦ m ¦ @JU C4 15
+83 ¦ en.sva ¦ Either my sister or the neighbours — looking after the dogs. ¦ is ;; are ;; was ;; has been ¦ b ¦ কাছের subject neighbours। ¦ e ¦ @JKKNIU 18
+84 ¦ en.sva ¦ The cost of living in Sylhet — risen dramatically in the last few years. ¦ have ;; are ;; were ;; has ¦ d ¦ Subject হলো cost। ¦ e ¦ @SUST A 16
+85 ¦ en.sva ¦ — students from different districts have come to take part in the admission test. ¦ A large amount of ;; A large number ;; A large number of ;; A huge amount of ¦ c ¦ গণনযোগ্য noun এর আগে number of। ¦ Pe ¦ @BSMRSTU G 16
+86 ¦ en.sva ¦ Identify the error: 'Either of the solutions you have proposed are acceptable to the committee, whose members are willing to compromise.' ¦ have ;; are acceptable ;; whose ;; are willing ¦ b ¦ Either of singular, is acceptable হবে। ¦ h ¦ @JU I 17
+87 ¦ en.sva ¦ A great deal of thought — into the designing of the auditorium. ¦ go ;; have gone ;; are gone ;; has gone ¦ d ¦ Thought অগণনযোগ্য। ¦ m ¦ @KU 16
+88 ¦ en.sva ¦ Choose the correct sentence. ¦ Neither Sheila nor her parents is going to the place tomorrow. ;; Neither her parents nor Sheila are going to the place tomorrow. ;; Neither Sheila nor her parents are going to the place tomorrow. ;; Sheila and her parents is going to the place tomorrow. ¦ c ¦ কাছের subject parents, plural। ¦ m ¦ @JU C 16
+89 ¦ en.sva ¦ Neither the students nor the teacher — about what happens on this trip. ¦ are ;; care ;; were ;; cares ¦ d ¦ কাছের subject teacher। ¦ e ¦ @JNU C 10
+90 ¦ en.sva ¦ Praising all alike — praising none. ¦ is ;; are ;; have ;; were ¦ a ¦ Gerund subject singular। ¦ m ¦ @IU C 17
+91 ¦ en.sva ¦ One of the paramedics — from Chile. ¦ come ;; have come ;; comes ;; are coming ¦ c ¦ Subject হলো one। ¦ e ¦ @JU C2 15
+92 ¦ en.sva ¦ Rain falling on the roof —. ¦ making noise ;; makes a noise ;; make a noise ;; are making a noise ¦ b ¦ Subject হলো rain। ¦ m ¦ @RU F 14
+93 ¦ en.sva ¦ Neither of the two candidates who had applied for admission to the Business Faculty — eligible for the scholarship. ¦ was ;; were ;; have been ;; are ¦ a ¦ Neither of singular, অতীত কাল। ¦ m ¦ @HSTU A 14
+94 ¦ en.sva ¦ The scenery of Cox's Bazar — charming. ¦ have ;; are ;; were ;; is ¦ d ¦ Scenery singular। ¦ e ¦ @RU 09
+95 ¦ en.sva ¦ In this film, the normal order of events — reversed. ¦ have been ;; has been ;; are ;; being ¦ b ¦ Subject হলো order। ¦ m ¦ @CU 05
+96 ¦ en.sva ¦ The news — always bad nowadays. ¦ is ;; are ;; have ;; were ¦ a ¦ News singular। ¦ e ¦ @DU D 00
+97 ¦ en.sva ¦ The cost of all these articles — risen. ¦ has ;; are ;; were ;; have ¦ a ¦ Subject হলো cost। ¦ e ¦ @SUST 04

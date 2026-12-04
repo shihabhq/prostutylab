@@ -1,0 +1,110 @@
+@slug english-verb-form-a
+@title ভর্তি পরীক্ষার Right Form of Verbs (Wish, Causative, Gerund, Infinitive)
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.tense ¦ I wish I — first in the examination. ¦ stand ;; will stand ;; stood ;; standing ¦ c ¦ Wish এর পরে past form। ¦ e ¦ @CU A 19
+2 ¦ en.tense ¦ I fancy I — pale. ¦ turn ;; would turned ;; turned ;; were turn ¦ c ¦ Fancy এর পরে past form। ¦ m ¦ @BRUR D 13
+3 ¦ en.tense ¦ I wish that I — enough time to work. ¦ have to have ;; have had ;; had ;; has ¦ c ¦ Wish এর পরে past form। ¦ e ¦ @DU C 10
+4 ¦ en.tense ¦ I wish I — a rich man. ¦ am ;; be ;; have ;; were ¦ d ¦ অবাস্তব ইচ্ছায় were। ¦ Pe ¦ @JNU D 12
+5 ¦ en.tense ¦ I love listening to classical music. I wish — an instrument. ¦ I should play ;; I could play ;; I may play ;; I play ¦ b ¦ সামর্থ্যের ইচ্ছায় wish + could। ¦ m ¦ @CU E 05
+6 ¦ en.tense ¦ I wish I — my homework last night. ¦ do ;; had done ;; was doing ;; am doing ¦ b ¦ অতীতের আক্ষেপে wish + past perfect। ¦ Pm ¦ @CU 09
+7 ¦ en.tense ¦ I wish I — him, but I don't. ¦ am liking ;; like ;; was liking ;; liked ¦ d ¦ বর্তমানের অবাস্তব ইচ্ছায় past simple। ¦ m ¦ @CU 03
+8 ¦ en.tense ¦ It is high time we — the people conscious about our national interest. ¦ should make ;; will make ;; made ;; have to make ¦ c ¦ It is high time + subject + past form। ¦ Pe ¦ @DU D 09
+9 ¦ en.tense ¦ It is time you — for a new job. ¦ looked ;; must look ;; had looked ;; look ¦ a ¦ It is time + subject + past form। ¦ e ¦ @CU B 09
+10 ¦ en.tense ¦ It is high time she — the army. ¦ would join ;; had joined ;; joined ;; have joined ¦ c ¦ High time + past form। ¦ e ¦ @CU A 04
+11 ¦ en.tense ¦ It is high time — the work. ¦ did ;; doing ;; does ;; to do ¦ d ¦ Subject না থাকলে to + verb। ¦ m ¦ @BCS 37
+12 ¦ en.tense ¦ It's time — your mistakes. ¦ you realized ;; that you realizes ;; you would realize ;; you have realize ¦ a ¦ It's time + subject + past form। ¦ e ¦ @COU B 18
+13 ¦ en.tense ¦ Don't come tomorrow unless —. ¦ I phone ;; I shall phone ;; I phoned ;; I will phone ¦ a ¦ Unless এর পরে will বসে না। ¦ m ¦ @BU D 12
+14 ¦ en.tense ¦ Stay here until I —. ¦ do not return ;; not return ;; return ;; returned ¦ c ¦ Until এর পরে not বসে না। ¦ Pe ¦ @KU 11
+15 ¦ en.tense ¦ Stay at the accident site until help —. ¦ arrives ;; arrived ;; to arrive ;; arriving ¦ a ¦ Until + present simple; help singular। ¦ m ¦ @SUST 10
+16 ¦ en.tense ¦ We waited until the plane —. ¦ did not take off ;; take off ;; had taken off ;; had not taken off ¦ c ¦ Until নিজেই "না পর্যন্ত", তাই not বসে না। ¦ Pm ¦ @BCS 23
+17 ¦ en.tense ¦ The laptop didn't — until we — it. ¦ drive, steered ;; sell, buy ;; move, drove ;; function, repaired ¦ d ¦ Function মানে কাজ করা। ¦ e ¦ @RU D 14
+18 ¦ en.tense ¦ I — to meet you since I read your first novel. ¦ hope ;; have hoped ;; am hoping ;; had been hope ¦ b ¦ Present perfect + since + past simple। ¦ m ¦ @DU B 10
+19 ¦ en.tense ¦ Nothing — since he was on leave. ¦ is done ;; was done ;; will be done ;; has been done ¦ d ¦ Since এর আগে present perfect; passive। ¦ m ¦ @COU A 19
+20 ¦ en.tense ¦ It — five days since he — missing. ¦ was, has been ;; was, was ;; has been, goes ;; has been, went ¦ d ¦ Has been … since + past simple। ¦ m ¦ @DU A 06
+21 ¦ en.tense ¦ Many years have passed since —. ¦ I met you last ;; I meet you last ;; I would meet you last ;; I had meet you last ¦ a ¦ Since এর পরে past simple। ¦ e ¦ @JKKNIU 12
+22 ¦ en.tense ¦ It has been over three centuries — Shahjahan — the Taj Mahal. ¦ when, has built ;; ago, build ;; since, built ;; years, built ¦ c ¦ Since + past simple। ¦ e ¦ @DU B 07
+23 ¦ en.tense ¦ I — him since we met a year ago. ¦ didn't see ;; was not seen ;; hadn't see ;; haven't seen ¦ d ¦ Present perfect + since। ¦ e ¦ @DU A 05
+24 ¦ en.tense ¦ Jerry — at the orphanage since he was four. ¦ is ;; has been ;; is being ;; was ¦ b ¦ তখন থেকে এখনও আছে। ¦ e ¦ @DU 99
+25 ¦ en.tense ¦ He walks as if he — lame. ¦ was being ;; were ;; had been ;; is ¦ b ¦ As if এর পরে were। ¦ Pe ¦ @BCS 29
+26 ¦ en.tense ¦ He talks as if he — everything. ¦ knew ;; had known ;; knows to ;; has known ¦ a ¦ Present + as if + past simple। ¦ m ¦ @JNU B 10
+27 ¦ en.tense ¦ The chairman proceeded as though I —. ¦ did not speak ;; not spoken ;; not speaking ;; had not spoken ¦ d ¦ Past + as though + past perfect। ¦ Pm ¦ @BSMRSTU F 15
+28 ¦ en.tense ¦ He behaved as if nothing —. ¦ was happened ;; happens ;; has happened ;; had happened ¦ d ¦ Past + as if + past perfect। ¦ m ¦ @BRUR 08
+29 ¦ en.tense ¦ The boy was so dirty that he looked as if he — in the mud. ¦ is lying ;; has lain ;; lying ;; had been lying ¦ d ¦ আগে থেকে চলা কাজ। ¦ m ¦ @CU 07
+30 ¦ en.tense ¦ Which one of the following is a causative verb? ¦ get ;; do ;; go ;; happen ¦ a ¦ Get, have, make দিয়ে অন্যকে দিয়ে কাজ করানো বোঝায়। ¦ m ¦ @SUST A 15
+31 ¦ en.tense ¦ Your orthopaedist is optimistic. They hope they will soon have you — again. ¦ had walked ;; walking ;; walked ;; to walk ¦ b ¦ Have + ব্যক্তি + verb-ing: চলমান অবস্থায় আনা। ¦ h ¦ @COU B 18
+32 ¦ en.tense ¦ Mary had John — the car. ¦ would wash ;; wash ;; washed ;; to be washed ¦ b ¦ Have + ব্যক্তি + মূল verb। ¦ Pm ¦ @CU D 09
+33 ¦ en.tense ¦ Anis had Rafique — the floor. ¦ would clean ;; clean ;; cleaned ;; to clean ¦ b ¦ Have + ব্যক্তি + মূল verb। ¦ e ¦ @CU E 11
+34 ¦ en.tense ¦ You'd better have a plumber — the leak in the bathroom. ¦ to be repaired ;; repair ;; managing ;; repaired ¦ b ¦ Have + ব্যক্তি + মূল verb। ¦ m ¦ @MBSTU D 14
+35 ¦ en.tense ¦ I couldn't mend the computer myself, so I — at a shop. ¦ had it mended ;; had it mend ;; did it mend ;; had mended ¦ a ¦ Have + বস্তু + past participle। ¦ Pm ¦ @BCS 37
+36 ¦ en.tense ¦ He had his hair —. ¦ to cut ;; to be cut ;; cut ;; cutting ¦ c ¦ Cut এর past participle cut। ¦ e ¦ @BSMRSTU F 14
+37 ¦ en.tense ¦ It costs about 50 dollars to have a tooth —. ¦ to fill ;; filling ;; filled ;; to be filled ¦ c ¦ Have + বস্তু + past participle। ¦ Pe ¦ @DU C 08
+38 ¦ en.tense ¦ My mother — by a well-known photographer. ¦ had taken her photo ;; had her photo taken ;; her photo was taken ;; took her photo ¦ b ¦ Have + বস্তু + past participle। ¦ m ¦ @DU D 00
+39 ¦ en.tense ¦ Which of the following best explains the sentence 'Jamil had the roof repaired yesterday'? ¦ Jamil himself repaired the roof. ;; Jamil wanted to repair the roof. ;; Jamil was planning to repair the roof but couldn't. ;; Jamil arranged for somebody else to repair the roof. ¦ d ¦ Had … repaired মানে অন্যকে দিয়ে করানো। ¦ m ¦ @KU B 14
+40 ¦ en.tense ¦ Ellen got Marvin — her paper. ¦ typing ;; to type ;; in typing ;; typed ¦ b ¦ Get + ব্যক্তি + to + verb। ¦ Pm ¦ @RU D 16
+41 ¦ en.tense ¦ I'll get an electrician — the heating. ¦ repair ;; to mend ;; for mending ;; for repairing ¦ b ¦ Get + ব্যক্তি + to + verb। ¦ e ¦ @CU D 11
+42 ¦ en.tense ¦ I got my leg — in an accident. ¦ break ;; broke ;; broken ;; has broken ¦ c ¦ Get + বস্তু + past participle। ¦ m ¦ @JU E3 13
+43 ¦ en.tense ¦ I got my car —. ¦ have repaired ;; repairing ;; repaired ;; to be repaired ¦ c ¦ Get + বস্তু + past participle। ¦ e ¦ @HSTU A 14
+44 ¦ en.tense ¦ If you — a car, you should get it — regularly. ¦ owned, serviced ;; own, serviced ;; owned, to service ;; had owned, being serviced ¦ b ¦ Should থাকায় own; get it serviced। ¦ m ¦ @CU A 16
+45 ¦ en.tense ¦ A good person never makes others — awkward. ¦ feeling ;; to feel ;; feels ;; feel ¦ d ¦ Make + ব্যক্তি + মূল verb। ¦ e ¦ @BU C 15
+46 ¦ en.tense ¦ Our teacher makes us — very hard. ¦ for working ;; to work ;; work ;; worked ¦ c ¦ Make এর পরে to বসে না। ¦ Pe ¦ @CU E 09
+47 ¦ en.tense ¦ An irritation in his throat made him —. ¦ to cough ;; to blink ;; cough ;; coughed ¦ c ¦ Make + ব্যক্তি + মূল verb। ¦ e ¦ @RU B 13
+48 ¦ en.tense ¦ Psychologists believe that incentives — to increase our productivity. ¦ make us to want ;; make us want ;; making us want ;; make us wanting ¦ b ¦ Make us want। ¦ m ¦ @BSMRSTU C 11
+49 ¦ en.tense ¦ My mother — our share around the house. ¦ makes each of us does ;; make each of us do ;; makes each of us do ;; makes each of us doing ¦ c ¦ Mother singular; make + মূল verb। ¦ m ¦ @CU D 14
+50 ¦ en.tense ¦ The speaker failed to make the audience — to him patiently. ¦ to listen ;; listen ;; listened ;; listening ¦ b ¦ Make + মূল verb। ¦ e ¦ @BCS 15
+51 ¦ en.tense ¦ The smell of the food makes my mouth —. ¦ watered ;; watering ;; water ;; waters ¦ c ¦ Make one's mouth water মানে জিভে জল আনা। ¦ m ¦ @JNU A 09
+52 ¦ en.tense ¦ We — made to laugh by her. ¦ might ;; were ;; have ;; can ¦ b ¦ Passive: were made to। ¦ m ¦ @RU 06
+53 ¦ en.tense ¦ He did not let me — the guitar. ¦ play ;; to play ;; playing ;; that I play ¦ a ¦ Let + ব্যক্তি + মূল verb। ¦ e ¦ @DU D 00
+54 ¦ en.tense ¦ As the reviews of both films were good, we let him — between the two. ¦ choice ;; chose ;; choose ;; choosing ¦ c ¦ Let + মূল verb। ¦ e ¦ @JNU E 15
+55 ¦ en.tense ¦ He did not let —. ¦ us to go to the theatre ;; us go shopping ;; watch us the movie ;; us to watch the movie ¦ b ¦ Let us go, to বসে না। ¦ m ¦ @RU B 13
+56 ¦ en.tense ¦ My mother let me — late when I was a child. ¦ to stay out ;; stayed out ;; staying out ;; stay out ¦ d ¦ Let + মূল verb। ¦ e ¦ @CU D3 15
+57 ¦ en.tense ¦ Choose the correct sentence. ¦ Let me to go home. ;; Let me to went home. ;; Let me go home. ;; Let me to have gone home. ¦ c ¦ Let me go। ¦ e ¦ @BRUR F 12
+58 ¦ en.tense ¦ I must — you to clean this floor now. ¦ make ;; get ;; have ;; let ¦ b ¦ To থাকায় get বসবে। ¦ m ¦ @NSTU B 13
+59 ¦ en.tense ¦ Which one is correct? ¦ Let me to go. ;; He made me to do so. ;; I got him do so. ;; Help me do the sum. ¦ d ¦ Help এর পরে to ছাড়া verb বসতে পারে। ¦ m ¦ @JKKNIU 15
+60 ¦ en.tense ¦ I saw a man — on a rope. ¦ walking ;; to walked ;; to walk ;; walks ¦ a ¦ See + object + verb-ing। ¦ e ¦ @RU 08
+61 ¦ en.tense ¦ I can hear someone —. ¦ to scream ;; screamed at ;; screaming ;; for screaming ¦ c ¦ Hear + object + verb-ing। ¦ e ¦ @CU E 07
+62 ¦ en.tense ¦ He watched the boat — down the water. ¦ to float ;; floating ;; was floating ;; had floating ¦ b ¦ Watch + object + verb-ing। ¦ Pe ¦ @BCS 29
+63 ¦ en.tense ¦ She noticed — from the house. ¦ him ran ;; him to run ;; him running ;; he running ¦ c ¦ Notice + object + verb-ing। ¦ e ¦ @CU C2 14
+64 ¦ en.tense ¦ The beggar was found — at the door. ¦ stands ;; standing ;; stood ;; stand ¦ b ¦ Was found + verb-ing। ¦ e ¦ @RU 03
+65 ¦ en.tense ¦ I can't imagine Peter — by bike. ¦ going ;; to go ;; gone ;; to be going ¦ a ¦ Imagine + object + verb-ing। ¦ m ¦ @BU B 15
+66 ¦ en.tense ¦ Don't let the teacher catch you —. ¦ cheat ;; cheating ;; cheats ;; to cheat ¦ b ¦ Catch + ব্যক্তি + verb-ing। ¦ m ¦ @DU C 11
+67 ¦ en.tense ¦ The play — over, we left the field. ¦ is ;; being ;; was ;; were ¦ b ¦ কমার আগে being over। ¦ m ¦ @RU A 13
+68 ¦ en.tense ¦ The sun — set, the cheering crowd went home. ¦ had ;; having ;; has ;; was ¦ b ¦ Having + past participle। ¦ m ¦ @CU B1 14
+69 ¦ en.tense ¦ She is busy — some letters. ¦ to writing ;; write ;; written ;; writing ¦ d ¦ Busy এর পরে verb-ing। ¦ e ¦ @CU G 15
+70 ¦ en.tense ¦ It is no good — me about your lost car. ¦ to telling ;; tell ;; told ;; telling ¦ d ¦ It is no good + verb-ing। ¦ m ¦ @CU E 05
+71 ¦ en.tense ¦ The submarine dipped to avoid — by the enemy plane. ¦ being seen ;; seen ;; having see ;; seeing ¦ a ¦ Avoid + being + past participle। ¦ Pm ¦ @JNU B 15
+72 ¦ en.tense ¦ He must avoid — until his knee heals. ¦ to jog ;; to jogging ;; on jogging ;; jogging ¦ d ¦ Avoid + verb-ing। ¦ e ¦ @CU E 08
+73 ¦ en.tense ¦ If you wouldn't mind — the line, I will try to put you through. ¦ hold ;; to hold ;; holding ;; to be holding ¦ c ¦ Mind + verb-ing। ¦ e ¦ @CU D 12
+74 ¦ en.tense ¦ If you have a headache, stop — TV. ¦ watching ;; watch ;; watched ;; to watch ¦ a ¦ বন্ধ করা বোঝালে stop + verb-ing। ¦ e ¦ @JNU A 16
+75 ¦ en.tense ¦ I don't mind — with the cooking but I am not going to wash the dishes. ¦ to help ;; help ;; helping ;; for helping ¦ c ¦ Mind + verb-ing। ¦ Pe ¦ @BCS 24
+76 ¦ en.tense ¦ The government is considering — a new international airport. ¦ to build ;; building ;; to have built ;; for building ¦ b ¦ Consider + verb-ing। ¦ e ¦ @DU C 11
+77 ¦ en.tense ¦ These days, most teenagers enjoy — music on their cell phones. ¦ hearing to ;; to listen to ;; listening to ;; listening ¦ c ¦ Enjoy + verb-ing; listen to। ¦ m ¦ @BRUR 09
+78 ¦ en.tense ¦ It was such a funny film that we couldn't stop —. ¦ to laugh ;; laugh ;; to laughing ;; laughing ¦ d ¦ Stop + verb-ing। ¦ e ¦ @CU D 13
+79 ¦ en.tense ¦ Rumana finished — two essays in two days. ¦ written ;; write ;; to write ;; writing ¦ d ¦ Finish + verb-ing। ¦ e ¦ @CU D1 16
+80 ¦ en.tense ¦ Monira suggested — to a party. ¦ to go ;; go ;; going ;; went ¦ c ¦ Suggest + verb-ing। ¦ e ¦ @JNU B 09
+81 ¦ en.tense ¦ The people of Quebec have been considering — themselves from the rest of Canada. ¦ to be separated ;; separating ;; separated ;; to separate ¦ b ¦ Consider + verb-ing। ¦ m ¦ @DU C 13
+82 ¦ en.tense ¦ I enjoy — but I wouldn't like — it all my life. ¦ to teach, to do ;; teaching, doing ;; to teach, doing ;; teaching, to do ¦ d ¦ Enjoy + verb-ing; would like + to। ¦ Pm ¦ @CU I 13
+83 ¦ en.tense ¦ When I stopped — to Mili, she was picking some flowers in her garden. ¦ spoke ;; speak ;; to speaking ;; to speak ¦ d ¦ কথা বলার জন্য থামা: stop to। ¦ Ph ¦ @BU D 14
+84 ¦ en.tense ¦ I wanted to stop — some presents, but we didn't have enough time. ¦ to ;; to buy ;; buying ;; to buying ¦ b ¦ কেনার জন্য থামা: stop to buy। ¦ m ¦ @KU 15
+85 ¦ en.tense ¦ I regret — Marzina about the wedding. ¦ of telling ;; to have tell ;; telling ;; to telling ¦ c ¦ আগে করা কাজের আক্ষেপে regret + verb-ing। ¦ m ¦ @DU C 05
+86 ¦ en.tense ¦ I'm sure I locked the door. I clearly remember — it. ¦ to have lock ;; to lock ;; locking ;; locked ¦ c ¦ করা কাজ মনে থাকলে remember + verb-ing। ¦ Pm ¦ @JU B 11
+87 ¦ en.tense ¦ You can't stop me — what I want. ¦ doing ;; do ;; to do ;; that I do ¦ a ¦ Stop + ব্যক্তি + verb-ing। ¦ m ¦ @CU D 02
+88 ¦ en.tense ¦ 'Would you mind — me a phone number — I get lost?' ¦ giving, in case ;; giving, in case of ;; give, in case of ;; to give, in case ¦ a ¦ Mind + verb-ing; clause এর আগে in case। ¦ m ¦ @CU D3 15
+89 ¦ en.tense ¦ Would you mind — the window? ¦ close ;; closed ;; closing ;; to close ¦ c ¦ Mind + verb-ing। ¦ e ¦ @IU C 17
+90 ¦ en.tense ¦ She tried to be serious but she couldn't help —. ¦ laughing ;; to laugh ;; laugh ;; that to laugh ¦ a ¦ Can't help + verb-ing মানে না করে পারা যায় না। ¦ Pe ¦ @DU B 07
+91 ¦ en.tense ¦ There are many ways of — nervous breakdown. ¦ overcoming ;; overcome ;; to overcome ;; overcame ¦ a ¦ Preposition এর পরে verb-ing। ¦ e ¦ @DU B 14
+92 ¦ en.tense ¦ He gave up — football when he got married. ¦ of playing ;; to play ;; playing ;; play ¦ c ¦ Give up + verb-ing। ¦ Pe ¦ @BCS 24
+93 ¦ en.tense ¦ Some people are convinced of — something for their health — on energy bars or cornflakes. ¦ do, live ;; to do, to live ;; doing, living ;; to do, living ¦ c ¦ Of এর পরে verb-ing; living বাকিটুকু ব্যাখ্যা করে। ¦ h ¦ @JNU C 11
+94 ¦ en.tense ¦ It has been raining all morning and I am sure it will go — all afternoon as well. ¦ on rain ;; on to rain ;; on raining ;; raining ¦ c ¦ Go on + verb-ing মানে চলতে থাকা। ¦ m ¦ @DU B 02
+95 ¦ en.tense ¦ I don't feel like — a cup of tea. ¦ to have ;; having ;; have ;; have had ¦ b ¦ Feel like + verb-ing। ¦ e ¦ @BSMRSTU 11
+96 ¦ en.tense ¦ I have no objection to — your story again. ¦ hear ;; have heard ;; hearing ;; be heard ¦ c ¦ Objection to + verb-ing। ¦ Pe ¦ @NSTU D 15
+97 ¦ en.tense ¦ I am not accustomed —. ¦ in telling a lie ;; to tell a lie ;; to tell lie ;; to telling a lie ¦ d ¦ Accustomed to + verb-ing। ¦ m ¦ @CU D 11
+98 ¦ en.tense ¦ The teacher punished the student with a view to —. ¦ correcting him ;; correct him ;; corrected him ;; be corrected him ¦ a ¦ With a view to + verb-ing। ¦ Pe ¦ @SUST A 11
+99 ¦ en.tense ¦ I have been looking forward — you. ¦ meet ;; to meet ;; meeting ;; to meeting ¦ d ¦ Look forward to + verb-ing। ¦ Pe ¦ @CU D3 15
+100 ¦ en.tense ¦ Farmers look forward to — every summer. ¦ participating in the country fairs ;; participate in the country fairs ;; be participating the country fairs ;; have participated in the country fairs ¦ a ¦ Look forward to + verb-ing। ¦ m ¦ @CU A 11
+101 ¦ en.tense ¦ He prefers flying to — by train. ¦ travel ;; travelling ;; travelled ;; travels ¦ b ¦ Prefer doing to doing। ¦ e ¦ @DU A 08
+102 ¦ en.tense ¦ I prefer — what I like even though it — not having much money. ¦ to doing, mean ;; do, means ;; to do, may ;; doing, means ¦ d ¦ Prefer + verb-ing; it means। ¦ m ¦ @DU B 05
+103 ¦ en.tense ¦ Children should learn — of their health. ¦ to take care ;; take care ;; to be caring ;; to have taken ¦ a ¦ Learn + to + verb। ¦ e ¦ @BU C 14
+104 ¦ en.tense ¦ A friend of mine phoned — me to a party. ¦ to invite ;; for inviting ;; for invite ;; for to invite ¦ a ¦ উদ্দেশ্য বোঝাতে to + verb। ¦ e ¦ @RU D 12
+105 ¦ en.tense ¦ Asma reminded me — medicine. ¦ for taking ;; take ;; taking ;; to take ¦ d ¦ Remind + ব্যক্তি + to + verb। ¦ e ¦ @CU D3 15

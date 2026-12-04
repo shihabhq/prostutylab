@@ -1,0 +1,77 @@
+@slug english-agreement-a
+@title ভর্তি পরীক্ষার Subject-Verb Agreement ১
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.sva ¦ 'Subject-verb agreement' refers to: ¦ person only ;; number, person and gender ;; number and person ;; number only ¦ c ¦ Verb বদলায় subject এর number ও person অনুযায়ী। ¦ e ¦ @BCS 33
+2 ¦ en.sva ¦ Sweet — the uses of adversity. ¦ is ;; are ;; has ;; have ¦ b ¦ Subject হলো uses, plural। ¦ Pm ¦ @CU B1 15
+3 ¦ en.sva ¦ Loud — the cries of the victim. ¦ was ;; were ;; raised ;; rang ¦ b ¦ Subject হলো cries, plural। ¦ m ¦ @DU D 97
+4 ¦ en.sva ¦ Choose the correct sentence. ¦ One and a half hour is a long time. ;; One and a half hours is a long time. ;; One and a half hour are a long time. ;; One and half hour is a long time. ¦ b ¦ One and a half + plural noun + singular verb। ¦ h ¦ @RU 05
+5 ¦ en.sva ¦ A pair of pants — in the drawer. ¦ have been ;; is ;; are ;; has ¦ b ¦ Subject হলো a pair, singular। ¦ m ¦ @KU C 09
+6 ¦ en.sva ¦ — pair of socks — too small for me. ¦ This, is ;; These, are ;; These, is ;; This, are ¦ a ¦ Pair singular, তাই this … is। ¦ m ¦ @DU B 14
+7 ¦ en.sva ¦ The big room — air-conditioned. ¦ is ;; are ;; should ;; do ¦ a ¦ Room singular। ¦ e ¦ @JNU A 12
+8 ¦ en.sva ¦ The headmaster — to speak to you. ¦ wants ;; is want ;; was want ;; has wanting ¦ a ¦ Want সাধারণত continuous হয় না। ¦ e ¦ @DU A 05
+9 ¦ en.sva ¦ This book — to my uncle. ¦ belonging ;; belongs ;; was belonging ;; is belonging ¦ b ¦ Belong continuous হয় না। ¦ e ¦ @DU A 03
+10 ¦ en.sva ¦ I — the 9th letter of the English alphabet. ¦ is ;; are ;; am ;; be ¦ a ¦ এখানে I একটি অক্ষর, "আমি" নয়। ¦ Pm ¦ @RU 09
+11 ¦ en.sva ¦ Mars — a planet in our solar system. ¦ are ;; is ;; were ;; have been ¦ b ¦ Mars একটি গ্রহের নাম, singular। ¦ e ¦ @JNU D 09
+12 ¦ en.sva ¦ The United States of America — a rich country. ¦ are ;; were ;; have ;; is ¦ d ¦ একটি দেশের নাম, singular। ¦ e ¦ @HSTU E 14
+13 ¦ en.sva ¦ The United States — a big navy. ¦ has ;; have ;; is ;; were ¦ a ¦ দেশের নাম singular। ¦ e ¦ @CU G 09
+14 ¦ en.sva ¦ Cultural Studies — a new meaning of culture. ¦ gives ;; give ;; offer ;; showing ¦ a ¦ পাঠ্য বিষয়ের নাম singular। ¦ m ¦ @JNU B 09
+15 ¦ en.sva ¦ 'The Arabian Nights' — still a great favourite. ¦ has ;; are ;; is ;; were ¦ c ¦ একটি বইয়ের নাম, singular। ¦ Pe ¦ @BCS 26
+16 ¦ en.sva ¦ Gulliver's Travels — wonderful to read. ¦ has ;; are ;; is ;; were ¦ c ¦ বইয়ের নাম singular। ¦ e ¦ @RU A 15
+17 ¦ en.sva ¦ These grapes — sour. ¦ tasting ;; are tasting ;; tastes ;; taste ¦ d ¦ Grapes plural; এই অর্থে taste continuous হয় না। ¦ m ¦ @DU B 06
+18 ¦ en.sva ¦ — there any nursing schools — Chittagong? ¦ Is, at ;; Are, on ;; Was, in ;; Are, in ¦ d ¦ Schools plural; বড় শহরের আগে in। ¦ e ¦ @DU B 11
+19 ¦ en.sva ¦ The memoranda — not important. ¦ is ;; has ;; have ;; are ¦ d ¦ Memoranda হলো memorandum এর plural। ¦ m ¦ @RU 09
+20 ¦ en.sva ¦ Where — all the boys —? ¦ has, gone ;; have, gone ;; did, went ;; does, go ¦ b ¦ Boys plural: have gone। ¦ e ¦ @DU B 11
+21 ¦ en.sva ¦ Those — the type I like. ¦ isn't ;; aren't ;; won't ;; don't ¦ b ¦ Those plural। ¦ m ¦ @RU F 15
+22 ¦ en.sva ¦ If I — a king! ¦ am ;; was to ;; were ;; shall be ¦ c ¦ অবাস্তব ইচ্ছায় were। ¦ e ¦ @BCS 34
+23 ¦ en.sva ¦ Sumi and Bokul — friends when I studied in high school. ¦ are ;; is ;; was ;; were ¦ d ¦ দুজন, অতীত কাল। ¦ e ¦ @CU A2 14
+24 ¦ en.sva ¦ Mithila and Jarin — not — to each other for two years due to a misunderstanding. ¦ are, spoken ;; are, speaking ;; has, spoken ;; have, spoken ¦ d ¦ For two years থাকায় present perfect; subject plural। ¦ m ¦ @JNU C 14
+25 ¦ en.sva ¦ Here — the notebook and the report that I promised you last week. ¦ is ;; are ;; was ;; has been ¦ b ¦ দুটি জিনিস, plural। ¦ Pm ¦ @DU B 08
+26 ¦ en.sva ¦ Coffee and tea — nowadays offered as alternatives. ¦ are ;; had ;; have ;; will ¦ a ¦ দুটি আলাদা পানীয়। ¦ e ¦ @CU 02
+27 ¦ en.sva ¦ The bed and breakfast — charming. ¦ are ;; were ;; was ;; have been ¦ c ¦ Bed and breakfast একটি থাকার ব্যবস্থা, singular। ¦ h ¦ @BSMRSTU G 15
+28 ¦ en.sva ¦ Bread and butter — a popular weekend breakfast. ¦ is ;; are ;; have been ;; were ¦ a ¦ একসাথে একটি খাবার। ¦ Pe ¦ @COU B 18
+29 ¦ en.sva ¦ My friend and benefactor — come. ¦ have ;; has ;; have been ;; has been ¦ b ¦ এক my দিয়ে একই ব্যক্তি বোঝায়। ¦ m ¦ @NSTU D 14
+30 ¦ en.sva ¦ The poet and novelist — dead. ¦ is ;; been ;; are ;; have been ¦ a ¦ একটি the মানে একই ব্যক্তি। ¦ m ¦ @JNU C 09
+31 ¦ en.sva ¦ The captain and team manager — personally met the president of the club. ¦ has ;; have ;; was ;; were ¦ a ¦ একটি the, একই ব্যক্তি। ¦ m ¦ @JKKNIU 15
+32 ¦ en.sva ¦ Every man, woman and child on the island — the effects of the fuel shortage. ¦ has suffered ;; suffer ;; have suffered ;; are suffering ¦ a ¦ Every দিয়ে শুরু হলে singular। ¦ m ¦ @BSMRSTU F 15
+33 ¦ en.sva ¦ The correct sentence is: ¦ No boy and no girl perform well. ;; No boy and no girl performs well. ;; No boy and no girl have performed well. ;; No boy and no girl are performed well. ¦ b ¦ No … and no … singular। ¦ m ¦ @IU D 11
+34 ¦ en.sva ¦ Mathematics — my favourite subject. ¦ are ;; have ;; be ;; is ¦ d ¦ পাঠ্য বিষয় singular। ¦ e ¦ @CU C1 14
+35 ¦ en.sva ¦ His mathematics — weak. ¦ is ;; are ;; have ;; has ¦ b ¦ His থাকলে তার গণিতের দক্ষতা বোঝায়, plural verb। ¦ h ¦ @JU 09
+36 ¦ en.sva ¦ Ethics — the study of moral duties, principles and values. ¦ are ;; is ;; are about ;; deal ¦ b ¦ শাস্ত্রের নাম singular। ¦ e ¦ @COU B 09
+37 ¦ en.sva ¦ The virtuous — always happy. ¦ have ;; are ;; is ;; has ¦ b ¦ The + adjective মানে ধার্মিক মানুষেরা, plural। ¦ Pe ¦ @MAT 05
+38 ¦ en.sva ¦ The young entrepreneur as well as her sales team members — praise. ¦ deserve ;; deserves ;; have deserved ;; are deserving ¦ b ¦ As well as এর আগের subject ধরা হয়। ¦ m ¦ @DU C 18
+39 ¦ en.sva ¦ The ship with all its crew — lost after the terrible storm. ¦ were ;; has ;; have ;; was ¦ d ¦ Subject হলো ship। ¦ e ¦ @DU 16
+40 ¦ en.sva ¦ Shormi as well as her sisters — to buy fashionable jewellery. ¦ like ;; likes ;; is liked ;; were liked ¦ b ¦ Subject হলো Shormi। ¦ e ¦ @BSMRSTU D 16
+41 ¦ en.sva ¦ Her brother along with her parents — that she remain in school. ¦ are insisting ;; have insisted ;; insists ;; were insisting ¦ c ¦ Subject হলো brother। ¦ m ¦ @KU 14
+42 ¦ en.sva ¦ Rahim and not you — won the prize. ¦ is ;; has ;; was ;; are ¦ b ¦ And not এর আগের subject ধরা হয়। ¦ m ¦ @RU A3 12
+43 ¦ en.sva ¦ She together with her teacher — present in the meeting. ¦ were ;; was ;; have ;; had ¦ b ¦ Subject হলো she। ¦ e ¦ @KU 11
+44 ¦ en.sva ¦ Ruma as well as Jhuma — happy. ¦ is ;; are ;; were ;; have been ¦ a ¦ Subject হলো Ruma। ¦ e ¦ @DU D 99
+45 ¦ en.sva ¦ The tiger as well as the leopard — a big cat. ¦ is ;; are ;; were ;; have been ¦ a ¦ Subject হলো tiger। ¦ e ¦ @DU D 98
+46 ¦ en.sva ¦ Mr Ali as well as his two sons — present there yesterday. ¦ was ;; were ;; is ;; are ¦ a ¦ Subject singular, yesterday থাকায় অতীত। ¦ e ¦ @RU F1 12
+47 ¦ en.sva ¦ Find out the correct sentence. ¦ Fame as well as fortune were his goals in life. ;; Fame as well fortune were his goals in life. ;; Fame also fortune was his goals in life. ;; Fame and fortune were his goals in life. ¦ d ¦ And দিয়ে যুক্ত দুটি লক্ষ্য, plural। ¦ m ¦ @DU C 93
+48 ¦ en.sva ¦ Choose the best option. ¦ The teacher along with the students were present. ;; The teacher and a student was present. ;; The teacher along with the student was present. ;; Every student were with the teacher. ¦ c ¦ Along with এর আগের subject ধরা হয়। ¦ e ¦ @RU D 11
+49 ¦ en.sva ¦ Identify the correct sentence. ¦ He together with his friends has come yet. ;; He together with his friends have already come. ;; He together with his friends have not come yet. ;; He together with his friends has already come. ¦ d ¦ He singular; হ্যাঁ-বোধক বাক্যে already। ¦ m ¦ @RU D 10
+50 ¦ en.sva ¦ The actress, along with her friends, —. ¦ are going to a party tonight ;; is going to a party tonight ;; had been gone to a party tonight ;; would be go to a party tonight ¦ b ¦ Subject হলো actress। ¦ e ¦ @BRUR 11
+51 ¦ en.sva ¦ Which sentence is correct? ¦ Tania as well as her friends are participating in the party. ;; Tania as well as her friends is participating in the party. ;; Tania and her friends is participating in the party. ;; Tania with her friends are participating in the party. ¦ b ¦ Subject হলো Tania। ¦ e ¦ @JNU A 10
+52 ¦ en.sva ¦ The verb agrees with the subject in: ¦ He as well as his two brothers are skilful drivers. ;; He as well as his two brothers have been skilful drivers. ;; He as well as his two brothers were skilful drivers. ;; He as well as his two brothers is a skilful driver. ¦ d ¦ Subject হলো he। ¦ m ¦ @DU B 98
+53 ¦ en.sva ¦ Neither Rini nor Simi — qualified for the job. ¦ are ;; is ;; were ;; had ¦ b ¦ Nor এর পরের subject ধরা হয়। ¦ Pe ¦ @BCS 29
+54 ¦ en.sva ¦ Either you or I — wrong. ¦ are ;; were ;; am ;; is ¦ c ¦ Or এর পরের subject I। ¦ m ¦ @HSTU E 14
+55 ¦ en.sva ¦ Neither Sufia nor I — capable of solving the problem. ¦ are ;; were ;; am ;; is ¦ c ¦ Nor এর পরের subject I। ¦ m ¦ @DU A 10
+56 ¦ en.sva ¦ Neither Jane nor her brothers — a consent form for tomorrow's field trip. ¦ need ;; needs ;; is needing ;; has need ¦ a ¦ কাছের subject brothers, plural। ¦ Pm ¦ @DU C 11
+57 ¦ en.sva ¦ Neither Professor Abdul Quader nor any other faculty member — to contest for the Dean's position. ¦ intend ;; are intended ;; have intend ;; intends ¦ d ¦ কাছের subject singular। ¦ m ¦ @CU 02
+58 ¦ en.sva ¦ Neither Mr. Karim nor his friend —. ¦ is invited to speak at the seminar ;; are invited to speak at the seminar ;; were invited to speak at the seminar ;; are speaking at the seminar ¦ a ¦ কাছের subject friend, singular। ¦ e ¦ @DU D 12
+59 ¦ en.sva ¦ Which of the following sentences is correct? ¦ Either the student or the teacher are to blame. ;; Either the students or the teacher have to blame. ;; Either the student or the teachers is to blame. ;; Either the students or the teacher is to blame. ¦ d ¦ কাছের subject teacher, singular। ¦ m ¦ @DU B 96
+60 ¦ en.sva ¦ Identify the correct use of the verb. ¦ Either I or my friends has done the work. ;; Either I or my friends is done the work. ;; Either I or my friends was done the work. ;; Either I or my friends have done the work. ¦ d ¦ কাছের subject friends, plural। ¦ e ¦ @IU 06
+61 ¦ en.sva ¦ Identify the correct sentence. ¦ Either she or her sisters is responsible. ;; Neither she nor her sisters is responsible. ;; Neither she nor her sisters are responsible. ;; Either she nor her sisters are responsible. ¦ c ¦ Neither … nor; কাছের subject plural। ¦ m ¦ @RU D 10
+62 ¦ en.sva ¦ Many a — tried to complete the work. ¦ men has ;; men have ;; man have ;; man has ¦ d ¦ Many a + singular noun + singular verb। ¦ Pe ¦ @BSMRSTU E 15
+63 ¦ en.sva ¦ Many a student — to qualify in the driving test on the first try. ¦ fail ;; fails ;; pass ;; want ¦ b ¦ Many a + singular verb। ¦ e ¦ @CU A 16
+64 ¦ en.sva ¦ Many a flower — born to blush unseen. ¦ are ;; were ;; have ;; is ¦ d ¦ Many a + singular verb। ¦ e ¦ @JKKNIU 18
+65 ¦ en.sva ¦ The list of items — on the desk. ¦ are ;; is ;; were ;; have ¦ b ¦ Subject হলো list। ¦ Pe ¦ @BSMRSTU G 15
+66 ¦ en.sva ¦ Poor visibility due to fog and rain — accidents. ¦ cause ;; causes ;; causing ;; have caused ¦ b ¦ Subject হলো visibility। ¦ m ¦ @JNU D 13
+67 ¦ en.sva ¦ The capacity of the students — to be evaluated. ¦ are ;; has ;; were ;; have ¦ b ¦ Subject হলো capacity। ¦ e ¦ @RU B 12
+68 ¦ en.sva ¦ The cause of the series of disasters — not yet known but an enquiry committee has been set up to find out what happened. ¦ has ;; is ;; are ;; were ¦ b ¦ Subject হলো cause। ¦ m ¦ @CU E 03
+69 ¦ en.sva ¦ The invention of automatic weapons — endangered our life. ¦ is ;; have ;; was ;; has ¦ d ¦ Subject হলো invention। ¦ e ¦ @NSTU A 10
+70 ¦ en.sva ¦ A basket of rotten oranges — thrown away. ¦ were ;; was ;; have been ;; have ¦ b ¦ Subject হলো basket। ¦ e ¦ @RU 05
+71 ¦ en.sva ¦ A basket of apples — been sold. ¦ has ;; have ;; having ;; haven't ¦ a ¦ Subject হলো basket। ¦ e ¦ @DU B 06
+72 ¦ en.sva ¦ The wages of sin — death. ¦ are ;; is ;; have been ;; were ¦ b ¦ প্রবাদে wages মানে পরিণাম, singular। ¦ Pm ¦ @RU 03

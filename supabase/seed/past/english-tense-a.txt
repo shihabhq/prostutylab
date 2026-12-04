@@ -1,0 +1,110 @@
+@slug english-tense-a
+@title ভর্তি পরীক্ষার Tense ও Verb
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.tense ¦ The teacher said, "The earth — round the sun." ¦ moves ;; moved ;; has moved ;; will be moving ¦ a ¦ চিরন্তন সত্যে present simple। ¦ e ¦ @BCS 36
+2 ¦ en.tense ¦ Rabindranath's stories often — surprise endings. ¦ had to ;; have ;; has ;; have had ¦ b ¦ Often থাকায় present simple; stories plural। ¦ e ¦ @DU D 95
+3 ¦ en.tense ¦ I — twenty kilometres to work every day. ¦ make ;; am commuting ;; commute ;; going ¦ c ¦ Commute মানে কাজের জন্য যাতায়াত করা। ¦ m ¦ @DU D 06
+4 ¦ en.tense ¦ He — dress formally to work but he always —. ¦ has not to, has ;; does not have to, does ;; has got to, would not ;; does not require to, would ¦ b ¦ Does not have to মানে বাধ্য নয়, তবু does। ¦ m ¦ @DU B 07
+5 ¦ en.tense ¦ I — at six o'clock, but — I have to be up by five. ¦ get normally up, sometimes ;; normally get up, sometimes ;; get normally up, sometime ;; normally got up, sometime ¦ b ¦ Normally মূল verb এর আগে বসে। ¦ m ¦ @DU A 14
+6 ¦ en.tense ¦ When water —, it turns into ice. ¦ will freeze ;; freezes ;; would freeze ;; froze ¦ b ¦ বৈজ্ঞানিক সত্যে দুই অংশেই present simple। ¦ Pe ¦ @BCS 38
+7 ¦ en.tense ¦ When metal becomes hot, it —. ¦ is expand ;; expanded ;; expands ;; expand ¦ c ¦ বৈজ্ঞানিক সত্য; it singular। ¦ e ¦ @BU B 11
+8 ¦ en.tense ¦ I still feel very tired — in the morning. ¦ when I wake up ;; as I woke up ;; when I will wake up ;; while I wake up ¦ a ¦ সময়বাচক when এর পরে present simple। ¦ m ¦ @CU D 06
+9 ¦ en.tense ¦ Dr. Ridwan is busy. He — a patient right now. ¦ is seeing ;; had seen ;; was seeing ;; sees ¦ a ¦ See এখানে রোগী দেখা, right now থাকায় continuous। ¦ m ¦ @BU 14
+10 ¦ en.tense ¦ I — a letter to my sister now. ¦ wrote ;; write ;; had written ;; am writing ¦ d ¦ Now থাকায় present continuous। ¦ e ¦ @CU A 10
+11 ¦ en.tense ¦ Jamil — to school today. ¦ is not go ;; is not going ;; not going ;; not to go ¦ b ¦ Is not + verb-ing। ¦ e ¦ @DU A 03
+12 ¦ en.tense ¦ Don't disturb me. I — my homework. ¦ do ;; am doing ;; did ;; have been do ¦ b ¦ এখন চলছে, তাই continuous। ¦ e ¦ @DU A 05
+13 ¦ en.tense ¦ Do not make a noise while your father —. ¦ is sleeping ;; has slept ;; asleep ;; is being slept ¦ a ¦ While এর পরে চলমান কাজ। ¦ Pe ¦ @BCS 24
+14 ¦ en.tense ¦ The dog is barking. It — a terrible noise. ¦ makes ;; made ;; is making ;; has made ¦ c ¦ একই সময়ে চলছে। ¦ e ¦ @DU B 03
+15 ¦ en.tense ¦ Maria is in the kitchen. She — lunch. ¦ cooks ;; is cooking ;; cooked ;; was cooking ¦ b ¦ এখন চলছে। ¦ e ¦ @CU E 02
+16 ¦ en.tense ¦ We — the car to Sylhet next month because the journey takes too long. ¦ don't take ;; aren't taking ;; wouldn't take ;; take not ¦ b ¦ নির্ধারিত ভবিষ্যৎ পরিকল্পনায় present continuous। ¦ m ¦ @CU D 11
+17 ¦ en.tense ¦ Apparently, Suchi — married in May but she hasn't invited me! ¦ is getting ;; gets to ;; will get to ;; will have got ¦ a ¦ ঠিক হয়ে থাকা পরিকল্পনা। ¦ m ¦ @IU B 11
+18 ¦ en.tense ¦ They — to a concert tomorrow. ¦ has been going ;; are going ;; are gone ;; have been going ¦ b ¦ কাছের ভবিষ্যৎ পরিকল্পনা। ¦ e ¦ @DU A 01
+19 ¦ en.tense ¦ He has just — out. ¦ gone ;; went ;; going ;; getting ¦ a ¦ Has + past participle। ¦ e ¦ @DU D 02
+20 ¦ en.tense ¦ I — him only one letter up to now. ¦ sent ;; have sent ;; shall send ;; had sent ¦ b ¦ Up to now থাকায় present perfect। ¦ e ¦ @JKKNIU 15
+21 ¦ en.tense ¦ We have never — a car. ¦ have ;; had ;; having ;; have been ¦ b ¦ Have এর past participle had। ¦ e ¦ @BRUR F 15
+22 ¦ en.tense ¦ Do you like Paris? I don't know. I — there. ¦ never went to ;; didn't go to ;; never gone ;; haven't been ¦ d ¦ জীবনের অভিজ্ঞতা: haven't been। ¦ m ¦ @IU 11
+23 ¦ en.tense ¦ I — finished my letter yet. ¦ am not ;; had not ;; have not ;; did not ¦ c ¦ Yet থাকায় present perfect। ¦ e ¦ @DU A 06
+24 ¦ en.tense ¦ I don't think the window — yet. ¦ has repaired ;; was repaired ;; was being repaired ;; has been repaired ¦ d ¦ জানালা নিজে মেরামত করে না, তাই passive। ¦ m ¦ @CU E 05
+25 ¦ en.tense ¦ He — for his club in 65 matches so far. ¦ has played ;; is playing ;; played ;; has being playing ¦ a ¦ So far থাকায় present perfect। ¦ e ¦ @CU 04
+26 ¦ en.tense ¦ Have you ever — in ice-cold water? ¦ swimming ;; swim ;; swum ;; swam ¦ c ¦ swim, swam, swum। ¦ m ¦ @CU A 05
+27 ¦ en.tense ¦ Her mother — what to do yet. ¦ not decided ;; decided ;; about to decide ;; hasn't decided ¦ d ¦ Yet থাকায় hasn't decided। ¦ e ¦ @CU G 14
+28 ¦ en.tense ¦ I'm afraid I am not hungry. I've — eaten lunch. ¦ yet ;; still ;; already ;; ever ¦ c ¦ হ্যাঁ-বোধক বাক্যে already। ¦ e ¦ @CU G 11
+29 ¦ en.tense ¦ Everything is going well. We — any problems so far. ¦ didn't have ;; don't have ;; haven't had ;; won't have ¦ c ¦ So far থাকায় present perfect। ¦ e ¦ @COU A 15
+30 ¦ en.tense ¦ We are good friends. We — each other for a long time. ¦ know ;; have known ;; knew ;; have been knowing ¦ b ¦ Know continuous হয় না। ¦ Pm ¦ @RU D 17
+31 ¦ en.tense ¦ Mina — ill for about a month. ¦ has been ;; was being ;; is ;; has ¦ a ¦ For দিয়ে এখনও চলছে এমন অবস্থা। ¦ e ¦ @RU 07
+32 ¦ en.tense ¦ Since last year, I — him once. ¦ was seeing ;; see ;; have seen ;; have been seeing ¦ c ¦ Since + present perfect। ¦ e ¦ @CU 09
+33 ¦ en.tense ¦ The test is going on. We — any problems. ¦ didn't have ;; haven't had ;; might have ;; couldn't have ¦ b ¦ এখনও চলছে, তাই present perfect। ¦ m ¦ @DU B 07
+34 ¦ en.tense ¦ We — a holiday since the beginning of the year. ¦ did not have ;; have not had ;; had not had ;; are not having ¦ b ¦ Since + present perfect। ¦ e ¦ @JNU C 07
+35 ¦ en.tense ¦ He is my best friend now, and — for many years. ¦ was ;; had been ;; has been ;; was to be ¦ c ¦ এখনও বন্ধু, তাই has been। ¦ e ¦ @DU D 11
+36 ¦ en.tense ¦ My brother — at university for the last two years. ¦ has gone ;; has been ;; went ;; was ¦ b ¦ For the last two years। ¦ e ¦ @CU 09
+37 ¦ en.tense ¦ Nishat — this movie three times. ¦ has been seeing ;; has seen ;; has watch ;; is seen ¦ b ¦ কতবার হয়েছে বোঝাতে present perfect। ¦ e ¦ @CU B5 14
+38 ¦ en.tense ¦ Jesmin has lost her passport again. It is the second time this —. ¦ has happened ;; happens ;; happening ;; had happened ¦ a ¦ It is the second time এর পরে present perfect। ¦ m ¦ @JNU C 13
+39 ¦ en.tense ¦ How many times — you? Turn that music down. ¦ do I tell ;; am I telling ;; have I told ;; have I been telling ¦ c ¦ কতবার: present perfect। ¦ m ¦ @IU B 11
+40 ¦ en.tense ¦ — English since I was twelve. ¦ I'm learning ;; I've learn ;; I learn ;; I have been learning ¦ d ¦ Since + perfect continuous। ¦ e ¦ @BU A 14
+41 ¦ en.tense ¦ The baby — since morning. ¦ has been crying ;; has cry ;; cries ;; have been crying ¦ a ¦ সকাল থেকে এখনও কাঁদছে। ¦ e ¦ @DU B 02
+42 ¦ en.tense ¦ Choose the correct sentence. ¦ How long are you wearing glasses? ;; How long have you been wearing glasses? ;; How long you wear glasses? ;; How long you are wearing glasses? ¦ b ¦ How long + perfect continuous। ¦ m ¦ @CU D 14
+43 ¦ en.tense ¦ He — in at eleven o'clock last night. ¦ has been coming ;; has come ;; had come ;; came ¦ d ¦ Last night থাকায় past simple। ¦ e ¦ @CU E 07
+44 ¦ en.tense ¦ She — a lovely dress last night. ¦ weared ;; had wore ;; worn ;; wore ¦ d ¦ wear, wore, worn। ¦ e ¦ @RU 07
+45 ¦ en.tense ¦ I — him long ago. ¦ have seen ;; see ;; saw ;; had see ¦ c ¦ Ago থাকায় past simple। ¦ e ¦ @JNU B 05
+46 ¦ en.tense ¦ You — to watch the game yesterday, did you? ¦ have gone ;; didn't go ;; haven't gone ;; hadn't gone ¦ b ¦ Tag did you হলে মূল অংশ negative। ¦ m ¦ @CU E 04
+47 ¦ en.tense ¦ They — across the river last year. ¦ have swum ;; swum ;; swam ;; have been swimming ¦ c ¦ Last year থাকায় past simple। ¦ e ¦ @DU A 04
+48 ¦ en.tense ¦ The Times — its life in 1785. ¦ began ;; had began ;; have began ;; begun ¦ a ¦ নির্দিষ্ট অতীত সাল। ¦ e ¦ @RU 06
+49 ¦ en.tense ¦ What — last night? ¦ did you ;; you did ;; did you do ;; had you done ¦ c ¦ Did + subject + মূল verb do। ¦ e ¦ @RU G 17
+50 ¦ en.tense ¦ I — to his house yesterday but could not meet him. ¦ went ;; would go ;; have gone ;; was gone ¦ a ¦ Yesterday থাকায় past simple। ¦ e ¦ @DU D 96
+51 ¦ en.tense ¦ I — wear glasses because my eyes weren't very good. ¦ had to ;; have to ;; has to ;; having to ¦ a ¦ Weren't থাকায় অতীত। ¦ e ¦ @RU 08
+52 ¦ en.tense ¦ This book — first published in 1985. ¦ has been ;; was ;; is ;; was being ¦ b ¦ নির্দিষ্ট অতীত ও passive। ¦ e ¦ @DU D 04
+53 ¦ en.tense ¦ He — to Chicago just a few minutes ago. ¦ moved ;; had moved ;; would move ;; has moved ¦ a ¦ Ago থাকায় past simple। ¦ m ¦ @RU E1 17
+54 ¦ en.tense ¦ David Hockney — in 1937 in Bradford, a town in the north of England. ¦ born ;; has born ;; is born ;; was born ¦ d ¦ জন্ম সবসময় was born। ¦ e ¦ @CU E 02
+55 ¦ en.tense ¦ He — in a terrible fight with some drunken sailors. ¦ was died ;; was killed ;; killing ;; has been died ¦ b ¦ Die এর passive হয় না। ¦ m ¦ @CU 03
+56 ¦ en.tense ¦ Identify the correct sentence. ¦ Yesterday, he has gone home. ;; Yesterday, he did gone home. ;; Yesterday, he had gone home. ;; Yesterday, he went home. ¦ d ¦ Yesterday থাকলে past simple। ¦ Pe ¦ @BCS 36
+57 ¦ en.tense ¦ Find out the correct sentence. ¦ As soon as he saw me he began to cry. ;; As soon as he is seeing me he began to cry. ;; As soon as he see me he began to cry. ;; As soon as he saw me he is crying. ¦ a ¦ দুই অংশেই past simple। ¦ e ¦ @JNU C 11
+58 ¦ en.tense ¦ I opened the door as soon as I — the bell. ¦ have heard ;; was hearing ;; am heard ;; heard ¦ d ¦ As soon as এর দুই পাশে past simple। ¦ Pe ¦ @BCS 24
+59 ¦ en.tense ¦ As soon as I came in, she — the room. ¦ was leaving ;; had let ;; left ;; had been leaving ¦ c ¦ দুই অংশেই past simple। ¦ e ¦ @CU E 09
+60 ¦ en.tense ¦ When she arrived home after a hard day at work, —. ¦ her husband has been sleeping ;; her husband was sleeping ;; her husband had sleep ;; her husband has slept ¦ b ¦ পৌঁছানোর সময় কাজটি চলছিল। ¦ m ¦ @CU D1 15
+61 ¦ en.tense ¦ While the man — in the field, suddenly a dog came and — him. ¦ was, bite ;; was working, bit ;; worked, bitten ;; was working, bite ¦ b ¦ While + past continuous; came and bit। ¦ m ¦ @DU B 14
+62 ¦ en.tense ¦ What — at ten o'clock when I phoned? ¦ did you do it ;; you were doing ;; were you doing ;; you did do ¦ c ¦ অতীতের নির্দিষ্ট সময়ে চলমান কাজ। ¦ e ¦ @BU B 14
+63 ¦ en.tense ¦ My uncle arrived while I — the dinner. ¦ would cook ;; had cooked ;; cook ;; was cooking ¦ d ¦ While + past continuous। ¦ Pe ¦ @BCS 24
+64 ¦ en.tense ¦ It — heavily when he — up. ¦ had snowed, woke ;; snows, wake ;; was snowing, woke ;; is snowing, wakes ¦ c ¦ চলমান কাজের মাঝে জেগে ওঠা। ¦ m ¦ @DU A 12
+65 ¦ en.tense ¦ Neela — her hand when she was cooking dinner. ¦ is burning ;; burnt ;; will burn ;; was burning ¦ b ¦ চলমান কাজের মাঝে ঘটা ঘটনা past simple। ¦ m ¦ @BCS 26
+66 ¦ en.tense ¦ I saw your brother when he — to hospital after the accident. ¦ has been taken ;; being taken ;; be taken ;; was being taken ¦ d ¦ Past continuous passive। ¦ h ¦ @CU 03
+67 ¦ en.tense ¦ When I saw the gardener, he — a tree. ¦ has been cutting down ;; is cutting down ;; will be cutting down ;; was cutting down ¦ d ¦ দেখার সময় কাজ চলছিল। ¦ e ¦ @CU E 07
+68 ¦ en.tense ¦ The student confessed that he — without permission. ¦ has left ;; leave ;; had left ;; leaving ¦ c ¦ স্বীকার করার আগের কাজ past perfect। ¦ m ¦ @CU D 14
+69 ¦ en.tense ¦ She reassured me that she — the card. ¦ had posted ;; has posted ;; has posting ;; had been posting ¦ a ¦ আগের কাজ past perfect। ¦ m ¦ @DU D 10
+70 ¦ en.tense ¦ I asked him if he — his lessons. ¦ has prepared ;; is preparing ;; had prepared ;; has been preparing ¦ c ¦ Asked অতীত, তাই had prepared। ¦ e ¦ @DU D 99
+71 ¦ en.tense ¦ I found it difficult to convince the ticket inspector that I — my ticket. ¦ had lost ;; will lose ;; have lost ;; have been lost ¦ a ¦ হারানো আগে ঘটেছে। ¦ e ¦ @DU B 06
+72 ¦ en.tense ¦ He said that he — the previous day. ¦ has come ;; had come ;; came ;; arrives ¦ b ¦ The previous day + past perfect। ¦ e ¦ @BCS 29
+73 ¦ en.tense ¦ He told me that he — in Khulna in the previous year. ¦ had been working ;; has been working ;; has worked ;; is working ¦ a ¦ আগের বছর চলমান কাজ। ¦ m ¦ @DU C 14
+74 ¦ en.tense ¦ An intensive search was conducted by the detective to locate those criminals who —. ¦ have escaped ;; had escaped ;; are escaping ;; have been escaping ¦ b ¦ পালানো আগে ঘটেছে। ¦ m ¦ @BCS 20
+75 ¦ en.tense ¦ He — there for three years when she joined the company. ¦ worked ;; working ;; had worked ;; have worked ¦ c ¦ যোগ দেওয়ার আগের তিন বছর। ¦ m ¦ @CU H 11
+76 ¦ en.tense ¦ She — a nurse when she decided to qualify as a doctor. ¦ has been ;; is being ;; is ;; had been ¦ d ¦ সিদ্ধান্তের আগে থেকে নার্স। ¦ m ¦ @CU D 04
+77 ¦ en.tense ¦ Mary — her homework when we arrived. So we all went out for the evening. ¦ has finished ;; is finishing ;; had finished ;; was finished ¦ c ¦ পৌঁছানোর আগেই শেষ। ¦ e ¦ @CU E 05
+78 ¦ en.tense ¦ He bought a new car because his old one — down. ¦ breaks ;; had broken ;; has broken ;; was broken ¦ b ¦ নষ্ট হওয়া আগে ঘটেছে। ¦ m ¦ @DU B 04
+79 ¦ en.tense ¦ The man sitting next to me on the plane was nervous because he — before. ¦ hasn't flown ;; didn't fly ;; hadn't flown ;; wasn't flying ¦ c ¦ অতীতের আগের অভিজ্ঞতা past perfect। ¦ Pm ¦ @RU D 12
+80 ¦ en.tense ¦ No sooner had they gone outside than it — raining. ¦ is started ;; has started ;; started ;; had started ¦ c ¦ No sooner had … than + past simple। ¦ Pm ¦ @COU A 19
+81 ¦ en.tense ¦ Hardly — entered the office when he realized that he had forgotten his wallet. ¦ he had ;; was he ;; had he ;; arrival ¦ c ¦ Hardly দিয়ে শুরু হলে had আগে বসে। ¦ m ¦ @CU D 12
+82 ¦ en.tense ¦ No sooner had he — the police than he — away. ¦ seen, ran ;; see, run ;; seen, run ;; see, ran ¦ a ¦ Had seen … ran। ¦ m ¦ @KU 13
+83 ¦ en.tense ¦ He had written the book before he —. ¦ retired ;; had retired ;; has retired ;; will be retired ¦ a ¦ Past perfect + before + past simple। ¦ Pe ¦ @BCS 28
+84 ¦ en.tense ¦ I'd scarcely any time to think about it before they — me for my opinion. ¦ had asked ;; did ask to ;; asked ;; have asked ¦ c ¦ Before এর পরে past simple। ¦ m ¦ @CU F 15
+85 ¦ en.tense ¦ Before the Aryans — to India, the Kaibarta and other ethnic groups had lived there. ¦ have come ;; came ;; would come ;; comes ¦ b ¦ Before এর পরে past simple। ¦ e ¦ @BSMRSTU E 15
+86 ¦ en.tense ¦ She — the dreams of her parents before she passed away. ¦ fulfils ;; had fulfilled ;; fulfilling ;; has fulfil ¦ b ¦ Before এর আগে past perfect। ¦ e ¦ @BRUR D 14
+87 ¦ en.tense ¦ Prodip went to bed after he — his lessons. ¦ had learnt ;; had learn ;; learning ;; has learnt ¦ a ¦ After এর পরে past perfect। ¦ e ¦ @DU A 09
+88 ¦ en.tense ¦ She told me his name after he —. ¦ leaves ;; had left ;; has left ;; has been leaving ¦ b ¦ After এর পরে past perfect। ¦ Pe ¦ @BCS 25
+89 ¦ en.tense ¦ I came home after the rain —. ¦ stopping ;; stop ;; was stop ;; had stopped ¦ d ¦ After এর পরে past perfect। ¦ e ¦ @DU A 11
+90 ¦ en.tense ¦ The cyclist — he crossed the main street. ¦ looked with caution after ;; had looked cautiously before ;; has looked cautiously after ;; looks cautious when ¦ b ¦ পার হওয়ার আগেই তাকিয়েছিল। ¦ m ¦ @DU B 08
+91 ¦ en.tense ¦ Choose the correct sentence. ¦ I have looked for a doctor before I met you. ;; I had looked for a doctor before I met you. ;; I looked for a doctor before I had met you. ;; I am looking for a doctor before meeting you. ¦ b ¦ Past perfect + before + past simple। ¦ m ¦ @BCS 26
+92 ¦ en.tense ¦ Women had been demanding the right to vote for many years before —. ¦ they finally get it ;; they finally gotten it ;; they finally got it ;; they finally gets it ¦ c ¦ Before এর পরে past simple। ¦ e ¦ @DU A 01
+93 ¦ en.tense ¦ I will phone Bashar as soon as I — any news. ¦ will hear ;; heard ;; hear ;; would hear ¦ c ¦ As soon as এর পরে will বসে না। ¦ Pe ¦ @DU A 15
+94 ¦ en.tense ¦ As soon as he arrives in Dhaka, —. ¦ he will give reception ;; he has reception ;; he will be given a reception ;; he will be give reception ¦ c ¦ তাকে সংবর্ধনা দেওয়া হবে, passive। ¦ m ¦ @RU B 15
+95 ¦ en.tense ¦ When Rumana — back tonight, she'll cook dinner. ¦ will be coming ;; will come ;; comes ;; shall come ¦ c ¦ When এর পরে will বসে না। ¦ e ¦ @CU I 13
+96 ¦ en.tense ¦ By this time next month, the government — resigned. ¦ would have ;; will have ;; will ;; have ¦ b ¦ By + ভবিষ্যৎ সময় + future perfect। ¦ m ¦ @DU D 06
+97 ¦ en.tense ¦ Next month I — John for 20 years. ¦ will have known ;; know ;; am knowing ;; will have been knowing ¦ a ¦ Know continuous হয় না। ¦ h ¦ @DU A 12
+98 ¦ en.tense ¦ — you get this letter I'll be in New Zealand. ¦ As soon ;; By the time ;; Whatever ;; Until to ¦ b ¦ By the time মানে যতক্ষণে। ¦ m ¦ @RU D 15
+99 ¦ en.tense ¦ By the time I get to Khulna this evening, I — more than three hundred miles. ¦ will driving ;; will be drive ;; will have been driven ;; will have driven ¦ d ¦ By the time + present, future perfect। ¦ m ¦ @DU A 13
+100 ¦ en.tense ¦ She will have finished the job before —. ¦ he come ;; he came ;; he has come ;; he comes ¦ d ¦ Before এর পরে present simple। ¦ e ¦ @CU G 16
+101 ¦ en.tense ¦ I'll come round to your place —. ¦ after I will do my work ;; when I doing my work ;; later I do my work ;; after I've done my work ¦ d ¦ After এর পরে present perfect। ¦ m ¦ @BU B 13
+102 ¦ en.tense ¦ He often — me but has never — to me. ¦ sees, speaks ;; looks, talks ;; looked, spoke ;; sees, spoken ¦ d ¦ Often + present simple; has + past participle। ¦ m ¦ @DU A 06
+103 ¦ en.tense ¦ I — a new house last year, but I — my old house yet. ¦ have bought, have not sold ;; bought, have not sold ;; bought, did not sell ;; have bought, will not sell ¦ b ¦ Last year + past simple; yet + present perfect। ¦ Pm ¦ @JNU B 08
+104 ¦ en.tense ¦ We — to Dhaka in 1994 and — here since then. ¦ came, lived ;; came, were living ;; came, have been living ;; came, had lived ¦ c ¦ In 1994 past simple; since then perfect continuous। ¦ Pm ¦ @DU B 14
+105 ¦ en.tense ¦ A man — by a speeding bus while he was crossing the road. ¦ was run over ;; was run through ;; had been run ;; had be run over ¦ a ¦ Run over মানে চাপা পড়া; passive। ¦ m ¦ @DU A 12
