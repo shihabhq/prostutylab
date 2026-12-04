@@ -27,9 +27,9 @@ export const subjects = [
   { slug: "general-knowledge-bangladesh", name_bn: "সাধারণ জ্ঞান (বাংলাদেশ)", name_en: "General Knowledge (Bangladesh)", icon: "landmark", level: "general", status: "active", sort_order: 60,
     description_bn: "বাংলাদেশের ইতিহাস, মুক্তিযুদ্ধ, ভূগোল ও জাতীয় প্রতীক নিয়ে চাকরি ও ভর্তি পরীক্ষার সাধারণ জ্ঞান।" },
   { slug: "general-knowledge-international", name_bn: "সাধারণ জ্ঞান (আন্তর্জাতিক)", name_en: "General Knowledge (International)", icon: "globe-2", level: "general", status: "active", sort_order: 70, description_bn: "বিশ্বের দেশ, রাজধানী, মুদ্রা, আন্তর্জাতিক সংস্থা ও গুরুত্বপূর্ণ ঐতিহাসিক ঘটনা নিয়ে চাকরি ও ভর্তি পরীক্ষার সাধারণ জ্ঞান।" },
-  { slug: "ict", name_bn: "তথ্য ও যোগাযোগ প্রযুক্তি (ICT)", name_en: "ICT", icon: "laptop", level: "hsc", status: "active", sort_order: 80, description_bn: "ICT-র অধ্যায়ভিত্তিক MCQ শীঘ্রই আসছে।" },
-  { slug: "mental-ability", name_bn: "মানসিক দক্ষতা", name_en: "Mental Ability", icon: "brain", level: "job", status: "active", sort_order: 90, description_bn: "চাকরির পরীক্ষার মানসিক দক্ষতার প্রশ্ন শীঘ্রই আসছে।" },
-  { slug: "job-math", name_bn: "গণিত (চাকরি)", name_en: "Math (jobs)", icon: "calculator", level: "job", status: "coming_soon", sort_order: 100, description_bn: "চাকরির পরীক্ষার গাণিতিক যুক্তি শীঘ্রই আসছে।" },
+  { slug: "ict", name_bn: "তথ্য ও যোগাযোগ প্রযুক্তি (ICT)", name_en: "ICT", icon: "laptop", level: "hsc", status: "active", sort_order: 80, description_bn: "সংখ্যা পদ্ধতি, লজিক গেট, নেটওয়ার্ক, HTML, C প্রোগ্রামিং ও ডেটাবেজ: HSC ICT-র অধ্যায়ভিত্তিক MCQ এবং ভর্তি পরীক্ষার প্রশ্ন, সঙ্গে ব্যাখ্যা।" },
+  { slug: "mental-ability", name_bn: "মানসিক দক্ষতা", name_en: "Mental Ability", icon: "brain", level: "job", status: "active", sort_order: 90, description_bn: "সাদৃশ্য, ধারা, কোডিং, বর্ণ ও সংখ্যার ধাঁধা: ভর্তি ও চাকরির পরীক্ষার মানসিক দক্ষতার প্রশ্ন, সঙ্গে ধাপে ধাপে ব্যাখ্যা।" },
+  { slug: "job-math", name_bn: "গণিত (চাকরি)", name_en: "Math (jobs)", icon: "calculator", level: "job", status: "active", sort_order: 100, description_bn: "সংখ্যা, গড়, শতকরা, লাভ-ক্ষতি, সুদ, বীজগণিত ও জ্যামিতি: ভর্তি ও চাকরির পরীক্ষার গাণিতিক যুক্তির প্রশ্ন, সঙ্গে ধাপে ধাপে সমাধান।" },
 ];
 
 // [subject, slug, name_bn, name_en, status, topics: [[slug, name_bn, name_en]]]
@@ -112,6 +112,10 @@ export const chapters = [
   ["ict", "database", "ডেটাবেজ ম্যানেজমেন্ট", "Database", A, [["database-basics", "ডেটাবেজ ও SQL", "Databases and SQL"]]],
 
   ["mental-ability", "reasoning", "যুক্তি ও বিশ্লেষণ", "Reasoning", A, [["analogy-series", "সাদৃশ্য, ধারা ও সমস্যা সমাধান", "Analogies, series and problems"]]],
+
+  ["job-math", "arithmetic", "পাটিগণিত", "Arithmetic", A, [["number-average-work", "সংখ্যা, গড়, কাজ ও গতি", "Numbers, averages, work and speed"], ["percent-profit-interest", "শতকরা, অনুপাত, লাভ-ক্ষতি ও সুদ", "Percentage, ratio, profit and interest"]]],
+  ["job-math", "algebra", "বীজগণিত", "Algebra", A, [["algebra-sets-probability", "বীজগণিত, সেট ও সম্ভাবনা", "Algebra, sets and probability"]]],
+  ["job-math", "geometry", "জ্যামিতি ও পরিমিতি", "Geometry and mensuration", A, [["geometry-mensuration", "জ্যামিতি ও পরিমিতি", "Geometry and mensuration"]]],
 
   ["english", "articles", "Articles", "Articles", A, [["a-an-the", "a, an ও the", "a, an and the"]]],
   ["english", "prepositions", "Prepositions", "Prepositions", A, [["common-prepositions", "প্রচলিত Preposition", "Common prepositions"]]],

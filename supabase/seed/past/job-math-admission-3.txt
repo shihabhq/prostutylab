@@ -1,0 +1,76 @@
+@slug job-math-admission-3
+@title ভর্তি পরীক্ষার বীজগণিত, সেট ও সম্ভাবনা
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ jm.alg ¦ ধর, x এবং y দুটি ধনাত্মক সংখ্যা। যদি xy = ১ এবং x/y = ১ হয়, তাহলে x + y এর মান কত? ¦ ২ ;; ০ ;; ১ ;; −২ ¦ a ¦ x = y এবং xy = ১, তাই x = y = ১। যোগফল ২। ¦ e ¦ @CU D 20
+2 ¦ jm.alg ¦ $4^{x+1}=32$ হলে x এর মান কত? ¦ $2$ ;; $3$ ;; $\frac23$ ;; $\frac32$ ¦ d ¦ $2^{2x+2}=2^5$, তাই 2x = 3। ¦ e ¦ @JU B 22
+3 ¦ jm.alg ¦ If $\log x=\frac12\log y$, then $\log x^2=$ ? ¦ $y$ ;; $\log y$ ;; $\sqrt y$ ;; $\log\sqrt y$ ¦ b ¦ $\log x^2=2\log x=\log y$। ¦ e ¦ @JU 22
+4 ¦ jm.alg ¦ 7 + 13 + 19 + 25 + …, which one is the 15th term of the series? ¦ 89 ;; 104 ;; 91 ;; 97 ¦ c ¦ 7 + 14 × 6 = 91। ¦ e ¦ @JU 22
+5 ¦ jm.alg ¦ If the sum of the last 3 integers in a set of 7 consecutive integers is 258, what is the sum of the first 4 integers? ¦ 246 ;; 328 ;; 330 ;; 336 ¦ c ¦ শেষ তিনটির মাঝেরটি 86, তাই সংখ্যাগুলো 81 থেকে 87। 81 + 82 + 83 + 84 = 330। ¦ m ¦ @JU 22
+6 ¦ jm.alg ¦ If one coin and one dice are thrown together, what will be the probability of getting a head on the coin and an odd number on the dice? ¦ 1/2 ;; 1/4 ;; 1/6 ;; 1/3 ¦ b ¦ ½ × ½ = ¼। ¦ e ¦ @JU 22
+7 ¦ jm.alg ¦ যদি x − y = 2 এবং xy = 24 হয়, তবে x + y এর মান কত? ¦ 4 ;; ±10 ;; ±8 ;; 6 ¦ b ¦ $(x+y)^2=(x-y)^2+4xy=4+96=100$। ¦ m ¦ @JU B 22
+8 ¦ jm.alg ¦ $(\sqrt3)^{x+1}=(\sqrt[3]3)^{2x-1}$ হলে x এর মান কত? ¦ 1 ;; 2 ;; 4 ;; 5 ¦ d ¦ $\frac{x+1}2=\frac{2x-1}3$, তাই 3x + 3 = 4x − 2, x = 5। ¦ m ¦ @JU B 22
+9 ¦ jm.alg ¦ $a+b=\sqrt7$ এবং $a-b=\sqrt5$ হলে $8ab(a^2+b^2)=$ ? ¦ 22 ;; 23 ;; 24 ;; 25 ¦ c ¦ $4ab=7-5=2$ এবং $2(a^2+b^2)=7+5=12$। গুণফল 24। ¦ Pm ¦ @JU E 20
+10 ¦ jm.alg ¦ If $5^{a+b}=5\times25\times125$, what is $(a+b)^2$? ¦ 36 ;; 12 ;; 16 ;; 34 ¦ a ¦ ডানপক্ষ $5^{1+2+3}=5^6$। a + b = 6, বর্গ 36। ¦ e ¦ @JU G 20
+11 ¦ jm.alg ¦ 5 coins are tossed together. What is the probability of getting exactly 2 heads? ¦ 5/16 ;; 7/16 ;; 1/2 ;; 4/11 ¦ a ¦ $\frac{{}^5C_2}{2^5}=\frac{10}{32}=\frac5{16}$। ¦ m ¦ @JU G 20
+12 ¦ jm.alg ¦ $4^{2x+3}=3^{2x+3}$ হলে x এর মান কত? ¦ $\frac12$ ;; $\frac32$ ;; $-\frac12$ ;; $-\frac32$ ¦ d ¦ ভিন্ন ভিত্তির ঘাত সমান হলে সূচক শূন্য: 2x + 3 = 0। ¦ m ¦ @JU 19
+13 ¦ jm.alg ¦ $f(x)=2x^2-x-3$ বহুপদীর উৎপাদকগুলোর সমষ্টি কত? ¦ $x+1$ ;; $3x-2$ ;; $x^2+1$ ;; $x$ ¦ b ¦ উৎপাদক (x + 1) ও (2x − 3)। যোগফল 3x − 2। ¦ m ¦ @JU 19
+14 ¦ jm.alg ¦ If 2x + y = 15, 2y + z = 25, and 2z + x = 26, what is the value of z? ¦ 11 ;; 9 ;; 7 ;; 12 ¦ a ¦ তিনটি যোগ করলে x + y + z = 22। y = 15 − 2x এবং x = 26 − 2z বসালে z = 11, x = 4, y = 7। ¦ m ¦ @JU 19
+15 ¦ jm.alg ¦ $x^4-x^2+1=0$ হলে $x^2+\frac1{x^2}=$ কত? ¦ 7 ;; 3 ;; 1 ;; −1 ¦ c ¦ দুই পক্ষকে $x^2$ দিয়ে ভাগ করলে $x^2-1+\frac1{x^2}=0$। ¦ m ¦ @JU 18
+16 ¦ jm.alg ¦ Three unbiased coins are tossed. What is the probability of getting at most two heads? ¦ 3/4 ;; 7/8 ;; 1/4 ;; 3/8 ¦ b ¦ শুধু HHH বাদ যায়। 1 − 1/8 = 7/8। ¦ Pm ¦ @JU 17
+17 ¦ jm.alg ¦ Which one of the following is equivalent to 3 log 2 + log 5? ¦ log 11 ;; log 40 ;; log 13 ;; log 30 ¦ b ¦ log 8 + log 5 = log 40। ¦ e ¦ @JU 16
+18 ¦ jm.alg ¦ If a + b + c = 15 and $a^2+b^2+c^2=83$, what is the value of ab + bc + ca? ¦ 81 ;; 71 ;; 61 ;; 51 ¦ b ¦ 225 = 83 + 2(ab + bc + ca), তাই মান 71। ¦ m ¦ @JU 16
+19 ¦ jm.alg ¦ If the result obtained by multiplying a number x by a number 1 less than itself is 4 less than multiplying x by itself, then x = ? ¦ 2 ;; 3 ;; 4 ;; 5 ¦ c ¦ $x^2-x=x^2-4$, x = 4। ¦ e ¦ @JU 15
+20 ¦ jm.alg ¦ A rope is cut into 3 pieces with each piece twice as long as the previous one. If the longest piece is 3 metres, what was the length of the rope in metres? ¦ 6.5 ;; 6 ;; 5.5 ;; 5.25 ¦ d ¦ 3 + 1.5 + 0.75 = 5.25। ¦ e ¦ @JU 14
+21 ¦ jm.alg ¦ a + b = 5 এবং a − b = 3 হলে ab এর মান কত? ¦ 4 ;; 6 ;; 2 ;; 8 ¦ a ¦ a = 4, b = 1। ¦ e ¦ @JU 13
+22 ¦ jm.alg ¦ If n is positive, n/m = 4 and mn = 9, then m = ? ¦ 1/6 ;; 2/3 ;; 3/2 ;; 9/4 ¦ c ¦ n = 4m, তাই $4m^2=9$, m = 3/2। ¦ m ¦ @JU 13
+23 ¦ jm.alg ¦ If a dice is tossed twice, the probability of getting a 3 on both tosses is: ¦ 1/4 ;; 1/36 ;; 1/12 ;; 1/6 ¦ b ¦ 1/6 × 1/6 = 1/36। ¦ e ¦ @JU 11
+24 ¦ jm.alg ¦ What is the distance from point A (3, 4) to point B (−3, −4)? ¦ 0 ;; 5 ;; 8 ;; 10 ¦ d ¦ $\sqrt{6^2+8^2}=10$। ¦ e ¦ @JU 10
+25 ¦ jm.alg ¦ $m+\frac1m=1$ হলে $m^3+\frac1{m^3}=$ ? ¦ 27 ;; 20 ;; 18 ;; −2 ¦ d ¦ $1^3-3\times1=-2$। ¦ e ¦ @RU 17
+26 ¦ jm.alg ¦ $\frac{2x+3y}{3x+2y}=\frac56$ হলে x : y এর অনুপাত কত? ¦ 8 : 1 ;; 3 : 8 ;; 8 : 3 ;; 5 : 6 ¦ c ¦ 12x + 18y = 15x + 10y, তাই 3x = 8y। ¦ m ¦ @RU 15
+27 ¦ jm.alg ¦ যদি $8^{2x+3}=2^{3x+6}$ হয়, তবে x এর মান কত? ¦ −3 ;; 1 ;; 0 ;; −1 ¦ d ¦ 6x + 9 = 3x + 6, x = −1। ¦ e ¦ @JNU 16
+28 ¦ jm.alg ¦ যদি x + 3y = 30 এবং y = 3x হয়, তবে y এর মান কত? ¦ 6 ;; 8 ;; 9 ;; 12 ¦ c ¦ x + 9x = 30, x = 3, y = 9। ¦ e ¦ @JNU 15
+29 ¦ jm.alg ¦ যদি a + b = 10 এবং a − b = 20 হয়, তবে a/b = ? ¦ 1/2 ;; 1/3 ;; −1/3 ;; −3 ¦ d ¦ a = 15, b = −5। ¦ e ¦ @JNU 15
+30 ¦ jm.alg ¦ যদি a = 2/3 এবং b = 5/7 হয়, তবে $\frac{a+b}{a-b}$ এর মান কত? ¦ −14/15 ;; −7/3 ;; −29 ;; −1 ¦ c ¦ a = 14/21, b = 15/21। মান 29 ÷ (−1) = −29। ¦ m ¦ @JNU 14
+31 ¦ jm.alg ¦ 4x যদি 4y থেকে 6 কম হয়, তখন y − x = কত? ¦ −3/2 ;; −2/3 ;; 3/2 ;; 24 ¦ c ¦ 4(y − x) = 6, তাই y − x = 3/2। ¦ e ¦ @JNU 11
+32 ¦ jm.alg ¦ যদি n ঋণাত্মক হয়, তবে নিম্নের কোনটি ধনাত্মক হবে? ¦ $n^3$ ;; $n^5$ ;; $\frac1n$ ;; $\frac1{n^2}$ ¦ d ¦ ঋণাত্মক সংখ্যার জোড় ঘাত ধনাত্মক। ¦ e ¦ @JNU 11
+33 ¦ jm.alg ¦ a, b, c ধনাত্মক সংখ্যা, যাতে 3a = 4b = 5c; যদি a + b = kc হয়, তাহলে k এর মান কত? ¦ 12/35 ;; 5/7 ;; 10/7 ;; 35/12 ¦ d ¦ a = 20, b = 15, c = 12 ধরলে k = 35/12। ¦ m ¦ @KU 12
+34 ¦ jm.alg ¦ If the product of two numbers is 10 and their sum is 7, which is the larger of the two numbers? ¦ 6 ;; 4 ;; 3 ;; 5 ¦ d ¦ সংখ্যা দুটি 5 ও 2। ¦ e ¦ @KU 07
+35 ¦ jm.alg ¦ যদি $2^{2n}=8$ হয়, তবে n এর মান কত? ¦ 1.5 ;; 2.0 ;; 2.5 ;; 3.0 ¦ a ¦ 2n = 3, n = 1.5। ¦ e ¦ @IU 18
+36 ¦ jm.alg ¦ $x+\frac1x=3$ হলে $x^2+\frac1{x^2}=$ কত? ¦ 6 ;; 8 ;; 9 ;; 7 ¦ d ¦ 9 − 2 = 7। ¦ e ¦ @IU 14
+37 ¦ jm.alg ¦ $x-\frac1x=9$ হলে $x^2+\frac1{x^2}=$ কত? ¦ 51 ;; 61 ;; 71 ;; 83 ¦ d ¦ 81 + 2 = 83। ¦ e ¦ @IU 13
+38 ¦ jm.alg ¦ $x-\frac1x=7$ হলে $x^2+\frac1{x^2}=$ কত? ¦ 42 ;; 47 ;; 51 ;; 54 ¦ c ¦ 49 + 2 = 51। ¦ e ¦ @IU 13
+39 ¦ jm.alg ¦ $(x+y)^2=164$ এবং xy = 32 হলে x − y = কত? ¦ 4 ;; 9 ;; 6 ;; 13 ¦ c ¦ $(x-y)^2=164-128=36$। ¦ m ¦ @JKKNIU 19
+40 ¦ jm.alg ¦ a = 1, b = −1, c = 2, d = −2 হলে a − (−b) − (−c) − (−d) এর মান কত? ¦ 1 ;; 0 ;; 3 ;; 2 ¦ b ¦ a + b + c + d = 0। ¦ e ¦ @JKKNIU 11
+41 ¦ jm.alg ¦ কোন বাস্তব সংখ্যা x এর জন্য $a^{x-1}=b,\ b^{x-1}=c$ এবং $c^{x-1}=a$ হবে? ¦ 2 ;; 1 ;; 0 ;; −1 ¦ a ¦ $a^{(x-1)^3}=a$, তাই x − 1 = 1, x = 2। ¦ m ¦ @SUST 19
+42 ¦ jm.alg ¦ $a^4+b^4=$ ? ¦ $(a^2+b^2)^2$ ;; $(a^2+b^2)(a^2-b^2)$ ;; $(a^2+\sqrt2ab+b^2)(a^2-\sqrt2ab+b^2)$ ;; $(a^2+2ab+b^2)(a^2-2ab+b^2)$ ¦ c ¦ $(a^2+b^2)^2-(\sqrt2ab)^2$ কে দুই বর্গের অন্তর হিসেবে ভাঙা হয়। ¦ m ¦ @SUST 15
+43 ¦ jm.alg ¦ $\log_5(2-x)=2$ হলে x এর মান কত? ¦ −23 ;; 23 ;; 25 ;; 27 ¦ a ¦ 2 − x = 25, x = −23। ¦ e ¦ @SUST 17
+44 ¦ jm.alg ¦ $x+\frac1x=3$ হলে $\frac{x^2+1}{x^2+2x+1}$ এর মান কত? ¦ 1 ;; 3/5 ;; 3/4 ;; 4/5 ¦ b ¦ লব ও হরকে x দিয়ে ভাগ করলে $\frac{3}{3+2}=\frac35$। ¦ m ¦ @SUST 14
+45 ¦ jm.alg ¦ (x + y, 0) এবং (1, x − y) ক্রমজোড় দুটি সমান হলে (x, y) = ? ¦ (1/2, 2) ;; (2, 2) ;; (2, 1/2) ;; (1/2, 1/2) ¦ d ¦ x + y = 1 এবং x = y, তাই দুটিই 1/2। ¦ e ¦ @PSTU 15
+46 ¦ jm.alg ¦ $2^{x-1}+2^{x+1}=320$ হলে x এর মান কত? ¦ 7 ;; 12 ;; 15 ;; 17 ¦ a ¦ $2^x\left(\frac12+2\right)=320$, $2^x=128$। ¦ m ¦ @PSTU 15
+47 ¦ jm.alg ¦ log 3 + log 9 + log 27 + … ধারাটির সাধারণ অন্তর কোনটি? ¦ log 3 ;; log 9 ;; 2 log 3 ;; 3 log 3 ¦ a ¦ log 9 − log 3 = log 3। ¦ e ¦ @PSTU 12
+48 ¦ jm.alg ¦ $x^2-y^2=45$, x + y = 5 হলে (x, y) = ? ¦ (7, −2) ;; (−2, −7) ;; (7, 2) ;; (2, 5) ¦ a ¦ x − y = 9। যোগ করলে x = 7, y = −2। ¦ e ¦ @PSTU 12
+49 ¦ jm.alg ¦ যদি $2^{3x+1}=\frac1{16}$ হয়, তবে x = ? ¦ 7/3 ;; 1 ;; −5/3 ;; −4/3 ¦ c ¦ 3x + 1 = −4, x = −5/3। ¦ e ¦ @NSTU 15
+50 ¦ jm.alg ¦ a + b = 7, ab = 10 হলে $(a-b)^2=$ কত? ¦ 7 ;; 9 ;; 8 ;; 1 ¦ b ¦ 49 − 40 = 9। ¦ e ¦ @NSTU 13
+51 ¦ jm.alg ¦ শাহবাগ থেকে ফার্মগেট যাবার তিনটি এবং ফার্মগেট থেকে বনানী যাবার চারটি পৃথক রাস্তা আছে। ফার্মগেট হয়ে শাহবাগ থেকে বনানী কতভাবে যাওয়া যায়? ¦ 4 ;; 12 ;; 7 ;; 9 ¦ b ¦ গণনার গুণন বিধি: 3 × 4 = 12। ¦ e ¦ @COU 15
+52 ¦ jm.alg ¦ $\frac{3-x}{1+x}=1$ হলে x = ? ¦ 10 ;; 1 ;; −1 ;; 2 ¦ b ¦ 3 − x = 1 + x, x = 1। ¦ e ¦ @COU 12
+53 ¦ jm.alg ¦ If Q = {x, y}, then the power set P(Q) = ? ¦ {{x}, {y}, {x, y}} ;; {{x, y}} ;; {{x}, {x, y}} ;; {∅, {x}, {y}, {x, y}} ¦ d ¦ দুই উপাদানের সেটের উপসেট 4টি, ফাঁকা সেটসহ। ¦ e ¦ @JU B 20
+54 ¦ jm.alg ¦ A = {2, 3, 4}, B = {1, 2, a}, C = {2, a, b} হলে A ∩ (B ∪ C) সমান কত হবে? ¦ {2, 3, 4, a, b} ;; {4, b} ;; {2, 3, 4} ;; {2} ¦ d ¦ B ∪ C = {1, 2, a, b}। A এর সাথে মিল শুধু 2। ¦ e ¦ @JU 19
+55 ¦ jm.alg ¦ A woman is 4 times as old as her daughter. In 3 years she will be 3 times as old as her daughter. How old is the woman now (in years)? ¦ 3 ;; 24 ;; 12 ;; 6 ¦ b ¦ মেয়ে x হলে 4x + 3 = 3(x + 3), x = 6। মা 24। ¦ e ¦ @JU 19
+56 ¦ jm.alg ¦ If A = {1, 3, 5, 7, 9, 15}, B = {3, 6, 9, 12, 15} and C = {1, 6, 9, 10, 11}, then what is A ∪ (B ∩ C)? ¦ {1, 3, 9, 15} ;; {1, 6, 9} ;; {1, 3, 5, 6, 7, 9, 12, 15} ;; {1, 3, 5, 6, 7, 9, 15} ¦ d ¦ B ∩ C = {6, 9}। A এর সাথে মেলালে 6 যোগ হয়। ¦ m ¦ @JU 17
+57 ¦ jm.alg ¦ There are 100 students in a class. If 35 students like science, 45 like math, and 10 like both, how many like exactly one of the courses? ¦ 50 ;; 60 ;; 70 ;; 80 ¦ b ¦ শুধু বিজ্ঞান 25, শুধু গণিত 35। মোট 60। ¦ m ¦ @JU 17
+58 ¦ jm.alg ¦ Today is Arif's 12th birthday and his father's 40th birthday. How many years from today will Arif's father be twice as old as Arif? ¦ 12 ;; 26 ;; 18 ;; 16 ¦ d ¦ 40 + x = 2(12 + x), x = 16। ¦ e ¦ @JU E 13
+59 ¦ jm.alg ¦ Out of 53 men, 36 play football, 18 play cricket and 12 play neither. How many men play both football and cricket? ¦ 10 ;; 12 ;; 13 ;; 11 ¦ c ¦ অন্তত একটি খেলে 41 জন। 36 + 18 − 41 = 13। ¦ m ¦ @JU 13
+60 ¦ jm.alg ¦ ৪০% লোক ডায়াবেটিসে, ২৫% কুষ্ঠ রোগে এবং ১০% উভয় রোগে ভোগে। শতকরা কত জন কোনো রোগেই ভোগে না? ¦ 30% ;; 35% ;; 40% ;; 45% ¦ d ¦ অন্তত একটি রোগে 40 + 25 − 10 = 55%। বাকি 45%। ¦ Pe ¦ @JU 10
+61 ¦ jm.alg ¦ If Joe is now x years old and Marie is 6 years older than Joe, which of the following gives Marie's age 8 years ago? ¦ x − 14 ;; x − 6 ;; x − 2 ;; 6x − 8 ¦ c ¦ x + 6 − 8 = x − 2। ¦ e ¦ @BUP 16
+62 ¦ jm.alg ¦ একটি স্কুলে ১০০ জন ছাত্র রসায়ন এবং ৮০ জন জীববিজ্ঞান নিচ্ছে। ২০ জন দুটিই নিলে শুধু রসায়ন ও শুধু জীববিজ্ঞান নেওয়া ছাত্রসংখ্যার অনুপাত কত? ¦ 3/4 ;; 4/3 ;; 5/4 ;; 1/4 ¦ b ¦ 80 : 60 = 4 : 3। ¦ e ¦ @KU 12
+63 ¦ jm.alg ¦ P is now three times as old as Q, but 5 years ago P was 5 times as old as Q was. How old is P now? ¦ 10 ;; 12 ;; 30 ;; 24 ¦ c ¦ 3x − 5 = 5(x − 5), x = 10। P = 30। ¦ m ¦ @KU 13
+64 ¦ jm.alg ¦ In a survey, 60% owned a mobile phone and 80% owned a TV. If 55% owned both, what percent owned a mobile phone or a TV or both? ¦ 90% ;; 80% ;; 85% ;; 95% ¦ c ¦ 60 + 80 − 55 = 85%। ¦ e ¦ @KU 07
+65 ¦ jm.alg ¦ একটি শিক্ষা প্রতিষ্ঠানে 55% ছাত্রের ফেসবুক, 35% ছাত্রের টুইটার এবং 20% ছাত্রের দুটিই আছে। শতকরা কত জনের কোনোটিই নেই? ¦ 0% ;; 20% ;; 30% ;; 45% ¦ c ¦ অন্তত একটি আছে 70% এর। নেই 30%। ¦ e ¦ @SUST 11
+66 ¦ jm.alg ¦ সেটের ক্ষেত্রে নিচের কোন সম্পর্কটি সঠিক? ¦ N ⊂ Q ⊂ Z ⊂ R ;; N ⊂ Z ⊂ Q ⊂ R ;; Z ⊂ N ⊂ Q ⊂ R ;; Z ⊂ N ⊂ R ⊂ Q ¦ b ¦ স্বাভাবিক সংখ্যা পূর্ণসংখ্যার, পূর্ণসংখ্যা মূলদের, মূলদ বাস্তব সংখ্যার উপসেট। ¦ e ¦ @PSTU 12
+67 ¦ jm.alg ¦ একটি শ্রেণিতে 100 জন শিক্ষার্থী। 94 জন বাংলায়, 80 জন গণিতে এবং 75 জন উভয় বিষয়ে পাশ করেছে। কতজন উভয় বিষয়ে ফেল করেছে? ¦ 1 ;; 2 ;; 3 ;; 5 ¦ a ¦ অন্তত একটিতে পাশ 94 + 80 − 75 = 99। উভয়ে ফেল 1 জন। ¦ m ¦ @PSTU 12
+68 ¦ jm.alg ¦ U = {1, 2, 3, 4, 5, 6}, A = {1, 2, 3}, B = {2, 4, 6} হলে A′ ∩ B′ = ? ¦ {2, 4} ;; {5, 6} ;; {5} ;; {6} ¦ c ¦ A ∪ B = {1, 2, 3, 4, 6}, এর পূরক {5}। ¦ m ¦ @PSTU 11
+69 ¦ jm.alg ¦ $y^2=\sqrt2\,y$ এর সমাধান সেট কোনটি? ¦ $\{\sqrt2,1\}$ ;; $\{0,\sqrt3\}$ ;; $\{0,\sqrt2\}$ ;; $\{0,-\sqrt2\}$ ¦ c ¦ $y(y-\sqrt2)=0$। ¦ e ¦ @PSTU 11
+70 ¦ jm.alg ¦ পিতা ও পুত্রের বয়সের সমষ্টি 120 বছর। পিতার বয়স পুত্রের বয়সের তিনগুণ হলে পিতার বয়স কত? ¦ 80 ;; 57 ;; 75 ;; 90 ¦ d ¦ পুত্র 30, পিতা 90। ¦ e ¦ @PSTU 10
+71 ¦ jm.alg ¦ Out of 80 students, 35% can play only cricket, 45% only tennis and the remaining students can play both. How many can play cricket among all students? ¦ 28 ;; 36 ;; 44 ;; 64 ¦ c ¦ উভয় খেলে 20% = 16 জন। ক্রিকেট 28 + 16 = 44। ¦ m ¦ @COU 16

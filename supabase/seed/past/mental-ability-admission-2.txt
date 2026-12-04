@@ -1,0 +1,93 @@
+@slug mental-ability-admission-2
+@title ভর্তি পরীক্ষার মানসিক দক্ষতা: ধারা, কোডিং ও শব্দ গঠন
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ mn.anal ¦ Which two letters come next in the arrangement A Z B Y D W G T? ¦ K P ;; C L ;; E F ;; M O ¦ a ¦ প্রতি জোড়ার যোগফল 27। প্রথম অক্ষর +1, +2, +3, +4 করে এগোয়: A, B, D, G, K। K এর জোড়া P। ¦ m ¦ @JU B 20
+2 ¦ mn.anal ¦ শিক্ষার্থীদের সারিতে একদিক থেকে T এর অবস্থান পঞ্চদশ, অন্যদিক থেকে দ্বাদশ। সারিতে মোট কতজন? ¦ 24 ;; 25 ;; 26 ;; 27 ¦ c ¦ 15 + 12 − 1 = 26। T দুবার গোনা হয়েছে বলে 1 বাদ। ¦ Pe ¦ @JU B 20
+3 ¦ mn.anal ¦ PALE এর কোড 2134 এবং EARTH এর কোড 41590 হলে PEARL এর কোড কত? ¦ 25430 ;; 29530 ;; 25413 ;; 24153 ¦ d ¦ P = 2, E = 4, A = 1, R = 5, L = 3। ¦ e ¦ @JU B 20
+4 ¦ mn.anal ¦ যদি 'A' দ্বারা ×, 'B' দ্বারা +, 'C' দ্বারা ÷ এবং 'D' দ্বারা − বুঝায়, তাহলে 20 A 4 B 28 C 7 D 5 = কত? ¦ 80 ;; 81 ;; 79 ;; 78 ¦ c ¦ 20 × 4 + 28 ÷ 7 − 5 = 80 + 4 − 5 = 79। ¦ m ¦ @JU D 20
+5 ¦ mn.anal ¦ যদি 'X' দ্বারা +, 'Y' দ্বারা −, 'Z' দ্বারা ÷ এবং 'W' দ্বারা × বুঝায়, তাহলে (8 W 4) Y (18 Z 3) X 10 = ? ¦ 33 ;; 36 ;; 30 ;; 40 ¦ b ¦ 32 − 6 + 10 = 36। ¦ m ¦ @JU D 20
+6 ¦ mn.anal ¦ If MADRAS is NBESBT, then LAHORE will be: ¦ NCJQTG ;; MBUPSF ;; NBIQSF ;; MBIPSF ¦ d ¦ প্রতিটি অক্ষর এক ঘর এগিয়েছে: L→M, A→B, H→I, O→P, R→S, E→F। ¦ e ¦ @JU F 20
+7 ¦ mn.anal ¦ If 'GREEN' is given number code 49, what is the difference between the number codes of 'VIOLET' and 'PINK'? ¦ 55 ;; 45 ;; 33 ;; 60 ¦ c ¦ অক্ষরের ক্রমিক মান যোগ করা হয়েছে। VIOLET = 83, PINK = 50। ¦ m ¦ @JU F 19
+8 ¦ mn.anal ¦ If A stands for 3, B for 4, C for 5 and so on, what word do the figures 11, 21, 14, 3, 15 stand for? ¦ Salat ;; Islam ;; Irish ;; Ideal ¦ b ¦ প্রতিটি সংখ্যা থেকে 2 বাদ দিলে 9, 19, 12, 1, 13: I, S, L, A, M। ¦ e ¦ @JU 18
+9 ¦ mn.anal ¦ If 1394 = ACID, then 4516 = ? ¦ DEAD ;; DEAL ;; DEAN ;; DEAF ¦ d ¦ 4 = D, 5 = E, 1 = A, 6 = F। ¦ e ¦ @JU C 18
+10 ¦ mn.anal ¦ Find out the sixth consonant in reverse order from the word 'ELECTRIFICATION'. ¦ L ;; C ;; T ;; R ¦ c ¦ শেষ থেকে ব্যঞ্জনবর্ণ: N, T, C, F, R, T। ষষ্ঠটি T। ¦ m ¦ @JU B 18
+11 ¦ mn.anal ¦ Three of the following four are alike on the basis of their position in the English alphabet. Which one does not belong to the group? ¦ WZT ;; KNH ;; RUQ ;; DGA ¦ c ¦ বাকিগুলোতে +3, তারপর −6। RUQ তে +3, তারপর −4। ¦ m ¦ @JU G 18
+12 ¦ mn.anal ¦ 'এনসাইক্লোপিডিয়া' শব্দটি ইংরেজিতে লিখলে কয়টি ভিন্ন vowel ব্যবহৃত হবে? ¦ ২ ;; ৩ ;; ৪ ;; ৫ ¦ c ¦ Encyclopedia শব্দে e, o, i, a আছে, u নেই। ¦ e ¦ @JU B 18
+13 ¦ mn.anal ¦ যদি BME = DOG হয়, তবে MLC = ? ¦ ONE ;; EYE ;; TWO ;; THE ¦ a ¦ প্রতিটি অক্ষর দুই ঘর এগিয়েছে: M→O, L→N, C→E। ¦ e ¦ @JU 13
+14 ¦ mn.anal ¦ If YCVGT means WATER, then what does HKTG mean? ¦ GJSF ;; JMVI ;; FIRE ;; AIRE ¦ c ¦ প্রতিটি অক্ষর দুই ঘর পিছিয়েছে: H→F, K→I, T→R, G→E। ¦ e ¦ @JU C 18
+15 ¦ mn.anal ¦ যদি 'BIRTHDAY' কে ২৬৭৪৫০৮১ দিয়ে প্রকাশ করা যায়, তবে 'BAD' কে কোন সংখ্যা দ্বারা প্রকাশ করা যাবে? ¦ 280 ;; 208 ;; 852 ;; 242 ¦ a ¦ B = 2, A = 8, D = 0। ¦ e ¦ @JNU 11
+16 ¦ mn.anal ¦ TRAIN = 98726 হলে TARIN = কত? ¦ 97862 ;; 97826 ;; 97682 ;; 69782 ¦ b ¦ T = 9, A = 7, R = 8, I = 2, N = 6। ¦ e ¦ @JKKNIU 18
+17 ¦ mn.anal ¦ BEEF = 2556 হলে EGG = ? ¦ 177 ;; 566 ;; 977 ;; 577 ¦ d ¦ অক্ষরের ক্রমিক মান: E = 5, G = 7। ¦ e ¦ @JKKNIU 18
+18 ¦ mn.anal ¦ যদি DEB = BED হয় তবে 456 = কত? ¦ 564 ;; 645 ;; 654 ;; 546 ¦ c ¦ অক্ষরগুলো উল্টে সাজানো হয়েছে। ¦ e ¦ @COU 12
+19 ¦ mn.anal ¦ If letters CAD stand for 314, BAD stands for what number? ¦ 318 ;; 316 ;; 214 ;; 212 ¦ c ¦ B = 2, A = 1, D = 4। ¦ e ¦ @COU 16
+20 ¦ mn.anal ¦ অভিধানে কোন শব্দটির ক্রম প্রথম? ¦ Centenarian ;; Centenary ;; Centennial ;; Center ¦ a ¦ Centenar পর্যন্ত মিলের পর i আসে y এর আগে; Centenn ও Center আরও পরে। ¦ m ¦ @CU D 22
+21 ¦ mn.anal ¦ শূন্যস্থানে এমন একটি শব্দ বসাও যা ১ম শব্দের শেষ অংশ এবং ২য় শব্দের শুরুর অংশ হবে: NEWS — : — HEAD ¦ ROOM ;; LETTER ;; BREAK ;; PAPER ¦ b ¦ NEWSLETTER এবং LETTERHEAD। ¦ Pm ¦ @CU D 22
+22 ¦ mn.anal ¦ অভিধানে কোন শব্দটির ক্রম প্রথম? ¦ Utilization ;; Utility ;; Utilitarian ;; Utilize ¦ c ¦ Utilit এর পর a আসে y এর আগে, আর t আসে z এর আগে। ¦ m ¦ @CU D 21
+23 ¦ mn.anal ¦ CREATURE শব্দটির বর্ণমালা ব্যবহার করে কোন শব্দটি গঠন করা যায়? ¦ CREAM ;; REAL ;; MATURE ;; TRUE ¦ d ¦ T, R, U, E চারটি বর্ণই আছে। M বা L শব্দটিতে নেই। ¦ e ¦ @CU D 22
+24 ¦ mn.anal ¦ TEMPERATURE শব্দটির বর্ণগুলো দিয়ে কোন শব্দটি গঠন করা যায়? ¦ PREMATURE ;; CULTURE ;; TURN ;; MATURITY ¦ a ¦ C, L, N, I, Y শব্দটিতে নেই। PREMATURE এর সব বর্ণ আছে। ¦ e ¦ @CU D 21
+25 ¦ mn.anal ¦ নিচের কোন বর্ণসমূহের সেট অপর তিনটি সেট হতে ভিন্ন? ¦ EFGE ;; BCDB ;; KLML ;; OPQO ¦ c ¦ বাকি তিনটিতে প্রথম ও শেষ বর্ণ একই। ¦ e ¦ @CU D 19
+26 ¦ mn.anal ¦ কোন ক্রমে সাজালে শব্দগুলো অর্থপূর্ণ হবে? 1. Doctor 2. Treatment 3. Illness 4. Consultation 5. Recovery ¦ 1, 4, 2, 3, 5 ;; 3, 1, 4, 2, 5 ;; 1, 3, 4, 2, 5 ;; 2, 1, 4, 3, 5 ¦ b ¦ অসুস্থতা → ডাক্তার → পরামর্শ → চিকিৎসা → সুস্থতা। ¦ e ¦ @JU D 21
+27 ¦ mn.anal ¦ কোন ক্রমে সাজালে শব্দগুলো অর্থপূর্ণ হবে? 1. Child 2. Cry 3. Milk 4. Mother 5. Smile ¦ 1, 2, 3, 4, 5 ;; 4, 3, 1, 2, 5 ;; 1, 2, 4, 3, 5 ;; 1, 5, 4, 3, 2 ¦ c ¦ শিশু কাঁদে, মা দুধ দেন, শিশু হাসে। ¦ e ¦ @JU D 21
+28 ¦ mn.anal ¦ কোন ক্রমে সাজালে শব্দগুলো অর্থপূর্ণ হবে? 1. Leaf 2. Fruit 3. Stem 4. Root 5. Flower ¦ 2, 4, 1, 5, 3 ;; 3, 4, 5, 1, 2 ;; 4, 3, 1, 5, 2 ;; 4, 3, 1, 2, 5 ¦ c ¦ মূল → কাণ্ড → পাতা → ফুল → ফল। ¦ e ¦ @JU D 21
+29 ¦ mn.anal ¦ কোন ক্রমে সাজালে শব্দগুলো অর্থপূর্ণ হবে? 1. Member 2. Family 3. Country 4. Community 5. Locality ¦ 1, 2, 5, 4, 3 ;; 1, 2, 4, 5, 3 ;; 2, 1, 4, 5, 3 ;; 1, 2, 3, 5, 4 ¦ b ¦ সদস্য → পরিবার → সম্প্রদায় → এলাকা → দেশ। ¦ m ¦ @JU D 21
+30 ¦ mn.anal ¦ কোন ক্রমে সাজালে শব্দগুলো অর্থপূর্ণ হবে? 1. Paragraph 2. Phrase 3. Word 4. Sentence 5. Letter ¦ 3, 5, 2, 4, 1 ;; 5, 3, 4, 2, 1 ;; 3, 4, 5, 1, 2 ;; 5, 3, 2, 4, 1 ¦ d ¦ বর্ণ → শব্দ → শব্দগুচ্ছ → বাক্য → অনুচ্ছেদ। ¦ e ¦ @JU D 21
+31 ¦ mn.anal ¦ Arrange in a meaningful sequence: 1. Presentation 2. Recommendation 3. Arrival 4. Discussion 5. Introduction ¦ 5, 3, 4, 1, 2 ;; 3, 5, 4, 2, 1 ;; 3, 5, 1, 4, 2 ;; 5, 3, 1, 2, 4 ¦ c ¦ আগমন → পরিচিতি → উপস্থাপনা → আলোচনা → সুপারিশ। ¦ m ¦ @JU B 21
+32 ¦ mn.anal ¦ Arrange in a meaningful sequence: 1. Probation 2. Interview 3. Selection 4. Appointment 5. Advertisement 6. Application ¦ 5, 6, 2, 3, 4, 1 ;; 5, 6, 3, 2, 4, 1 ;; 5, 6, 4, 2, 3, 1 ;; 6, 5, 4, 2, 3, 1 ¦ a ¦ বিজ্ঞপ্তি → আবেদন → সাক্ষাৎকার → নির্বাচন → নিয়োগ → শিক্ষানবিশকাল। ¦ m ¦ @JU B 20
+33 ¦ mn.anal ¦ Arrange in a meaningful sequence: 1. Police 2. Punishment 3. Crime 4. Judge 5. Judgement ¦ 3, 1, 2, 4, 5 ;; 1, 2, 4, 3, 5 ;; 5, 4, 3, 2, 1 ;; 3, 1, 4, 5, 2 ¦ d ¦ অপরাধ → পুলিশ → বিচারক → রায় → শাস্তি। ¦ e ¦ @JU B 20
+34 ¦ mn.anal ¦ Arrange in a meaningful sequence: 1. Never 2. Sometimes 3. Generally 4. Seldom 5. Always ¦ 5, 2, 1, 3, 4 ;; 5, 2, 4, 3, 1 ;; 5, 3, 2, 1, 4 ;; 5, 3, 2, 4, 1 ¦ d ¦ ঘটার হার কমছে: Always, Generally, Sometimes, Seldom, Never। ¦ m ¦ @JU B 20
+35 ¦ mn.anal ¦ Contemporary শব্দের বর্ণগুলো দিয়ে কোন শব্দটি গঠন করা যাবে না? ¦ Prayer ;; Company ;; Carpenter ;; Parrot ¦ c ¦ Carpenter লিখতে দুটি e লাগে, Contemporary তে আছে একটি। ¦ m ¦ @JU 19
+36 ¦ mn.anal ¦ ACINNORSTT এলোমেলো অক্ষরগুলোর সবকটি দিয়ে কোন শব্দটি গঠিত হয়? ¦ Construct ;; Constrict ;; Constraint ;; Contraction ¦ c ¦ C, O, N, S, T, R, A, I, N, T: দশটি অক্ষরই মিলে যায়। ¦ m ¦ @JU 19
+37 ¦ mn.anal ¦ Department শব্দের বর্ণগুলো দিয়ে কোন শব্দটি গঠন করা যাবে না? ¦ enter ;; temper ;; rented ;; permit ¦ d ¦ Department শব্দে i নেই। ¦ e ¦ @JU 19
+38 ¦ mn.anal ¦ CDFEEIIRT এলোমেলো অক্ষরগুলো দিয়ে কোন শব্দটি গঠিত হয়? ¦ Certifical ;; Certified ;; Certifiable ;; Certificated ¦ b ¦ C, E, R, T, I, F, I, E, D: নয়টি অক্ষরই মিলে যায়। ¦ e ¦ @JU 19
+39 ¦ mn.anal ¦ Arrange in a meaningful sequence: Opportunity (1), Training (2), Employment (3), Skill (4), Income (5) ¦ 3, 1, 5, 4, 2 ;; 4, 1, 3, 2, 5 ;; 2, 4, 1, 3, 5 ;; 1, 3, 5, 2, 4 ¦ c ¦ প্রশিক্ষণ → দক্ষতা → সুযোগ → কর্মসংস্থান → আয়। ¦ m ¦ @JU 19
+40 ¦ mn.anal ¦ কোন বর্ণগুচ্ছ দিয়ে অর্থপূর্ণ শব্দ তৈরি করা যায়? ¦ verannibary ;; verannisery ;; verannisary ;; varannisary ¦ c ¦ সাজালে হয় anniversary। ¦ m ¦ @JU D 19
+41 ¦ mn.anal ¦ কোন বর্ণগুচ্ছ দিয়ে অর্থপূর্ণ শব্দ তৈরি করা যায়? ¦ omytranas ;; omyastran ;; tranomyas ;; omytronas ¦ d ¦ সাজালে হয় astronomy। ¦ m ¦ @JU D 19
+42 ¦ mn.anal ¦ কোন বর্ণগুচ্ছ দিয়ে অর্থপূর্ণ শব্দ তৈরি করা যায়? ¦ gruphtoau ;; graphtoau ;; toauphgre ;; grephauto ¦ b ¦ সাজালে হয় autograph। ¦ e ¦ @JU D 19
+43 ¦ mn.anal ¦ Intelligence শব্দের বর্ণগুলো দিয়ে কোন শব্দটি গঠন করা যাবে না? ¦ ceiling ;; gentle ;; neglect ;; talent ¦ d ¦ Intelligence শব্দে a নেই। ¦ e ¦ @JU 19
+44 ¦ mn.anal ¦ CIEEERSSV এলোমেলো অক্ষরগুলো দিয়ে কোন শব্দটি গঠিত হয়? ¦ Receptive ;; Recessive ;; Recession ;; Reception ¦ b ¦ R, E, C, E, S, S, I, V, E: নয়টি অক্ষরই মিলে যায়। ¦ e ¦ @JU 19
+45 ¦ mn.anal ¦ Tournament শব্দের বর্ণগুলো দিয়ে কোন শব্দটি গঠন করা যাবে না? ¦ rotten ;; manner ;; mature ;; treaty ¦ d ¦ Tournament শব্দে y নেই। ¦ e ¦ @JU 19
+46 ¦ mn.anal ¦ IIEENNSTV এলোমেলো অক্ষরগুলো দিয়ে কোন শব্দটি গঠিত হয়? ¦ Intensity ;; Intensive ;; Intensify ;; Intention ¦ b ¦ I, N, T, E, N, S, I, V, E: নয়টি অক্ষরই মিলে যায়। ¦ e ¦ @JU 19
+47 ¦ mn.anal ¦ কোন বর্ণগুচ্ছ দিয়ে অর্থপূর্ণ শব্দ তৈরি করা যায়? ¦ rlaimaret ;; malamiret ;; rimaplatne ;; pimpalnate ¦ c ¦ সাজালে হয় parliament। ¦ m ¦ @JU B 18
+48 ¦ mn.anal ¦ নিচের এলোমেলো শব্দগুলো সাজালে যে বাক্য হয় তার শেষ শব্দের শেষ বর্ণ কী? "desirable of courtesy a character is trait" ¦ r ;; e ;; s ;; y ¦ a ¦ Courtesy is a trait of desirable character. শেষ বর্ণ r। ¦ m ¦ @JU B 18
+49 ¦ mn.anal ¦ Select the meaningful sequence: ¦ Population → Disease → Poverty → Unemployment → Death ;; Poverty → Death → Population → Disease → Unemployment ;; Death → Disease → Unemployment → Poverty → Population ;; Population → Unemployment → Poverty → Disease → Death ¦ d ¦ জনসংখ্যা বাড়লে বেকারত্ব, সেখান থেকে দারিদ্র্য, রোগ ও মৃত্যু। ¦ m ¦ @JU 18
+50 ¦ mn.anal ¦ ১৪, ৪১, ৫৫ সংখ্যার সেটের সাথে সাদৃশ্যপূর্ণ সেট কোনটি? ¦ ২৪, ৫১, ৬৬ ;; ১, ২, ৫ ;; ২৭, ৭২, ৯৯ ;; ২৫, ৫২, ৮৮ ¦ c ¦ দ্বিতীয়টি প্রথমটির উল্টো, তৃতীয়টি দুটির যোগফল। ২৭ + ৭২ = ৯৯। ¦ Pm ¦ @CU D 21
+51 ¦ mn.anal ¦ ২৬, ৩৪, ৪১, ৪৬, ৫৬, ? প্রশ্নবোধক স্থানে কোন সংখ্যাটি বসবে? ¦ 67 ;; 99 ;; 87 ;; 74 ¦ a ¦ প্রতিবার সংখ্যাটির অঙ্কদ্বয়ের যোগফল যোগ হয়: ৫৬ + ৫ + ৬ = ৬৭। ¦ h ¦ @JU D 22
+52 ¦ mn.anal ¦ What comes next? A, 1A, 111A, 311A, ? ¦ 31112A ;; 13211A ;; 13211B ;; 31221A ¦ b ¦ আগের পদটি পড়ে লেখা হয়: 311A তে একটি 3, দুটি 1, একটি A: 13211A। ¦ h ¦ @JU 22
+53 ¦ mn.anal ¦ যদি ৯ × ৭ = ৩৫৪৫ এবং ৪ × ৩ = ১৫২০ হয়, তবে ২ × ৬ = ? ¦ ৫০৪০ ;; ৩০১০ ;; ৬০২০ ;; ১০৩০ ¦ b ¦ দুটিকে ৫ দিয়ে গুণ করে উল্টো ক্রমে পাশাপাশি লেখা: ৬ × ৫ = ৩০, ২ × ৫ = ১০। ¦ m ¦ @JU D 21
+54 ¦ mn.anal ¦ যদি ৫ + ৩ = ২৮, ৯ + ১ = ৮১০, ২ + ১ = ১৩ হয়, তবে ৭ + ২ = ? ¦ ৯৯ ;; ৫৯ ;; ৭৯ ;; ১৯ ¦ b ¦ প্রথমে বিয়োগফল, পাশে যোগফল: ৭ − ২ = ৫, ৭ + ২ = ৯। ¦ Pm ¦ @JU D 21
+55 ¦ mn.anal ¦ শূন্যস্থানে কী হবে? JE, LH, OL, SQ, — ¦ WV ;; XY ;; VW ;; XW ¦ d ¦ প্রথম বর্ণ +2, +3, +4, +5: S→X। দ্বিতীয় বর্ণ +3, +4, +5, +6: Q→W। ¦ m ¦ @JU B 20
+56 ¦ mn.anal ¦ EFG : HIJ :: MNO : — ¦ PQR ;; OST ;; QRP ;; WXZ ¦ a ¦ পরের তিনটি ক্রমিক বর্ণ PQR। ¦ e ¦ @JU B 20
+57 ¦ mn.anal ¦ যদি ইংরেজি বর্ণমালাকে উল্টোদিক থেকে লেখা হয়, তাহলে বামদিক থেকে ১২তম অক্ষরের ডানদিকের ৭ম অক্ষরটি কী হবে? ¦ F ;; W ;; H ;; V ¦ c ¦ উল্টো ক্রমে বাম থেকে 12 + 7 = 19তম অক্ষর, যা সোজা ক্রমে 27 − 19 = 8ম: H। ¦ m ¦ @JU B 20
+58 ¦ mn.anal ¦ ৩, ৭, ১৫, ৩১, ? প্রশ্নবোধক স্থানে যথোপযুক্ত সংখ্যা কোনটি? ¦ 65 ;; 63 ;; 75 ;; 83 ¦ b ¦ প্রতিবার দ্বিগুণ করে 1 যোগ: 31 × 2 + 1 = 63। ¦ e ¦ @JU D 20
+59 ¦ mn.anal ¦ ২, ৬, ১৫, ৩৪, ৭৩, ? প্রশ্নবোধক স্থানে কোন সংখ্যাটি হবে? ¦ 150 ;; 152 ;; 224 ;; 188 ¦ b ¦ দ্বিগুণ করে যথাক্রমে 2, 3, 4, 5, 6 যোগ: 73 × 2 + 6 = 152। ¦ h ¦ @JU D 20
+60 ¦ mn.anal ¦ ৫, ১০, ১৫, ৮, ৪৫, ৬, ১৩৫, ৪, ৪০৫, ? ¦ ২ ;; ৪ ;; ১৫ ;; ১২ ¦ a ¦ দুটি ধারা মেশানো: ৫, ১৫, ৪৫, … এবং ১০, ৮, ৬, ৪, ২। ¦ m ¦ @JU D 21
+61 ¦ mn.anal ¦ ১০, ১২, ১৬, ২২, ৩০, ৪০, … ধারার পরবর্তী সংখ্যাটি কত? ¦ ৩৫ ;; ৪১ ;; ৫২ ;; ৪৫ ¦ c ¦ পার্থক্য ২, ৪, ৬, ৮, ১০, ১২। ¦ e ¦ @JU D 20
+62 ¦ mn.anal ¦ ০, ১, ৩, ৭ ধারাটির ৫ম সংখ্যা কত? ¦ ৯ ;; ১৫ ;; ১১ ;; ২১ ¦ b ¦ পার্থক্য ১, ২, ৪, ৮। ¦ e ¦ @JU D 20
+63 ¦ mn.anal ¦ ১২৭, ৬২৭, ৩১২৭, ১৫৬২৭ ধারাটির ৫ম সংখ্যা কত? ¦ ৯৭২২৭ ;; ৭৭৭২৭ ;; ৭৮১২৭ ;; ৩০৩২৭ ¦ c ¦ পদগুলো $5^n+2$ আকারের। $5^7+2=78127$। ¦ h ¦ @JU D 20
+64 ¦ mn.anal ¦ ১, ৩, ৭, —, ২১, ৩১, ৪৩ ধারার মধ্যবর্তী সংখ্যাটি কত? ¦ ১৩ ;; ১৪ ;; ১২ ;; ১৫ ¦ a ¦ পার্থক্য ২, ৪, ৬, ৮, ১০, ১২। ¦ e ¦ @JU D 20
+65 ¦ mn.anal ¦ ০, ২, ৮, ২৬ ধারাটির ৫ম সংখ্যা কত? ¦ ৫৬ ;; ৬৮ ;; ৮০ ;; ১০৬ ¦ c ¦ $3^n-1$: পরের পদ 81 − 1 = 80। ¦ m ¦ @JU D 20
+66 ¦ mn.anal ¦ নিচের সিরিজে ভুল সংখ্যা কোনটি? ৩, ৭, ১৫, ৩০, ৬৩, ১২৭, ২৫৫ ¦ ৭ ;; ১৫ ;; ৩০ ;; ৬৩ ¦ c ¦ প্রতি পদ দ্বিগুণের চেয়ে ১ বেশি, তাই ৩০ এর জায়গায় ৩১ হবে। ¦ m ¦ @JU D 20
+67 ¦ mn.anal ¦ Which number should come next in this series? 25, 24, 22, 19, 15 ¦ 14 ;; 5 ;; 9 ;; 10 ¦ d ¦ 1, 2, 3, 4 করে কমছে, এবার 5 কমবে। ¦ e ¦ @JU G 20
+68 ¦ mn.anal ¦ ৮, ১০, ১৪, ১৮, ?, ৩৪, ৫০, ৬৬ প্রশ্নবোধক চিহ্নের স্থানে কোন সংখ্যাটি বসবে? ¦ ২৪ ;; ২৮ ;; ২০ ;; ২৬ ¦ d ¦ পার্থক্য ২, ৪, ৪, ৮, ৮, ১৬, ১৬। ¦ h ¦ @JU C 18
+69 ¦ mn.anal ¦ If 5 × 10 = 25, 7 × 8 = 28, 9 × 6 = 27, 12 × 10 = 60, then 26 × 4 = ? ¦ 104 ;; 26 ;; 25 ;; 52 ¦ d ¦ প্রকৃত গুণফলের অর্ধেক নেওয়া হয়েছে। 104 ÷ 2 = 52। ¦ e ¦ @JU C 18
+70 ¦ mn.anal ¦ If 2 = 0 and 3 = 3 and 4 = 8, then 7 = ? ¦ 15 ;; 21 ;; 30 ;; 35 ¦ d ¦ নিয়ম n(n − 2): 7 × 5 = 35। ¦ m ¦ @JU C 18
+71 ¦ mn.anal ¦ ৪, ১২, ২৪, ৭২, ১৪৪, — ধারাটি পূর্ণ করতে শূন্যস্থানে কোন সংখ্যা বসবে? ¦ ৪৩২ ;; ৪২৮ ;; ২৯২ ;; ২৮৮ ¦ a ¦ পালাক্রমে ৩ ও ২ দিয়ে গুণ। ১৪৪ × ৩ = ৪৩২। ¦ m ¦ @JU C 18
+72 ¦ mn.anal ¦ 1, 4, 13, 40, 121, ? What number will replace the question mark? ¦ 364 ;; 360 ;; 200 ;; 148 ¦ a ¦ তিনগুণ করে 1 যোগ। ¦ m ¦ @JU C 18
+73 ¦ mn.anal ¦ What is the next number in the series 1, 3, 6, 10, 15, …? ¦ 17 ;; 19 ;; 20 ;; 21 ¦ d ¦ 2, 3, 4, 5, 6 করে বাড়ছে। ¦ e ¦ @JU C 18
+74 ¦ mn.anal ¦ শূন্যস্থানে কী হবে: 2:4, 8:6, 16:7, 26:7.5, — ¦ 36:8 ;; 38:7.75 ;; 40:8.25 ;; 42:8.5 ¦ b ¦ প্রথম অংশ 6, 8, 10, 12 করে বাড়ে। দ্বিতীয় অংশ 2, 1, 0.5, 0.25 করে বাড়ে। ¦ h ¦ @JU 17
+75 ¦ mn.anal ¦ ৩১, ২৫, ১৯, ১৩ ধারার পরবর্তী সংখ্যাটি কত? ¦ ১৪ ;; ৭ ;; ১৯ ;; ২৩ ¦ b ¦ ৬ করে কমছে। ¦ e ¦ @JU 16
+76 ¦ mn.anal ¦ Find the next number in the series: 3, 6, 4, 9, 5, 12, 6, … ¦ 7 ;; 9 ;; 12 ;; 15 ¦ d ¦ জোড় স্থানের ধারা 6, 9, 12, 15। ¦ m ¦ @JU E 14
+77 ¦ mn.anal ¦ ২, ৩, ৫, ৯, ১৭, … ধারাটির পরবর্তী সংখ্যা কত? ¦ 33 ;; 45 ;; 25 ;; 65 ¦ a ¦ পার্থক্য ১, ২, ৪, ৮, ১৬। ¦ e ¦ @JU D 13
+78 ¦ mn.anal ¦ 8, 43, 11, 41, —, 39, 17. শূন্যস্থানে কোন সংখ্যা বসবে? ¦ 8 ;; 14 ;; 44 ;; 43 ¦ b ¦ বিজোড় স্থানের ধারা 8, 11, 14, 17। ¦ m ¦ @JU D 13
+79 ¦ mn.anal ¦ 2, 6, 14, 30, ? ¦ 62 ;; 64 ;; 60 ;; 54 ¦ a ¦ পার্থক্য 4, 8, 16, 32। ¦ e ¦ @JU F 11
+80 ¦ mn.anal ¦ ৩, ১০, ৯, ৮, ২৭, ৬, ৮১, ৪, ২৪৩, ? প্রশ্নবোধক স্থানে কোনটি বসবে? ¦ ২ ;; ৮ ;; ১৫ ;; ১৩ ¦ a ¦ দুটি ধারা মেশানো: ৩ এর ঘাত এবং ১০, ৮, ৬, ৪, ২। ¦ m ¦ @JKKNIU D 18
+81 ¦ mn.anal ¦ ৩, ৪, ৭, ১১, ১৮, ২৯, … পরবর্তী সংখ্যা কত? ¦ ৪০ ;; ৪৭ ;; ৫৫ ;; ৬০ ¦ b ¦ আগের দুটি পদের যোগফল: ১৮ + ২৯ = ৪৭। ¦ e ¦ @JKKNIU 17
+82 ¦ mn.anal ¦ লুপ্ত সংখ্যা কত? 81, 27, —, 3, 1 ¦ 6 ;; 9 ;; 12 ;; 18 ¦ b ¦ প্রতিবার 3 দিয়ে ভাগ। ¦ e ¦ @IU 16
+83 ¦ mn.anal ¦ 6, 7, 9, 13, __, __, 69 ¦ 28, 35 ;; 42, 47 ;; 21, 37 ;; 37, 48 ¦ c ¦ পার্থক্য 1, 2, 4, 8, 16, 32। ¦ m ¦ @IU E 12
+84 ¦ mn.anal ¦ $B_2P_3,\ E_4Q_9,\ H_8R_{27},\ K_{16}S_{81},$ ? ¦ $N_{32}T_{243}$ ;; $N_{64}T_{363}$ ;; $M_{32}U_{242}$ ;; $M_{64}U_{363}$ ¦ a ¦ প্রথম বর্ণ 3 ঘর করে, দ্বিতীয়টি 1 ঘর করে এগোয়। সংখ্যা যথাক্রমে 2 ও 3 এর ঘাত। ¦ m ¦ @JU D 19
+85 ¦ mn.anal ¦ $B_1P_9,\ E_2Q_8,\ H_3R_7,\ K_4S_6,$ ? ¦ $N_5T_5$ ;; $N_6T_6$ ;; $M_5U_5$ ;; $M_6U_6$ ¦ a ¦ বর্ণ 3 ও 1 ঘর এগোয়; সংখ্যা 1 করে বাড়ে ও কমে। ¦ m ¦ @JU D 19
+86 ¦ mn.anal ¦ 'ল' কততম ব্যঞ্জনবর্ণ? ¦ ২৫ ;; ২৭ ;; ২৮ ;; ৩০ ¦ c ¦ ক থেকে ম পর্যন্ত ২৫টি, তারপর য, র, ল। ¦ e ¦ @JKKNIU 16
+87 ¦ mn.anal ¦ শূন্যস্থানে কোনটি বসবে? A Z C X E V — ¦ U B ;; G T ;; D W ;; E V ¦ b ¦ A, C, E, G এবং Z, X, V, T। ¦ e ¦ @JKKNIU 16
+88 ¦ mn.anal ¦ অলিখিত বর্ণটি খুঁজে বের কর: C, H, M, ?, W, B ¦ S ;; P ;; Q ;; R ¦ d ¦ প্রতিবার 5 ঘর এগোয়। ¦ e ¦ @COU 12

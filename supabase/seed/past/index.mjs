@@ -4,7 +4,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
-const SUBJECT = { ph: "physics", ch: "chemistry", ma: "higher-math", bi: "biology", en: "english", bn: "bangla", ict: "ict", mn: "mental-ability", gkb: "general-knowledge-bangladesh", gki: "general-knowledge-international" };
+const SUBJECT = { ph: "physics", ch: "chemistry", ma: "higher-math", bi: "biology", en: "english", bn: "bangla", ict: "ict", mn: "mental-ability", jm: "job-math", gkb: "general-knowledge-bangladesh", gki: "general-knowledge-international" };
 const TOPIC = {
   ph: { vec: "vectors/dot-cross-product", mech: "newtonian-mechanics/laws-of-motion", mom: "newtonian-mechanics/momentum-impulse", wep: "work-energy-power/work-energy", grav: "gravitation/gravitation-law", wave: "waves/wave-basics", thermo: "thermodynamics/laws-thermo", es: "electrostatics/coulomb-capacitor", cur: "current-electricity/ohm-circuits", unit: "measurement/units-dimensions", matter: "properties-of-matter/elasticity-fluids", shm: "periodic-motion/shm-pendulum", gas: "ideal-gas/gas-kinetic-theory", mag: "magnetism/magnetic-effects", geo: "geometrical-optics/reflection-refraction", opt: "physical-optics/interference-diffraction", mod: "modern-physics/relativity-quantum", atom: "atomic-nuclear/nucleus-radioactivity", semi: "semiconductor-electronics/diode-transistor-logic" },
   ch: { mole: "mole-concept/mole-basics", per: "periodic-table/periodic-trends", bond: "chemical-bonding/ionic-covalent", ph: "acid-base/ph-basics", elec: "electrochemistry/cells-electrolysis", org: "organic-basics/hydrocarbons", func: "organic-functional/functional-groups", qual: "qualitative-chemistry/atomic-structure-tests", eq: "chemical-change/equilibrium", voc: "vocational-chemistry/food-vocational", quant: "quantitative-chemistry/titration-redox", gas: "environmental-chemistry/gases-environment" },
@@ -14,6 +14,7 @@ const TOPIC = {
   bn: { lit: "literature/prose-poetry", gram: "grammar/word-formation", usage: "grammar/spelling-usage", voc: "vocabulary/synonyms-terms" },
   ict: { world: "ict-world/ict-basics", net: "communication-networking/networks", num: "number-system-logic/number-logic", web: "web-design-html/html", prog: "programming/c-programming", db: "database/database-basics" },
   mn: { anal: "reasoning/analogy-series" },
+  jm: { num: "arithmetic/number-average-work", pct: "arithmetic/percent-profit-interest", alg: "algebra/algebra-sets-probability", geo: "geometry/geometry-mensuration" },
   gkb: { hist: "liberation-history/history-dates", geo: "national-symbols-geography/symbols-geo", dist: "districts-heritage/divisions-landmarks", lit: "literature-culture/authors-works", state: "constitution-society/state-people" },
   gki: { cap: "world-geography/capitals", ev: "world-events/world-history-orgs", civ: "civilization-philosophy/ancient-thinkers", media: "media-film/press-cinema" },
 };

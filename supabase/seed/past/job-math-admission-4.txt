@@ -1,0 +1,35 @@
+@slug job-math-admission-4
+@title ভর্তি পরীক্ষার জ্যামিতি ও পরিমিতি
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ jm.geo ¦ If the side of a square can be expressed as $a^2b^3$, what is the area of the square in simplified form? ¦ $a^4b^5$ ;; $a^2b^5$ ;; $a^2b^6$ ;; $a^4b^6$ ¦ d ¦ $(a^2b^3)^2=a^4b^6$। ¦ e ¦ @JU G 20
+2 ¦ jm.geo ¦ A square floor with side of 3 metres is to be covered with square tiles. If each tile has a perimeter of 1 metre, what is the minimum number of tiles needed? ¦ 164 ;; 125 ;; 144 ;; 256 ¦ c ¦ টাইলের বাহু ¼ m। প্রতি বাহুতে 12টি, মোট 144টি। ¦ m ¦ @JU 17
+3 ¦ jm.geo ¦ An eight-inch by ten-inch photo is surrounded by a mat that is one inch wide on each side. What is the area of the mat? ¦ 99 in² ;; 19 in² ;; 40 in² ;; 80 in² ¦ c ¦ 10 × 12 − 8 × 10 = 40। ¦ m ¦ @JU 14
+4 ¦ jm.geo ¦ The sum in degrees of the interior angles of a polygon of 13 sides is: ¦ 1890° ;; 1980° ;; 2160° ;; 1710° ¦ b ¦ (13 − 2) × 180° = 1980°। ¦ e ¦ @JU 14
+5 ¦ jm.geo ¦ B and C are points on a straight line AD where AB = BC = CD. What percent of AC is AD? ¦ 1.5% ;; 66.67% ;; 133.33% ;; 150% ¦ d ¦ AD = 3, AC = 2। 3 ÷ 2 = 150%। ¦ e ¦ @JU 14
+6 ¦ jm.geo ¦ The three angles of a triangle are 3x, x + 10 and 2x − 40. Find the size of the smallest. ¦ 30° ;; 35° ;; 40° ;; 45° ¦ a ¦ 6x − 30 = 180, x = 35। কোণগুলো 105°, 45°, 30°। ¦ m ¦ @JU 13
+7 ¦ jm.geo ¦ In ΔABC, AB = AC and ∠BAC = 50°. What is the value of ∠ABC? ¦ 30° ;; 40° ;; 75° ;; 65° ¦ d ¦ (180° − 50°) ÷ 2 = 65°। ¦ e ¦ @JU 13
+8 ¦ jm.geo ¦ একটি আয়তক্ষেত্রের দৈর্ঘ্য ২ মি. ও প্রস্থ ১ মি.। বর্গ মিলিমিটারে এর ক্ষেত্রফল কত? ¦ $2\times10^6$ ;; $2\times10^8$ ;; $2\times10^2$ ;; $2\times10^3$ ¦ a ¦ 2000 × 1000 = $2\times10^6$ mm²। ¦ e ¦ @JU 12
+9 ¦ jm.geo ¦ পৃথিবীর ব্যাসার্ধ যদি চন্দ্রের ব্যাসার্ধের ৪ গুণ হয়, তবে পৃথিবীর পৃষ্ঠদেশ চন্দ্রের পৃষ্ঠদেশের কত গুণ? ¦ ৪ গুণ ;; ৮ গুণ ;; ১৬ গুণ ;; ৬৪ গুণ ¦ c ¦ ক্ষেত্রফল ব্যাসার্ধের বর্গের সমানুপাতিক: $4^2=16$। ¦ e ¦ @JU 11
+10 ¦ jm.geo ¦ ৮ সে.মি. ব্যাসার্ধের একটি সিলিন্ডারের আয়তন ২ লিটার। এর উচ্চতা কত? ¦ 7.95 cm ;; 9.91 cm ;; 7.89 cm ;; 9.95 cm ¦ d ¦ $h=\frac{2000}{64\pi}\approx9.95$ cm। ¦ m ¦ @JU 12
+11 ¦ jm.geo ¦ একটি বৃত্ত এবং একটি বর্গক্ষেত্রের ক্ষেত্রফল সমান হলে বর্গক্ষেত্রের বাহু ও বৃত্তের ব্যাসার্ধের অনুপাত কত? ¦ $\sqrt\pi:1$ ;; $1:\sqrt\pi$ ;; $1:\pi$ ;; $\pi:1$ ¦ a ¦ $a^2=\pi r^2$, তাই $a:r=\sqrt\pi:1$। ¦ m ¦ @JU 11
+12 ¦ jm.geo ¦ একটি ঘোড়াকে ২০ ফুট লম্বা দড়ি দিয়ে খুঁটির সাথে বাঁধা হলো। দড়ি টান রেখে একবার ঘুরলে ঘোড়াটি কত পথ হাঁটবে? ¦ 20 ft ;; 40 ft ;; 20π ft ;; 40π ft ¦ d ¦ পরিধি 2π × 20 = 40π ft। ¦ e ¦ @JU 11
+13 ¦ jm.geo ¦ A 6 by 8 rectangle is inscribed in a circle. What is the circumference of the circle? ¦ 4.5π ;; 5π ;; 8π ;; 10π ¦ d ¦ কর্ণ 10, এটিই ব্যাস। পরিধি 10π। ¦ Pm ¦ @JU 10
+14 ¦ jm.geo ¦ বৃত্তের বহিঃস্থ কোনো বিন্দু থেকে ঐ বৃত্তে কয়টি স্পর্শক আঁকা যাবে? ¦ 1 ;; 2 ;; 3 ;; 4 ¦ b ¦ বহিঃস্থ বিন্দু থেকে ঠিক দুটি স্পর্শক আঁকা যায়, দুটির দৈর্ঘ্য সমান। ¦ e ¦ @RU 17
+15 ¦ jm.geo ¦ The length of a rectangle is increased by 20% and its width is decreased by 10%. What is the change of area? ¦ 15% increase ;; 8% increase ;; 12% increase ;; 10% increase ¦ b ¦ 1.2 × 0.9 = 1.08। ¦ e ¦ @BUP 16
+16 ¦ jm.geo ¦ What is the volume of a cube with a surface area of 96? ¦ 64 ;; 16 ;; 27 ;; 48 ¦ a ¦ $6a^2=96$, a = 4, আয়তন 64। ¦ e ¦ @BUP 16
+17 ¦ jm.geo ¦ ABCD is a parallelogram with BD = 2. The angles of triangle BCD are all equal. What is the perimeter of the parallelogram? ¦ 12 ;; $9\sqrt3$ ;; 9 ;; 8 ¦ d ¦ BCD সমবাহু, তাই BC = CD = 2। পরিসীমা 2(2 + 2) = 8। ¦ m ¦ @BUP 15
+18 ¦ jm.geo ¦ ABC ত্রিভুজের ∠ABC = ৯৬°, AB = BC হলে ∠ACB এর পরিমাপ কত? ¦ 42° ;; 45° ;; 60° ;; 90° ¦ a ¦ (180° − 96°) ÷ 2 = 42°। ¦ e ¦ @JNU 11
+19 ¦ jm.geo ¦ Rectangular floors X and Y have equal area. If floor X is 12 feet by 18 feet and floor Y is 9 feet wide, what is the length of floor Y, in feet? ¦ 13.5 ;; 18 ;; 18.75 ;; 24 ¦ d ¦ 216 ÷ 9 = 24। ¦ e ¦ @KU 15
+20 ¦ jm.geo ¦ The measures of the two acute angles in a right triangle are in the ratio of 5 : 13. What is the measure of the smaller angle? ¦ 60° ;; 45° ;; 25° ;; 65° ¦ c ¦ 90° × 5/18 = 25°। ¦ e ¦ @KU 14
+21 ¦ jm.geo ¦ একটি আয়তাকার জমির ক্ষেত্রফল ১০০০ বর্গগজ। দৈর্ঘ্য Y গজ হলে পরিসীমা কত? ¦ $5\left(Y+\frac{100}Y\right)$ ;; $Y+\frac{1000}Y$ ;; $3\left(Y+\frac{100}Y\right)$ ;; $2\left(Y+\frac{1000}Y\right)$ ¦ d ¦ প্রস্থ 1000/Y, তাই পরিসীমা $2\left(Y+\frac{1000}Y\right)$। ¦ m ¦ @KU 08
+22 ¦ jm.geo ¦ If the radius of a sphere is doubled, its surface area is increased by: ¦ 300% ;; 100% ;; 50% ;; 150% ¦ a ¦ ক্ষেত্রফল 4 গুণ হয়, অর্থাৎ 300% বাড়ে। ¦ Pm ¦ @KU 06
+23 ¦ jm.geo ¦ Two sides of a right triangle are 5 and 6. Which of the following could be the length of the third side? ¦ $\sqrt{13}$ ;; $\sqrt{31}$ ;; $\sqrt{61}$ ;; $\sqrt{59}$ ¦ c ¦ 5 ও 6 সমকোণ সংলগ্ন বাহু হলে অতিভুজ $\sqrt{25+36}=\sqrt{61}$। ¦ m ¦ @KU 99
+24 ¦ jm.geo ¦ একটি আয়তক্ষেত্রের দৈর্ঘ্য ৮ মিটার, প্রস্থ ৬ মিটার। পরিসীমা কত? ¦ ১৪ মিটার ;; ১৫ মিটার ;; ২২ মিটার ;; ২৮ মিটার ¦ d ¦ 2(8 + 6) = 28। ¦ e ¦ @IU 12
+25 ¦ jm.geo ¦ একটি ত্রিভুজের দুটি কোণ 10° এবং 80°। ত্রিভুজটি: ¦ সমবাহু ;; সূক্ষ্মকোণী ;; স্থূলকোণী ;; সমকোণী ¦ d ¦ তৃতীয় কোণ 90°। ¦ e ¦ @JKKNIU 19
+26 ¦ jm.geo ¦ একটি সমকোণী ত্রিভুজের অতিভুজ ১৩ সেমি এবং পরিসীমা ৩০ সেমি। ক্ষেত্রফল কত বর্গসেমি? ¦ ২৫ ;; ৩৩ ;; ৩৯ ;; ৩০ ¦ d ¦ বাকি দুই বাহুর যোগফল 17, বাহু 5 ও 12। ক্ষেত্রফল ½ × 5 × 12 = 30। ¦ Pm ¦ @JKKNIU 11
+27 ¦ jm.geo ¦ এক ব্যক্তি মোটর সাইকেলে 22 মাইল পথ অতিক্রম করল। চাকার ব্যাস 2 ফুট হলে চাকা কতবার ঘুরেছে? ($\pi=\frac{22}7$) ¦ 4620 ;; 9240 ;; 18480 ;; 36960 ¦ c ¦ পরিধি $\frac{44}7$ ফুট। $\frac{22\times5280\times7}{44}=18480$। ¦ m ¦ @SUST 12
+28 ¦ jm.geo ¦ How many degrees are there in the angle which is its own supplement? ¦ 45° ;; 60° ;; 30° ;; 90° ¦ d ¦ 2x = 180°, x = 90°। ¦ e ¦ @PUST 10
+29 ¦ jm.geo ¦ How many tiles (each 1 foot square) are necessary to form a 1-foot border around the inside of a room of 24 feet by 14 feet? ¦ 27 ;; 63 ;; 36 ;; 72 ¦ d ¦ 24 × 14 − 22 × 12 = 336 − 264 = 72। ¦ m ¦ @PUST 10
+30 ¦ jm.geo ¦ The area of triangle ABC is 40 sq. cm. D is the midpoint of AB and E is the midpoint of AC. What is the area of triangle ADE? ¦ 8 ;; 15 ;; 12 ;; 10 ¦ d ¦ ADE এর বাহুগুলো অর্ধেক, তাই ক্ষেত্রফল এক-চতুর্থাংশ। ¦ e ¦ @PUST 10
