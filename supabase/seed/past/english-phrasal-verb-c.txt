@@ -1,0 +1,49 @@
+@slug english-phrasal-verb-c
+@title ভর্তি পরীক্ষার Phrasal Verb: পর্ব ৩
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.idiom ¦ What does the group verb 'act on' mean? ¦ give up ;; tell upon ;; look for ;; turn up ¦ b ¦ দুটিরই অর্থ প্রভাব ফেলা। ¦ m ¦ @JU 05
+2 ¦ en.idiom ¦ The lawyer acts — the clients. ¦ of ;; for ;; against ;; on ¦ b ¦ Act for মানে পক্ষে কাজ করা। ¦ e ¦ @RU 09
+3 ¦ en.idiom ¦ In 'Your report bears out his story', 'bears out' means —. ¦ cancels ;; disregards ;; confirms ;; consolidates ¦ c ¦ Bear out মানে সমর্থন করা। ¦ m ¦ @RU F 13
+4 ¦ en.idiom ¦ The tree has been blown — by the storm. ¦ away ;; up ;; on ;; out ¦ a ¦ Blow away মানে উড়িয়ে নেওয়া। ¦ Pe ¦ @BCS 26
+5 ¦ en.idiom ¦ Would you please slow down a bit? I can't — you. ¦ keep up with ;; put up with ;; make up to ;; hold on to ¦ a ¦ Keep up with মানে তাল রাখা। ¦ Pe ¦ @RU A 16
+6 ¦ en.idiom ¦ Hard work — one's health. ¦ breaks upon ;; tells upon ;; turns upon ;; puts upon ¦ b ¦ Tell upon মানে ক্ষতি করা। ¦ m ¦ @CU A 06
+7 ¦ en.idiom ¦ Because of his sudden wealth, he cast — his old friends. ¦ aside ;; up ;; in ;; at ¦ a ¦ Cast aside মানে পরিত্যাগ করা। ¦ m ¦ @BSMRSTU E 18
+8 ¦ en.idiom ¦ Trees have — off their leaves. ¦ thrown ;; fallen ;; cast ;; put ¦ c ¦ Cast off মানে ঝরিয়ে ফেলা। ¦ m ¦ @BCS 23
+9 ¦ en.idiom ¦ In 'The case was held over due to great opposition', 'held over' means —. ¦ cancelled ;; dropped ;; postponed ;; stopped ¦ c ¦ Hold over মানে স্থগিত রাখা। ¦ m ¦ @BSMRSTU G 15
+10 ¦ en.idiom ¦ In 'This product doesn't live up to the claims made in the advertisement', 'live up to' means —. ¦ to be as good as ;; to be under ;; to be short of ;; to be above ¦ a ¦ Live up to মানে প্রত্যাশামতো হওয়া। ¦ Pm ¦ @MBSTU D 15
+11 ¦ en.idiom ¦ 'Pass away' means —. ¦ disappear ;; die ;; erase ;; fall ¦ b ¦ মারা যাওয়া। ¦ e ¦ @BCS 33
+12 ¦ en.idiom ¦ In 'He passed himself off as a nobleman', 'passed himself off' means —. ¦ was looked upon ;; pretended to be ;; was regarded as ;; was thought to be ¦ b ¦ Pass off as মানে ভান করা। ¦ m ¦ @BSMRSTU G 15
+13 ¦ en.idiom ¦ The Bangladesh cricket team — with a victory against England. ¦ bounded up ;; turned up ;; bounced back ;; sprang up ¦ c ¦ Bounce back মানে ঘুরে দাঁড়ানো। ¦ m ¦ @DU D 12
+14 ¦ en.idiom ¦ Several new diseases — in recent years. ¦ grown up ;; have come up ;; have found ;; have discovered ¦ b ¦ Come up মানে দেখা দেওয়া। ¦ m ¦ @DU B 14
+15 ¦ en.idiom ¦ They were all walking too fast and I found it difficult to —. ¦ catch up ;; catch on ;; hold on ;; hold up ¦ a ¦ Catch up মানে নাগাল পাওয়া। ¦ Pe ¦ @CU D 12
+16 ¦ en.idiom ¦ In 'Sometimes kids act up because they just want attention', 'act up' means —. ¦ to behave badly ;; to irritate ;; to cry ;; to perform ¦ a ¦ Act up মানে দুষ্টুমি করা। ¦ m ¦ @RU D 14
+17 ¦ en.idiom ¦ She has not — her points clearly in the report. ¦ alienated ;; cut off ;; set out ;; set off ¦ c ¦ Set out মানে গুছিয়ে উপস্থাপন করা। ¦ m ¦ @RU B 14
+18 ¦ en.idiom ¦ The manager has promised to see the project —. ¦ over ;; of ;; through ;; off ¦ c ¦ See through মানে শেষ পর্যন্ত চালানো। ¦ m ¦ @BRUR B 13
+19 ¦ en.idiom ¦ Instead of eating at home, we decided to —. ¦ eat up ;; launch out ;; eat out ;; meal out ¦ c ¦ Eat out মানে রেস্তোরাঁয় খাওয়া। ¦ e ¦ @BU B 14
+20 ¦ en.idiom ¦ When spring comes, people often feel inclined to — their houses. ¦ do over with ;; do through ;; do up ;; do in ¦ c ¦ Do up মানে সাজানো বা মেরামত করা। ¦ m ¦ @BSMRSTU E 15
+21 ¦ en.idiom ¦ I couldn't find a hotel and — sleeping on a bench at the station. ¦ ended up ;; blew up ;; cleaned up ;; broke up ¦ a ¦ End up মানে শেষে ওই অবস্থায় পড়া। ¦ Pm ¦ @BRUR A 12
+22 ¦ en.idiom ¦ Owing to the financial crisis, thirty more people — last week. ¦ were lied off ;; were laying off ;; were layed off ;; were laid off ¦ d ¦ Lay off মানে ছাঁটাই; past participle laid। ¦ Pm ¦ @HSTU B 14
+23 ¦ en.idiom ¦ Which of the following phrasal verbs means 'to submit a document'? ¦ hand in ;; put in ;; bring in ;; set in ¦ a ¦ Hand in মানে জমা দেওয়া। ¦ e ¦ @RU B 11
+24 ¦ en.idiom ¦ The phrasal verb 'hang up' goes best with —. ¦ homework ;; friend ;; telephone ;; calendar ¦ c ¦ Hang up মানে ফোন রাখা। ¦ e ¦ @CU G 13
+25 ¦ en.idiom ¦ The phrasal verb 'turn down' goes well with —. ¦ volume ;; page ;; health ;; habit ¦ a ¦ Turn down মানে শব্দ কমানো। ¦ e ¦ @CU I 15
+26 ¦ en.idiom ¦ Which one of the following sentences is correct? ¦ His name has been cutted off. ;; His name has been stroke off. ;; His name has been struck off. ;; His name is being strike off. ¦ c ¦ Strike এর past participle struck। ¦ m ¦ @MBSTU D 14
+27 ¦ en.idiom ¦ Let us not — your past mistakes. ¦ dwell on ;; dwell ;; dwell at ;; dwell about ¦ a ¦ Dwell on মানে বারবার আলোচনা করা। ¦ m ¦ @DU D 03
+28 ¦ en.idiom ¦ In 'Hunters have hit upon a good plan to get rid of the man-eater', 'hit upon' means —. ¦ found ;; lost ;; killed ;; damaged ¦ a ¦ Hit upon মানে হঠাৎ খুঁজে পাওয়া। ¦ m ¦ @BSMRSTU D 16
+29 ¦ en.idiom ¦ The project — for want of funds. ¦ fell through ;; fell back ;; fell away ;; fell down ¦ a ¦ Fall through মানে ভেস্তে যাওয়া। ¦ Pm ¦ @BSMRSTU G 15
+30 ¦ en.idiom ¦ Which is not the meaning of 'give off'? ¦ emanate ;; conceal ;; emit ;; exude ¦ b ¦ Give off মানে নির্গত করা; conceal মানে লুকানো। ¦ m ¦ @RU A 13
+31 ¦ en.idiom ¦ I will make your dreams — true. ¦ seem ;; grow ;; come ;; go ¦ c ¦ Come true মানে সত্যি হওয়া। ¦ e ¦ @CU C1 10
+32 ¦ en.idiom ¦ I called the hotel, but they said they were booked —. ¦ full of ;; out ;; up ;; in ¦ c ¦ Booked up মানে সব ভাড়া হয়ে গেছে। ¦ m ¦ @CU D 07
+33 ¦ en.idiom ¦ If I thought I could — it, I wouldn't pay my taxes at all. ¦ do away with ;; put up with ;; get away with ;; grow out of ¦ c ¦ Get away with মানে শাস্তি এড়িয়ে যাওয়া। ¦ Pm ¦ @DU D 15
+34 ¦ en.idiom ¦ Nobody believed Ahmed at first but he — to be right. ¦ came out ;; turned out ;; worked out ;; carried out ¦ b ¦ Turn out মানে শেষে প্রমাণিত হওয়া। ¦ Pm ¦ @SUST B1 11
+35 ¦ en.idiom ¦ I could not — the reason for this delay. ¦ drop out ;; figure out ;; look out ;; shake away ¦ b ¦ Figure out মানে বুঝে বের করা। ¦ e ¦ @RU A 16
+36 ¦ en.idiom ¦ I could not figure — what the teacher was talking —. ¦ into, on ;; by, on ;; on, about ;; out, about ¦ d ¦ Figure out, talk about। ¦ e ¦ @DU D 16
+37 ¦ en.idiom ¦ What you have to do is to — a new idea that will enable us to make a lot of money. ¦ think over ;; think about ;; think out of ;; think up ¦ d ¦ Think up মানে উদ্ভাবন করা। ¦ m ¦ @BSMRSTU F 15
+38 ¦ en.idiom ¦ Please do not — unpleasant issues during dinner. ¦ bring up ;; give in ;; bring down ;; give up ¦ a ¦ Bring up মানে প্রসঙ্গ তোলা। ¦ e ¦ @RU A 16
+39 ¦ en.idiom ¦ She — a brief appearance at the end of the party. ¦ put in ;; put up ;; put on ;; put across ¦ a ¦ Put in an appearance মানে অল্পক্ষণের জন্য আসা। ¦ h ¦ @BRUR A 15
+40 ¦ en.idiom ¦ We should — the rules of our country. ¦ abide by ;; by the by ;; abide in ;; abide at ¦ a ¦ Abide by মানে মেনে চলা। ¦ Pe ¦ @IU D 15
+41 ¦ en.idiom ¦ All the parties seem anxious to nail — a ceasefire. ¦ down ;; off ;; with ;; against ¦ a ¦ Nail down মানে সিদ্ধান্ত চূড়ান্ত করা। ¦ h ¦ @BRUR C 15
+42 ¦ en.idiom ¦ I loved the trip. The beautiful scenery — the awful roads. ¦ made up ;; made up for ;; made out ;; made for ¦ b ¦ Make up for মানে পুষিয়ে দেওয়া। ¦ Pm ¦ @CU E 16
+43 ¦ en.idiom ¦ As she was talking, he suddenly broke —, saying, 'That's a lie!' ¦ off ;; in ;; down ;; into ¦ b ¦ Break in মানে কথার মাঝে বাধা দেওয়া। ¦ Pm ¦ @BCS 40
+44 ¦ en.idiom ¦ In 'His patience is running out', 'running out' means —. ¦ ignoring ;; falling down ;; falling into ;; becoming exhausted ¦ d ¦ Run out মানে ফুরিয়ে যাওয়া। ¦ e ¦ @RU B 19

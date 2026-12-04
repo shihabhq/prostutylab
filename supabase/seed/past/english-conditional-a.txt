@@ -1,0 +1,105 @@
+@slug english-conditional-a
+@title ভর্তি পরীক্ষার Conditional ও Sequence of Tenses
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.tense ¦ He said that he — be unable to come. ¦ will ;; may ;; would ;; wants ¦ c ¦ Said অতীত, তাই would। ¦ Pe ¦ @BCS 29
+2 ¦ en.tense ¦ As the sun —, I decided to go out. ¦ has shone ;; shine ;; shines ;; was shining ¦ d ¦ Decided অতীত, তখন রোদ চলছিল। ¦ e ¦ @BCS 24
+3 ¦ en.tense ¦ He said that —. ¦ he will not come at five ;; he may not come at five ;; he could not come at five ;; he cannot come at five ¦ c ¦ Said অতীত, তাই could। ¦ e ¦ @RU C1 18
+4 ¦ en.tense ¦ I could not even imagine —. ¦ that you deceive me ;; that you will deceive me ;; that you would deceive me ;; that I will deceive you ¦ c ¦ Could অতীত, তাই would। ¦ e ¦ @RU A1 17
+5 ¦ en.tense ¦ We hoped that she — able to return in time. ¦ will be ;; would be ;; can be ;; is likely to be ¦ b ¦ Hoped অতীত, তাই would। ¦ e ¦ @CU D3 16
+6 ¦ en.tense ¦ I never thought I — you again. ¦ will see ;; may see ;; would see ;; saw ¦ c ¦ Thought অতীত, তাই would। ¦ e ¦ @IU C 15
+7 ¦ en.tense ¦ Did you buy any fruit when you — shopping? ¦ go ;; gone ;; were going ;; went ¦ d ¦ অতীতের ঘটনা, তাই went। ¦ e ¦ @CU B7 14
+8 ¦ en.tense ¦ I thought that the grass — cutting. ¦ needed ;; needs ;; need ;; had need ¦ a ¦ Thought অতীত, তাই needed। ¦ e ¦ @JNU C 12
+9 ¦ en.tense ¦ When I saw her leaving in a hurry, I — her where she was going. ¦ have asked ;; was asking ;; asked ;; had asked ¦ c ¦ পরপর ঘটা কাজে past simple। ¦ e ¦ @DU D 95
+10 ¦ en.tense ¦ I knew that they — horribly expensive. ¦ were ;; are ;; have been ;; will be ¦ a ¦ Knew অতীত, তাই were। ¦ e ¦ @JU 11
+11 ¦ en.tense ¦ Choose the correct sentence. ¦ I did not know that he will come here. ;; I did not know that he would come here. ;; I did not know that he will be coming here. ;; I did not know that he can come here. ¦ b ¦ Did not know অতীত, তাই would। ¦ e ¦ @IU C 10
+12 ¦ en.tense ¦ Which one of the following is correct? ¦ I thought he loves me. ;; I thought he loved me. ;; I thought he will love me. ;; I thought he may love me. ¦ b ¦ Thought অতীত, তাই loved। ¦ e ¦ @RU 11
+13 ¦ en.tense ¦ He did not know that the earth — around the sun. ¦ is move ;; moves ;; has been moved ;; had moved ¦ b ¦ চিরন্তন সত্য হলে present simple থাকে। ¦ Pm ¦ @JU H 14
+14 ¦ en.tense ¦ Galileo taught that the earth — around the sun. ¦ revolves ;; revolved ;; will be revolving ;; have been revolving ¦ a ¦ চিরন্তন সত্যে present simple। ¦ m ¦ @DU B 96
+15 ¦ en.tense ¦ Which one of the following uses the zero conditional? ¦ If he came, I would go. ;; If he comes, I will go. ;; If you heat ice, it melts. ;; If he had come, I would have gone. ¦ c ¦ দুই অংশেই present simple। ¦ Pm ¦ @JNU D 12
+16 ¦ en.tense ¦ If he has time, he — us next Friday. ¦ will visit ;; would go ;; have gone ;; was gone ¦ a ¦ If + present simple, will। ¦ e ¦ @DU D 96
+17 ¦ en.tense ¦ If you buy one T-shirt, you — the second one free. ¦ would get ;; get ;; got ;; will have gotten ¦ b ¦ সাধারণ নিয়মে দুই অংশেই present simple। ¦ m ¦ @JU H 14
+18 ¦ en.tense ¦ If you stay too long in the sun, your skin —. ¦ burn ;; burnt ;; burned ;; burns ¦ d ¦ সাধারণ সত্য; skin singular। ¦ e ¦ @BU B 11
+19 ¦ en.tense ¦ If Alex — me, I will email the documents. ¦ asks ;; will ask ;; had asked ;; will tell ¦ a ¦ If এর পরে will বসে না। ¦ e ¦ @BU B 15
+20 ¦ en.tense ¦ —, we won't have much to talk about. ¦ If he not comes ;; Unless he comes ;; If he came ;; Unless he does not come ¦ b ¦ Unless এর সঙ্গে not বসে না। ¦ m ¦ @CU G 15
+21 ¦ en.tense ¦ If a ruby is heated, it — temporarily lose its colour. ¦ will ;; would ;; does to ;; has ¦ a ¦ If + present, will। ¦ Pe ¦ @BCS 18
+22 ¦ en.tense ¦ If the parliamentary body —, the bill will be placed in the parliament. ¦ approved ;; had approved ;; approves ;; will approve ¦ c ¦ If + present simple, will। ¦ e ¦ @JNU B 13
+23 ¦ en.tense ¦ He won't pass his exam unless he — much harder. ¦ studies ;; study ;; will study ;; studied ¦ a ¦ Unless + present simple। ¦ e ¦ @JU G 14
+24 ¦ en.tense ¦ If it rains, we — ludo. ¦ would play ;; will play ;; played ;; would have played ¦ b ¦ If + present, will। ¦ e ¦ @DU D 05
+25 ¦ en.tense ¦ If you paint that picture well, they — it in the exhibition. ¦ will hang ;; would hang ;; hung ;; would have hung ¦ a ¦ If + present, will। ¦ e ¦ @CU C 07
+26 ¦ en.tense ¦ Rokeya — from her post if she is late again. ¦ is dismissed ;; has been dismissed ;; will be dismissed ;; will dismiss ¦ c ¦ বরখাস্ত করা হবে, passive। ¦ m ¦ @CU 06
+27 ¦ en.tense ¦ If I — a millionaire, I — help every worthy cause. ¦ be, should ;; was, can ;; were, would ;; am, may ¦ c ¦ অবাস্তব শর্তে were … would। ¦ Pe ¦ @IU 05
+28 ¦ en.tense ¦ The boy — unless he apologized sincerely. ¦ not be forgiven ;; have not be forgiven ;; has not forgiven ;; would not be forgiven ¦ d ¦ Apologized অতীত, তাই would। ¦ m ¦ @CU B2 15
+29 ¦ en.tense ¦ Choose the correct sentence. ¦ If I found a bag in the street, I will take it to the police. ;; If I found a bag in the street, I would take it to the police. ;; If I found a bag in the street, I take it to the police. ;; If I found a bag in the street, I will be taking it to the police. ¦ b ¦ If + past simple, would। ¦ e ¦ @DU B 03
+30 ¦ en.tense ¦ It would be pleasant if we — where to go. ¦ know ;; had to know ;; knew ;; will know ¦ c ¦ Would থাকলে if এর পরে past simple। ¦ e ¦ @CU C 07
+31 ¦ en.tense ¦ If I were you, I — anyone about this. ¦ wouldn't told ;; won't tell ;; don't tell ;; wouldn't tell ¦ d ¦ Would not + মূল verb। ¦ e ¦ @BU D 15
+32 ¦ en.tense ¦ If we had a boat, we — the river. ¦ will be crossing ;; will cross ;; would cross ;; would make cross ¦ c ¦ If + past simple, would। ¦ e ¦ @IU G 14
+33 ¦ en.tense ¦ If I knew the answer, — tell you. ¦ I'll ;; I'd ;; I must ;; I can ¦ b ¦ I'd = I would। ¦ e ¦ @CU D 10
+34 ¦ en.tense ¦ I would tell you the answer if I — what it was. ¦ know ;; have known ;; knew ;; will know ¦ c ¦ Would থাকলে if এর পরে past simple। ¦ e ¦ @CU B1 14
+35 ¦ en.tense ¦ If the oxygen supply in the atmosphere — not replaced by plants, it would soon be exhausted. ¦ is ;; has been ;; were ;; had ¦ c ¦ অবাস্তব শর্তে were। ¦ m ¦ @CU D 12
+36 ¦ en.tense ¦ If teaching — more, fewer teachers would leave the profession. ¦ had paid ;; is paying ;; paid ;; has paid ¦ c ¦ If + past simple, would। ¦ Pe ¦ @DU C 05
+37 ¦ en.tense ¦ If you were in my position, what — you do? ¦ can ;; would ;; will ;; shall ¦ b ¦ If + were, would। ¦ e ¦ @CU 06
+38 ¦ en.tense ¦ If my father were richer, I — to have a car. ¦ will be allowed ;; would allow ;; allowed ;; would be allowed ¦ d ¦ আমাকে অনুমতি দেওয়া হতো, passive। ¦ m ¦ @CU 03
+39 ¦ en.tense ¦ If I found a lost dog, I — it to its owner. ¦ will returning ;; will return ;; would return ;; will have returned ¦ c ¦ If + past simple, would। ¦ e ¦ @DU D 06
+40 ¦ en.tense ¦ The 'if clause' of a sentence is 'If he came'. Choose its correct principal clause. ¦ I went ;; I had gone ;; I would go ;; I shall have gone ¦ c ¦ If + past simple, would। ¦ e ¦ @RU 09
+41 ¦ en.tense ¦ If the sun didn't shine, fruits —. ¦ wouldn't ripen ;; did not ripen ;; will not ripen ;; has not ripened ¦ a ¦ If + past simple, would। ¦ e ¦ @IU F 16
+42 ¦ en.tense ¦ If motorists were to drive more carefully, they — fewer accidents. ¦ will be having ;; would have ;; will have ;; would have had ¦ b ¦ If + were to, would। ¦ m ¦ @CU 03
+43 ¦ en.tense ¦ If I — a prince, I would not know what sorrow is. ¦ am ;; were ;; had been ;; have been ¦ b ¦ অবাস্তব শর্তে were। ¦ e ¦ @RU B 16
+44 ¦ en.tense ¦ What would you do if you — ten lakh taka? ¦ win ;; won ;; will won ;; have won ¦ b ¦ If + past simple। ¦ e ¦ @CU 09
+45 ¦ en.tense ¦ If I were you, I — the situation more carefully. ¦ would handle ;; will handle ;; handle ;; would handled ¦ a ¦ If + were, would। ¦ Pe ¦ @BCS 13
+46 ¦ en.tense ¦ If cigarettes were banned, life —. ¦ will be healthier ;; becomes healthier ;; should become healthy ;; would become healthier ¦ d ¦ If + were, would। ¦ e ¦ @MBSTU D 15
+47 ¦ en.tense ¦ Do you think you would buy it —? ¦ if it is cheap ;; because it were cheaper ;; if it were not cheap ;; as it cheap ¦ c ¦ Would থাকলে if এর পরে were। ¦ m ¦ @CU 05
+48 ¦ en.tense ¦ This could have worked if I — been more cautious. ¦ had ;; might ;; have ;; would ¦ a ¦ Could have থাকলে if এর পরে had। ¦ Pe ¦ @BCS 36
+49 ¦ en.tense ¦ If she — that picture, she would have signed in the corner. ¦ painted ;; paints ;; had painted ;; would have painted ¦ c ¦ Would have থাকলে had + past participle। ¦ e ¦ @CU B1 15
+50 ¦ en.tense ¦ If the police had come earlier, they — the burglar. ¦ could arrest ;; could be arrested ;; could be arrest ;; could have arrested ¦ d ¦ If + past perfect, could have। ¦ e ¦ @BU D 15
+51 ¦ en.tense ¦ —, he would have been able to pass the examination. ¦ If he studied more ;; Had he studied more ;; Studying more ;; If he were studying more ¦ b ¦ Had he studied = If he had studied। ¦ Pm ¦ @CU B1 15
+52 ¦ en.tense ¦ No one — in the accident if all the passengers had been wearing safety belts. ¦ would be hurt ;; had been hurt ;; will be being hurt ;; would have been hurt ¦ d ¦ If + past perfect, would have been। ¦ m ¦ @CU C 15
+53 ¦ en.tense ¦ He — arrested if he had tried to leave the country. ¦ would have ;; could be ;; must be ;; would have been ¦ d ¦ গ্রেপ্তার করা হতো, passive। ¦ Pm ¦ @BCS 26
+54 ¦ en.tense ¦ If I — a camera with me, I would have taken some photographs. ¦ have had ;; had ;; had had ;; have ¦ c ¦ Past perfect এর had + had। ¦ m ¦ @CU D1 15
+55 ¦ en.tense ¦ — resigned, we would have been forced to sack him. ¦ Had he not ;; He had ;; Has he ;; If he has not ¦ a ¦ Had he not = If he had not। ¦ m ¦ @DU A 12
+56 ¦ en.tense ¦ He — to see us if he had been able to. ¦ had come ;; came ;; is coming ;; would have come ¦ d ¦ If + past perfect, would have। ¦ e ¦ @BCS 10
+57 ¦ en.tense ¦ He would have been arrested if he — to leave the country. ¦ would try ;; could be ;; must be ;; had tried ¦ d ¦ Would have থাকলে past perfect। ¦ e ¦ @RU A5 12
+58 ¦ en.tense ¦ She — to death last night if a passer-by had not seen the flames in the downstairs room. ¦ will be burned ;; had burned ;; would burned ;; would have been burned ¦ d ¦ If + past perfect, would have been। ¦ m ¦ @CU 07
+59 ¦ en.tense ¦ He would not have joined the army if he — that they would send him abroad. ¦ would know ;; had known ;; was knowing ;; knows ¦ b ¦ Would have থাকলে past perfect। ¦ e ¦ @CU C 09
+60 ¦ en.tense ¦ — better, the team would have been able to defeat the opponent. ¦ If it prepares ;; If prepares ;; Preparing ;; Had it prepared ¦ d ¦ Had it prepared = If it had prepared। ¦ m ¦ @CU E 02
+61 ¦ en.tense ¦ What would have happened if —? ¦ the bridge is broken ;; the bridge would break ;; the bridge had broken ;; the bridge has broken ¦ c ¦ Would have থাকলে past perfect। ¦ Pe ¦ @BCS 27
+62 ¦ en.tense ¦ If I had known you were coming, —. ¦ I would go to the station ;; I would have gone to the station ;; I had gone to the station ;; I would be going to the station ¦ b ¦ If + past perfect, would have। ¦ Pe ¦ @BCS 23
+63 ¦ en.tense ¦ Had I been rich, I — her. ¦ would help ;; will help ;; would have helped ;; will have helped ¦ c ¦ Had I been = If I had been। ¦ e ¦ @BRUR B 12
+64 ¦ en.tense ¦ —, I'm sure he would have eaten it. ¦ Unless he had been hungry ;; Had he not been hungry ;; As if he had been hungry ;; Had he been hungry ¦ d ¦ ক্ষুধার্ত হলে খেত। ¦ m ¦ @CU B 05
+65 ¦ en.tense ¦ If I had not intervened at the right moment, Jim — arrested. ¦ may have been ;; can have been ;; might have been ;; could have ¦ c ¦ If + past perfect, might have been। ¦ m ¦ @DU A 12
+66 ¦ en.tense ¦ If they had left already, he — us. ¦ is calling ;; will call ;; would have called ;; has called ¦ c ¦ If + past perfect, would have। ¦ e ¦ @KU 10
+67 ¦ en.tense ¦ Shahin would never have taken the job if — what great demand it would make on his time. ¦ he knew ;; he had been knowing ;; he had known ;; he was knowing ¦ c ¦ Would have থাকলে past perfect। ¦ e ¦ @BCS 25
+68 ¦ en.tense ¦ Had I been in your situation, — the offer. ¦ I would not accept ;; I will accept ;; I had accepted ;; I would have accepted ¦ d ¦ Had I been থাকলে would have। ¦ e ¦ @JNU B 09
+69 ¦ en.tense ¦ If the driver had been more careful, the accident —. ¦ would be averted ;; might be averted ;; would have been averted ;; would have averted ¦ c ¦ দুর্ঘটনা এড়ানো যেত, passive। ¦ m ¦ @JNU A 11
+70 ¦ en.tense ¦ Had I known you were waiting outside, I —. ¦ had invited you to come in ;; would invite you to come in ;; would be inviting you to come in ;; would have invited you to come in ¦ d ¦ Had I known থাকলে would have। ¦ Pe ¦ @BCS 39
+71 ¦ en.tense ¦ If I hadn't been so tired, I — asleep so quickly. ¦ didn't fall ;; hadn't fallen ;; wouldn't fallen ;; wouldn't have fallen ¦ d ¦ If + past perfect, would have। ¦ e ¦ @DU D 02
+72 ¦ en.tense ¦ If I were you I — that coat. It's much too expensive. ¦ will not buy ;; shall not buy ;; would not buy ;; am not going to buy ¦ c ¦ If I were you, would। ¦ e ¦ @DU B 98
+73 ¦ en.tense ¦ If you studied well, you —. ¦ may pass ;; will pass ;; would pass ;; may have passed ¦ c ¦ If + past simple, would। ¦ e ¦ @CU A 19
+74 ¦ en.tense ¦ If you had lent me some money, —. ¦ I would be grateful to you ;; I was grateful to you ;; I shall be grateful to you ;; I would have been grateful to you ¦ d ¦ If + past perfect, would have। ¦ m ¦ @RU C 19
+75 ¦ en.tense ¦ Which one is correct? ¦ Had he known anything, he would have told me. ;; Had he knowing anything, he would have told me. ;; Had he knew anything, he would have told me. ;; Had he know anything, he would have told me. ¦ a ¦ Had + subject + past participle। ¦ e ¦ @RU D 18
+76 ¦ en.tense ¦ If you had studied harder, you — in the admission test. ¦ qualified ;; would have qualified ;; would qualify ;; will qualify ¦ b ¦ If + past perfect, would have। ¦ e ¦ @RU A2 18
+77 ¦ en.tense ¦ If he had not been driving so fast, he — have hit the motorcyclist. ¦ wouldn't ;; hadn't ;; didn't ;; hasn't ¦ a ¦ Wouldn't have hit। ¦ e ¦ @CU A 17
+78 ¦ en.tense ¦ If the politicians had kept their words, our country — a suitable place to live in. ¦ was ;; is ;; will be ;; would have been ¦ d ¦ If + past perfect, would have been। ¦ e ¦ @BSMRSTU D 16
+79 ¦ en.tense ¦ If they had waited another month, they could probably — a better price for their house. ¦ would get ;; had got ;; be got ;; have got ¦ d ¦ Could have + past participle। ¦ m ¦ @CU A 17
+80 ¦ en.tense ¦ If only he were not so stubborn, —. ¦ he agreed with us ;; he would agree with us ;; he will agree with us ;; he can agree with us ¦ b ¦ If only + were, would। ¦ e ¦ @JNU D 17
+81 ¦ en.tense ¦ Rakib would certainly have attended the proceedings —. ¦ if he didn't get a flat tyre ;; if the flat tyre hadn't happened ;; had he not had a flat tyre ;; had the tyre not flattened itself ¦ c ¦ Had he not had = If he had not had। ¦ h ¦ @CU C1 14
+82 ¦ en.tense ¦ — more help, I could call my neighbour. ¦ Needed ;; Should I need ;; I have needed ;; I should need ¦ b ¦ Should I need = If I should need। ¦ Pm ¦ @CU E 16
+83 ¦ en.tense ¦ If someone had not mentioned her name, I hardly think I — her. ¦ recognize ;; recognized ;; would recognize ;; would have recognized ¦ d ¦ If + past perfect, would have। ¦ m ¦ @BSMRSTU G 16
+84 ¦ en.tense ¦ Had I heard the weather report, I — an umbrella. ¦ would have taken ;; would take ;; took ;; would have been taking ¦ a ¦ Had I heard থাকলে would have। ¦ e ¦ @DU B 16
+85 ¦ en.tense ¦ If Rahim — to go to a university, I would recommend that he go to Khulna University. ¦ had to decided ;; decided ;; decides ;; will decide ¦ b ¦ Would থাকলে past simple। ¦ e ¦ @KU 16
+86 ¦ en.tense ¦ You might have had a windfall —. ¦ if you had had an opportunity ;; if you had an opportunity ;; if you have had an opportunity ;; if you hadn't an opportunity ¦ a ¦ Might have থাকলে had had। ¦ h ¦ @CU D1 16
+87 ¦ en.tense ¦ If I had known he was in trouble, I — helped. ¦ would ;; would have ;; shall have ;; have had ¦ b ¦ Would have helped। ¦ e ¦ @DU D 16
+88 ¦ en.tense ¦ If he — earlier, he could have come in time. ¦ started ;; would start ;; had started ;; would have started ¦ c ¦ Could have থাকলে past perfect। ¦ e ¦ @RU C 16
+89 ¦ en.tense ¦ If I had seen you, I — you the letter. ¦ would give ;; had given ;; would given ;; would have given ¦ d ¦ If + past perfect, would have। ¦ e ¦ @CU G 16
+90 ¦ en.tense ¦ —, the leakage of question papers will not be stopped. ¦ Unless the miscreants are not awarded exemplary punishment ;; If the miscreants are awarded exemplary punishment ;; Unless the miscreants awarded exemplary punishment ;; Unless the miscreants are awarded exemplary punishment ¦ d ¦ Unless এর সঙ্গে not বসে না। ¦ m ¦ @CU D3 15
+91 ¦ en.tense ¦ If Americans ate fewer foods with sugar and salt, their general health — better. ¦ be ;; will be ;; is ;; would be ¦ d ¦ If + past simple, would। ¦ e ¦ @JKKNIU C 15
+92 ¦ en.tense ¦ He — the case if his witness had not recanted his original statement. ¦ would be winning ;; was won ;; would win ;; would have won ¦ d ¦ If + past perfect, would have। ¦ m ¦ @BU 13
+93 ¦ en.tense ¦ If I fail my exams, my parents — let me go to Cox's Bazar this summer. ¦ would not have ;; wouldn't ;; were not ;; won't ¦ d ¦ If + present, will not। ¦ e ¦ @DU A 13
+94 ¦ en.tense ¦ If there had been a concert today, —. ¦ I would certainly go ;; I have certainly gone ;; I would certainly have gone ;; I will certainly go ¦ c ¦ If + past perfect, would have। ¦ e ¦ @DU B 01
+95 ¦ en.tense ¦ If there were a concert today, —. ¦ I would go ;; I would be gone ;; I will be going ;; I would have gone ¦ a ¦ If + were, would। ¦ e ¦ @DU B 00
+96 ¦ en.tense ¦ He would have gone to England if his visa —. ¦ had issued ;; had been issued ;; was issuing ;; has been issued ¦ b ¦ ভিসা দেওয়া হয়, তাই passive। ¦ Pm ¦ @RU 14
+97 ¦ en.tense ¦ If services are increased, taxes —. ¦ going up probably ;; would probably gone up ;; probably up ;; will probably go up ¦ d ¦ If + present, will। ¦ e ¦ @DU C 04
+98 ¦ en.tense ¦ If Shafiq — the answer, he would refuse to speak. ¦ hasn't known ;; didn't know ;; hadn't known ;; wouldn't know ¦ b ¦ Would থাকলে past simple। ¦ m ¦ @CU E 06
+99 ¦ en.tense ¦ If you — one box at the regular price, you would receive another one at no extra cost. ¦ will buy ;; would buy ;; bought ;; buy ¦ c ¦ Would থাকলে past simple। ¦ e ¦ @CU D 12
+100 ¦ en.tense ¦ If you went away now, your friends — you. ¦ missed ;; will miss ;; would miss ;; would have missed ¦ c ¦ If + past simple, would। ¦ e ¦ @CU 07

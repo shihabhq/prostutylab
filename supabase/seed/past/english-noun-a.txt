@@ -1,0 +1,81 @@
+@slug english-noun-a
+@title ভর্তি পরীক্ষার Noun, Number ও Determiner
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.gram ¦ He is a man of —. ¦ parts ;; parting ;; parted ;; part ¦ a ¦ Man of parts মানে গুণী ব্যক্তি। ¦ m ¦ @RU 05
+2 ¦ en.gram ¦ The word 'adjective' itself is —. ¦ a pronoun ;; a noun ;; a verb ;; an adjective ¦ b ¦ এটি একটি নাম, তাই noun। ¦ m ¦ @IU B 12
+3 ¦ en.gram ¦ The name of one particular person, thing or place is called —. ¦ a collective noun ;; a material noun ;; a proper noun ;; a common noun ¦ c ¦ নির্দিষ্ট নাম proper noun। ¦ e ¦ @PSTU 13
+4 ¦ en.gram ¦ What kind of noun is 'girl'? ¦ Proper ;; Common ;; Material ;; Collective ¦ b ¦ একই শ্রেণির সবাইকে বোঝায়। ¦ Pe ¦ @BCS 10
+5 ¦ en.gram ¦ What kind of noun is 'cattle'? ¦ Proper ;; Common ;; Collective ;; Material ¦ c ¦ গবাদিপশুর সমষ্টি। ¦ Pe ¦ @BCS 10
+6 ¦ en.gram ¦ I think — should pay more taxes. ¦ the rich ;; the riches ;; rich ;; richest ¦ a ¦ The + adjective মানে ওই শ্রেণির সবাই। ¦ e ¦ @RU 09
+7 ¦ en.gram ¦ Which collective noun is used to describe a number of sheep? ¦ herd ;; gang ;; flock ;; pack ¦ c ¦ A flock of sheep। ¦ e ¦ @KUET 15
+8 ¦ en.gram ¦ I saw a — of monkeys in the forest. ¦ herd ;; swarm ;; flock ;; troop ¦ d ¦ A troop of monkeys। ¦ m ¦ @CU A1 14
+9 ¦ en.gram ¦ What is the collective noun for knives, forks, spoons and other eating utensils? ¦ crockery ;; cutlery ;; weaponry ;; eatery ¦ b ¦ Crockery হলো থালা-বাসন। ¦ Pm ¦ @IU 05
+10 ¦ en.gram ¦ Choose the correct sentence. ¦ The jury are arguing among themselves. ;; The jury is arguing among themselves. ;; The jury has argued among themselves. ;; The jury has been arguing among themselves. ¦ a ¦ Themselves থাকায় jury plural। ¦ m ¦ @DU A 12
+11 ¦ en.gram ¦ Find out the common noun. ¦ Flock ;; Bunch ;; City ;; Dhaka ¦ c ¦ City যেকোনো শহর। ¦ e ¦ @RU A3 12
+12 ¦ en.gram ¦ Which group of words are collective nouns? ¦ Unity, Poverty ;; Cattle, Army ;; Team, Steel ;; Milk, Water ¦ b ¦ দুটিই সমষ্টি বোঝায়। ¦ e ¦ @BSMRSTU E 12
+13 ¦ en.gram ¦ In 'Nazrul is the Byron of Bangladesh', 'Byron' is used as —. ¦ a proper noun ;; a common noun ;; a material noun ;; an abstract noun ¦ b ¦ The + proper noun তুলনায় common noun হয়। ¦ Pm ¦ @CU F 12
+14 ¦ en.gram ¦ In 'The charity of Hatem Tai is known to all', 'charity' is —. ¦ a material noun ;; a common noun ;; a proper noun ;; a collective noun ¦ b ¦ The + abstract noun + of হলে common noun ধরা হয়। ¦ h ¦ @HSTU D 14
+15 ¦ en.gram ¦ Find the collective noun. ¦ Water ;; Cow ;; Kindness ;; Army ¦ d ¦ সৈন্যের সমষ্টি। ¦ e ¦ @COU A 13
+16 ¦ en.gram ¦ Which one of the following is a common noun? ¦ pirate ;; humility ;; roguery ;; hatred ¦ a ¦ বাকিগুলো abstract noun। ¦ m ¦ @JKKNIU 16
+17 ¦ en.gram ¦ In 'Water has no colour of its own', 'water' is —. ¦ a common noun ;; an abstract noun ;; a proper noun ;; a material noun ¦ d ¦ পদার্থ বোঝায়। ¦ e ¦ @JU H 17
+18 ¦ en.gram ¦ What kind of noun is 'infant'? ¦ Proper ;; Common ;; Material ;; Collective ¦ b ¦ যেকোনো শিশু। ¦ e ¦ @BRUR B 16
+19 ¦ en.gram ¦ The word 'hatred' is — noun. ¦ an abstract ;; a proper ;; a collective ;; a material ¦ a ¦ অনুভূতি বোঝায়। ¦ e ¦ @COU A 16
+20 ¦ en.gram ¦ An enormous — of locusts ate all of the crops. ¦ swarm ;; bunch ;; herd ;; bevy ¦ a ¦ A swarm of locusts। ¦ m ¦ @CU A 16
+21 ¦ en.gram ¦ A — of banknotes. ¦ bunch ;; wad ;; batch ;; group ¦ b ¦ A wad of notes মানে নোটের তাড়া। ¦ h ¦ @JU C2 15
+22 ¦ en.gram ¦ A — of fish. ¦ flock ;; herd ;; school ;; fleet ¦ c ¦ A school of fish মানে মাছের ঝাঁক। ¦ Pe ¦ @JU C2 15
+23 ¦ en.gram ¦ Choose the correct sentence. ¦ He bought some soaps yesterday. ;; He bought a bar of soap yesterday. ;; He has bought a soap yesterday. ;; He bought a soap yesterday. ¦ b ¦ Soap uncountable, তাই a bar of। ¦ Pm ¦ @COU B 09
+24 ¦ en.gram ¦ — in this display is on sale. ¦ Each furnitures ;; Each pieces of furniture ;; Each piece of furniture ;; Each furniture ¦ c ¦ Furniture uncountable। ¦ m ¦ @BSMRSTU E 19
+25 ¦ en.gram ¦ Identify the determiner in the sentence 'I have no news for you.' ¦ have ;; news ;; no ;; for ¦ c ¦ No বসেছে news এর আগে। ¦ Pe ¦ @BCS 40
+26 ¦ en.gram ¦ Which word is the determiner in 'Will it take much time?' ¦ will ;; take ;; much ;; time ¦ c ¦ Much বসেছে time এর আগে। ¦ Pe ¦ @BCS 35
+27 ¦ en.gram ¦ — amazing song haunted me for a long time. ¦ These ;; Those ;; Thus ;; That ¦ d ¦ Song singular। ¦ e ¦ @BCS 35
+28 ¦ en.gram ¦ The — of the office will be sold. ¦ furniture ;; furnitures ;; pieces of furnitures ;; furnishes ¦ a ¦ Furniture এর plural নেই। ¦ e ¦ @DU D 02
+29 ¦ en.gram ¦ It is time I had my — cut. ¦ all the hairs ;; hair ;; all hairs ;; hairs ¦ b ¦ মাথার চুল বোঝাতে hair uncountable। ¦ e ¦ @CU C 12
+30 ¦ en.gram ¦ — is not the only thing that tourists want to see. ¦ A scenery ;; Sceneries ;; The sceneries ;; Scenery ¦ d ¦ Scenery uncountable। ¦ Pm ¦ @BCS 24
+31 ¦ en.gram ¦ Tamara speaks very — Russian, but she knows — words. ¦ little, a little ;; little, a few ;; few, little ;; a few, few ¦ b ¦ Russian uncountable, words countable। ¦ Pm ¦ @IU B 11
+32 ¦ en.gram ¦ I have got — friends, so I am not lonely. ¦ a little ;; little ;; few ;; a few ¦ d ¦ A few মানে কয়েকজন আছে। ¦ Pe ¦ @CU B 11
+33 ¦ en.gram ¦ I would like — salt on my vegetables. ¦ few ;; a few ;; a little ;; many ¦ c ¦ Salt uncountable। ¦ e ¦ @CU D 11
+34 ¦ en.gram ¦ The expression 'a lot of' means —. ¦ hugely ;; a large number or amount of ;; excessive ;; an unexpected ¦ b ¦ সংখ্যা ও পরিমাণ দুটোতেই। ¦ e ¦ @RU A 15
+35 ¦ en.gram ¦ There are — dangerous drivers. ¦ a very lot of ;; a lot of ;; very much of ;; very many of ¦ b ¦ A lot of + plural noun। ¦ e ¦ @BCS 24
+36 ¦ en.gram ¦ There's — dust on these books. Fetch me a duster. ¦ many ;; a few ;; a great number of ;; a good deal of ¦ d ¦ Dust uncountable। ¦ m ¦ @BRUR C 16
+37 ¦ en.gram ¦ The determiner 'some' is used before — nouns. ¦ both count and non-count ;; only non-count ;; only plural count ;; only singular count ¦ a ¦ some books, some water। ¦ e ¦ @JNU A 10
+38 ¦ en.gram ¦ Choose the correct sentence. ¦ I need a few furniture. ;; I do not need many furnitures. ;; I need some furnitures. ;; I need some furniture. ¦ d ¦ Furniture uncountable। ¦ e ¦ @DU B 04
+39 ¦ en.gram ¦ The police have collected — about the crime. ¦ many information ;; many informations ;; a lot of information ;; a lot of informations ¦ c ¦ Information uncountable। ¦ Pe ¦ @DU D 97
+40 ¦ en.gram ¦ — can be grown on arid land. ¦ Only little crop ;; Only a little crops ;; Only few crop ;; Only a few crops ¦ d ¦ Only a few + plural। ¦ m ¦ @DU B 02
+41 ¦ en.gram ¦ Although southern California is densely populated, — live in the northern part of the state. ¦ a little people ;; only a few people ;; some of the peoples ;; many people ¦ b ¦ Although থাকায় বিপরীত অর্থ লাগবে। ¦ m ¦ @DU D 03
+42 ¦ en.gram ¦ There were — guests than I expected. ¦ less ;; lesser ;; fewer ;; few ¦ c ¦ Countable এর আগে fewer। ¦ Pe ¦ @JU D 17
+43 ¦ en.gram ¦ The group has had — ten captains in just five years. ¦ few ;; no few than ;; no fewer than ;; not fewer as ¦ c ¦ No fewer than মানে কম করে হলেও। ¦ m ¦ @CU F 14
+44 ¦ en.gram ¦ — of what he said was very sensible. ¦ Many ;; Much ;; Few ;; A few ¦ b ¦ কথা uncountable, verb singular। ¦ m ¦ @JU F 14
+45 ¦ en.gram ¦ There are too many people looking for — jobs in this country. ¦ little ;; a few ;; so much ;; too few ¦ d ¦ Too many … too few। ¦ m ¦ @CU D 13
+46 ¦ en.gram ¦ — 100 species of fish have been identified. ¦ As many ;; As many as ;; As much as ;; Much as ¦ b ¦ সংখ্যার আগে as many as। ¦ m ¦ @BUET 12
+47 ¦ en.gram ¦ Can I have — milk in my coffee, please? ¦ few ;; any ;; some ;; many ¦ c ¦ অনুরোধে some। ¦ m ¦ @CU E 02
+48 ¦ en.gram ¦ There's — food in the house, so we'll have to go out to buy —. ¦ some, any ;; no, some ;; a, none ;; any, them ¦ b ¦ খাবার নেই, তাই কিছু কিনতে হবে। ¦ e ¦ @CU A 16
+49 ¦ en.gram ¦ While there is — single newspaper with a large national circulation, many magazines have national circulation. ¦ not ;; no ;; no one ;; none ¦ b ¦ Noun এর আগে no। ¦ m ¦ @JU E1 13
+50 ¦ en.gram ¦ — the dictionaries have information about pronunciation. ¦ Most of ;; The most ;; Most ;; Almost the ¦ a ¦ Most of the + noun। ¦ m ¦ @JU 11
+51 ¦ en.gram ¦ I still have — money. ¦ a few ;; quite a few ;; many ;; a little ¦ d ¦ Money uncountable। ¦ Pe ¦ @BCS 38
+52 ¦ en.gram ¦ Find the correct sentence. ¦ The intruder stood quietly for few moments. ;; The intruder stood quietly for a few moments. ;; The intruder stood quietly few moments. ;; The intruder stood quietly for the few moment. ¦ b ¦ A few moments মানে কয়েক মুহূর্ত। ¦ e ¦ @DU C 16
+53 ¦ en.gram ¦ Which one is used in a negative sense? ¦ the few ;; a few ;; few ;; quite a few ¦ c ¦ Few মানে প্রায় নেই। ¦ e ¦ @RU E2 17
+54 ¦ en.gram ¦ All we need to complete the case is a single —. ¦ information ;; pieces of information ;; items of information ;; item of information ¦ d ¦ A single item of information। ¦ m ¦ @CU E 05
+55 ¦ en.gram ¦ In order to improve farming methods, we need —. ¦ machine ;; machinery ;; machineries ;; a machinery ¦ b ¦ Machinery uncountable। ¦ Pm ¦ @RU G 12
+56 ¦ en.gram ¦ — is currently available to researchers and physicians who study the indigenous life of Bangladesh. ¦ Many information ;; Few information ;; Little information ;; A few information ¦ c ¦ Information uncountable। ¦ m ¦ @DU D 03
+57 ¦ en.gram ¦ How many engineering — there in Bangladesh? ¦ university, is ;; universities, are ;; universities, is ;; university, are ¦ b ¦ How many + plural + are। ¦ e ¦ @DU B 10
+58 ¦ en.gram ¦ I have — enemies, but they can do me — harm. ¦ no, few ;; many, many ;; little, much ;; a few, little ¦ d ¦ Enemies countable, harm uncountable। ¦ m ¦ @JNU D 10
+59 ¦ en.gram ¦ We don't have to rush. We've got — time. ¦ many ;; plenty of ;; a few ;; little ¦ b ¦ প্রচুর সময় আছে। ¦ e ¦ @CU E 02
+60 ¦ en.gram ¦ Mr. Sinha needs some legal advice. So he contacted two —. ¦ attorney ;; attornies ;; attorneys ;; attorneyies ¦ c ¦ y এর আগে vowel থাকলে শুধু s। ¦ m ¦ @BSMRSTU G 18
+61 ¦ en.gram ¦ The plural form of 'goose' is —. ¦ gooses ;; geeses ;; geese ;; geses ¦ c ¦ goose, geese। ¦ e ¦ @CU 03
+62 ¦ en.gram ¦ What is the plural form of 'louse'? ¦ louses ;; lice ;; lices ;; licess ¦ b ¦ louse, lice। ¦ e ¦ @BCS 38
+63 ¦ en.gram ¦ Choose the word which never has a plural form. ¦ woman ;; inventor ;; information ;; mouse ¦ c ¦ Information uncountable। ¦ e ¦ @CU E 03
+64 ¦ en.gram ¦ The plurals of letters, numerals and symbols are formed by adding —. ¦ s' ;; es ;; 's ;; ies ¦ c ¦ যেমন t's, 5's। ¦ m ¦ @RU B 18
+65 ¦ en.gram ¦ Which one is a plural noun? ¦ expenditure ;; alms ;; news ;; physics ¦ b ¦ Alms সবসময় plural। ¦ m ¦ @DU 02
+66 ¦ en.gram ¦ Which one is a plural form? ¦ physics ;; mouse ;; poultry ;; agendum ¦ c ¦ Poultry মানে হাঁস-মুরগি, plural verb নেয়। ¦ m ¦ @CU E 04
+67 ¦ en.gram ¦ What is the correct plural of the word 'advice'? ¦ advices ;; much advices ;; it has no plural ;; many advices ¦ c ¦ Advice uncountable। ¦ Pe ¦ @DU A 03
+68 ¦ en.gram ¦ In 'They have several offspring', 'offspring' is —. ¦ a singular noun ;; a plural noun ;; an abstract noun ;; a proper noun ¦ b ¦ Several এর পরে plural; রূপ একই থাকে। ¦ m ¦ @RU 09
+69 ¦ en.gram ¦ Which one is in the singular number? ¦ phenomenon ;; lice ;; mice ;; errata ¦ a ¦ এর plural phenomena। ¦ e ¦ @RU F 16
+70 ¦ en.gram ¦ Which expression is correct? ¦ ten cattles ;; one cattle ;; ten head of cattle ;; ten heads of cattles ¦ c ¦ গবাদিপশু গুনতে head of cattle। ¦ m ¦ @RU A1 19
+71 ¦ en.gram ¦ Which noun is in the plural form? ¦ diagnoses ;; crisis ;; goose ;; class ¦ a ¦ diagnosis, diagnoses। ¦ m ¦ @DU B 19
+72 ¦ en.gram ¦ He is one of the honest — in our society. ¦ man ;; mans ;; men ;; mens ¦ c ¦ One of the + plural। ¦ e ¦ @7C 18
+73 ¦ en.gram ¦ Choose the correct singular form. ¦ corrigenda ;; formulae ;; oases ;; radius ¦ d ¦ এর plural radii। ¦ m ¦ @JKKNIU 18
+74 ¦ en.gram ¦ What time — on television? ¦ is the news ;; are news ;; are the news ;; have the news ¦ a ¦ News singular। ¦ e ¦ @BSMRSTU G 18
+75 ¦ en.gram ¦ Which one is in the singular form? ¦ news ;; cattle ;; oats ;; scissors ¦ a ¦ শেষে s থাকলেও singular। ¦ e ¦ @RU D 18
+76 ¦ en.gram ¦ The plural of 'woman novelist' is —. ¦ woman-novelists ;; women-novelists ;; women-novelist ;; womans-novelist ¦ b ¦ Woman থাকলে দুই অংশই plural। ¦ Pm ¦ @IU B 14

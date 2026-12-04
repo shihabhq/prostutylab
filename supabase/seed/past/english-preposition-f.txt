@@ -1,0 +1,64 @@
+@slug english-preposition-f
+@title ভর্তি পরীক্ষার Preposition: পর্ব ৬
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.prep ¦ Computers are very useful — creating different types of graphics. ¦ in ;; at ;; about ;; to ¦ a ¦ Useful in + verb-ing। ¦ m ¦ @RU B 13
+2 ¦ en.prep ¦ The smaller animals can easily leap — tree to tree. ¦ from ;; in ;; on ;; onto ¦ a ¦ From … to। ¦ e ¦ @JNU B 14
+3 ¦ en.prep ¦ I walked — one end of the street — the other. ¦ to, through ;; at, to ;; from, at ;; from, to ¦ d ¦ From … to। ¦ e ¦ @CU B 03
+4 ¦ en.prep ¦ — sharks, whales and dolphins are warm blooded mammals. ¦ Not likeness to ;; Unlike ;; Alike ;; Dislike ¦ b ¦ Unlike মানে থেকে ভিন্ন। ¦ m ¦ @JNU C 10
+5 ¦ en.prep ¦ Cyber attacks are much easier to carry out than to defend —. ¦ against ;; about ;; after ;; at ¦ a ¦ Defend against। ¦ e ¦ @DU C 16
+6 ¦ en.prep ¦ He failed in the examination because his answers were not — the questions. ¦ revealing of ;; allusive to ;; referential of ;; pertinent to ¦ d ¦ Pertinent to মানে প্রাসঙ্গিক। ¦ m ¦ @DU 17
+7 ¦ en.prep ¦ The police ruled — the possibility of murder. ¦ in ;; against ;; on ;; out ¦ d ¦ Rule out মানে বাদ দেওয়া। ¦ m ¦ @RU E 16
+8 ¦ en.prep ¦ I just can't come with you tonight as I've got so — with my work. ¦ up ;; over ;; away ;; behind ¦ d ¦ Get behind with মানে পিছিয়ে পড়া। ¦ m ¦ @CU E 16
+9 ¦ en.prep ¦ The solution of the problem dawned — me. ¦ on ;; in ;; at ;; for ¦ a ¦ Dawn on মানে বুঝতে শুরু করা। ¦ Pm ¦ @DU D 18
+10 ¦ en.prep ¦ A philosopher ponders — the meaning of life. ¦ in ;; on ;; by ;; from ¦ b ¦ Ponder on মানে গভীরভাবে ভাবা। ¦ m ¦ @DU D 18
+11 ¦ en.prep ¦ Choose the correct sentence. ¦ He refrained to take any drastic action. ;; He refrained on taking any drastic action. ;; He refrained in taking any drastic action. ;; He refrained from taking any drastic action. ¦ d ¦ Refrain from + verb-ing। ¦ Pe ¦ @BCS 38
+12 ¦ en.prep ¦ Choose the correct sentence. ¦ The railway will compensate us with the loss. ;; The railway will compensate us for the loss. ;; The railway will compensate us the loss. ;; The railway will compensate us of the loss. ¦ b ¦ Compensate for। ¦ e ¦ @DU D 19
+13 ¦ en.prep ¦ Choose the correct sentence. ¦ I am committed to pursuing a career in management. ;; I am committed in pursuing a career in management. ;; I am committed for pursuing a career in management. ;; I am committed against pursuing a career in management. ¦ a ¦ Committed to + verb-ing। ¦ Pm ¦ @DU D 18
+14 ¦ en.prep ¦ There is a time — pleasantry. ¦ from ;; for ;; at ;; by ¦ b ¦ A time for। ¦ e ¦ @RU D 18
+15 ¦ en.prep ¦ He left Rajshahi — Dhaka. ¦ to ;; for ;; from ;; at ¦ b ¦ Leave A for B। ¦ e ¦ @RU B 18
+16 ¦ en.prep ¦ Choose the correct sentence. ¦ He succeeded to gain the prize. ;; He succeeded in gaining the prize. ;; He succeeded gain the prize. ;; He succeeded gaining the prize. ¦ b ¦ Succeed in + verb-ing। ¦ Pe ¦ @CU 11
+17 ¦ en.prep ¦ My uncle was afflicted — a serious illness and was almost confined — bed — more than two months. ¦ to, to, since ;; with, to, for ;; by, on, for ;; by, on, since ¦ b ¦ Afflicted with, confined to, for + সময়কাল। ¦ m ¦ @COU A 12
+18 ¦ en.prep ¦ 'Composed of' is most similar in meaning to —. ¦ covered by ;; filled with ;; struck by ;; made of ¦ d ¦ Composed of মানে গঠিত। ¦ e ¦ @JNU B 17
+19 ¦ en.prep ¦ I am perishing — cold. ¦ with ;; for ;; of ;; from ¦ a ¦ Perish with cold মানে ঠান্ডায় কষ্ট পাওয়া। ¦ m ¦ @BRUR A 16
+20 ¦ en.prep ¦ Take no notice — what he says. ¦ of ;; at ;; about ;; to ¦ a ¦ Take notice of। ¦ e ¦ @CU 09
+21 ¦ en.prep ¦ My opinion is that they don't know what to do and are merely playing — time. ¦ to ;; for ;; at ;; in ¦ b ¦ Play for time মানে সময়ক্ষেপণ করা। ¦ m ¦ @CU C 17
+22 ¦ en.prep ¦ Left — himself, he would be able to complete the work in less than a month. ¦ with ;; on ;; by ;; to ¦ d ¦ Left to himself মানে তাকে নিজের মতো ছেড়ে দিলে। ¦ m ¦ @DU B 17
+23 ¦ en.prep ¦ Congratulations — your success. ¦ for ;; to ;; on ;; of ¦ c ¦ Congratulations on। ¦ Pe ¦ @JU C1 17
+24 ¦ en.prep ¦ Russel is a real introvert in contrast — his brother Bashar. ¦ with ;; by ;; to ;; against ¦ c ¦ In contrast to। ¦ m ¦ @JNU D 17
+25 ¦ en.prep ¦ I have no craving — excessive wealth. ¦ in ;; for ;; to ;; with ¦ b ¦ Craving for। ¦ e ¦ @COU B 16
+26 ¦ en.prep ¦ I found the place — my liking. ¦ to ;; for ;; with ;; on ¦ a ¦ To my liking মানে আমার পছন্দমতো। ¦ m ¦ @DAT 17
+27 ¦ en.prep ¦ He is not involved in any activity subversive — the state. ¦ at ;; against ;; to ;; of ¦ d ¦ Subversive of। ¦ h ¦ @JKKNIU 16
+28 ¦ en.prep ¦ Education contributes — creating wealth through its impact — economic growth. ¦ for, on ;; in, on ;; to, for ;; to, on ¦ d ¦ Contribute to, impact on। ¦ m ¦ @KU 16
+29 ¦ en.prep ¦ Deforestation is contributing alarmingly — the extinction of wild animals. ¦ for ;; at ;; by ;; to ¦ d ¦ Contribute to। ¦ e ¦ @CU 16
+30 ¦ en.prep ¦ It is the responsibility of human beings to prevent the environment — being spoilt. ¦ from ;; for ;; not ;; of ¦ a ¦ Prevent from। ¦ e ¦ @SUST A 16
+31 ¦ en.prep ¦ The high price of the service could deter people — seeking advice. ¦ for ;; without ;; from ;; out ¦ c ¦ Deter from মানে বিরত রাখা। ¦ m ¦ @BRUR A 16
+32 ¦ en.prep ¦ She diverted her attention — reading the newspaper. ¦ on ;; of ;; at ;; from ¦ d ¦ Divert from। ¦ m ¦ @BRUR A 16
+33 ¦ en.prep ¦ Reshan was admitted — the first year BA honours course in Jahangirnagar University. ¦ in ;; on ;; to ;; of ¦ c ¦ Admit to (কোর্স)। ¦ m ¦ @JU C1 17
+34 ¦ en.prep ¦ He always involves himself — such unwanted jobs. ¦ for ;; of ;; to ;; in ¦ d ¦ Involve in। ¦ e ¦ @BRUR F 16
+35 ¦ en.prep ¦ I always tremble — injections. ¦ on ;; at ;; with ;; for ¦ b ¦ Tremble at মানে দেখে ভয়ে কাঁপা। ¦ m ¦ @BSMRSTU G 16
+36 ¦ en.prep ¦ You should not be complacent — your examination result. ¦ to ;; by ;; of ;; about ¦ d ¦ Complacent about মানে আত্মতুষ্ট। ¦ m ¦ @JU D 16
+37 ¦ en.prep ¦ In case — fire, leave the building. ¦ on ;; of ;; by ;; over ¦ b ¦ In case of + noun। ¦ e ¦ @DU 16
+38 ¦ en.prep ¦ The article raised doubts — how effective the new drug really was. ¦ in ;; on ;; for ;; about ¦ d ¦ Doubts about। ¦ e ¦ @BSMRSTU D 16
+39 ¦ en.prep ¦ He was never conspicuous — his honesty, and several times he has been accused — it. ¦ with, for ;; for, of ;; by, to ;; on, for ¦ b ¦ Conspicuous for, accused of। ¦ m ¦ @KU B 18
+40 ¦ en.prep ¦ Social science is concerned with society and the relationships — individuals within a society. ¦ from ;; for ;; by ;; among ¦ d ¦ অনেকের মধ্যে among। ¦ e ¦ @KU 15
+41 ¦ en.prep ¦ They were all appreciation — her presentation. ¦ of ;; with ;; in ;; beside ¦ a ¦ Appreciation of। ¦ m ¦ @RU A 16
+42 ¦ en.prep ¦ You can — Zaman to get the job done. ¦ count on ;; hold on ;; give in ;; call off ¦ a ¦ Count on মানে ভরসা করা। ¦ Pe ¦ @DU D 15
+43 ¦ en.prep ¦ Find out the correct sentence. ¦ She believes on ghosts. ;; She believes in ghosts. ;; She believes of ghosts. ;; She believes at ghosts. ¦ b ¦ Believe in। ¦ e ¦ @RU E 15
+44 ¦ en.prep ¦ He has no taste — music but takes interest — drama. ¦ in, in ;; with, in ;; of, for ;; for, in ¦ d ¦ Taste for, interest in। ¦ Pm ¦ @JU F 15
+45 ¦ en.prep ¦ Fahim has no money of his own. He's totally dependent — his parents. ¦ at ;; with ;; on ;; of ¦ c ¦ Dependent on। ¦ e ¦ @NSTU C 14
+46 ¦ en.prep ¦ The rich should not rail — the poor. ¦ to ;; about ;; with ;; at ¦ d ¦ Rail at মানে গালমন্দ করা। ¦ h ¦ @JKKNIU 16
+47 ¦ en.prep ¦ His services cannot be dispensed —. ¦ on ;; with ;; for ;; to ¦ b ¦ Dispense with মানে ছাড়া চলা। ¦ Pm ¦ @JKKNIU 18
+48 ¦ en.prep ¦ Always guard — making mistakes. ¦ against ;; for ;; to ;; by ¦ a ¦ Guard against মানে সতর্ক থাকা। ¦ e ¦ @PUST B1 13
+49 ¦ en.prep ¦ The politicians should work hand — hand for the country. ¦ to ;; with ;; in ;; over ¦ c ¦ Hand in hand মানে একসঙ্গে। ¦ e ¦ @PUST B1 13
+50 ¦ en.prep ¦ Please lend me a hand — this trunk. ¦ for ;; with ;; about ;; on ¦ b ¦ Lend a hand with মানে কাজে সাহায্য করা। ¦ m ¦ @JU C 14
+51 ¦ en.prep ¦ Who is the first in succession — the throne? ¦ of ;; against ;; at ;; to ¦ d ¦ Succession to। ¦ m ¦ @BRUR A 14
+52 ¦ en.prep ¦ We should always be clear — our debts. ¦ of ;; with ;; in ;; on ¦ a ¦ Clear of মানে মুক্ত। ¦ m ¦ @RU 07
+53 ¦ en.prep ¦ Select the correct sentence. ¦ The convicted politicians are disqualified from running in the election. ;; The convicted politicians are disqualified by running on the election. ;; The convicted politicians are disqualified from running to the election. ;; The convicted politicians are disqualified for running in the election. ¦ a ¦ Disqualify from + verb-ing। ¦ m ¦ @RU 08
+54 ¦ en.prep ¦ After — brief period — suspense, the inspector finally spoke. ¦ the, in ;; a, on ;; the, at ;; a, of ¦ d ¦ A period of। ¦ e ¦ @MBSTU A 11
+55 ¦ en.prep ¦ The villagers are in favour — fishing but opposed to hunting. ¦ of ;; at ;; with ;; on ¦ a ¦ In favour of। ¦ e ¦ @BSMRSTU E 16
+56 ¦ en.prep ¦ I decided — buying it. ¦ to ;; on ;; in ;; from ¦ b ¦ Decide on + verb-ing। ¦ m ¦ @MBSTU D 14
+57 ¦ en.prep ¦ I don't subscribe — his views. ¦ on ;; for ;; to ;; of ¦ c ¦ Subscribe to মানে একমত হওয়া। ¦ m ¦ @IU 03
+58 ¦ en.prep ¦ John asked Nicolas for help, but it turned out that he was even worse — math than him. ¦ at ;; by ;; about ;; of ¦ a ¦ Good/bad at। ¦ e ¦ @JU F 11
+59 ¦ en.prep ¦ A noble man never — riches. ¦ runs out ;; cries over ;; thinks up ;; hankers after ¦ d ¦ Hanker after মানে লালায়িত হওয়া। ¦ m ¦ @BRUR F 15
