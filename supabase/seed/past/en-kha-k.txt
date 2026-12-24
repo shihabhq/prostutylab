@@ -1,0 +1,885 @@
+@slug en-kha-k
+@title English: Synonym, antonym ও vocabulary (বিগত প্রশ্ন, ভার্সিটি খ)
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.syn ¦ The synonym of 'deviate' ¦ Continue ;; Pervade ;; Digress ;; Alternate ¦ c ¦ deviate মানে মূল পথ থেকে সরে যাওয়া; digress এর অর্থও তাই। ¦ m ¦ @DU B 24
+2 ¦ en.syn ¦ The antonym of 'Rigorous' ¦ Challenging ;; Flexible ;; Ravenous ;; Dominating ¦ b ¦ rigorous মানে কঠোর; বিপরীত flexible (নমনীয়)। ¦ e ¦ @DU B 24
+3 ¦ en.word ¦ If you are 'empathetic', you ___. ¦ have the ability to understand the feelings of others ;; feel pity for others ;; are unable to forgive someone ;; are elated ¦ a ¦ empathetic মানে অন্যের অনুভূতি বুঝতে পারা। ¦ m ¦ @DU A 24
+4 ¦ en.syn ¦ The antonym of 'detrimental' is ___. ¦ conservative ;; disproportionate ;; mischievous ;; beneficial ¦ d ¦ detrimental মানে ক্ষতিকর; বিপরীত beneficial (উপকারী)। ¦ e ¦ @DU A 24
+5 ¦ en.syn ¦ The synonym of 'concord' is ___. ¦ animosity ;; amity ;; variance ;; discord ¦ b ¦ concord ও amity উভয়ের অর্থ সম্প্রীতি/মিল। ¦ m ¦ @DU A 24
+6 ¦ en.syn ¦ Choose the correct synonym of 'Pertinent'. ¦ Inappropriate ;; Disturbed ;; Relevant ;; Penetrate ¦ c ¦ pertinent মানে প্রাসঙ্গিক (relevant)। ¦ e ¦ @DU C 24
+7 ¦ en.word ¦ 'Feedback' stands for ___. ¦ encouragement ;; opinion ;; help ;; correction ¦ b ¦ feedback মানে কোনো কাজ সম্পর্কে মতামত। ¦ e ¦ @DU F 24
+8 ¦ en.syn ¦ What is a synonym of 'animosity'? ¦ harmony ;; enmity ;; serenity ;; amity ¦ b ¦ animosity মানে বিদ্বেষ; সমার্থক enmity (শত্রুতা)। ¦ e ¦ @DU B 23
+9 ¦ en.syn ¦ What is the antonym of 'ancient'? ¦ contemporary ;; archaic ;; historic ;; antiquated ¦ a ¦ ancient মানে প্রাচীন; বিপরীত contemporary (সমসাময়িক/আধুনিক)। ¦ e ¦ @DU B 23
+10 ¦ en.syn ¦ Choose the correct synonym of 'Annihilate'. ¦ Inhale ;; Destroy ;; Entertain ;; Forward ¦ b ¦ annihilate মানে ধ্বংস করা (destroy)। ¦ e ¦ @DU C 23
+11 ¦ en.syn ¦ "Most scientists find a chasm between theory and practice." A synonym of the word 'chasm' is ___. ¦ fissure ;; expertise ;; density ;; chivalry ¦ a ¦ chasm মানে গভীর ফাটল/ব্যবধান; সমার্থক fissure। ¦ m ¦ @DU A 23
+12 ¦ en.syn ¦ An antonym of 'artless' is ___. ¦ guileless ;; gullible ;; cunning ;; unassuming ¦ c ¦ artless মানে সরল; বিপরীত cunning (ধূর্ত)। ¦ m ¦ @DU A 23
+13 ¦ en.syn ¦ An antonym of the word 'honour' is ___. ¦ empathy ;; stigma ;; prejudice ;; dogma ¦ b ¦ honour মানে সম্মান; বিপরীত stigma (কলঙ্ক)। ¦ m ¦ @DU A 23
+14 ¦ en.syn ¦ Choose the correct antonym of the word 'notable'. ¦ insignificant ;; remarkable ;; illustrious ;; impartial ¦ a ¦ notable মানে উল্লেখযোগ্য; বিপরীত insignificant। ¦ e ¦ @DU C 22
+15 ¦ en.syn ¦ The synonym of 'conspicuous' is ___. ¦ noticeable ;; hidden ;; complex ;; together ¦ a ¦ conspicuous মানে সুস্পষ্ট, সহজে চোখে পড়ে (noticeable)। ¦ e ¦ @DU A 21
+16 ¦ en.syn ¦ The synonym of 'Intrepid' is ___. ¦ fearless ;; coward ;; indifferent ;; unmindful ¦ a ¦ intrepid মানে নির্ভীক (fearless)। ¦ e ¦ @DU C 21
+17 ¦ en.syn ¦ The expression 'to commence' means ___. ¦ to start ;; incorporate ;; to defend ;; to focus ¦ a ¦ commence মানে শুরু করা। ¦ e ¦ @DU B 20
+18 ¦ en.syn ¦ ___ is not a synonym of the word 'snarl'. ¦ Confusion ;; Intricacy ;; Disarray ;; Disentangle ¦ d ¦ snarl মানে জট; disentangle মানে জট খোলা, তাই এটি বিপরীতার্থক। ¦ h ¦ @DU B 20
+19 ¦ en.syn ¦ The synonym of 'incompatible' is ___. ¦ disqualified ;; incomprehensible ;; unsuitable ;; incompetent ¦ c ¦ incompatible মানে অসংগত/মানানসই নয় (unsuitable)। ¦ m ¦ @DU A 20
+20 ¦ en.syn ¦ The antonym of 'malign' is ___. ¦ hostile ;; had ;; benign ;; harmful ¦ c ¦ malign মানে ক্ষতিকর; বিপরীত benign (হিতকর)। ¦ m ¦ @DU A 20
+21 ¦ en.syn ¦ He is intimidated by his boss. The underlined word 'intimidated' means ___. ¦ frightened ;; promoted ;; disliked ;; encouraged ¦ a ¦ intimidated মানে ভীত (frightened)। ¦ e ¦ @DU C 20
+22 ¦ en.syn ¦ What is the right synonym of 'Hostile'? ¦ Flexible ;; Unfriendly ;; Happy ;; Indifferent ¦ b ¦ hostile মানে শত্রুভাবাপন্ন, প্রতিকূল; unfriendly-ও তাই। ¦ e ¦ @DU C 20
+23 ¦ en.syn ¦ The synonym of the word 'Original' is ___. ¦ amusing ;; artificial ;; true ;; accumulate ¦ c ¦ original মানে আসল/প্রকৃত; প্রদত্ত বিকল্পে true সবচেয়ে কাছের। ¦ m ¦ @DU B 19
+24 ¦ en.syn ¦ The word 'Diaspora' is related to ___. ¦ appearance ;; concentration ;; entrance ;; migration ¦ d ¦ diaspora মানে প্রবাসী জনগোষ্ঠী, যা migration (অভিবাসন) এর সাথে সম্পর্কিত। ¦ m ¦ @DU B 19
+25 ¦ en.syn ¦ The correct synonym of 'Mediocre' is ___. ¦ average ;; industrious ;; ordinary ;; better ¦ a ¦ mediocre মানে মাঝারি মানের (average)। ¦ m ¦ @DU D 19
+26 ¦ en.syn ¦ The correct antonym of 'Spurious' is ___. ¦ cautious ;; fantastic ;; modest ;; genuine ¦ d ¦ spurious মানে কৃত্রিম/জাল; বিপরীত genuine (খাঁটি)। ¦ m ¦ @DU D 19
+27 ¦ en.syn ¦ A synonym for 'compassion' is ___. ¦ indifference ;; cruelty ;; yearning ;; heartlessness ¦ c ¦ বইয়ের উত্তর yearning; compassion (সহমর্মিতা) এর বিপরীত শব্দগুলো (indifference, cruelty, heartlessness) বাদ দিলে yearning (আকুল অনুভূতি) বাকি থাকে। ¦ h ¦ @DU A 19
+28 ¦ en.syn ¦ Choose the closest opposite meaning. She is indeed human. ¦ universal ;; devilish ;; divine ;; terrestrial ¦ c ¦ human মানে মানবীয়; এর বিপরীত divine (ঐশ্বরিক)। ¦ m ¦ @DU C 19
+29 ¦ en.syn ¦ The word 'Paradigm' means ___. ¦ Proof ;; Parallel ;; Advice ;; Example ¦ d ¦ paradigm মানে দৃষ্টান্ত বা আদর্শ নমুনা (example)। ¦ m ¦ @DU C 19
+30 ¦ en.syn ¦ Which is a synonym of the word 'Incredible'? ¦ Impervious ;; Probable ;; Unspectacular ;; Inconceivable ¦ d ¦ incredible ও inconceivable উভয়ের অর্থ অবিশ্বাস্য। ¦ m ¦ @DU C 19
+31 ¦ en.syn ¦ Find the appropriate antonym of 'Malice'. ¦ Bitterness ;; Animosity ;; Malevolence ;; Kindness ¦ d ¦ malice মানে বিদ্বেষ; বিপরীত kindness (দয়া)। ¦ e ¦ @DU B 18
+32 ¦ en.syn ¦ "Progress is the antidote to stagnation." The words 'progress' and 'stagnation' are ___. ¦ homonyms ;; synonyms ;; antonyms ;; hyponyms ¦ c ¦ progress (অগ্রগতি) ও stagnation (স্থবিরতা) বিপরীতার্থক, তাই antonyms। ¦ m ¦ @DU B 18
+33 ¦ en.syn ¦ 'Blandishment' is related to ___. ¦ honeyed words ;; abusive verse ;; declamatory speech ;; modest reply ¦ a ¦ blandishment মানে তোষামোদ, যা honeyed words (মিষ্টি কথা) এর সাথে সম্পর্কিত। ¦ h ¦ @DU B 18
+34 ¦ en.syn ¦ The opposite of 'accidental' is ___. ¦ intentional ;; occupational ;; sensational ;; chaotic ¦ a ¦ accidental মানে আকস্মিক; বিপরীত intentional (ইচ্ছাকৃত)। ¦ e ¦ @DU D 18
+35 ¦ en.syn ¦ Conflict may be described as ___. ¦ harmony ;; homogenous ;; disagreement ;; homologous ¦ c ¦ conflict মানে মতবিরোধ (disagreement)। ¦ e ¦ @DU D 18
+36 ¦ en.syn ¦ The troops mustered in front of the garrison. Here, the word 'muster' means ___. ¦ to find courage ;; to summon ;; to gather ;; to come ¦ c ¦ এখানে muster মানে সমবেত হওয়া (to gather)। ¦ m ¦ @DU A 18
+37 ¦ en.syn ¦ Speech was given to man to conceal his thoughts. The synonym of 'conceal' is ___. ¦ reveal ;; express ;; hide ;; argue ¦ c ¦ conceal মানে লুকানো (hide)। ¦ e ¦ @DU B 17
+38 ¦ en.syn ¦ The synonym of "energetic" is ___. ¦ Sprightly ;; Hasty ;; Humble ;; Extreme ¦ a ¦ sprightly মানে প্রাণবন্ত, উদ্যমী। ¦ m ¦ @DU B 17
+39 ¦ en.syn ¦ The antonym of 'Elegant' is ___. ¦ Eulogy ;; Pendant ;; Awkward ;; Egotistical ¦ c ¦ elegant মানে সুন্দর/মার্জিত; বিপরীত awkward (বিশ্রী)। ¦ e ¦ @DU B 17
+40 ¦ en.syn ¦ The correct synonym of 'Discrepancy' is ___. ¦ Discreet ;; Discursive ;; Disagreement ;; Discourse ¦ c ¦ discrepancy মানে অমিল; disagreement এর অর্থের কাছাকাছি। ¦ m ¦ @DU D 17
+41 ¦ en.syn ¦ The antonym of 'Viable' is ___. ¦ Possible ;; Impracticable ;; Vulnerable ;; Honourable ¦ b ¦ viable মানে বাস্তবায়নযোগ্য; বিপরীত impracticable (অসাধ্য)। ¦ m ¦ @DU D 17
+42 ¦ en.syn ¦ The meaning of the word 'nocturnal' is ___. ¦ sleepy in the afternoon ;; sleepless during the day ;; occurring or active at night ;; passive during night ¦ c ¦ nocturnal মানে নিশাচর, রাতে সক্রিয়। ¦ e ¦ @DU D 17
+43 ¦ en.syn ¦ What is the antonym for 'Turbulence'? ¦ Disorder ;; Tranquility ;; Disturbance ;; Rupture ¦ b ¦ turbulence মানে অস্থিরতা; বিপরীত tranquility (প্রশান্তি)। ¦ m ¦ @DU D 16
+44 ¦ en.syn ¦ An antonym of 'altruism' is ___. ¦ honesty ;; philanthropy ;; tolerance ;; selfishness ¦ d ¦ altruism মানে পরার্থপরতা; বিপরীত selfishness (স্বার্থপরতা)। ¦ m ¦ @DU A 16
+45 ¦ en.syn ¦ A synonym of 'sanguine' is ___. ¦ confident ;; restless ;; hopeless ;; bloody ¦ a ¦ sanguine মানে আশাবাদী, আত্মবিশ্বাসী। ¦ h ¦ @DU A 16
+46 ¦ en.syn ¦ Studies have revealed that infections are associated with cancers. Which word best replaces 'revealed'? ¦ found ;; warned ;; emphasized ;; told ¦ a ¦ এখানে revealed মানে উদ্ঘাটন করেছে; found (খুঁজে পেয়েছে) সবচেয়ে মানানসই। ¦ m ¦ @DU B 15
+47 ¦ en.syn ¦ An antonym for 'toxic' is ___. ¦ deadly ;; fatal ;; contaminating ;; harmless ¦ d ¦ toxic মানে বিষাক্ত; বিপরীত harmless (ক্ষতিহীন)। ¦ e ¦ @DU B 15
+48 ¦ en.syn ¦ The synonym of the word 'Tumult' is ___. ¦ Commotion ;; Composure ;; Calm ;; Tranquility ¦ a ¦ tumult ও commotion উভয়ের অর্থ গোলমাল, হট্টগোল। ¦ m ¦ @DU D 15
+49 ¦ en.syn ¦ The Taka has dropped by three poisha against the dollar after being steady for more than eight months. The word 'steady' means ___. ¦ strong ;; stable ;; fixed ;; certain ¦ b ¦ steady মানে স্থিতিশীল (stable)। ¦ m ¦ @DU D 15
+50 ¦ en.syn ¦ 15-year-old Anurudh Ganesan has invented a portable refrigeration system to transport vaccines. A synonym of 'portable' is ___. ¦ mobile ;; molecular ;; potential ;; mortal ¦ a ¦ portable মানে বহনযোগ্য, সহজে সরানো যায় (mobile)। ¦ e ¦ @DU A 15
+51 ¦ en.syn ¦ A synonym of 'pertinent' is ___. ¦ particular ;; disturbed ;; relevant ;; penetrate ¦ c ¦ pertinent মানে প্রাসঙ্গিক (relevant)। ¦ e ¦ @DU A 15
+52 ¦ en.syn ¦ The word "fabricate" is nearest in meaning to ___. ¦ manufacture ;; demolish ;; refresh ;; arrange ¦ a ¦ fabricate মানে তৈরি/নির্মাণ করা (manufacture); বানোয়াট তৈরি অর্থেও ব্যবহৃত হয়। ¦ m ¦ @DU B 14
+53 ¦ en.syn ¦ The private hospital business is booming in Bangladesh. The word 'booming' means ___. ¦ Flourishing ;; Bursting ;; Improving ;; Filling ¦ a ¦ booming মানে দ্রুত বিকশিত হওয়া (flourishing)। ¦ m ¦ @DU D 14
+54 ¦ en.syn ¦ What is the synonym of the word 'Tacit'? ¦ Spoken ;; Implicit ;; Open ;; Written ¦ b ¦ tacit মানে অব্যক্ত, অনুচ্চারিত (implicit)। ¦ m ¦ @DU D 14
+55 ¦ en.syn ¦ "Illuminate" means ___. ¦ deviant ;; brighten ;; illegal ;; deceptive ¦ b ¦ illuminate মানে আলোকিত করা (brighten)। ¦ e ¦ @DU A 14
+56 ¦ en.syn ¦ The word 'ingenious' means ___. ¦ deceptive ;; skillful ;; simple ;; complicated ¦ b ¦ ingenious মানে উদ্ভাবনী দক্ষতাসম্পন্ন (skillful)। ¦ m ¦ @DU B 13
+57 ¦ en.syn ¦ The synonym of 'commemorate' is ___. ¦ overlook ;; memorize ;; observe ;; assert ¦ c ¦ commemorate মানে স্মরণে অনুষ্ঠান পালন করা (observe)। memorize মানে মুখস্থ করা, তাই এটি নয়। ¦ h ¦ @DU B 13
+58 ¦ en.syn ¦ The antonym of 'assail' is ___. ¦ attack ;; befriend ;; prevail ;; fly ¦ b ¦ assail মানে আক্রমণ করা; বিপরীত befriend (বন্ধু হওয়া)। ¦ m ¦ @DU B 13
+59 ¦ en.syn ¦ The synonym for 'Nepotism' is ___. ¦ Terrorism ;; Disposition ;; Neatness ;; Favouritism ¦ d ¦ nepotism মানে স্বজনপ্রীতি (favouritism)। ¦ e ¦ @DU D 13
+60 ¦ en.syn ¦ It was an indiscreet action on their part. The word 'indiscreet' means ___. ¦ unfair ;; secret ;; imprudent ;; hasty ¦ c ¦ indiscreet মানে অবিবেচক/হঠকারী (imprudent)। ¦ m ¦ @DU D 13
+61 ¦ en.syn ¦ The bank charges an exorbitant rate of interest. The word 'exorbitant' means ___. ¦ moderate ;; excessive ;; fair ;; increasing ¦ b ¦ exorbitant মানে অতিরিক্ত, মাত্রাছাড়া (excessive)। ¦ m ¦ @DU D 13
+62 ¦ en.syn ¦ "The experiment has been a resounding success." Here "resounding" means ___. ¦ moderate ;; somewhat ;; huge ;; quick ¦ c ¦ resounding success মানে বিরাট সাফল্য (huge)। ¦ m ¦ @DU A 13
+63 ¦ en.syn ¦ The antonym of "migrant" is ___. ¦ expatriate ;; gypsy ;; native ;; nomad ¦ c ¦ migrant মানে অভিবাসী; বিপরীত native (স্থানীয়)। ¦ e ¦ @DU A 13
+64 ¦ en.syn ¦ The antonym of 'dormant' is ___. ¦ latent ;; active ;; sluggish ;; torpid ¦ b ¦ dormant মানে সুপ্ত; বিপরীত active (সক্রিয়)। ¦ e ¦ @DU B 12
+65 ¦ en.syn ¦ The word 'amenable' means ___. ¦ moveable ;; durable ;; agreeable ;; answerable ¦ c ¦ amenable মানে সহজে রাজি হয় এমন, অনুকূল (agreeable)। ¦ m ¦ @DU B 12
+66 ¦ en.syn ¦ The antonym of 'blasphemous' is ___. ¦ irreverent ;; respectful ;; rigid ;; frivolous ¦ b ¦ blasphemous মানে ধর্মনিন্দামূলক/অশ্রদ্ধাপূর্ণ; বিপরীত respectful। ¦ m ¦ @DU B 12
+67 ¦ en.syn ¦ The synonym of 'embellish' is ___. ¦ adorn ;; shock ;; impoverish ;; destroy ¦ a ¦ embellish মানে অলংকৃত করা (adorn)। ¦ m ¦ @DU A 12
+68 ¦ en.syn ¦ The word 'constraint' means ___. ¦ freedom ;; limitation ;; plentiful ;; endless ¦ b ¦ constraint মানে সীমাবদ্ধতা (limitation)। ¦ e ¦ @DU A 12
+69 ¦ en.syn ¦ The antonym of 'utopia' is ___. ¦ dystopia ;; systopia ;; anarchy ;; Eden ¦ a ¦ utopia মানে কল্পিত আদর্শ রাষ্ট্র; বিপরীত dystopia (বিপর্যস্ত সমাজব্যবস্থা)। ¦ m ¦ @RU B 12
+70 ¦ en.syn ¦ The white blood cell count in one's body may fluctuate by 50 percent during a day. The word 'fluctuate' means ___. ¦ undulate ;; multiply ;; diminish ;; vary ¦ d ¦ fluctuate মানে ওঠানামা করা, পরিবর্তিত হওয়া (vary)। ¦ m ¦ @DU D 11
+71 ¦ en.syn ¦ The correct antonym for 'Superficial' is ___. ¦ Careless ;; Indifferent ;; Sufficient ;; Deep ¦ d ¦ superficial মানে অগভীর; বিপরীত deep (গভীর)। ¦ e ¦ @DU D 11
+72 ¦ en.syn ¦ 'Auspicious' means ___. ¦ Supernatural ;; Suspicious ;; Fortunate ;; Fearful ¦ c ¦ auspicious মানে শুভ, মঙ্গলজনক (fortunate)। ¦ m ¦ @DU D 11
+73 ¦ en.syn ¦ The antonym of 'prosperity' is ___. ¦ diversity ;; adversity ;; property ;; posterity ¦ b ¦ prosperity মানে সমৃদ্ধি; বিপরীত adversity (দুর্দশা)। ¦ e ¦ @DU A 11
+74 ¦ en.syn ¦ The synonym of "brittle" is ___. ¦ soft ;; tough ;; strong ;; fragile ¦ d ¦ brittle মানে ভঙ্গুর (fragile)। ¦ e ¦ @DU A 11
+75 ¦ en.syn ¦ 'Assemble' means ___. ¦ Unite ;; Disperse ;; Separate ;; Split ¦ a ¦ assemble মানে জড়ো হওয়া, একত্র হওয়া (unite)। ¦ e ¦ @DU D 10
+76 ¦ en.syn ¦ 'Indignation' means ___. ¦ humiliation ;; anger ;; lacking dignity ;; joy ¦ b ¦ indignation মানে ন্যায্য ক্রোধ (anger)। ¦ m ¦ @DU A 10
+77 ¦ en.syn ¦ 'Pensive' means ___. ¦ costly ;; thoughtful ;; spoiled ;; written ¦ b ¦ pensive মানে চিন্তামগ্ন (thoughtful)। ¦ m ¦ @DU A 10
+78 ¦ en.syn ¦ The antonym of 'Spiteful' is ___. ¦ Malicious ;; Malignant ;; Rancorous ;; Benevolent ¦ d ¦ spiteful মানে হিংসুক; বিপরীত benevolent (দয়ালু)। ¦ m ¦ @DU D 09
+79 ¦ en.syn ¦ The correct antonym of the word 'ominous' is ___. ¦ Auspicious ;; Potent ;; Unlucky ;; Evil ¦ a ¦ ominous মানে অশুভ; বিপরীত auspicious (শুভ)। ¦ m ¦ @DU A 09
+80 ¦ en.syn ¦ Choose the correct antonym of "outset". ¦ setting out ;; end ;; opening ;; plan ¦ b ¦ outset মানে সূচনা; বিপরীত end। ¦ e ¦ @DU A 08
+81 ¦ en.syn ¦ The word 'impediment' is a synonym for ___. ¦ obstacle ;; impertinent ;; embankment ;; progress ¦ a ¦ impediment মানে বাধা (obstacle)। ¦ e ¦ @DU A 08
+82 ¦ en.syn ¦ "Subterfuge" means ___. ¦ deception ;; smartness ;; very clever ;; frank ¦ a ¦ subterfuge মানে ছলনা, কৌশল (deception)। ¦ h ¦ @DU B 07
+83 ¦ en.syn ¦ 'Squander' means ___. ¦ improve ;; solve ;; travel ;; waste ¦ d ¦ squander মানে অপচয় করা (waste)। ¦ e ¦ @DU B 07
+84 ¦ en.syn ¦ Choose the correct synonym for 'Buccaneer'. ¦ Bachelor ;; Presenter ;; Pirate ;; Butcher ¦ c ¦ buccaneer মানে জলদস্যু (pirate)। ¦ m ¦ @DU D 07
+85 ¦ en.syn ¦ Many intellectuals suffered martyrdom during the Liberation War. Here "martyrdom" stands for ___. ¦ threat of death ;; confinement ;; death ;; imprisonment ¦ c ¦ martyrdom মানে শাহাদাত, আদর্শের জন্য মৃত্যু। ¦ e ¦ @DU B 05
+86 ¦ en.syn ¦ Psychiatrists encourage their patients not to get upset about trivial matters. The underlined word 'trivial' means ___. ¦ unexpected ;; unusual ;; unimportant ;; uncertain ¦ c ¦ trivial মানে তুচ্ছ (unimportant)। ¦ e ¦ @DU D 05
+87 ¦ en.syn ¦ Choose the synonym of 'serene'. ¦ severe ;; dark ;; calm ;; serious ¦ c ¦ serene মানে শান্ত (calm)। ¦ e ¦ @DU B 04
+88 ¦ en.syn ¦ What does 'wander' mean? ¦ surprise ;; miracle ;; tread ;; walk aimlessly ¦ d ¦ wander মানে উদ্দেশ্যহীনভাবে ঘুরে বেড়ানো। ¦ e ¦ @DU B 04
+89 ¦ en.syn ¦ Identify the correct antonym of the word 'Reticent'. ¦ Reserved ;; A person who talks less ;; Dumb ;; Talkative ¦ d ¦ reticent মানে স্বল্পভাষী; বিপরীত talkative (বাচাল)। ¦ m ¦ @DU D 04
+90 ¦ en.syn ¦ What does 'shackles' refer to? ¦ Restraints ;; Sickness ;; Stigma ;; Spur ¦ a ¦ shackle মানে শিকল/বাধা; restraint-এর অর্থও বাধা। ¦ m ¦ @JNU D 24
+91 ¦ en.syn ¦ 'Conservative' stands for ___. ¦ innovative ;; orthodox ;; timid ;; liberal ¦ b ¦ conservative মানে রক্ষণশীল (orthodox)। ¦ e ¦ @JNU E 24
+92 ¦ en.syn ¦ The synonym for 'Splendid' is ___. ¦ Beggarly ;; Rough ;; Unimposing ;; Glorious ¦ d ¦ splendid মানে চমৎকার, জাঁকালো (glorious)। ¦ e ¦ @JU D 24
+93 ¦ en.syn ¦ Select the correct antonym for 'Melodious'. ¦ Discordant ;; Dulcet ;; Aversion ;; Vivid ¦ a ¦ melodious মানে সুমধুর; বিপরীত discordant (বেসুরো)। ¦ m ¦ @JU D 24
+94 ¦ en.syn ¦ One of the antonyms of 'dubious' is ___. ¦ quaking ;; shuddering ;; dependable ;; quivering ¦ c ¦ dubious মানে সন্দেহজনক; বিপরীত dependable (নির্ভরযোগ্য)। ¦ m ¦ @RU A 24
+95 ¦ en.syn ¦ The word closest in meaning to 'aspire for' is ___. ¦ pine ;; desire ;; sulk ;; expect ¦ b ¦ aspire for মানে উচ্চাকাঙ্ক্ষা পোষণ করা (desire)। ¦ m ¦ @RU A 24
+96 ¦ en.syn ¦ 'Suffrage' means ___. ¦ human dignity ;; human sufferings ;; right to vote ;; right to food ¦ c ¦ suffrage মানে ভোটাধিকার। ¦ m ¦ @RU A 24
+97 ¦ en.syn ¦ 'Cartography' is related to ___. ¦ weather ;; cartoon ;; maps ;; carbon ¦ c ¦ cartography মানে মানচিত্র অঙ্কনবিদ্যা। ¦ e ¦ @RU A 24
+98 ¦ en.syn ¦ 'Credulous' means ___. ¦ gullible ;; authentic ;; extraordinary ;; famous ¦ a ¦ credulous মানে সহজে বিশ্বাস করে এমন (gullible)। ¦ m ¦ @RU A 24
+99 ¦ en.syn ¦ The word 'arson' is related to ___. ¦ water ;; soil ;; fire ;; air ¦ c ¦ arson মানে ইচ্ছাকৃত অগ্নিসংযোগ। ¦ e ¦ @RU A 24
+100 ¦ en.syn ¦ "Integrating" is synonymous with ___. ¦ igniting ;; assimilating ;; interacting ;; initiating ¦ b ¦ integrate মানে একীভূত করা (assimilate)। ¦ m ¦ @RU A 24
+101 ¦ en.syn ¦ The word 'permissive' implies ___. ¦ humble ;; law-abiding ;; liberal ;; submissive ¦ c ¦ permissive মানে অনুমতি দিতে উদার, শিথিল (liberal)। ¦ m ¦ @RU B 24
+102 ¦ en.syn ¦ Choose the appropriate antonym of 'Meticulous'. ¦ Moral ;; Careless ;; Colossal ;; Harsh ¦ b ¦ meticulous মানে অতি যত্নশীল; বিপরীত careless। ¦ e ¦ @RU B 24
+103 ¦ en.syn ¦ The synonym of symphony is ___. ¦ harsh ;; cacophony ;; harmony ;; silence ¦ c ¦ symphony ও harmony উভয়ের অর্থ ঐকতান। cacophony মানে কোলাহল। ¦ m ¦ @CU B 24
+104 ¦ en.syn ¦ Which is a synonym of 'indolent'? ¦ Frenetic ;; Melancholy ;; Lazy ;; Pristine ¦ c ¦ indolent মানে অলস (lazy)। ¦ e ¦ @CU B1 24
+105 ¦ en.syn ¦ 'Secede' means the opposite of ___. ¦ accessible ;; recall ;; merge ;; bail ¦ c ¦ secede মানে বিচ্ছিন্ন হওয়া; বিপরীত merge (একীভূত হওয়া)। ¦ m ¦ @CU B1 24
+106 ¦ en.syn ¦ The new job offer is alluring. The meaning of 'alluring' is ___. ¦ tempting ;; unexpected ;; ordinary ;; disappointing ¦ a ¦ alluring মানে আকর্ষণীয়, প্রলুব্ধকর (tempting)। ¦ e ¦ @CU B1 24
+107 ¦ en.syn ¦ Find out the odd word from the options. ¦ Commend ;; Laud ;; Eulogize ;; Chide ¦ d ¦ commend, laud, eulogize মানে প্রশংসা করা; chide মানে তিরস্কার করা। ¦ m ¦ @CU B1 24
+108 ¦ en.syn ¦ 'Plebiscite' is a term related to ___. ¦ religion ;; mathematics ;; research ;; politics ¦ d ¦ plebiscite মানে গণভোট, যা রাজনীতির সাথে সম্পর্কিত। ¦ m ¦ @CU D 24
+109 ¦ en.syn ¦ 'Loaded' as an informal word means ___. ¦ rich ;; poor ;; intelligent ;; inexpensive ¦ a ¦ অনানুষ্ঠানিকভাবে loaded মানে প্রচুর টাকাওয়ালা (rich)। ¦ m ¦ @CU D 24
+110 ¦ en.syn ¦ The antonym of 'exacerbate' is ___. ¦ aggravate ;; alleviate ;; intensify ;; worsen ¦ b ¦ exacerbate মানে তীব্রতর করা; বিপরীত alleviate (লাঘব করা)। ¦ m ¦ @CU D 24
+111 ¦ en.syn ¦ Choose the word closest in meaning to 'perfunctory'. ¦ through ;; superficial ;; enthusiastic ;; careful ¦ b ¦ perfunctory মানে দায়সারা, ভাসাভাসা (superficial)। ¦ h ¦ @CU D 24
+112 ¦ en.syn ¦ The synonym of 'Camouflage' is ___. ¦ Heavy ;; Dangerous ;; Disguise ;; Reward ¦ c ¦ camouflage মানে ছদ্মবেশ (disguise)। ¦ e ¦ @CU D1 24
+113 ¦ en.syn ¦ The antonym of 'Queer' is ___. ¦ Orderly ;; Abnormal ;; Odd ;; Interesting ¦ a ¦ queer মানে অদ্ভুত; প্রদত্ত বিকল্পে বিপরীত orderly (স্বাভাবিক, শৃঙ্খলিত)। ¦ m ¦ @CU D1 24
+114 ¦ en.syn ¦ Crafty men condemn studies, simple men admire them and wise men use them. The word 'condemn' means ___. ¦ Compliment ;; Denounce ;; Hate ;; Praise ¦ b ¦ condemn মানে নিন্দা করা (denounce)। ¦ m ¦ @CU D1 24
+115 ¦ en.syn ¦ Societies living in the periphery are always ignored. The word 'periphery' means ___. ¦ Remote place ;; Backward regions ;; Offshore areas ;; Marginal areas ¦ d ¦ periphery মানে প্রান্ত, তাই প্রান্তিক এলাকা (marginal areas)। ¦ m ¦ @CU D1 24
+116 ¦ en.syn ¦ Choose the word that is most nearly opposite in meaning to ASSUAGE. ¦ inhibit ;; mitigate ;; inflame ;; conciliate ¦ c ¦ assuage মানে প্রশমিত করা; বিপরীত inflame (উসকে দেওয়া)। ¦ h ¦ @CU A 24
+117 ¦ en.syn ¦ Which of the following is the closest meaning of the word 'ecstasy'? ¦ deep conspiracy ;; serious disagreement ;; strong desire ;; intense happiness ¦ d ¦ ecstasy মানে পরমানন্দ (intense happiness)। ¦ e ¦ @SUST B 24
+118 ¦ en.syn ¦ Identify the word most similar to 'Baffle'. ¦ Soften ;; Hinder ;; Illuminate ;; Brighter ¦ b ¦ baffle মানে হতবুদ্ধি করা, ব্যাহত করা; প্রদত্ত বিকল্পে hinder সবচেয়ে কাছের। ¦ h ¦ @SUST B 24
+119 ¦ en.syn ¦ Which one is the most similar in meaning to "etiquette"? ¦ Proper behavior ;; Ignorance ;; Impoliteness ;; Composure ¦ a ¦ etiquette মানে শিষ্টাচার (proper behavior)। ¦ e ¦ @SUST A 24
+120 ¦ en.syn ¦ Which one is the most nearly opposite in meaning to the word "conquer"? ¦ Overcome ;; Prevail ;; Surrender ;; Triumph ¦ c ¦ conquer মানে জয় করা; বিপরীত surrender (আত্মসমর্পণ)। ¦ e ¦ @SUST A 24
+121 ¦ en.syn ¦ What does 'diaspora' mean? ¦ People who return from other countries ;; People who work in other countries ;; People who are going abroad ;; People who settle in other countries ¦ d ¦ diaspora মানে নিজ দেশ ছেড়ে অন্য দেশে বসবাসকারী জনগোষ্ঠী। ¦ m ¦ @KU C 24
+122 ¦ en.syn ¦ What is the synonym of the word 'Lacuna'? ¦ Plenty ;; Gap ;; Flow ;; Surplus ¦ b ¦ lacuna মানে ফাঁক/শূন্যস্থান (gap)। ¦ m ¦ @KU C 24
+123 ¦ en.idiom ¦ 'Get one's teeth into' is similar to ___. ¦ To have enormous power ;; To take the control over something ;; To nose out the details of something ;; To put a lot of effort ¦ d ¦ get one's teeth into something মানে কোনো কাজে পুরোপুরি মনোযোগ ও শ্রম দেওয়া। ¦ h ¦ @KU C 24
+124 ¦ en.idiom ¦ What does 'not for nothing' mean in the sentence "Not for nothing is it said that the other name of water is life"? ¦ Surprisingly ;; Coincidently ;; Not surprisingly ;; Astonishingly ¦ c ¦ not for nothing মানে অকারণে নয়, অর্থাৎ যুক্তিসংগত কারণেই (not surprisingly)। ¦ h ¦ @KU C 24
+125 ¦ en.syn ¦ Miming is a ___. ¦ Solo dance ;; Drama without sound ;; Music ;; Recitation ¦ b ¦ miming মানে কথা না বলে অঙ্গভঙ্গিতে অভিনয় (মূকাভিনয়)। ¦ e ¦ @BUP 24
+126 ¦ en.syn ¦ "A goldsmith set to work on a gilded cage." What does 'gilded' mean? ¦ Embroidered ;; Rusty ;; Golden ;; Discolored ¦ c ¦ gilded মানে সোনালি প্রলেপযুক্ত (golden)। ¦ m ¦ @BUP 24
+127 ¦ en.syn ¦ What does the word 'cognitive' mean? ¦ Awareness ;; Perception ;; Stimuli ;; Repressed ¦ b ¦ cognitive মানে জ্ঞান ও উপলব্ধি সংক্রান্ত; প্রদত্ত বিকল্পে perception সবচেয়ে কাছের। ¦ h ¦ @BUP 24
+128 ¦ en.syn ¦ What does 'counterpart' mean? ¦ Enemy ;; Competitor ;; Peer ;; Opponent ¦ c ¦ counterpart মানে সমপর্যায়ের ব্যক্তি (peer)। ¦ m ¦ @BUP 24
+129 ¦ en.syn ¦ Which one is an antonym of the word 'persevere'? ¦ Determination ;; Grit ;; Irresolute ;; Tenacity ¦ c ¦ persevere মানে অধ্যবসায়ী থাকা; বাকি তিনটি সমার্থক, irresolute (দোদুল্যমান) বিপরীত। ¦ m ¦ @BUP 24
+130 ¦ en.syn ¦ What is the antonym of the word 'mobility'? ¦ Fiddling ;; Squirm ;; Inertia ;; Locomotion ¦ c ¦ mobility মানে চলনশীলতা; বিপরীত inertia (জড়তা)। ¦ m ¦ @BUP 24
+131 ¦ en.syn ¦ What is the antonym of the word 'intricate'? ¦ Involve ;; Complex ;; Elaborate ;; Straightforward ¦ d ¦ intricate মানে জটিল; বিপরীত straightforward (সরল)। ¦ e ¦ @BUP 24
+132 ¦ en.syn ¦ Find the antonym of the word SAGE. ¦ Ignorant ;; Cheerful ;; Vulgar ;; Sincere ¦ a ¦ sage মানে জ্ঞানী; বিপরীত ignorant (অজ্ঞ)। ¦ e ¦ @AGRI 24
+133 ¦ en.syn ¦ Choose the correct synonym of the word 'Equivocal'. ¦ Uncertain ;; Certain ;; Obvious ;; Lucid ¦ a ¦ equivocal মানে দ্ব্যর্থক, অনিশ্চিত (uncertain)। ¦ m ¦ @JU A 23
+134 ¦ en.syn ¦ Choose the correct synonym of the word 'Benevolent'. ¦ Miserly ;; Generous ;; Rude ;; Timid ¦ b ¦ benevolent মানে দয়ালু, উদার (generous)। ¦ e ¦ @JU A 23
+135 ¦ en.syn ¦ Select the synonym for 'Pastoral'. ¦ Urban ;; Civilized ;; Agrarian ;; Industrial ¦ c ¦ pastoral ও agrarian উভয় শব্দ গ্রামীণ/কৃষিভিত্তিক জীবন বোঝায়। ¦ m ¦ @JU D 23
+136 ¦ en.syn ¦ Select the antonym for 'Embellish'. ¦ Adorn ;; Decorate ;; Beautify ;; Deface ¦ d ¦ embellish মানে সজ্জিত করা; বিপরীত deface (বিকৃত করা)। ¦ m ¦ @JU D 23
+137 ¦ en.syn ¦ 'Being ardent' means ___. ¦ Being intense ;; Being lukewarm ;; Being dispassionate ;; Being cool ¦ a ¦ ardent মানে অতি উৎসাহী/তীব্র (intense)। ¦ m ¦ @RU A 23
+138 ¦ en.syn ¦ 'Juvenile' implies ___. ¦ sophisticated ;; accomplished ;; streetwise ;; inexperienced ¦ d ¦ juvenile মানে তরুণ/কিশোর, যারা সাধারণত অনভিজ্ঞ (inexperienced)। ¦ m ¦ @RU A 23
+139 ¦ en.syn ¦ Being 'fastidious' is associated with ___. ¦ perfection ;; appearance ;; tradition ;; inurement ¦ a ¦ fastidious মানে খুঁতখুঁতে, যা perfection এর সাথে সম্পর্কিত। ¦ h ¦ @RU A 23
+140 ¦ en.syn ¦ Which one is the synonym of 'fictitious'? ¦ genuine ;; argumentative ;; fabricated ;; scam ¦ c ¦ fictitious মানে কল্পিত/মনগড়া (fabricated)। ¦ e ¦ @RU A 23
+141 ¦ en.syn ¦ The synonym for 'efface' is ___. ¦ improve ;; wipe out ;; facial ;; different faces ¦ b ¦ efface মানে মুছে ফেলা (wipe out)। ¦ m ¦ @RU A 23
+142 ¦ en.syn ¦ The synonym of 'emancipation' is ___. ¦ servitude ;; thraldom ;; bondage ;; freedom ¦ d ¦ emancipation মানে মুক্তি (freedom)। ¦ e ¦ @RU A 23
+143 ¦ en.syn ¦ Choose an antonym of 'stubborn'. ¦ willful ;; obstinate ;; inflexible ;; compliant ¦ d ¦ stubborn মানে একগুঁয়ে; বিপরীত compliant (বাধ্যগত)। ¦ m ¦ @RU A 23
+144 ¦ en.syn ¦ Which pair of the words is synonymous? ¦ Glaring, obvious ;; Bloated, shrunken ;; Contingency, impossible ;; Empower, forbid ¦ a ¦ glaring ও obvious উভয়ের অর্থ সুস্পষ্ট। ¦ m ¦ @RU A 23
+145 ¦ en.syn ¦ One of the meanings of 'poignant' is ___. ¦ bitter ;; heart-rending ;; hopeless ;; significant ¦ b ¦ poignant মানে মর্মস্পর্শী (heart-rending)। ¦ m ¦ @RU A 23
+146 ¦ en.syn ¦ Which is a synonym for 'regale'? ¦ Bore ;; Tire ;; Annoy ;; Divert ¦ d ¦ regale মানে আনন্দ দেওয়া; divert এর একটি অর্থ বিনোদন দেওয়া। ¦ h ¦ @RU A 23
+147 ¦ en.syn ¦ Choose the correct synonym for 'ephemeral'. ¦ Lasting ;; Brief ;; Eternal ;; Continuous ¦ b ¦ ephemeral মানে ক্ষণস্থায়ী (brief)। ¦ m ¦ @RU A 23
+148 ¦ en.syn ¦ Which is not a synonym of 'recapitulate'? ¦ Recount ;; Restate ;; Regret ;; Repeat ¦ c ¦ recapitulate মানে সংক্ষেপে পুনরাবৃত্তি করা; regret মানে অনুতাপ করা। ¦ m ¦ @RU A 23
+149 ¦ en.syn ¦ What does the word 'mitigate' mean? ¦ Intensify ;; Aggravate ;; Alleviate ;; Complicate ¦ c ¦ mitigate ও alleviate উভয়ের অর্থ লাঘব করা। ¦ e ¦ @RU A 23
+150 ¦ en.syn ¦ Which word is a synonym for 'superfluous'? ¦ Necessary ;; Redundant ;; Crucial ;; Essential ¦ b ¦ superfluous ও redundant উভয়ের অর্থ অপ্রয়োজনীয়, অতিরিক্ত। ¦ m ¦ @RU A 23
+151 ¦ en.syn ¦ The meaning of the word 'exponential' is ___. ¦ becoming more and more known ;; becoming more precise ;; becoming more and more rapid ;; becoming more apparent ¦ c ¦ exponential বৃদ্ধি মানে ক্রমশ দ্রুততর হারে বৃদ্ধি। ¦ m ¦ @RU A 23
+152 ¦ en.syn ¦ Which word is an antonym of 'querulous'? ¦ Argumentative ;; Complaisant ;; Contentious ;; Irritable ¦ b ¦ querulous মানে খিটখিটে/অভিযোগপ্রবণ; বিপরীত complaisant (বিনয়ী, সহজে রাজি)। ¦ h ¦ @RU A 23
+153 ¦ en.syn ¦ Lions are carnivores. Here 'carnivore' means ___. ¦ Plant eater ;; Fish eater ;; Meat eater ;; Vegetarian ¦ c ¦ carnivore মানে মাংসাশী প্রাণী। ¦ e ¦ @RU A 23
+154 ¦ en.syn ¦ One of the meanings of 'prolific' is ___. ¦ unproductive ;; fertile ;; scarce ;; stagnant ¦ b ¦ prolific মানে উর্বর, প্রচুর উৎপাদনশীল (fertile)। ¦ m ¦ @RU A 23
+155 ¦ en.syn ¦ A philologist deals with the development of ___. ¦ Philosophy ;; Philanthropy ;; Language ;; Knowledge ¦ c ¦ philologist হলেন ভাষাবিদ, যিনি ভাষার বিকাশ নিয়ে কাজ করেন। ¦ m ¦ @RU A 23
+156 ¦ en.syn ¦ Choose the correct meaning of 'perfidious'. ¦ Loyal and trustworthy ;; Deceptive and untrustworthy ;; Eager and ambitious ;; Brave and courageous ¦ b ¦ perfidious মানে বিশ্বাসঘাতক। ¦ h ¦ @RU A 23
+157 ¦ en.syn ¦ Choose the right antonym of 'auspicious'. ¦ promising ;; optimistic ;; opportune ;; ominous ¦ d ¦ auspicious মানে শুভ; বিপরীত ominous (অশুভ)। ¦ m ¦ @RU A 23
+158 ¦ en.syn ¦ What is the antonym of 'abstract'? ¦ eradicate ;; dent ;; efface ;; tangible ¦ d ¦ abstract মানে বিমূর্ত; বিপরীত tangible (যা ধরা-ছোঁয়া যায়)। ¦ m ¦ @RU A 23
+159 ¦ en.syn ¦ The antonym of 'diverge' is ___. ¦ various ;; converge ;; proximity ;; difference ¦ b ¦ diverge মানে অপসারিত হওয়া; বিপরীত converge (এক বিন্দুতে মিলিত হওয়া)। ¦ e ¦ @RU A 23
+160 ¦ en.syn ¦ An 'eco-friendly' product is ___. ¦ not harmful for the environment ;; based on the environment ;; helpful to the environment ;; neutral to the environment ¦ a ¦ eco-friendly মানে পরিবেশের জন্য ক্ষতিকর নয়। ¦ m ¦ @RU A 23
+161 ¦ en.syn ¦ The antonym of 'plaintiff' is ___. ¦ complainant ;; witness ;; sorrowful ;; defendant ¦ d ¦ plaintiff মানে বাদী; বিপরীত defendant (বিবাদী)। ¦ m ¦ @RU A 23
+162 ¦ en.syn ¦ Identify the correct synonym for the word 'instigate'. ¦ investigate ;; incite ;; instill ;; intoxicate ¦ b ¦ instigate মানে উসকে দেওয়া (incite)। ¦ m ¦ @RU A 23
+163 ¦ en.syn ¦ She is a tenacious woman. The word 'tenacious' means ___. ¦ angry ;; hard working ;; determined ;; strong ¦ c ¦ tenacious মানে দৃঢ়প্রতিজ্ঞ (determined)। ¦ m ¦ @RU A 23
+164 ¦ en.syn ¦ The antonym of the word 'infatuation' is ___. ¦ celebration ;; apathy ;; separation ;; psychopath ¦ b ¦ infatuation মানে মোহ/তীব্র আকর্ষণ; বিপরীত apathy (অনাগ্রহ)। ¦ h ¦ @RU B 23
+165 ¦ en.syn ¦ The synonym of 'jeopardy' is ___. ¦ existing ;; sluggish ;; peril ;; protest ¦ c ¦ jeopardy ও peril উভয়ের অর্থ বিপদ। ¦ m ¦ @RU B 23
+166 ¦ en.syn ¦ A congenial work environment enables workers to perform better. The antonym of 'congenial' is ___. ¦ friendly ;; easy ;; hostile ;; solitary ¦ c ¦ congenial মানে অনুকূল; বিপরীত hostile (প্রতিকূল)। ¦ m ¦ @CU B 23
+167 ¦ en.syn ¦ The synonym of 'fussy' is ___. ¦ uncomplaining ;; patient ;; choosy ;; stoic ¦ c ¦ fussy মানে খুঁতখুঁতে (choosy)। ¦ e ¦ @CU B 23
+168 ¦ en.syn ¦ It was evident that the damage was very serious. The word 'evident' can be replaced by ___. ¦ obvious ;; uncertain ;; invisible ;; hidden ¦ a ¦ evident ও obvious উভয়ের অর্থ সুস্পষ্ট। ¦ e ¦ @CU A 23
+169 ¦ en.syn ¦ The synonym of truce is ___. ¦ strong ;; trifle ;; turbulent ;; ceasefire ¦ d ¦ truce মানে সাময়িক যুদ্ধবিরতি (ceasefire)। ¦ e ¦ @CU C 23
+170 ¦ en.syn ¦ The synonym of futile is ___. ¦ fruitless ;; fruitful ;; meaningful ;; useless ¦ d ¦ futile মানে নিষ্ফল/অর্থহীন; বইয়ের উত্তর useless। ¦ m ¦ @CU C 23
+171 ¦ en.syn ¦ A bull market is a period when financial investments are ___ in value. ¦ falling ;; raising ;; rising ;; decreasing ¦ c ¦ bull market মানে যখন শেয়ারের দাম বাড়ে; intransitive অর্থে rising সঠিক (raising নয়)। ¦ m ¦ @CU C 23
+172 ¦ en.syn ¦ A synonym of sanguine is ___. ¦ optimistic ;; pessimistic ;; gloomy ;; pale ¦ a ¦ sanguine মানে আশাবাদী (optimistic)। ¦ m ¦ @CU C 23
+173 ¦ en.syn ¦ The word mandatory means ___. ¦ optional ;; preferable ;; obligatory ;; charitable ¦ c ¦ mandatory মানে বাধ্যতামূলক (obligatory)। ¦ e ¦ @CU C 23
+174 ¦ en.syn ¦ The raccoon is a nocturnal animal. The closest meaning of 'nocturnal' is ___. ¦ harmless ;; night ;; marsupial ;; diurnal ¦ b ¦ nocturnal মানে রাত সম্পর্কিত, রাতে সক্রিয়। ¦ e ¦ @CU C 23
+175 ¦ en.syn ¦ The slender boy scaled the wall like a lizard. The closest meaning of 'scaled' is ___. ¦ balanced ;; crawled ;; plastered ;; climbed ¦ d ¦ এখানে scale মানে বেয়ে ওঠা (climb)। ¦ m ¦ @CU C 23
+176 ¦ en.syn ¦ A new government department was established to control maritime traffic. 'Maritime' relates to ___. ¦ sea ;; military ;; highway ;; air ¦ a ¦ maritime মানে সমুদ্র সংক্রান্ত। ¦ e ¦ @CU C 23
+177 ¦ en.syn ¦ Frank condoned his brother's actions because he knew he meant well. The closest meaning of 'condoned' is ___. ¦ overlooked ;; praised ;; condemned ;; satisfied ¦ a ¦ condone মানে উপেক্ষা/ক্ষমা করা (overlook)। ¦ m ¦ @CU C 23
+178 ¦ en.syn ¦ The discontented students retaliated by boycotting the school cafeteria. 'Retaliated' means ___. ¦ rewarded ;; vindicated ;; took revenge ;; fluctuated ¦ c ¦ retaliate মানে প্রতিশোধ নেওয়া। ¦ m ¦ @CU C 23
+179 ¦ en.syn ¦ As a result of the accident, the police revoked his driver's license. 'Revoked' means ___. ¦ reconsidered ;; exorcised ;; cancelled ;; investigated ¦ c ¦ revoke মানে বাতিল করা (cancel)। ¦ e ¦ @CU C 23
+180 ¦ en.syn ¦ The tourists went to the travel agency for some brochures. 'Brochures' means ___. ¦ questions ;; inquisition ;; price lists ;; pamphlets ¦ d ¦ brochure মানে তথ্যপুস্তিকা (pamphlet)। ¦ e ¦ @CU C 23
+181 ¦ en.syn ¦ The campers heard a strange rustling in the trees. 'Rustling' here suggests ___. ¦ stealing ;; pillaging ;; movement ;; fight ¦ c ¦ rustling মানে পাতার খসখস শব্দ, যা নড়াচড়া (movement) নির্দেশ করে। ¦ m ¦ @CU C 23
+182 ¦ en.syn ¦ Plato's teachings had a profound effect on Aristotle. 'Effect' here means ___. ¦ depth ;; affection ;; affiliation ;; influence ¦ d ¦ এখানে effect মানে প্রভাব (influence)। ¦ e ¦ @CU C 23
+183 ¦ en.syn ¦ Choose the antonym of 'healthy'. ¦ salubrious ;; salutary ;; hygienic ;; unwholesome ¦ d ¦ healthy এর বিপরীত unwholesome (অস্বাস্থ্যকর); বাকিগুলো স্বাস্থ্যকর অর্থের। ¦ m ¦ @GST B 23
+184 ¦ en.syn ¦ What is the correct synonym of the word 'indigent'? ¦ poor ;; wealthy ;; comfortable ;; affluent ¦ a ¦ indigent মানে দরিদ্র (poor)। ¦ m ¦ @GST B 23
+185 ¦ en.syn ¦ Which of the following words means 'to emit a faint or intermittent light'? ¦ show ;; splash ;; glimmer ;; glare ¦ c ¦ glimmer মানে মিটমিট করে ক্ষীণ আলো দেওয়া। ¦ m ¦ @GST B 23
+186 ¦ en.syn ¦ "Let us not taint ourselves in any way." Here 'taint' means ___. ¦ break ;; weaken ;; blemish ;; criticize ¦ c ¦ taint ও blemish উভয়ের অর্থ কলঙ্কিত করা। ¦ m ¦ @GST C 23
+187 ¦ en.syn ¦ Possible synonym of 'fortify' is ___. ¦ defend ;; impose ;; abandon ;; dilute ¦ a ¦ fortify মানে সুরক্ষিত/শক্তিশালী করা, defend এর কাছাকাছি। ¦ m ¦ @GST A 23
+188 ¦ en.syn ¦ The synonym of the word 'SERENE' is ___. ¦ quiet ;; meak ;; rowdy ;; delicate ¦ a ¦ serene মানে শান্ত (quiet)। ¦ e ¦ @JU B 22
+189 ¦ en.syn ¦ Antonym of 'TEMPERAMENTAL' is ___. ¦ pleased ;; contented ;; unruffled ;; satisfied ¦ c ¦ temperamental মানে মেজাজি/অস্থির; বিপরীত unruffled (অবিচলিত)। ¦ h ¦ @JU B 22
+190 ¦ en.syn ¦ One can acquire fame only by being truthful, honest and faithful. The antonym of 'acquire' is ___. ¦ lose ;; forsake ;; deprive ;; surrender ¦ a ¦ acquire মানে অর্জন করা; বিপরীত lose (হারানো)। ¦ e ¦ @JU B 22
+191 ¦ en.syn ¦ Antonym of 'FILTHY' is ___. ¦ clean ;; grimy ;; putrid ;; grubby ¦ a ¦ filthy মানে নোংরা; বিপরীত clean। ¦ e ¦ @JU B 22
+192 ¦ en.syn ¦ The treaty was ratified by the heads of the states. The antonym of 'ratified' is ___. ¦ set aside ;; annulled ;; destroyed ;; unsettled ¦ b ¦ ratify মানে অনুমোদন করা; বিপরীত annul (বাতিল করা)। ¦ m ¦ @JU B 22
+193 ¦ en.syn ¦ The synonym of the word 'GRUESOME' is ___. ¦ hateful ;; painful ;; frightful ;; tragic ¦ c ¦ gruesome মানে ভয়ংকর, বীভৎস (frightful)। ¦ m ¦ @JU B 22
+194 ¦ en.syn ¦ The synonym of the word 'ENIGMATIC' is ___. ¦ short-sighted ;; learned ;; puzzling ;; displeased ¦ c ¦ enigmatic মানে দুর্বোধ্য, রহস্যময় (puzzling)। ¦ m ¦ @JU B 22
+195 ¦ en.syn ¦ Antonym of 'INCONSIDERATE' is ___. ¦ generous ;; insensitive ;; discourteous ;; unconcerned ¦ a ¦ inconsiderate মানে অন্যের প্রতি বিবেচনাহীন; বাকি তিনটি সমার্থক, তাই বিপরীত generous। ¦ m ¦ @JU B 22
+196 ¦ en.syn ¦ He was always prepared to refute the idea. The antonym of 'refute' is ___. ¦ allow ;; describe ;; claim ;; endorse ¦ d ¦ refute মানে খণ্ডন করা; বিপরীত endorse (সমর্থন করা)। ¦ m ¦ @JU B 22
+197 ¦ en.syn ¦ A synonym of the word 'extinction' is ___. ¦ existence ;; appearance ;; vanishing ;; prevailing ¦ c ¦ extinction মানে বিলুপ্তি (vanishing)। ¦ e ¦ @JU C 22
+198 ¦ en.syn ¦ A synonym of the word 'flourish' is ___. ¦ decrease ;; damage ;; thrive ;; throb ¦ c ¦ flourish মানে সমৃদ্ধ হওয়া (thrive)। ¦ e ¦ @JU C 22
+199 ¦ en.syn ¦ An antonym of the word 'consistency' is ___. ¦ harmony ;; concordance ;; inconsistency ;; accuracy ¦ c ¦ consistency এর বিপরীত inconsistency (অসংগতি)। ¦ e ¦ @JU C 22
+200 ¦ en.syn ¦ A synonym of the word 'exhaustion' is ___. ¦ tried ;; tired ;; tiredness ;; tiresome ¦ c ¦ exhaustion বিশেষ্য, তাই এর সমার্থক বিশেষ্য tiredness। ¦ m ¦ @JU C 22
+201 ¦ en.syn ¦ An antonym of the word 'destruction' is ___. ¦ devastation ;; annihilation ;; creation ;; deletion ¦ c ¦ destruction মানে ধ্বংস; বিপরীত creation (সৃষ্টি)। ¦ e ¦ @JU C 22
+202 ¦ en.syn ¦ An antonym of the word 'attentive' is ___. ¦ attention ;; attentively ;; inattentive ;; inattentively ¦ c ¦ attentive বিশেষণ, তাই বিপরীত বিশেষণ inattentive। ¦ e ¦ @JU C 22
+203 ¦ en.syn ¦ The word 'Apoplectic' means ___. ¦ Angry and furious ;; Scared and anxious ;; Confused and bewildered ;; Happy and joyful ¦ a ¦ apoplectic মানে প্রচণ্ড রাগান্বিত। ¦ h ¦ @JU D 22
+204 ¦ en.syn ¦ Correct synonym of 'Haste' is ___. ¦ Slow ;; Rapid ;; Hurry ;; Hassles ¦ c ¦ haste (বিশেষ্য) মানে তাড়াহুড়া (hurry)। ¦ e ¦ @JU D 22
+205 ¦ en.syn ¦ The word 'Awestruck' means ___. ¦ Feeling a sense of wonder and amazement ;; Feeling a sense of fear and dread ;; Feeling a sense of anger and frustration ;; Feeling a sense of sadness and desperate ¦ a ¦ awestruck মানে বিস্ময়ে অভিভূত। ¦ e ¦ @JU D 22
+206 ¦ en.syn ¦ What is the meaning of 'Doozy'? ¦ Something outstanding ;; Delay ;; Doubtful ;; Something deadly ¦ a ¦ doozy (অনানুষ্ঠানিক) মানে অসাধারণ কিছু। ¦ h ¦ @JU E 22
+207 ¦ en.word ¦ She dismisses astrology as pseudo-science. What is the meaning of the prefix 'pseudo' here? ¦ False ;; Pure ;; Natural ;; Social ¦ a ¦ pseudo- মানে মিথ্যা/ছদ্ম। ¦ m ¦ @JU E 22
+208 ¦ en.syn ¦ The expression 'in defiance' means ___. ¦ protesting ;; defining ;; agreeing ;; nodding ¦ a ¦ in defiance মানে অমান্য বা প্রতিবাদ করে। ¦ m ¦ @JU E 22
+209 ¦ en.syn ¦ An antonym of 'FLOUT' is ___. ¦ Disregard ;; Approve ;; Break ;; Change ¦ b ¦ flout মানে অমান্য করা; বিপরীত approve (মেনে নেওয়া)। ¦ h ¦ @JU E 22
+210 ¦ en.syn ¦ A writing becomes 'concise' when it is ___. ¦ large ;; succinct ;; simple ;; analytical ¦ b ¦ concise ও succinct উভয়ের অর্থ সংক্ষিপ্ত। ¦ m ¦ @RU A 22
+211 ¦ en.syn ¦ The synonym of the word 'introvert' is ___. ¦ easygoing ;; extrovert ;; withdrawn ;; outgoing ¦ c ¦ introvert মানে অন্তর্মুখী (withdrawn)। ¦ m ¦ @RU A 22
+212 ¦ en.syn ¦ She sat there hopefully waiting for the phone to ring. The word 'hopefully' expresses ___. ¦ fear ;; request ;; expectation ;; joy ¦ c ¦ hopefully মানে আশা নিয়ে, অর্থাৎ প্রত্যাশা (expectation)। ¦ e ¦ @RU A 22
+213 ¦ en.syn ¦ The word 'off-spring' means ___. ¦ late spring ;; children ;; fountain ;; winter ¦ b ¦ offspring মানে সন্তান। ¦ e ¦ @RU A 22
+214 ¦ en.syn ¦ The synonym of 'epicure' is ___. ¦ gourmet ;; indulgence ;; healing ;; gluttony ¦ a ¦ epicure মানে ভোজনরসিক (gourmet)। ¦ h ¦ @RU A 22
+215 ¦ en.syn ¦ 'View' may have many meanings, but it does not mean ___. ¦ scene ;; opinion ;; consider ;; prejudice ¦ d ¦ view মানে দৃশ্য, মতামত বা বিবেচনা করা; prejudice (কুসংস্কার) নয়। ¦ m ¦ @RU A 22
+216 ¦ en.syn ¦ Which pair of words are synonymous? ¦ waste, trash ;; reduce, rubbish ;; recycle, destroy ;; conserve, consume ¦ a ¦ waste ও trash উভয়ের অর্থ আবর্জনা। ¦ e ¦ @RU A 22
+217 ¦ en.syn ¦ 'Sayings' are ___. ¦ proverbs ;; legends ;; fables ;; myths ¦ a ¦ sayings মানে প্রবাদ (proverbs)। ¦ e ¦ @RU A 22
+218 ¦ en.syn ¦ The synonym of 'nostalgia' is ___. ¦ wickedness ;; kindness ;; wistfulness ;; vexation ¦ c ¦ nostalgia মানে অতীতের জন্য আকুলতা (wistfulness)। ¦ h ¦ @RU A 22
+219 ¦ en.syn ¦ The word 'inordinate' means ___. ¦ progressive ;; dismissive ;; excessive ;; successive ¦ c ¦ inordinate মানে মাত্রাতিরিক্ত (excessive)। ¦ m ¦ @RU A 22
+220 ¦ en.syn ¦ Which of the following is a synonym for 'Skeptical'? ¦ Cynical ;; Gullible ;; Naive ;; Trusting ¦ a ¦ skeptical ও cynical উভয়ের অর্থ সন্দেহপ্রবণ। ¦ m ¦ @RU B 22
+221 ¦ en.syn ¦ Wordsworth said poets can turn "our wish, our power, our thought" into "a deed." What does the word 'deed' mean? ¦ contract ;; construction ;; action ;; command ¦ c ¦ এখানে deed মানে কাজ (action)। ¦ e ¦ @RU B 22
+222 ¦ en.syn ¦ He is good at negotiating new problems. The word 'negotiating' means ___. ¦ sealing victory on ;; dealing with ;; examining ;; discussing a way ¦ b ¦ negotiate a problem মানে সমস্যা সামলানো (deal with)। ¦ m ¦ @RU C 22
+223 ¦ en.syn ¦ The opposite meaning of the word 'dearth' is ___. ¦ lack ;; abundance ;; poverty ;; shortage ¦ b ¦ dearth মানে অভাব; বিপরীত abundance (প্রাচুর্য)। ¦ e ¦ @RU C 22
+224 ¦ en.syn ¦ The word 'culinary' is related to ___. ¦ printing ;; cooking ;; dress ;; musical instruments ¦ b ¦ culinary মানে রন্ধনসংক্রান্ত। ¦ e ¦ @CU B 22
+225 ¦ en.syn ¦ The word 'florid' indicates ___. ¦ flour ;; foliage ;; floor ;; flower ¦ d ¦ florid শব্দটি ফুল (flower) থেকে এসেছে, অর্থ ফুলেল/অলংকৃত। ¦ m ¦ @CU B 22
+226 ¦ en.syn ¦ The synonym of the word 'indigenous' is ___. ¦ foreign ;; extrinsic ;; extraneous ;; native ¦ d ¦ indigenous মানে দেশীয়, আদিবাসী (native)। ¦ e ¦ @CU B 22
+227 ¦ en.syn ¦ The word closest in meaning to 'napkin' is ___. ¦ towel ;; serviette ;; nappy ;; tablecloth ¦ b ¦ খাবার টেবিলের napkin কে serviette বলা হয়। ¦ m ¦ @CU B 22
+228 ¦ en.syn ¦ The word 'yearning' is synonymous with ___. ¦ longing ;; tactful ;; tardy ;; refrain ¦ a ¦ yearning মানে আকুল আকাঙ্ক্ষা (longing)। ¦ e ¦ @CU B 22
+229 ¦ en.syn ¦ What is the antonym of 'empathy'? ¦ Sympathy ;; Affinity ;; Apathy ;; Warmth ¦ c ¦ empathy মানে সহমর্মিতা; বিপরীত apathy (অনুভূতিহীনতা)। ¦ m ¦ @CU D 22
+230 ¦ en.syn ¦ Messi was in scintillating form from the start of the final. What does 'scintillating' mean? ¦ dusky ;; sparking ;; obscure ;; somber ¦ b ¦ scintillating মানে ঝলমলে, উজ্জ্বল (sparkling)। ¦ m ¦ @CU D 22
+231 ¦ en.syn ¦ He has gone to the United States of America for good. The words 'for good' imply ___. ¦ for wealth ;; forever ;; for good job ;; for good life ¦ b ¦ for good মানে চিরতরে। ¦ e ¦ @CU D 22
+232 ¦ en.syn ¦ The word 'EVOLUTION' is associated with ___. ¦ Politics ;; History ;; Biology ;; Literature ¦ c ¦ evolution (বিবর্তন) জীববিজ্ঞানের ধারণা। ¦ e ¦ @CU D 22
+233 ¦ en.syn ¦ 'Capital Punishment' means ___. ¦ life-time imprisonment ;; exile ;; misery ;; death penalty ¦ d ¦ capital punishment মানে মৃত্যুদণ্ড। ¦ e ¦ @CU D 22
+234 ¦ en.syn ¦ One of the most damaging plant parasites is the stem eelworm. The word 'damaging' is closest in meaning to ___. ¦ harmful ;; elegant ;; versatile ;; prevalent ¦ a ¦ damaging মানে ক্ষতিকর (harmful)। ¦ e ¦ @CU A 22
+235 ¦ en.syn ¦ In mathematics the term 'solid' describes a geometric figure with three dimensions. The word 'figure' is closest in meaning to ___. ¦ angle ;; shape ;; triangle ;; equation ¦ b ¦ এখানে figure মানে আকৃতি (shape)। ¦ e ¦ @CU A 22
+236 ¦ en.syn ¦ There were literally thousands of butterflies all around us. The closest meaning of 'literally' is ___. ¦ around ;; exactly ;; approximately ;; more than ¦ b ¦ literally মানে আক্ষরিক অর্থেই, অর্থাৎ ঠিক তাই (exactly)। ¦ m ¦ @CU C 22
+237 ¦ en.syn ¦ The new building was to be octagonal in shape. 'Octagonal' means ___. ¦ five sided ;; six sided ;; seven sided ;; eight sided ¦ d ¦ octa- মানে আট; octagonal মানে আটকোনা। ¦ e ¦ @CU C 22
+238 ¦ en.syn ¦ A multitude of people attended the fund-raising presentation. The closest meaning of 'multitude' is ___. ¦ small number ;; select group ;; huge crowd ;; a few ¦ c ¦ multitude মানে বিপুল জনতা (huge crowd)। ¦ e ¦ @CU C 22
+239 ¦ en.syn ¦ Teachers of young children should scrupulously avoid ridicule and sarcasm. The closest meaning of 'scrupulously' is ___. ¦ theoretically ;; naively ;; diligently ;; confidently ¦ c ¦ scrupulously মানে অত্যন্ত যত্ন ও সতর্কতার সাথে (diligently)। ¦ m ¦ @CU C 22
+240 ¦ en.syn ¦ Select the antonym of 'CHEERFUL'. ¦ winsome ;; exultant ;; morbid ;; joyous ¦ c ¦ cheerful মানে প্রফুল্ল; বিপরীত morbid (বিষণ্ণ, অসুস্থ মানসিকতার)। ¦ m ¦ @CU C 22
+241 ¦ en.syn ¦ IMMACULATE means ___. ¦ flawless ;; rootless ;; fruitless ;; homeless ¦ a ¦ immaculate মানে নিখুঁত, নিষ্কলঙ্ক (flawless)। ¦ m ¦ @CU C 22
+242 ¦ en.syn ¦ INDELIBLE means ___. ¦ permanent and unforgettable ;; untouchable and unknowable ;; unutterable and breathtaking ;; tasteless and unappetizing ¦ a ¦ indelible মানে অমোচনীয়, স্থায়ী। ¦ m ¦ @CU C 22
+243 ¦ en.syn ¦ 'Thoughtful' is synonymous with ___. ¦ pensive ;; depressed ;; confused ;; confident ¦ a ¦ pensive মানে চিন্তামগ্ন (thoughtful)। ¦ m ¦ @CU C 22
+244 ¦ en.syn ¦ What is the right synonym for 'Hallucinate'? ¦ Daydream ;; Sleep ;; Sleepwalk ;; Wonder ¦ a ¦ hallucinate মানে অলীক কিছু দেখা; প্রদত্ত বিকল্পে daydream সবচেয়ে কাছের। ¦ m ¦ @GST A 22
+245 ¦ en.syn ¦ The opposite word of 'Foremost' is ___. ¦ Hindmost ;; Disposed ;; Unimportant ;; Mature ¦ a ¦ foremost মানে সর্বাগ্রে; বিপরীত hindmost (সর্বপশ্চাতে)। ¦ m ¦ @JU B 21
+246 ¦ en.syn ¦ The synonym of the word 'Propel' is ___. ¦ Drive ;; Burst ;; Jettison ;; Acclimatize ¦ a ¦ propel মানে সামনে চালিত করা (drive)। ¦ m ¦ @JU B 21
+247 ¦ en.syn ¦ The synonym of the word 'Germinate' is ___. ¦ Decay ;; Produce ;; Breed ;; Sprout ¦ d ¦ germinate মানে অঙ্কুরিত হওয়া (sprout)। ¦ e ¦ @JU B 21
+248 ¦ en.syn ¦ The opposite word of 'Haunt' is ___. ¦ Permeate ;; Repel ;; Include ;; Attract ¦ b ¦ বইয়ের উত্তর repel; haunt মানে কোনো স্থানে বারবার যাওয়া, আর repel মানে দূরে সরিয়ে দেওয়া। ¦ h ¦ @JU B 21
+249 ¦ en.syn ¦ Which of these words is closest in meaning to the word 'Gracious'? ¦ pretty ;; clever ;; pleasant ;; present ¦ c ¦ gracious মানে সদয়, অমায়িক; pleasant এর সবচেয়ে কাছের। ¦ m ¦ @JU C 21
+250 ¦ en.syn ¦ No one understood why Kevin decided to revoke the agreement. What is an antonym of 'revoke'? ¦ cancel ;; withdraw ;; keep ;; revolt ¦ c ¦ revoke মানে বাতিল করা; বিপরীত keep (বহাল রাখা)। ¦ m ¦ @JU C 21
+251 ¦ en.syn ¦ Which of these words is closest in meaning to the word 'Upright'? ¦ honorable ;; horizontal ;; humble ;; supine ¦ a ¦ upright মানে সৎ, ন্যায়নিষ্ঠ (honorable)। ¦ m ¦ @JU C 21
+252 ¦ en.syn ¦ The word 'PRECIPITOUS' is similar to ___. ¦ very steep ;; calm ;; gradual ;; exact ¦ a ¦ precipitous মানে খাড়া (very steep)। ¦ m ¦ @JU E 21
+253 ¦ en.syn ¦ The word 'CONGREGATE' is similar to ___. ¦ hurry ;; disturb ;; worship ;; gather ¦ d ¦ congregate মানে সমবেত হওয়া (gather)। ¦ e ¦ @JU E 21
+254 ¦ en.syn ¦ The word 'QUIESCENT' is opposite to ___. ¦ weak ;; active ;; unconcerned ;; dormant ¦ b ¦ quiescent মানে নিষ্ক্রিয়; বিপরীত active। ¦ h ¦ @JU E 21
+255 ¦ en.syn ¦ The word 'FLAGRANT' is similar to ___. ¦ vicious ;; glaring ;; pleasant ;; vibrant ¦ b ¦ flagrant মানে প্রকাশ্য, নির্লজ্জ (glaring)। ¦ m ¦ @JU E 21
+256 ¦ en.syn ¦ The word 'GRUMBLE' is similar to ___. ¦ To complain ;; To fight ;; To scold ;; To sheer ¦ a ¦ grumble মানে অভিযোগ/গজগজ করা। ¦ e ¦ @JU E 21
+257 ¦ en.syn ¦ The word 'SUPERCILIOUS' is opposite of ___. ¦ meek ;; serious ;; unimportant ;; relevant ¦ a ¦ supercilious মানে উদ্ধত, দাম্ভিক; বিপরীত meek (নম্র)। ¦ h ¦ @JU E 21
+258 ¦ en.syn ¦ To articulate means to ___. ¦ speak clearly and distinctly ;; create works of art ;; transform one form of art into another ;; recite beautifully ¦ a ¦ articulate মানে স্পষ্ট করে বলা। ¦ e ¦ @RU A 21
+259 ¦ en.syn ¦ 'Bill of fare' means ___. ¦ a menu ;; expenditure ;; demand chart ;; restaurant bill ¦ a ¦ bill of fare মানে খাদ্যতালিকা (menu)। ¦ m ¦ @RU A 21
+260 ¦ en.syn ¦ Antonym of 'feeble' is ___. ¦ meek ;; gentle ;; strong ;; cruel ¦ c ¦ feeble মানে দুর্বল; বিপরীত strong। ¦ e ¦ @RU A 21
+261 ¦ en.syn ¦ 'Habitation' is synonymous with ___. ¦ building of habits ;; dwelling ;; evacuation ;; cultivation ¦ b ¦ habitation মানে বাসস্থান (dwelling)। ¦ m ¦ @RU A 21
+262 ¦ en.syn ¦ The word 'reluctant' is opposed to ___. ¦ ignorant ;; willing ;; incompetent ;; competent ¦ b ¦ reluctant মানে অনিচ্ছুক; বিপরীত willing। ¦ e ¦ @RU A 21
+263 ¦ en.syn ¦ Synonym for 'pacify' is ___. ¦ suppress ;; placate ;; purify ;; satisfy ¦ b ¦ pacify মানে শান্ত করা (placate)। ¦ m ¦ @RU A 21
+264 ¦ en.syn ¦ 'Bear' does not mean ___. ¦ to tolerate ;; to carry an offspring in the womb ;; a big hairy animal ;; a drink ¦ d ¦ bear মানে সহ্য করা, গর্ভধারণ করা, ভালুক; কিন্তু পানীয় নয় (সেটি beer)। ¦ e ¦ @RU A 21
+265 ¦ en.syn ¦ Thank you for your hospitality. The word 'hospitality' means ___. ¦ place of treatment ;; medical care ;; hospital facilities ;; friendly and generous behavior ¦ d ¦ hospitality মানে অতিথিপরায়ণতা। ¦ e ¦ @RU A 21
+266 ¦ en.syn ¦ 'Luncheon' means ___. ¦ an elaborate meal ;; a lunch party ;; a charity ;; a formal lunch ¦ d ¦ luncheon মানে আনুষ্ঠানিক মধ্যাহ্নভোজ। ¦ m ¦ @RU A 21
+267 ¦ en.syn ¦ The word 'audible' is associated with ___. ¦ eyes ;; nose ;; ears ;; hands ¦ c ¦ audible মানে শ্রবণযোগ্য, তাই কানের সাথে সম্পর্কিত। ¦ e ¦ @RU A 21
+268 ¦ en.syn ¦ Antonym for "quiet" is ___. ¦ silent ;; soft ;; delicate ;; noisy ¦ d ¦ quiet মানে নীরব; বিপরীত noisy। ¦ e ¦ @RU A 21
+269 ¦ en.syn ¦ 'Indigenous culture' refers to ___. ¦ native culture ;; foreign culture ;; rural culture ;; hybrid culture ¦ a ¦ indigenous মানে দেশীয়/আদিবাসী। ¦ e ¦ @RU A 21
+270 ¦ en.syn ¦ Choose the right synonym for the word 'impression'. ¦ election ;; effect ;; imprison ;; reaction ¦ b ¦ impression মানে প্রভাব বা ছাপ (effect)। ¦ m ¦ @RU A 21
+271 ¦ en.syn ¦ 'A travelogue' is a ___. ¦ travel guide ;; travel map ;; piece of writing about travel ;; kind of travel sickness ¦ c ¦ travelogue মানে ভ্রমণকাহিনি। ¦ e ¦ @RU A 21
+272 ¦ en.syn ¦ "Modern science, however, has devised a probable explanation." The word 'devised' means ___. ¦ form ;; divide ;; discard ;; break into pieces ¦ a ¦ devise মানে উদ্ভাবন/গঠন করা (form)। ¦ m ¦ @RU B 21
+273 ¦ en.syn ¦ Antonym of the word PLUNGE is ___. ¦ Dive ;; Duck ;; Rise ;; Has been auctioned ¦ c ¦ plunge মানে নিমজ্জিত হওয়া; বিপরীত rise। ¦ e ¦ @RU B 21
+274 ¦ en.syn ¦ The synonym of CURIOUS is ___. ¦ Inquisitive ;; Disinterested ;; Ordinary ;; Unconcerned ¦ a ¦ curious মানে কৌতূহলী (inquisitive)। ¦ e ¦ @RU B 21
+275 ¦ en.syn ¦ Antonym of the word PRECIOUS is ___. ¦ Costly ;; Rare ;; Simple ;; Cheap ¦ d ¦ precious মানে মূল্যবান; বিপরীত cheap। ¦ e ¦ @RU B 21
+276 ¦ en.syn ¦ The antonym of SLUGGISH is ___. ¦ Lethargic ;; Heavy ;; Alert ;; Stagnant ¦ c ¦ sluggish মানে মন্থর/অলস; বিপরীত alert (সজাগ)। ¦ m ¦ @RU B 21
+277 ¦ en.syn ¦ The word 'Brittle' is closest in meaning to ___. ¦ cruel ;; fragile ;; strong ;; strange ¦ b ¦ brittle মানে ভঙ্গুর (fragile)। ¦ e ¦ @CU B 21
+278 ¦ en.syn ¦ The antonym of 'tranquil' is ___. ¦ calm ;; serene ;; obsequious ;; agitated ¦ d ¦ tranquil মানে শান্ত; বিপরীত agitated (উত্তেজিত)। ¦ m ¦ @CU B 21
+279 ¦ en.syn ¦ The synonym of 'Enigmatic' is ___. ¦ Complicated ;; Illusive ;; Perfect ;; Puzzling ¦ d ¦ enigmatic মানে রহস্যময় (puzzling)। ¦ m ¦ @CU B 21
+280 ¦ en.syn ¦ Numbing terror filled their brains as they witnessed the explosions. 'Numbing' is closest in meaning to ___. ¦ torpid ;; tantalizing ;; sentient ;; paralyzing ¦ d ¦ numbing মানে অবশ করে দেওয়া (paralyzing)। ¦ h ¦ @CU B 21
+281 ¦ en.syn ¦ The antonym of 'Ruthless' is ___. ¦ merciful ;; loyal ;; alluring ;; meek ¦ a ¦ ruthless মানে নির্দয়; বিপরীত merciful। ¦ e ¦ @CU B 21
+282 ¦ en.syn ¦ The word 'Altruistic' is closest in meaning to ___. ¦ Benevolent ;; Selfish ;; Mirage ;; Austere ¦ a ¦ altruistic মানে পরার্থপর, যা benevolent (পরোপকারী) এর কাছাকাছি। ¦ m ¦ @CU B 21
+283 ¦ en.syn ¦ The word closest to the meaning of CONSEQUENCE is ___. ¦ indifference ;; affect ;; impact ;; outcome ¦ d ¦ consequence মানে পরিণাম (outcome)। ¦ m ¦ @CU B 21
+284 ¦ en.syn ¦ Quite a few countries are reluctant to extradite criminals to Bangladesh. Here 'extradite' means ___. ¦ to send back ;; to punish ;; to detain ;; to welcome ¦ a ¦ extradite মানে অপরাধীকে তার দেশে ফেরত পাঠানো। ¦ m ¦ @CU D 21
+285 ¦ en.syn ¦ The opposite meaning of 'volatile' is ___. ¦ restless ;; probable ;; unstable ;; stable ¦ d ¦ volatile মানে অস্থির; বিপরীত stable (স্থির)। ¦ e ¦ @CU D 21
+286 ¦ en.syn ¦ The word that best expresses the meaning of 'Barbarian' is ___. ¦ arrogant ;; uncivilized ;; impolite ;; unkind ¦ b ¦ barbarian মানে অসভ্য (uncivilized)। ¦ e ¦ @CU D 21
+287 ¦ en.syn ¦ The word which is closest to the opposite in meaning of 'FICTITIOUS' is ___. ¦ imaginative ;; real ;; foreign ;; authentic ¦ b ¦ fictitious মানে কাল্পনিক; বিপরীত real (বাস্তব)। ¦ m ¦ @CU D 21
+288 ¦ en.syn ¦ The children were frolicking in the park. The word 'frolicking' means ___. ¦ gloating ;; sulking ;; endangering ;; running playfully ¦ d ¦ frolic মানে আনন্দে ছোটাছুটি করে খেলা। ¦ m ¦ @CU C 21
+289 ¦ en.syn ¦ He made one or two furtive phone calls. The word 'furtive' means ___. ¦ open ;; secretive ;; mysterious ;; enigmatic ¦ b ¦ furtive মানে গোপন, চুপিসারে (secretive)। ¦ m ¦ @CU C 21
+290 ¦ en.syn ¦ Most students abhor lengthy exams at the end of the year. Find the synonym of 'abhor'. ¦ regret ;; nullify ;; negate ;; detest ¦ d ¦ abhor মানে ঘৃণা করা (detest)। ¦ m ¦ @CU C 21
+291 ¦ en.syn ¦ Scott seized the opportunity to present his proposal to the director. The closest meaning of 'seized' is ___. ¦ realized ;; grasped ;; rendered ;; delivered ¦ b ¦ seize the opportunity মানে সুযোগ লুফে নেওয়া (grasp)। ¦ e ¦ @CU C 21
+292 ¦ en.syn ¦ It is imperative that they arrive on time for the lecture. The word 'imperative' means ___. ¦ necessary ;; suggested ;; hoped ;; intended ¦ a ¦ imperative মানে অত্যাবশ্যক (necessary)। ¦ e ¦ @CU C 21
+293 ¦ en.syn ¦ We need to streamline the archiving process, for too many files are getting lost. 'Streamline' means ___. ¦ to complicate the process ;; to simplify the process ;; to twist the process ;; to strengthen the process ¦ b ¦ streamline মানে প্রক্রিয়া সহজ ও কার্যকর করা। ¦ m ¦ @CU C 21
+294 ¦ en.syn ¦ All members of the association adhere to a strict code of practice. 'Adhere' means ___. ¦ disobey ;; follow ;; neglect ;; ignore ¦ b ¦ adhere to মানে মেনে চলা (follow)। ¦ e ¦ @CU C 21
+295 ¦ en.syn ¦ A word similar to 'ecstasy' is ___. ¦ plight ;; delight ;; increment ;; bliss ¦ d ¦ ecstasy মানে পরমানন্দ (bliss)। ¦ m ¦ @GST A 21
+296 ¦ en.syn ¦ 'Verbal bullying' refers to ___. ¦ spitting ;; tripping ;; teasing ;; spreading rumours ¦ c ¦ verbal bullying মানে কথার মাধ্যমে হয়রানি, যেমন teasing (উত্ত্যক্ত করা)। spitting/tripping শারীরিক, rumours ছড়ানো সামাজিক বুলিং। ¦ m ¦ @GST A 21
+297 ¦ en.syn ¦ The meaning of 'prodigious' is ___. ¦ great in leadership ;; a person in great pain ;; exceptionally active ;; remarkably great in mental or physical ability ¦ d ¦ prodigious মানে অসাধারণ, বিস্ময়কর রকম বড়/দক্ষ। ¦ h ¦ @GST A 21
+298 ¦ en.syn ¦ Select the word that most nearly means the word "Proffer". ¦ Predict ;; Tender ;; Wastrel ;; Mendicant ¦ b ¦ proffer মানে প্রস্তাব/পেশ করা; tender (verb) অর্থও তাই। ¦ h ¦ @JU B 20
+299 ¦ en.syn ¦ Most nearly opposite word of "Banal" is ___. ¦ Sincere ;; Wealthy ;; Trustworthy ;; Extraordinary ¦ d ¦ banal মানে গতানুগতিক, মামুলি; বিপরীত extraordinary। ¦ m ¦ @JU B 20
+300 ¦ en.idiom ¦ "Dead ringer" refers to ___. ¦ A duplicate ;; The hottest day ;; Outstanding ;; Don't rely on it ¦ a ¦ dead ringer মানে হুবহু একরকম দেখতে কেউ (duplicate)। ¦ h ¦ @JU B 20
+301 ¦ en.syn ¦ Most nearly opposite word of 'Brawny' is ___. ¦ Swift ;; Weak ;; Strong ;; Pale ¦ b ¦ brawny মানে পেশিবহুল, শক্তিশালী; বিপরীত weak। ¦ m ¦ @JU B 20
+302 ¦ en.syn ¦ Select the word that most nearly means the word 'Bespoke'. ¦ Gentle ;; Tailored ;; Handsome ;; Quiet ¦ b ¦ bespoke মানে ফরমায়েশ অনুযায়ী তৈরি (tailored)। ¦ h ¦ @JU B 20
+303 ¦ en.syn ¦ The synonym of the word 'elaborate' (verb) is ___. ¦ explain ;; example ;; excuse ;; expression ¦ a ¦ elaborate (verb) মানে বিস্তারিত ব্যাখ্যা করা (explain)। ¦ m ¦ @JU C 20
+304 ¦ en.syn ¦ The antonym of the word 'delicate' is ___. ¦ subtle ;; fragile ;; weak ;; strong ¦ d ¦ delicate মানে কোমল/ভঙ্গুর; বিপরীত strong। ¦ e ¦ @JU C 20
+305 ¦ en.syn ¦ The meaning of 'considerate' is ___. ¦ irresponsible ;; thoughtful ;; careless ;; reckless ¦ b ¦ considerate মানে বিবেচক, অন্যের প্রতি চিন্তাশীল (thoughtful)। ¦ e ¦ @JU C 20
+306 ¦ en.syn ¦ The antonym of the word 'sufficient' is ___. ¦ inadequate ;; unlimited ;; adequate ;; endless ¦ a ¦ sufficient মানে যথেষ্ট; বিপরীত inadequate। ¦ e ¦ @JU C 20
+307 ¦ en.syn ¦ The antonym of the word 'PERTURBATION' is ___. ¦ Impotence ;; Obstruction ;; Equanimity ;; Chivalry ¦ c ¦ perturbation মানে অস্থিরতা/উদ্বেগ; বিপরীত equanimity (মানসিক স্থিরতা)। ¦ h ¦ @JU E 20
+308 ¦ en.syn ¦ The antonym of the word 'DERISION' is ___. ¦ Urgency ;; Admonishment ;; Diversity ;; Acclaim ¦ d ¦ derision মানে উপহাস; বিপরীত acclaim (প্রশংসা)। ¦ h ¦ @JU E 20
+309 ¦ en.syn ¦ The synonym of the word 'CORPULENT' is ___. ¦ Lean ;; Gaunt ;; Emaciated ;; Obese ¦ d ¦ corpulent মানে স্থূলকায় (obese)। ¦ m ¦ @JU E 20
+310 ¦ en.syn ¦ The synonym of TEPID is ___. ¦ Hot ;; Boiling ;; Warm ;; Cold ¦ c ¦ tepid মানে ঈষদুষ্ণ (lukewarm)। ¦ m ¦ @JU E 20
+311 ¦ en.syn ¦ The synonym of ABORTIVE is ___. ¦ Fruitful ;; Familiar ;; Unsuccessful ;; Consuming ¦ c ¦ abortive মানে ব্যর্থ (unsuccessful)। ¦ m ¦ @JU E 20
+312 ¦ en.syn ¦ The synonym of OMINOUS is ___. ¦ Infamous ;; Antiquated ;; Cryptic ;; Threatening ¦ d ¦ ominous মানে অশুভ, ভীতিপ্রদ (threatening)। ¦ m ¦ @JU E 20
+313 ¦ en.syn ¦ Select the antonym of 'IMPEDE'. ¦ Assist ;; Entreat ;; Dislodge ;; Ascribe ¦ a ¦ impede মানে বাধা দেওয়া; বিপরীত assist (সাহায্য করা)। ¦ m ¦ @JU E 20
+314 ¦ en.syn ¦ She showed a blatant disregard for the rules. What does 'blatant' mean? ¦ obvious ;; hidden ;; last-minute ;; rebellious ¦ a ¦ blatant মানে প্রকাশ্য, নির্লজ্জভাবে স্পষ্ট (obvious)। ¦ m ¦ @JU F 20
+315 ¦ en.syn ¦ The attorney wanted to expedite the process because her client was becoming impatient. What does 'expedite' mean? ¦ accelerate ;; evaluate ;; reverse ;; justify ¦ a ¦ expedite মানে ত্বরান্বিত করা (accelerate)। ¦ m ¦ @JU F 20
+316 ¦ en.syn ¦ Which of the following is a synonym for 'Reticent'? ¦ Secretive ;; Confident ;; Unrestrained ;; Communicative ¦ a ¦ reticent মানে স্বল্পভাষী, মনের কথা প্রকাশ করে না (secretive)। ¦ m ¦ @RU A 20
+317 ¦ en.syn ¦ A 'hyperbole' is a/an ___. ¦ authentic statement of something ;; overstatement of something ;; understatement of something ;; hesitant statement of something ¦ b ¦ hyperbole মানে অতিরঞ্জন (overstatement)। ¦ m ¦ @RU A 20
+318 ¦ en.syn ¦ Nazrul songs contain revolutionary fervour. The meaning of 'fervour' is ___. ¦ fever ;; favour ;; zeal ;; shock ¦ c ¦ fervour মানে উদ্দীপনা (zeal)। ¦ m ¦ @RU A 20
+319 ¦ en.syn ¦ I like this cosy corner of my room. The meaning of 'cosy' is ___. ¦ costly ;; comfortable ;; noisy ;; cold ¦ b ¦ cosy মানে আরামদায়ক (comfortable)। ¦ e ¦ @RU A 20
+320 ¦ en.syn ¦ 'Versatile' means ___. ¦ Inept ;; Multitalented ;; Mobile ;; Varsity teacher ¦ b ¦ versatile মানে বহুমুখী প্রতিভাসম্পন্ন। ¦ e ¦ @RU A 20
+321 ¦ en.syn ¦ Being prodigal means ___. ¦ Being wasteful ;; Being intelligent ;; Being poor ;; Being careful ¦ a ¦ prodigal মানে অপচয়ী (wasteful)। ¦ m ¦ @RU A 20
+322 ¦ en.syn ¦ Synonym of 'fissure' is ___. ¦ fishy ;; assess ;; split ;; fixture ¦ c ¦ fissure মানে ফাটল (split)। ¦ m ¦ @RU A 20
+323 ¦ en.syn ¦ Antonym of 'reduce' is ___. ¦ moderate ;; lessen ;; deduce ;; increase ¦ d ¦ reduce মানে কমানো; বিপরীত increase। ¦ e ¦ @RU A 20
+324 ¦ en.syn ¦ It hardly rains here. Here 'hardly' can be replaced by ___. ¦ heavily ;; often ;; frequently ;; scarcely ¦ d ¦ hardly ও scarcely উভয়ের অর্থ কদাচিৎ। ¦ e ¦ @RU B 20
+325 ¦ en.syn ¦ The antonym of 'Panic' is ___. ¦ Sit ;; Laugh ;; Dance ;; Relax ¦ d ¦ panic মানে আতঙ্কিত হওয়া; বিপরীত relax (শান্ত থাকা)। ¦ e ¦ @RU B 20
+326 ¦ en.syn ¦ 'Candid' is similar to ___. ¦ Frank ;; Capable ;; Counterfeit ;; Authentic ¦ a ¦ candid মানে অকপট (frank)। ¦ e ¦ @RU B 20
+327 ¦ en.syn ¦ What is the synonym of 'Assemble'? ¦ Scatter ;; Spread ;; Hoard ;; Distribute ¦ c ¦ assemble মানে একত্র করা; hoard (জমা করা) ছাড়া বাকি বিকল্পগুলো ছড়ানো অর্থের। ¦ m ¦ @RU B 20
+328 ¦ en.syn ¦ The best definition of the word 'accentuate' is ___. ¦ to make more noticeable ;; to express approval ;; to suggest doubt ;; to elevate in height ¦ a ¦ accentuate মানে আরও স্পষ্ট/লক্ষণীয় করা। ¦ m ¦ @CU D 20
+329 ¦ en.syn ¦ The word that is most nearly opposite in meaning to the word 'avert' is ___. ¦ abide ;; preclude ;; divert ;; allow ¦ d ¦ avert মানে প্রতিরোধ/এড়ানো; বিপরীত allow (ঘটতে দেওয়া)। ¦ h ¦ @CU D 20
+330 ¦ en.syn ¦ The synonym of 'tyranny' is ___. ¦ democracy ;; magnanimity ;; dictatorship ;; generosity ¦ c ¦ tyranny মানে স্বৈরশাসন (dictatorship)। ¦ e ¦ @CU D 20
+331 ¦ en.syn ¦ The synonym of 'equivocal' is ___. ¦ equitable ;; equal ;; ambivalent ;; simple ¦ c ¦ equivocal মানে দ্ব্যর্থবোধক (ambivalent)। ¦ m ¦ @CU D 20
+332 ¦ en.syn ¦ The word that is most nearly opposite in meaning to the word 'conspicuous' is ___. ¦ obvious ;; obscure ;; blatant ;; definite ¦ b ¦ conspicuous মানে স্পষ্ট; বিপরীত obscure (অস্পষ্ট)। ¦ m ¦ @CU D 20
+333 ¦ en.syn ¦ The best definition of the word 'covert' is ___. ¦ not openly shown ;; protected ;; shifted ;; jealous ¦ a ¦ covert মানে গোপন, প্রকাশ্য নয়। ¦ m ¦ @CU D 20
+334 ¦ en.syn ¦ "Drastic measures should be taken to check ecocide." Here, 'ecocide' denotes ___. ¦ destruction of the environment ;; killing of echo ;; killing of pests ;; killing of parasites ¦ a ¦ eco (পরিবেশ) + -cide (ধ্বংস) = পরিবেশ ধ্বংস। ¦ m ¦ @CU D 20
+335 ¦ en.syn ¦ The synonym of 'witty' is ___. ¦ dull ;; boring ;; tedious ;; clever ¦ d ¦ witty মানে বুদ্ধিদীপ্ত, রসিক (clever)। ¦ e ¦ @CU D 20
+336 ¦ en.syn ¦ The word that is most nearly opposite in meaning to the word 'chide' is ___. ¦ notice ;; admonish ;; laud ;; scold ¦ c ¦ chide মানে তিরস্কার করা; বিপরীত laud (প্রশংসা করা)। ¦ m ¦ @CU D 20
+337 ¦ en.syn ¦ The antonym of 'nocturnal' is ___. ¦ puny ;; spacious ;; diurnal ;; notorious ¦ c ¦ nocturnal মানে নিশাচর; বিপরীত diurnal (দিবাচর)। ¦ m ¦ @CU D 20
+338 ¦ en.syn ¦ The word similar in meaning to 'fatal' is ___. ¦ beneficial ;; helpful ;; harmful ;; superficial ¦ c ¦ fatal মানে মারাত্মক; প্রদত্ত বিকল্পে harmful সবচেয়ে কাছের। ¦ e ¦ @CU D 20
+339 ¦ en.syn ¦ The word similar in meaning to 'dexterity' is ___. ¦ stupidity ;; obesity ;; austerity ;; ingenuity ¦ d ¦ dexterity মানে দক্ষতা, নৈপুণ্য; ingenuity (উদ্ভাবনী দক্ষতা) সবচেয়ে কাছের। ¦ h ¦ @CU D 20
+340 ¦ en.syn ¦ The best definition of the word 'commotion' is ___. ¦ a state of authority ;; a state of honoring or praising ;; a state of unconsciousness ;; a state of disturbance ¦ d ¦ commotion মানে হট্টগোল, বিশৃঙ্খলা। ¦ e ¦ @CU D 20
+341 ¦ en.syn ¦ 'En route' means ___. ¦ on the way ;; late ;; punctual ;; journey ¦ a ¦ en route (ফরাসি) মানে পথিমধ্যে। ¦ e ¦ @CU D 20
+342 ¦ en.syn ¦ The antonym of 'deleterious' is ___. ¦ beneficial ;; harmful ;; detrimental ;; obnoxious ¦ a ¦ deleterious মানে ক্ষতিকর; বিপরীত beneficial। ¦ m ¦ @CU D 20
+343 ¦ en.syn ¦ The synonym of the word 'ominous' is ___. ¦ favourite ;; promising ;; inauspicious ;; encouraging ¦ c ¦ ominous মানে অশুভ (inauspicious)। ¦ m ¦ @CU D 20
+344 ¦ en.syn ¦ The synonym of 'sluggish' is ___. ¦ dull ;; animated ;; slow ;; boring ¦ c ¦ sluggish মানে মন্থর (slow)। ¦ e ¦ @CU A 20
+345 ¦ en.syn ¦ The frown on the man's face showed that he was displeased. Here, 'frown' can be replaced by ___. ¦ look of fear ;; look of delight ;; look of anger ;; look of surprise ¦ c ¦ frown মানে ভ্রুকুটি, রাগ বা অসন্তোষের চাহনি। ¦ e ¦ @CU A 20
+346 ¦ en.syn ¦ The synonym of 'emancipate' is ___. ¦ neglect ;; bondage ;; to set free from restraint or bondage ;; to bondage ¦ c ¦ emancipate মানে বন্ধন থেকে মুক্ত করা। ¦ e ¦ @CU A 20
+347 ¦ en.syn ¦ The synonym of 'pamphlet' is ___. ¦ opening ;; censor ;; pester ;; brochure ¦ d ¦ pamphlet মানে পুস্তিকা (brochure)। ¦ e ¦ @CU A 20
+348 ¦ en.syn ¦ The antonym of 'obnoxious' is ___. ¦ very dangerous ;; very unpleasant ;; very obedient ;; very pleasant ¦ d ¦ obnoxious মানে অত্যন্ত অপ্রীতিকর; বিপরীত very pleasant। ¦ m ¦ @CU A 20
+349 ¦ en.syn ¦ The synonym of 'homogenous' is ___. ¦ heterogeneous ;; dissimilar ;; unlike ;; similar ¦ d ¦ homogenous মানে সমজাতীয় (similar)। ¦ e ¦ @CU A 20
+350 ¦ en.syn ¦ The synonym of 'plasticity' is ___. ¦ rigidity ;; flexibility ;; agility ;; sternness ¦ b ¦ plasticity মানে নমনীয়তা (flexibility)। ¦ m ¦ @CU C 20
+351 ¦ en.syn ¦ The meaning of 'diehard' is ___. ¦ a dead soul ;; a weak supporter ;; a lunatic ;; a strong supporter ¦ d ¦ diehard মানে কট্টর, একনিষ্ঠ সমর্থক। ¦ m ¦ @CU C 20
+352 ¦ en.syn ¦ The geyser, one of the most unusual phenomena in nature, is beautiful to behold. The closest meaning of 'behold' is ___. ¦ view ;; relate ;; sketch ;; withhold ¦ a ¦ behold মানে দেখা (view)। ¦ e ¦ @CU C 20
+353 ¦ en.syn ¦ When hummingbirds fly, their wing-beats are so rapid that the wings seem blurred. The closest meaning of 'blurred' is ___. ¦ tiny ;; fragile ;; indistinct ;; inexhaustible ¦ c ¦ blurred মানে ঝাপসা (indistinct)। ¦ m ¦ @CU C 20
+354 ¦ en.syn ¦ Regional planning deals with proposals concerning outlying communities. The closest meaning of 'outlying' is ___. ¦ outlandish ;; exclusive ;; exempted ;; remote ¦ d ¦ outlying মানে দূরবর্তী, প্রত্যন্ত (remote)। ¦ m ¦ @CU C 20
+355 ¦ en.syn ¦ Laurels are valued for their aromatic oils and spices, edible fruits and timber. The closest meaning of 'timber' is ___. ¦ blossoms ;; leaves ;; wood ;; sap ¦ c ¦ timber মানে কাঠ (wood)। ¦ e ¦ @CU C 20
+356 ¦ en.syn ¦ The widespread use of x-rays for diagnostic purposes poses the risk of overexposure to radiation. The closest meaning of 'widespread' is ___. ¦ general ;; medical ;; spacious ;; experimental ¦ a ¦ widespread মানে ব্যাপক, সাধারণভাবে প্রচলিত (general)। ¦ m ¦ @CU C 20
+357 ¦ en.syn ¦ Hemp, a harsh, stiff fiber, comes from a plant. The closest meaning of 'stiff' is ___. ¦ sticky ;; rigid ;; dense ;; woven ¦ b ¦ stiff মানে শক্ত, অনমনীয় (rigid)। ¦ e ¦ @CU C 20
+358 ¦ en.syn ¦ The iguana is a slow, timid creature that can be caught without difficulty by hunters. The closest meaning of 'timid' is ___. ¦ stubborn ;; tropical ;; fearful ;; curious ¦ c ¦ timid মানে ভীরু (fearful)। ¦ e ¦ @CU C 20
+359 ¦ en.syn ¦ 'Hospitable' means ___. ¦ hostile ;; friendly ;; hospitalized ;; haughty ¦ b ¦ hospitable মানে অতিথিপরায়ণ, বন্ধুসুলভ। ¦ e ¦ @GST B 20
+360 ¦ en.syn ¦ What is the synonym for 'resentment'? ¦ Anger ;; Fear ;; Indignation ;; Panic ¦ c ¦ resentment ও indignation উভয়ের অর্থ অন্যায়ের প্রতি ক্ষোভ। ¦ h ¦ @GST B 20
+361 ¦ en.syn ¦ The word 'Counterfeit' refers to ___. ¦ Replicate ;; Blueprint ;; Genuine ;; Opposite direction ¦ a ¦ counterfeit মানে জাল নকল, অর্থাৎ নকল তৈরি (replicate)। ¦ m ¦ @JU B 19
+362 ¦ en.syn ¦ Which of the following is the synonym of 'Remonstrate'? ¦ Censure ;; Cautious ;; Consent ;; Residue ¦ a ¦ remonstrate মানে প্রতিবাদ/আপত্তি জানানো; censure (তিরস্কার) এর কাছাকাছি। ¦ h ¦ @JU B 19
+363 ¦ en.syn ¦ The synonym of the word 'victor' is ___. ¦ vanquisher ;; defeated ;; nonentity ;; indication ¦ a ¦ victor মানে বিজয়ী (vanquisher)। ¦ m ¦ @JU D 19
+364 ¦ en.syn ¦ The synonym of the word 'shuttle' is ___. ¦ ferry ;; diversion ;; valiant ;; province ¦ a ¦ shuttle মানে দুই স্থানে আসা-যাওয়া করা যান, ferry এর মতো। ¦ m ¦ @JU D 19
+365 ¦ en.syn ¦ The young executives are fond of fast food and snazzy dresses. The word 'snazzy' means ___. ¦ colorful ;; ordinary ;; tight fit ;; stylish ¦ d ¦ snazzy মানে কেতাদুরস্ত (stylish)। ¦ m ¦ @JU E 19
+366 ¦ en.syn ¦ The meaning of 'maiden' in 'maiden speech' is ___. ¦ meaningful ;; last ;; meaningless ;; first ¦ d ¦ maiden speech মানে প্রথম ভাষণ। ¦ e ¦ @JU E 19
+367 ¦ en.syn ¦ The Bengali meaning of the word 'debris' is ___. ¦ উপত্যকা ;; ধ্বংসাবশেষ ;; জীবনহানি ;; অনুভূতিহীন ¦ b ¦ debris মানে ধ্বংসাবশেষ। ¦ e ¦ @JU H 19
+368 ¦ en.syn ¦ The antonym of the word 'wane' is ___. ¦ vanish ;; virtue ;; wax ;; smooth ¦ c ¦ wane মানে ক্ষয় হওয়া; বিপরীত wax (বৃদ্ধি পাওয়া), যেমন চাঁদের হ্রাস-বৃদ্ধি। ¦ m ¦ @JU H 19
+369 ¦ en.syn ¦ The synonym of the word 'staunch' is ___. ¦ frosty ;; loyal ;; hasty ;; gradual ¦ b ¦ staunch মানে অটল, বিশ্বস্ত (loyal)। ¦ m ¦ @JU H 19
+370 ¦ en.syn ¦ He is an innovative teacher. Here 'innovative' means ___. ¦ traditional ;; old ;; dull ;; creative ¦ d ¦ innovative মানে উদ্ভাবনী (creative)। ¦ e ¦ @RU A 19
+371 ¦ en.syn ¦ The antonym of 'supernatural' is ___. ¦ genuine ;; fake ;; false ;; ordinary ¦ d ¦ supernatural মানে অতিপ্রাকৃত; প্রদত্ত বিকল্পে বিপরীত ordinary (সাধারণ)। ¦ m ¦ @RU A 19
+372 ¦ en.syn ¦ The adjective 'savoury' is connected with ___. ¦ colour ;; dress ;; money ;; food ¦ d ¦ savoury মানে সুস্বাদু/নোনতা খাবার সংক্রান্ত। ¦ e ¦ @RU A 19
+373 ¦ en.syn ¦ Find out the antonym of 'Garrulous'. ¦ Pleasant fragrance ;; Loud noise ;; A person who speaks less ;; Stable condition ¦ c ¦ garrulous মানে বাচাল; বিপরীত কম কথা বলে এমন ব্যক্তি। ¦ m ¦ @RU B 19
+374 ¦ en.syn ¦ The synonym of the word 'Suffer' is ___. ¦ Sickness ;; Displeased ;; Undergo ;; Disappointed ¦ c ¦ suffer মানে ভোগ করা (undergo)। ¦ e ¦ @RU B 19
+375 ¦ en.idiom ¦ His patience is running out. Here 'running out' means ___. ¦ ignore ;; falling down ;; fall into ;; becoming exhausted ¦ d ¦ run out মানে ফুরিয়ে যাওয়া। ¦ e ¦ @RU B 19
+376 ¦ en.syn ¦ Rats are nocturnal animals and tend to sleep during the day. Here 'tend to' means ___. ¦ are certain ;; are prone ;; are afraid ;; are induced ¦ b ¦ tend to মানে প্রবণতা থাকা (be prone to)। ¦ m ¦ @CU B 19
+377 ¦ en.syn ¦ The synonym of 'arduous' is ___. ¦ easy ;; laborious ;; simple ;; straight ¦ b ¦ arduous মানে কষ্টসাধ্য (laborious)। ¦ m ¦ @CU B 19
+378 ¦ en.syn ¦ Most people are unfailingly obsequious to persons in authority. Here 'obsequious' means ___. ¦ servile ;; differential ;; disgruntled ;; obedient ¦ a ¦ obsequious মানে তোষামুদে, দাসসুলভ (servile)। ¦ h ¦ @CU B 19
+379 ¦ en.syn ¦ Synonym of "stumbling block" is ___. ¦ argument ;; hurdle ;; advantage ;; frustration ¦ b ¦ stumbling block মানে বাধা (hurdle)। ¦ e ¦ @CU B 19
+380 ¦ en.syn ¦ "Shirley's place is always tidy" means ___. ¦ Shirley's place is always busy. ;; Shirley is not always on time. ;; Shirley's place is never messy. ;; Shirley is always unprepared. ¦ c ¦ tidy মানে পরিপাটি, অর্থাৎ কখনো অগোছালো নয়। ¦ e ¦ @CU B 19
+381 ¦ en.syn ¦ Biologists have ascertained that specialized cells convert chemical energy into mechanical energy. 'Ascertained' means ___. ¦ pretended ;; argued ;; determined ;; hypothesized ¦ c ¦ ascertain মানে নিশ্চিতভাবে নির্ধারণ করা (determine)। ¦ m ¦ @CU B 19
+382 ¦ en.syn ¦ Ice skates manufactured entirely of iron were first sold in the 1800s. 'Entirely' means ___. ¦ routinely ;; mainly ;; successfully ;; solely ¦ d ¦ entirely মানে সম্পূর্ণভাবে, কেবল তা দিয়েই (solely)। ¦ m ¦ @CU B 19
+383 ¦ en.syn ¦ The synonym of feasible is ___. ¦ constant ;; possible ;; impractical ;; theoretical ¦ b ¦ feasible মানে সম্ভবপর, সাধ্য (possible)। ¦ e ¦ @CU D 19
+384 ¦ en.syn ¦ Mark Antony's eulogy of Caesar at his funeral is memorably recorded in a play by Shakespeare. 'Eulogy' means ___. ¦ prayer ;; biography ;; criticism ;; praise ¦ d ¦ eulogy মানে প্রশস্তি, গুণকীর্তন (praise)। ¦ m ¦ @CU D 19
+385 ¦ en.syn ¦ What does the word 'strive' mean in "Strive for excellence"? ¦ co-operate with others ;; be patient ;; make efforts ;; pay well ¦ c ¦ strive মানে প্রচেষ্টা চালানো। ¦ e ¦ @CU D 19
+386 ¦ en.syn ¦ The antonym of 'spendthrift' is ___. ¦ extravagant ;; lavish ;; opulent ;; frugal ¦ d ¦ spendthrift মানে অমিতব্যয়ী; বিপরীত frugal (মিতব্যয়ী)। ¦ m ¦ @CU B 19
+387 ¦ en.syn ¦ The word 'contents' is associated with ___. ¦ a shirt ;; a book ;; a cinema ;; a computer ¦ b ¦ contents (সূচিপত্র) বইয়ের সাথে সম্পর্কিত। ¦ e ¦ @CU D 19
+388 ¦ en.syn ¦ The antonym of 'industrious' is ___. ¦ stupid ;; harsh ;; indolent ;; undecided ¦ c ¦ industrious মানে পরিশ্রমী; বিপরীত indolent (অলস)। ¦ m ¦ @CU A 19
+389 ¦ en.syn ¦ "Modern printing equipment quickly turns out duplicate copies of textual and pictorial matter." The word that best fits 'duplicate' is ___. ¦ identical ;; excessive ;; illustrated ;; legible ¦ a ¦ duplicate মানে হুবহু একরকম (identical)। ¦ m ¦ @CU A 19
+390 ¦ en.syn ¦ "Of the thousands of known volcanoes in the world, the overwhelming majority are dormant." The word that best fits 'dormant' is ___. ¦ Unpredictable ;; minor ;; inactive ;; uncharted ¦ c ¦ dormant মানে সুপ্ত, নিষ্ক্রিয় (inactive)। ¦ e ¦ @CU A 19
+391 ¦ en.syn ¦ The antonym of the word 'frugal' is ___. ¦ economical ;; spendthrift ;; meticulous ;; economic ¦ b ¦ frugal মানে মিতব্যয়ী; বিপরীত spendthrift (অমিতব্যয়ী)। ¦ m ¦ @CU A 19
+392 ¦ en.syn ¦ The Great Pyramid of Giza is an incredible engineering feat. 'Feat' means ___. ¦ festivity ;; structure ;; appendage ;; accomplishment ¦ d ¦ feat মানে কীর্তি, বিশেষ অর্জন (accomplishment)। ¦ m ¦ @CU D 16
+393 ¦ en.syn ¦ 'Bootleg' means ___. ¦ to import ;; to export ;; to distribute ;; to smuggle ¦ d ¦ bootleg মানে অবৈধভাবে তৈরি বা পাচার করা (smuggle)। ¦ h ¦ @CU C 19
+394 ¦ en.syn ¦ 'Handy' is the synonym of ___. ¦ useless ;; useful ;; comfortable ;; generous ¦ b ¦ handy মানে কাজের, সুবিধাজনক (useful)। ¦ e ¦ @CU C 19
+395 ¦ en.syn ¦ The jury returned a not-guilty verdict, defying the judge's orders for a conviction. 'Defying' means ___. ¦ altering ;; disregarding ;; defecting ;; defending ¦ b ¦ defy মানে অমান্য/উপেক্ষা করা (disregard)। ¦ m ¦ @CU C 19
+396 ¦ en.syn ¦ The synonym of 'Abstain' is ___. ¦ Certain ;; Obtain ;; Refrain ;; Maintain ¦ c ¦ abstain ও refrain উভয়ের অর্থ বিরত থাকা। ¦ e ¦ @JU B 18
+397 ¦ en.syn ¦ Which one is the correct antonym of 'Abduct'? ¦ Restore ;; Rational ;; Virtual ;; Refuse ¦ a ¦ abduct মানে অপহরণ করা; বিপরীত restore (ফিরিয়ে দেওয়া)। ¦ m ¦ @JU B 18
+398 ¦ en.syn ¦ The synonym of 'Invasive' is ___. ¦ Aggressive ;; Confined ;; Integrated ;; Internal ¦ a ¦ invasive মানে আগ্রাসী (aggressive)। ¦ m ¦ @JU D 18
+399 ¦ en.syn ¦ The synonym of "HABITUAL" is ___. ¦ Inveterate ;; Tirade ;; Diatribe ;; Odious ¦ a ¦ habitual ও inveterate উভয়ের অর্থ অভ্যাসগত, বদ্ধমূল। ¦ h ¦ @JU H 18
+400 ¦ en.syn ¦ The antonym of the word "ANOMALY" is ___. ¦ Advance ;; Norm ;; Genuine ;; Abnormality ¦ b ¦ anomaly মানে অস্বাভাবিকতা; বিপরীত norm (স্বাভাবিক নিয়ম)। ¦ m ¦ @JU H 18
+401 ¦ en.syn ¦ Choose the word that is most nearly opposite in meaning to DEBONAIR. ¦ Awkward ;; Windy ;; Balmy ;; Strong ¦ a ¦ debonair মানে সপ্রতিভ, রুচিশীল; বিপরীত awkward (আড়ষ্ট)। ¦ h ¦ @JU I 18
+402 ¦ en.syn ¦ Choose the correct meaning of 'Articulate'. ¦ to insert articles ;; Artistic ;; to express clearly ;; to charm ¦ c ¦ articulate মানে স্পষ্টভাবে প্রকাশ করা। ¦ e ¦ @RU A 18
+403 ¦ en.syn ¦ He is an amateur tennis player. Here 'amateur' means ___. ¦ Regular ;; Famous ;; Adult ;; Non-professional ¦ d ¦ amateur মানে শৌখিন, অপেশাদার। ¦ e ¦ @RU D 18
+404 ¦ en.syn ¦ His initiative is praiseworthy all through the country. Here 'praiseworthy' means ___. ¦ Trustworthy ;; Presentable ;; Critical ;; Admirable ¦ d ¦ praiseworthy মানে প্রশংসনীয় (admirable)। ¦ e ¦ @RU D 18
+405 ¦ en.syn ¦ The word 'apiculture' is related to ___. ¦ the culture of apple ;; the culture for fish ;; the culture of bees for honey ;; the culture of agriculture ¦ c ¦ apiculture মানে মৌমাছি পালন। ¦ m ¦ @RU D 18
+406 ¦ en.syn ¦ What is the antonym of the word 'Vicious'? ¦ Gentle ;; Healthy ;; Helpful ;; Dangerous ¦ a ¦ vicious মানে হিংস্র; বিপরীত gentle (নম্র)। ¦ m ¦ @RU D 18
+407 ¦ en.syn ¦ 'Havoc' means ___. ¦ Cut in two ;; Great damage and destruction ;; The enemy ;; Outburst of excitement ¦ b ¦ havoc মানে ব্যাপক ধ্বংসযজ্ঞ। ¦ e ¦ @RU D 18
+408 ¦ en.syn ¦ Correct synonym of the word 'ignite' is ___. ¦ kindle ;; to set fire ;; to burn ;; to burn fire ¦ a ¦ ignite ও kindle উভয়ের অর্থ জ্বালানো। ¦ m ¦ @RU E 18
+409 ¦ en.syn ¦ The word not synonym of 'competent' is ___. ¦ complete ;; qualified ;; amateur ;; able ¦ c ¦ competent মানে দক্ষ; amateur (অপেশাদার) সমার্থক নয়। ¦ m ¦ @RU E 18
+410 ¦ en.syn ¦ The antonym of 'GREGARIOUS' is ___. ¦ horrendous ;; anticipatory ;; anti-social ;; glorious ¦ c ¦ gregarious মানে দলপ্রিয়, সামাজিক; বিপরীত anti-social। ¦ m ¦ @CU D 18
+411 ¦ en.syn ¦ The synonym of 'SPURIOUS' is ___. ¦ dirty ;; massive ;; untidy ;; fake ¦ d ¦ spurious মানে জাল/কৃত্রিম (fake)। ¦ m ¦ @CU D 18
+412 ¦ en.syn ¦ The antonym of 'PERPETUAL' is ___. ¦ solid ;; momentary ;; genuine ;; lengthy ¦ b ¦ perpetual মানে চিরস্থায়ী; বিপরীত momentary (ক্ষণস্থায়ী)। ¦ m ¦ @CU D 18
+413 ¦ en.syn ¦ 'A prodigy' is ___. ¦ an extra-ordinary person ;; a wasteful person ;; a common man ;; a musician ¦ a ¦ prodigy মানে বিস্ময়কর প্রতিভাধর ব্যক্তি। (prodigal মানে অপচয়ী — গুলিয়ে ফেলো না।) ¦ m ¦ @CU D 18
+414 ¦ en.syn ¦ The word 'Domicile' means ___. ¦ permanent residence of a person ;; non-resident ;; immigrant ;; foreigner ¦ a ¦ domicile মানে স্থায়ী আবাস। ¦ m ¦ @CU D 18
+415 ¦ en.syn ¦ The term 'Sub Judice' means ___. ¦ judicial issue ;; judicial inquiry ;; extra judicial matter ;; case still being heard ¦ d ¦ sub judice মানে যে মামলা এখনো আদালতে বিচারাধীন। ¦ h ¦ @CU D 18
+416 ¦ en.syn ¦ 'Itinerary' means ___. ¦ plan of journey ;; list of items to be discussed in a meeting ;; record of events ;; record of history ¦ a ¦ itinerary মানে ভ্রমণসূচি। ¦ m ¦ @CU D 18
+417 ¦ en.syn ¦ 'Quorum' refers to ___. ¦ number ;; additional number ;; maximum number ;; required number ¦ d ¦ quorum মানে সভা বৈধ হওয়ার জন্য ন্যূনতম প্রয়োজনীয় সদস্যসংখ্যা। ¦ m ¦ @CU D 18
+418 ¦ en.syn ¦ The antonym of 'COHESION' is ___. ¦ coherence ;; submission ;; linkage ;; disintegration ¦ d ¦ cohesion মানে সংহতি; বিপরীত disintegration (বিচ্ছিন্নতা)। ¦ m ¦ @CU D 18
+419 ¦ en.syn ¦ The antonym of 'OBSOLETE' is ___. ¦ decayed ;; medieval ;; modern ;; antique ¦ c ¦ obsolete মানে অপ্রচলিত; বিপরীত modern। ¦ e ¦ @CU D 18
+420 ¦ en.syn ¦ The synonym of 'ORNATE' is ___. ¦ pretty ;; dignified ;; decorative ;; suave ¦ c ¦ ornate মানে অলংকৃত (decorative)। ¦ m ¦ @CU D 18
+421 ¦ en.syn ¦ 'Hibernation' is close in meaning to ___. ¦ sluggishness ;; democracy ;; liveliness ;; dormancy ¦ d ¦ hibernation মানে শীতনিদ্রা, অর্থাৎ সুপ্তাবস্থা (dormancy)। ¦ m ¦ @CU A 18
+422 ¦ en.syn ¦ After the sepoy revolt of 1857, the Queen decided to grant a general pardon to all soldiers involved except a few. 'Grant a general pardon' means ___. ¦ Exemption ;; Discharge ;; Reprieve ;; Amnesty ¦ d ¦ সাধারণ ক্ষমা মানে amnesty। ¦ h ¦ @JU F 17
+423 ¦ en.syn ¦ The synonym of the word 'disperse' is ___. ¦ scatter ;; sonorous ;; uproarious ;; muster ¦ a ¦ disperse মানে ছড়িয়ে দেওয়া (scatter)। ¦ e ¦ @JU H 17
+424 ¦ en.syn ¦ There is a diversity of themes in Shakespeare's plays. Here 'diversity' means ___. ¦ depth ;; variety ;; seriousness ;; uniqueness ¦ b ¦ diversity মানে বৈচিত্র্য (variety)। ¦ e ¦ @RU A 17
+425 ¦ en.syn ¦ What is the antonym of 'obligatory'? ¦ compulsory ;; mandatory ;; casual ;; optional ¦ d ¦ obligatory মানে বাধ্যতামূলক; বিপরীত optional (ঐচ্ছিক)। ¦ e ¦ @RU A 17
+426 ¦ en.syn ¦ What is the meaning of 'genocide'? ¦ deliberate killing of a whole group or race of people ;; killing of women and children ;; general destruction ;; killing of a king ¦ a ¦ genocide মানে গণহত্যা, কোনো জাতি বা গোষ্ঠীকে পরিকল্পিতভাবে নিধন। ¦ e ¦ @RU A 17
+427 ¦ en.syn ¦ The Shatgambuj mosque is an Islamic edifice. The word 'edifice' means ___. ¦ a large monument ;; a beautiful heritage ;; a large impressive building ;; a big religious symbol ¦ c ¦ edifice মানে বিশাল ও চমৎকার অট্টালিকা। ¦ m ¦ @RU A 17
+428 ¦ en.syn ¦ People come here to stroll. The closest meaning of 'stroll' is ___. ¦ ramble ;; have fun ;; enjoy ;; play ¦ a ¦ stroll মানে অলসভাবে হাঁটা (ramble)। ¦ m ¦ @RU B 17
+429 ¦ en.syn ¦ Discuss the contemporary relevance of Gulliver's Travels. Here 'contemporary' means ___. ¦ past ;; all times ;; future ;; present ¦ d ¦ এখানে contemporary মানে বর্তমান সময়ের। ¦ m ¦ @RU B 17
+430 ¦ en.syn ¦ He was a legendary politician. The closest meaning of 'legendary' is ___. ¦ imaginary ;; fabulous ;; average ;; notorious ¦ b ¦ legendary মানে কিংবদন্তিতুল্য, প্রবাদপ্রতিম; বইয়ের উত্তর fabulous। ¦ h ¦ @RU B 17
+431 ¦ en.syn ¦ Synonym of the word 'intrepid' is ___. ¦ tacit ;; brave ;; infringe ;; affable ¦ b ¦ intrepid মানে নির্ভীক (brave)। ¦ e ¦ @RU E 17
+432 ¦ en.syn ¦ 'Incredibly' means ___. ¦ truly ;; slowly ;; undoubtedly ;; unbelievably ¦ d ¦ incredibly মানে অবিশ্বাস্যভাবে (unbelievably)। ¦ e ¦ @RU E 17
+433 ¦ en.syn ¦ She came from a humble, unprivileged background. 'Unprivileged' means ___. ¦ a high social position ;; rustic ;; very generous ;; a low social position ¦ d ¦ unprivileged মানে সুবিধাবঞ্চিত, নিম্ন সামাজিক অবস্থান। ¦ e ¦ @RU F 17
+434 ¦ en.syn ¦ What is the antonym of the word 'riotously'? ¦ mightily ;; in a frenzy ;; awfully ;; gently ¦ d ¦ riotously মানে উচ্ছৃঙ্খলভাবে; বিপরীত gently (শান্তভাবে)। ¦ m ¦ @RU F 17
+435 ¦ en.syn ¦ Antonym of 'beauty' is ___. ¦ profitable ;; vindicate ;; repulsive ;; splendour ¦ c ¦ beauty এর বিপরীত ভাব repulsive (বিকর্ষণকারী, কুৎসিত)। ¦ m ¦ @RU I 17
+436 ¦ en.syn ¦ The synonym of the word 'adulteration' is ___. ¦ adult ;; contamination ;; pure ;; colourful ¦ b ¦ adulteration মানে ভেজাল মেশানো (contamination)। ¦ e ¦ @RU K 17
+437 ¦ en.syn ¦ The employees have a lot of grievances against the authority. 'Grievances' means ___. ¦ views ;; suggestions ;; complaints ;; expectations ¦ c ¦ grievance মানে অভিযোগ (complaint)। ¦ e ¦ @RU K 17
+438 ¦ en.syn ¦ The antonym of 'sporadic' is ___. ¦ continuous ;; twisted ;; wasteful ;; slow ¦ a ¦ sporadic মানে বিক্ষিপ্ত; বিপরীত continuous (অবিরাম)। ¦ m ¦ @CU B 17
+439 ¦ en.syn ¦ The opposite of 'commendable' is ___. ¦ laudable ;; deplorable ;; creditable ;; deserving ¦ b ¦ commendable মানে প্রশংসনীয়; বিপরীত deplorable (নিন্দনীয়)। ¦ m ¦ @CU B 17
+440 ¦ en.syn ¦ The antonym of 'opaque' is ___. ¦ obscure ;; dark ;; hazy ;; transparent ¦ d ¦ opaque মানে অস্বচ্ছ; বিপরীত transparent। ¦ e ¦ @CU A 17
+441 ¦ en.syn ¦ A synonym of the word 'reluctant' is ___. ¦ willing ;; interested ;; hesitant ;; intent ¦ c ¦ reluctant মানে অনিচ্ছুক, দ্বিধাগ্রস্ত (hesitant)। ¦ e ¦ @JU C 16
+442 ¦ en.syn ¦ Find the correct antonym: DESICCATE. ¦ Lengthen ;; Hallow ;; Exonerate ;; Saturate ¦ d ¦ desiccate মানে সম্পূর্ণ শুকিয়ে ফেলা; বিপরীত saturate (ভিজিয়ে সম্পৃক্ত করা)। ¦ h ¦ @JU D 16
+443 ¦ en.syn ¦ Find the correct antonym: ORTHODOXY. ¦ Renown ;; Trepidation ;; Unconventionality ;; Inquisitiveness ¦ c ¦ orthodoxy মানে গোঁড়ামি/প্রথাগত মত; বিপরীত unconventionality। ¦ h ¦ @JU D 16
+444 ¦ en.syn ¦ The synonym of 'forthcoming' is ___. ¦ upcoming ;; recent ;; forward ;; newly arrived ¦ a ¦ forthcoming মানে আসন্ন (upcoming)। ¦ e ¦ @RU A 16
+445 ¦ en.syn ¦ The word 'acumen' means ___. ¦ desire to learn ;; pain ;; deep knowledge ;; quick understanding ability ¦ d ¦ acumen মানে তীক্ষ্ণ বুদ্ধি, দ্রুত বোঝার ক্ষমতা। ¦ h ¦ @RU A 16
+446 ¦ en.syn ¦ The antonym of the word 'benign' is ___. ¦ beneficial ;; peaceful ;; malignant ;; blessed ¦ c ¦ benign মানে নিরীহ/হিতকর; বিপরীত malignant। ¦ m ¦ @RU E 16
+447 ¦ en.syn ¦ What is a synonym of the word 'FRICTION'? ¦ Fraction ;; Resistance ;; Formation ;; Restoration ¦ b ¦ friction মানে ঘর্ষণ, যা গতির বিরুদ্ধে বাধা (resistance)। ¦ m ¦ @RU H 16
+448 ¦ en.syn ¦ Uncle Tom's Cabin aimed to stir the consciences of her readers. 'To stir' means ___. ¦ heed ;; appease ;; confuse ;; awaken ¦ d ¦ stir the conscience মানে বিবেক জাগ্রত করা (awaken)। ¦ m ¦ @CU C 16
+449 ¦ en.syn ¦ The synonym of 'nebulous' is ___. ¦ uncertain ;; comprehensible ;; obvious ;; ambiguity ¦ a ¦ nebulous মানে অস্পষ্ট, অনিশ্চিত। ¦ h ¦ @CU B 16
+450 ¦ en.syn ¦ The antonym of 'sluggish' is ___. ¦ dull ;; slow ;; heavy ;; animated ¦ d ¦ sluggish মানে মন্থর; বিপরীত animated (প্রাণবন্ত)। ¦ m ¦ @CU D 16
+451 ¦ en.syn ¦ A tapeworm consists of numerous segments. The word 'segments' means ___. ¦ sections ;; types ;; organs ;; worms ¦ a ¦ segment মানে খণ্ড/অংশ (section)। ¦ e ¦ @CU D 16
+452 ¦ en.syn ¦ The synonym of 'segregation' is ___. ¦ integration ;; depression ;; separation ;; unification ¦ c ¦ segregation মানে পৃথকীকরণ (separation)। ¦ m ¦ @CU D 16
+453 ¦ en.syn ¦ What is the synonym of 'optimist'? ¦ Capable ;; Friendly ;; Amicable ;; Hopeful ¦ d ¦ optimist মানে আশাবাদী (hopeful)। ¦ e ¦ @CU A 16
+454 ¦ en.syn ¦ TACITURN is the most nearly opposite in meaning to ___. ¦ Spoken ;; Talkative ;; Confident ;; Leisurely ¦ b ¦ taciturn মানে স্বল্পভাষী; বিপরীত talkative (বাচাল)। ¦ m ¦ @JU B 15
+455 ¦ en.syn ¦ A synonym for 'Resentment' is ___. ¦ Anger ;; Panic ;; Fear ;; Indignation ¦ d ¦ resentment ও indignation উভয়ের অর্থ অন্যায়ের প্রতি ক্ষোভ। ¦ h ¦ @JU D 15
+456 ¦ en.syn ¦ Synonym of 'piety' is ___. ¦ holiness ;; pity ;; moral ;; sacred ¦ a ¦ piety মানে ধর্মপরায়ণতা (holiness)। pity মানে করুণা। ¦ m ¦ @JU H 15
+457 ¦ en.syn ¦ Antonym of 'wholesome' is ___. ¦ nutritious ;; good ;; hearty ;; unhealthy ¦ d ¦ wholesome মানে স্বাস্থ্যকর; বিপরীত unhealthy। ¦ e ¦ @JU H 15
+458 ¦ en.syn ¦ Roads are highly unsafe for pedestrians. The word 'pedestrians' means ___. ¦ rickshaw pullers ;; bus passengers ;; bicycles ;; people walking on foot ¦ d ¦ pedestrian মানে পথচারী। ¦ e ¦ @RU B 15
+459 ¦ en.syn ¦ The meaning of 'vice versa' is ___. ¦ the terms being exchanged ;; namely ;; face to face ;; for example ¦ a ¦ vice versa মানে উল্টোভাবেও (পদগুলো অদলবদল করে)। ¦ m ¦ @RU B 15
+460 ¦ en.syn ¦ Magnanimous means ___. ¦ generous ;; unkind ;; revengeful ;; friendly ¦ a ¦ magnanimous মানে মহানুভব, উদার (generous)। ¦ m ¦ @RU E 15
+461 ¦ en.syn ¦ What is the opposite word of 'anarchy'? ¦ confusion ;; order ;; honesty ;; poverty ¦ b ¦ anarchy মানে নৈরাজ্য; বিপরীত order (শৃঙ্খলা)। ¦ e ¦ @RU E 15
+462 ¦ en.syn ¦ The antonym of 'amicable' is ___. ¦ penetrating ;; compensating ;; unfriendly ;; zig-zag ¦ c ¦ amicable মানে বন্ধুত্বপূর্ণ; বিপরীত unfriendly। ¦ e ¦ @RU E 15
+463 ¦ en.syn ¦ 'Homogeneous' means ___. ¦ same kind ;; twice ;; same race ;; same religion ¦ a ¦ homogeneous মানে একই জাতের/সমজাতীয়। ¦ e ¦ @RU E 15
+464 ¦ en.syn ¦ 'Humiliate' means ___. ¦ let down ;; let off ;; let in ;; let out ¦ a ¦ humiliate মানে অপমান করা; let down এখানে হেয় করা অর্থে বইয়ের উত্তর। ¦ m ¦ @RU E 15
+465 ¦ en.syn ¦ The word 'callous' means ___. ¦ indifferent ;; soft ;; calling ;; curly ¦ a ¦ callous মানে নির্মম, অনুভূতিহীন (indifferent)। ¦ m ¦ @RU E 15
+466 ¦ en.syn ¦ Choose the synonym of the word "Impotent". ¦ strong ;; vigorous ;; powerful ;; weak ¦ d ¦ impotent মানে ক্ষমতাহীন, দুর্বল (weak)। ¦ e ¦ @RU I 15
+467 ¦ en.syn ¦ 'Hospitality'-এর সঠিক অর্থ কোনটি? ¦ রোগী ;; হাসপাতালে ভর্তিকৃত রোগী ;; আতিথেয়তা ;; অতিথি ¦ c ¦ hospitality মানে আতিথেয়তা। ¦ e ¦ @RU I 15
+468 ¦ en.syn ¦ Which one is synonymous to the word "Default"? ¦ sweet ;; desire to remedy ;; failure to act ;; music ¦ c ¦ default মানে দায়িত্ব পালনে ব্যর্থতা (যেমন ঋণ শোধ না করা)। ¦ m ¦ @RU H 15
+469 ¦ en.syn ¦ Which word has an opposite meaning to the word 'chilly'? ¦ freezing ;; boiled ;; warm ;; cool ¦ c ¦ chilly মানে কনকনে ঠান্ডা; বিপরীত warm। ¦ e ¦ @RU H 15
+470 ¦ en.syn ¦ Select the synonym for the word 'Abash'. ¦ Bridge ;; Shame ;; Lessen ;; Allay ¦ b ¦ abash মানে লজ্জা দেওয়া/অপ্রস্তুত করা (shame)। ¦ h ¦ @JU B 14
+471 ¦ en.syn ¦ Select the antonym for the word 'Feeble'. ¦ Robust ;; Pure ;; Mislay ;; Courage ¦ a ¦ feeble মানে দুর্বল; বিপরীত robust (বলিষ্ঠ)। ¦ m ¦ @JU B 14
+472 ¦ en.syn ¦ Peaches are plentiful this year. Here PLENTIFUL indicates ___. ¦ pleasant ;; very sweet ;; large supply ;; in full baskets ¦ c ¦ plentiful মানে প্রচুর পরিমাণে। ¦ e ¦ @JU F 14
+473 ¦ en.syn ¦ SUCCUMB means ___. ¦ to achieve ;; to submit ;; to win ;; to conquer ¦ b ¦ succumb মানে নতি স্বীকার করা (submit)। ¦ m ¦ @JU F 14
+474 ¦ en.syn ¦ ACUMEN is incompatible with ___. ¦ perception ;; obesity ;; stupidity ;; retract ¦ c ¦ acumen মানে তীক্ষ্ণ বুদ্ধি; এর সাথে বেমানান stupidity (নির্বুদ্ধিতা)। ¦ h ¦ @JU F 14
+475 ¦ en.syn ¦ The synonym of 'disdain' is ___. ¦ dislike ;; anger ;; hate ;; contempt ¦ d ¦ disdain মানে অবজ্ঞা (contempt)। ¦ m ¦ @RU A 14
+476 ¦ en.syn ¦ The synonym of the word "Anarchy" is ___. ¦ lawlessness ;; order ;; discipline ;; democracy ¦ a ¦ anarchy মানে নৈরাজ্য (lawlessness)। ¦ e ¦ @RU A 14
+477 ¦ en.syn ¦ Make your statement positive and definite and stop being neutral and vacillating. 'Vacillating' means ___. ¦ weakening ;; escaping ;; trembling ;; indecisive ¦ d ¦ vacillate মানে দোদুল্যমান থাকা (indecisive)। ¦ h ¦ @RU B 14
+478 ¦ en.syn ¦ The labour union took a unanimous decision to call off the strike. 'Unanimous' means ___. ¦ anonymous ;; underhanded ;; unidentified ;; undivided ¦ d ¦ unanimous মানে সর্বসম্মত, অর্থাৎ মতভেদহীন (undivided)। ¦ m ¦ @RU B 14
+479 ¦ en.syn ¦ The Chairman's impromptu remarks caused his political party much embarrassment. 'Impromptu' means ___. ¦ unrehearsed ;; forceful ;; unrestrained ;; absurd ¦ a ¦ impromptu মানে উপস্থিত/প্রস্তুতি ছাড়া (unrehearsed)। ¦ m ¦ @RU B 14
+480 ¦ en.syn ¦ The intricate directions were difficult to follow. Here 'intricate' means ___. ¦ vague ;; unusual ;; complicated ;; routine ¦ c ¦ intricate মানে জটিল (complicated)। ¦ e ¦ @RU B 14
+481 ¦ en.syn ¦ Synonym of 'Disparity' is ___. ¦ belittlement ;; harmony ;; argumentation ;; difference ¦ d ¦ disparity মানে বৈষম্য, পার্থক্য (difference)। ¦ m ¦ @RU B 14
+482 ¦ en.syn ¦ Synonym of 'vindictive' is ___. ¦ demonstrative ;; strategic ;; revengeful ;; triumphant ¦ c ¦ vindictive মানে প্রতিহিংসাপরায়ণ (revengeful)। ¦ m ¦ @RU B 14
+483 ¦ en.syn ¦ The word "Inferno" is related to ___. ¦ Ice ;; Fire ;; Earth ;; Air ¦ b ¦ inferno মানে প্রচণ্ড অগ্নিকাণ্ড বা নরক। ¦ e ¦ @RU H 14
+484 ¦ en.syn ¦ After the rope had broken, the mountain climber was left dangling. 'Dangling' means ___. ¦ falling ;; swinging ;; sliding ;; wrinkling ¦ b ¦ dangle মানে ঝুলে দুলতে থাকা (swinging)। ¦ m ¦ @CU B 14
+485 ¦ en.syn ¦ The opposite of the word 'flexible' is ___. ¦ obese ;; rigid ;; tough ;; breakable ¦ b ¦ flexible মানে নমনীয়; বিপরীত rigid (অনমনীয়)। ¦ e ¦ @CU B 14
+486 ¦ en.syn ¦ The professor's introductory remarks concerned the development of the laser beam. 'Introductory' means ___. ¦ supplementary ;; interminable ;; preliminary ;; final ¦ c ¦ introductory মানে প্রারম্ভিক (preliminary)। ¦ e ¦ @CU B 14
+487 ¦ en.syn ¦ The opposite of 'unfathomable' is ___. ¦ brave ;; graceful ;; puzzling ;; shallow ¦ d ¦ unfathomable মানে অতল/দুর্বোধ্য; বিপরীত shallow (অগভীর)। ¦ m ¦ @CU B 14
+488 ¦ en.syn ¦ The word closest in meaning to 'contrary' is ___. ¦ agreeing ;; exaggerating ;; supporting ;; opposed ¦ d ¦ contrary মানে বিপরীত (opposed)। ¦ e ¦ @CU B 14
+489 ¦ en.syn ¦ The synonym of 'reminisce' is ___. ¦ recall ;; reward ;; defends ;; separate ¦ a ¦ reminisce মানে স্মৃতিচারণ করা (recall)। ¦ m ¦ @CU D 14
+490 ¦ en.syn ¦ The word 'homogeneous' means ___. ¦ of the same kinds ;; of the same place ;; of the same time ;; of the same home ¦ a ¦ homogeneous মানে সমজাতীয়। ¦ e ¦ @CU A 14
+491 ¦ en.syn ¦ The synonym of 'perplexed' is ___. ¦ angry ;; annoyed ;; unhappy ;; confused ¦ d ¦ perplexed মানে হতবুদ্ধি, বিভ্রান্ত (confused)। ¦ e ¦ @CU A 14
+492 ¦ en.syn ¦ HUMOROUS is opposite to ___. ¦ linger ;; serious ;; amusing ;; cumulous ¦ b ¦ humorous মানে রসাত্মক; বিপরীত serious। ¦ e ¦ @JU B 13
+493 ¦ en.syn ¦ Lingua Franca means ___. ¦ The common language ;; The first language ;; International language ;; The French language ¦ a ¦ lingua franca মানে বিভিন্ন ভাষাভাষীর মধ্যে যোগাযোগের সাধারণ ভাষা। ¦ m ¦ @JU F 13
+494 ¦ en.syn ¦ Select the synonym for the word 'Immaculate'. ¦ Clinical ;; Clean ;; Imitate ;; Immolate ¦ b ¦ immaculate মানে নিখুঁতভাবে পরিষ্কার (clean)। ¦ m ¦ @JU F 13
+495 ¦ en.syn ¦ 'Incorrigible' means ___. ¦ changeable ;; unchangeable ;; intelligible ;; inexpressible ¦ b ¦ incorrigible মানে সংশোধনের অযোগ্য, অপরিবর্তনীয়। ¦ m ¦ @RU A 13
+496 ¦ en.syn ¦ The synonym of 'zealous' is ___. ¦ ardent ;; envious ;; indifferent ;; apathetic ¦ a ¦ zealous মানে উৎসাহী (ardent)। ¦ m ¦ @RU A 13
+497 ¦ en.syn ¦ What is the synonym of the word 'Propel'? ¦ Jettison ;; Burst ;; Drive ;; Acclimatize ¦ c ¦ propel মানে সামনে চালিত করা (drive)। ¦ m ¦ @RU B 13
+498 ¦ en.syn ¦ The leaders incited the workers to go on a strike. The word 'incited' means ___. ¦ inhibit ;; instigate ;; cause ;; forgive ¦ b ¦ incite মানে উসকে দেওয়া (instigate)। ¦ m ¦ @RU B 13
+499 ¦ en.syn ¦ Do you think that he is an even-handed person? The word 'even-handed' means ___. ¦ dull ;; highly intelligent ;; impartial ;; careful ¦ c ¦ even-handed মানে নিরপেক্ষ (impartial)। ¦ m ¦ @RU B 13
+500 ¦ en.syn ¦ The antonym of the word 'amnesty' is ___. ¦ leniency ;; detention ;; absolution ;; connivance ¦ b ¦ amnesty মানে সাধারণ ক্ষমা/মুক্তি; বিপরীত detention (আটক)। ¦ h ¦ @CU D 13
+501 ¦ en.syn ¦ The synonym of 'legendary' is ___. ¦ romantic ;; fictitious ;; famous ;; unknown ¦ c ¦ legendary মানে কিংবদন্তিতুল্য, বিখ্যাত (famous)। ¦ m ¦ @CU D 12
+502 ¦ en.syn ¦ The antonym of 'diligent' is ___. ¦ hard working ;; brave ;; lazy ;; shy ¦ c ¦ diligent মানে পরিশ্রমী; বিপরীত lazy। ¦ e ¦ @CU D 12
+503 ¦ en.syn ¦ What is the antonym of 'fake'? ¦ Spurious ;; Authentic ;; Inauthentic ;; False ¦ b ¦ fake মানে নকল; বিপরীত authentic (খাঁটি)। ¦ e ¦ @CU D 12
+504 ¦ en.syn ¦ What is the synonym of 'frugal'? ¦ Extravagant ;; Spendthrift ;; Economical ;; Economic ¦ c ¦ frugal মানে মিতব্যয়ী (economical)। economic মানে অর্থনীতি-সম্পর্কিত। ¦ m ¦ @CU D 12
+505 ¦ en.syn ¦ The synonym of 'perilous' is ___. ¦ friendly ;; risky ;; disastrous ;; greedy ¦ b ¦ perilous মানে বিপজ্জনক (risky)। ¦ m ¦ @JU B 11
+506 ¦ en.syn ¦ The antonym of 'meager' is ___. ¦ hostile ;; plentiful ;; peril ;; joyful ¦ b ¦ meager মানে অপ্রতুল; বিপরীত plentiful। ¦ e ¦ @JU B 11
+507 ¦ en.syn ¦ Tacit is opposite of ___. ¦ spoken ;; tricky ;; sluggish ;; harmless ¦ a ¦ tacit মানে অব্যক্ত; বিপরীত spoken (উচ্চারিত)। ¦ m ¦ @JU B 11
+508 ¦ en.syn ¦ Inimical is similar to ___. ¦ fickle ;; hostile ;; virtuous ;; swift ¦ b ¦ inimical মানে বৈরী (hostile)। ¦ m ¦ @JU B 11
+509 ¦ en.syn ¦ But it was dissolved all of a sudden. Here 'dissolved' means ___. ¦ suspending ;; closedown ;; lock ;; establish ¦ b ¦ এখানে dissolve মানে (সংগঠন/সংসদ) ভেঙে দেওয়া বা বন্ধ করা। ¦ m ¦ @RU 19
+510 ¦ en.syn ¦ The word 'discrimination' refers to ___. ¦ inequity ;; purity ;; docile ;; equity ¦ a ¦ discrimination মানে বৈষম্য (inequity)। ¦ m ¦ @JU E 19
+511 ¦ en.syn ¦ 'Revered' means ___. ¦ flattered ;; known ;; prominent ;; respected ¦ d ¦ revered মানে শ্রদ্ধেয় (respected)। ¦ e ¦ @JU E 18
+512 ¦ en.syn ¦ Dreams are disguised fulfilment of repressed wishes. The best synonym of 'repressed' is ___. ¦ subdue ;; encourage ;; liberate ;; accomplish ¦ a ¦ repress মানে দমন করা (subdue)। ¦ m ¦ @DU B 18
+513 ¦ en.syn ¦ "Dreams have fascinated philosophers for thousands of years." What would be the synonym of 'fascinated'? ¦ frightened ;; captivated ;; fooled ;; misguided ¦ b ¦ fascinate মানে মুগ্ধ করা (captivate)। ¦ e ¦ @GST C 23
+514 ¦ en.syn ¦ The word 'artisan' means ___. ¦ an artist ;; a producer ;; a crafts person ;; a craft ¦ c ¦ artisan মানে কারিগর, হাতের কাজে দক্ষ ব্যক্তি (craftsperson)। artist মানে সৃজনশীল শিল্পী। ¦ m ¦ @MAT 24
+515 ¦ en.syn ¦ The synonym for 'panoramic' is ___. ¦ scenic ;; narrow ;; limited ;; restricted ¦ a ¦ panoramic মানে বিস্তৃত দৃশ্যপটসম্পন্ন (scenic)। ¦ m ¦ @BCS 44
+516 ¦ en.syn ¦ The new offer of job was alluring. Here 'alluring' means ___. ¦ unexpected ;; tempting ;; disappointing ;; ordinary ¦ b ¦ alluring মানে প্রলুব্ধকর (tempting)। ¦ e ¦ @BCS 37
+517 ¦ en.syn ¦ 'Venerate' means ___. ¦ defame ;; abuse ;; respect ;; accuse ¦ c ¦ venerate মানে গভীর শ্রদ্ধা করা (respect)। ¦ m ¦ @BCS 36
+518 ¦ en.syn ¦ 'Omnipotent' means ___. ¦ Feeble ;; Supreme ;; Impotent ;; Vulnerable ¦ b ¦ omnipotent মানে সর্বশক্তিমান (supreme)। ¦ m ¦ @BCS 32
+519 ¦ en.syn ¦ Which word is closest in meaning to 'Franchise'? ¦ Utility ;; Frankness ;; Privilege ;; Superficial ¦ c ¦ franchise মানে বিশেষ অধিকার/ভোটাধিকার (privilege)। ¦ h ¦ @BCS 38
+520 ¦ en.syn ¦ কোন শব্দযুগলটি ভিন্ন? ¦ False, True ;; Abundance, Scarcity ;; Love, Affection ;; Sharp, Blunt ¦ c ¦ বাকি তিনটি বিপরীতার্থক জোড়া, কিন্তু love ও affection সমার্থক। ¦ m ¦ @BCS 39
+521 ¦ en.syn ¦ The word 'Panegyric' means ___. ¦ Criticism ;; elaborate praise ;; Curse ;; High sound ¦ b ¦ panegyric মানে উচ্ছ্বসিত প্রশংসা, স্তুতি। ¦ h ¦ @BCS 38
+522 ¦ en.syn ¦ The synonym for 'Obdurate' is ___. ¦ Deceitful ;; Stubborn ;; Sly ;; Swindler ¦ b ¦ obdurate মানে একগুঁয়ে, অনমনীয় (stubborn)। ¦ h ¦ @BCS 24
+523 ¦ en.syn ¦ The word 'ecological' is related to ___. ¦ demography ;; pollution ;; atmosphere ;; environment ¦ d ¦ ecology মানে জীব ও পরিবেশের সম্পর্কবিদ্যা। ¦ e ¦ @BCS 26
+524 ¦ en.syn ¦ BROCHURE means ___. ¦ Opening ;; Pamphlet ;; Bureau ;; Censor ¦ b ¦ brochure মানে পুস্তিকা (pamphlet)। ¦ e ¦ @BCS 18
+525 ¦ en.syn ¦ Let us begin by looking at the minutes of the meeting. Here 'minutes' means ___. ¦ time record ;; time frame ;; written record ;; written analysis ¦ c ¦ সভার minutes মানে কার্যবিবরণীর লিখিত রেকর্ড। ¦ m ¦ @BCS 35
+526 ¦ en.ows ¦ An entomologist ___. ¦ specializes in the study of soil classification ;; studies insects ;; specializes in providing health care for animals ;; advocates for the protection of the environment ¦ b ¦ entomologist হলেন কীটতত্ত্ববিদ। ¦ e ¦ @DU A 24
+527 ¦ en.ows ¦ If you are skeptical you are ___. ¦ credulous ;; villainous ;; philosophical ;; doubtful ¦ d ¦ skeptical মানে সন্দেহপ্রবণ (doubtful)। ¦ e ¦ @DU A 20
+528 ¦ en.ows ¦ The expression 'distinctive qualities' means those qualities of a person which ___. ¦ are the same as those of others ;; make him/her different from others ;; emphasise honesty in him/her ;; depend on his/her instincts ¦ b ¦ distinctive মানে স্বতন্ত্র, যা অন্যদের থেকে আলাদা করে। ¦ e ¦ @DU C 19
+529 ¦ en.ows ¦ An Ophthalmologist is doctor of the ___. ¦ bones ;; nerves ;; eyes ;; nose and throat ¦ c ¦ ophthalmologist হলেন চক্ষুরোগ বিশেষজ্ঞ। ¦ e ¦ @DU D 18
+530 ¦ en.ows ¦ A cobbler is a person who ___. ¦ sells shoes ;; mends cobblestones ;; mends shoes ;; exports cobblestones ¦ c ¦ cobbler মানে মুচি, যিনি জুতা মেরামত করেন। ¦ e ¦ @DU D 13
+531 ¦ en.ows ¦ The planting and care of woody plants, especially trees, is known as ___. ¦ arboriculture ;; husbandry ;; pisciculture ;; aquaculture ¦ a ¦ arboriculture মানে বৃক্ষ পালন। pisciculture মানে মৎস্য চাষ। ¦ m ¦ @DU A 13
+532 ¦ en.ows ¦ 'Being categorical' is not to be ___. ¦ definitive ;; unequivocal ;; conditional ;; absolute ¦ c ¦ categorical মানে শর্তহীন, সুস্পষ্ট; তাই এটি conditional নয়। ¦ m ¦ @RU A 24
+533 ¦ en.ows ¦ List of issues to be discussed at a meeting is called ___. ¦ time table ;; schedule ;; plan ;; agenda ¦ d ¦ সভার আলোচ্যসূচিকে agenda বলে। ¦ e ¦ @RU A 24
+534 ¦ en.ows ¦ A taxidermist is ___. ¦ a person who drives a taxi ;; a person who specialises in stuffing and mounting the skins of animals ;; a person who draws maps ;; a person who collects postage stamps ¦ b ¦ taxidermist প্রাণীর চামড়ায় খড় ভরে সংরক্ষণ করেন। ¦ m ¦ @RU A 24
+535 ¦ en.ows ¦ He accused the member of the parliament of fabricating the statistics. The word that best replaces 'fabricating' is ___. ¦ Lying about ;; Exaggerating ;; Manipulating ;; Concealing ¦ a ¦ fabricate মানে বানোয়াট/মিথ্যা তৈরি করা, তাই lying about। ¦ m ¦ @RU B 24
+536 ¦ en.ows ¦ Words inscribed on a tomb is an ___. ¦ epitome ;; epithet ;; episode ;; epitaph ¦ d ¦ সমাধিফলকের লিপিকে epitaph বলে। ¦ m ¦ @CU B 24
+537 ¦ en.ows ¦ ___ is the government grant of exclusive right to make and sell something. ¦ Patent ;; Latent ;; Paternal ;; Pattern ¦ a ¦ আবিষ্কার তৈরি ও বিক্রির একচেটিয়া সরকারি অধিকারকে patent বলে। ¦ e ¦ @CU B 24
+538 ¦ en.ows ¦ One whose attitude is 'eat, drink and be merry' is a/an ___. ¦ materialistic ;; epicurean ;; cynic ;; stoic ¦ b ¦ ভোগবিলাসী জীবনদর্শনের ব্যক্তিকে epicurean বলে। ¦ m ¦ @CU B 24
+539 ¦ en.ows ¦ The single word for 'a person who is travelling about on foot' is ___. ¦ pedestrian ;; pedal ;; traveller ;; plumber ¦ a ¦ পায়ে হেঁটে চলা ব্যক্তি pedestrian। ¦ e ¦ @CU B1 24
+540 ¦ en.ows ¦ ___ is the study of weather and climate. ¦ Genealogy ;; Astrology ;; Criminology ;; Meteorology ¦ d ¦ আবহাওয়া ও জলবায়ুর বিজ্ঞান meteorology। ¦ e ¦ @CU B1 24
+541 ¦ en.ows ¦ A 'Euphemism' is a mild or roundabout word or phrase ___. ¦ used to communicate the writer's strong, overpowering emotion ;; used to indicate a common idea in a clear, unambiguous way ;; used in place of a word or phrase considered painful or offensive ;; used to describe something in great detail ¦ c ¦ কঠিন বা অপ্রীতিকর কথাকে কোমলভাবে বলাকে euphemism বলে, যেমন died এর বদলে passed away। ¦ m ¦ @CU B2 24
+542 ¦ en.ows ¦ Something pertaining to the moon is ___. ¦ solar ;; martian ;; lunar ;; stellar ¦ c ¦ চাঁদ সম্পর্কিত = lunar। ¦ e ¦ @CU B2 24
+543 ¦ en.ows ¦ A matador is a ___. ¦ bullfighter ;; fire-fighter ;; actor ;; dancer ¦ a ¦ matador হলেন ষাঁড়ের লড়াইয়ের যোদ্ধা। ¦ m ¦ @CU B2 24
+544 ¦ en.ows ¦ The word meaning 'a large church' is ___. ¦ cathedral ;; catastrophe ;; category ;; catacomb ¦ a ¦ বড় গির্জাকে cathedral বলে। ¦ e ¦ @CU B2 24
+545 ¦ en.ows ¦ The single word for 'a person who deliberately sets fire to a building' is ___. ¦ arsonist ;; philanthropist ;; arsenal ;; amateur ¦ a ¦ ইচ্ছাকৃত অগ্নিসংযোগকারী arsonist। ¦ e ¦ @CU D 24
+546 ¦ en.ows ¦ An ___ is a person appointed by two parties to solve dispute. ¦ amateur ;; anchor ;; archer ;; arbitrator ¦ d ¦ বিরোধ মীমাংসায় দুই পক্ষ নিযুক্ত ব্যক্তি arbitrator (সালিশকারী)। ¦ e ¦ @CU D 24
+547 ¦ en.word ¦ The collective noun for a group of crows is ___. ¦ herd ;; murder ;; flock ;; pack ¦ b ¦ কাকের দলকে বলা হয় a murder of crows। ¦ h ¦ @CU D 24
+548 ¦ en.ows ¦ A person capable of doing many different things is called ___. ¦ exceptional ;; talented ;; versatile ;; brilliant ¦ c ¦ বহুমুখী প্রতিভার ব্যক্তি versatile। ¦ e ¦ @CU D1 24
+549 ¦ en.ows ¦ 'Tweeter' literally means the sound of ___. ¦ beasts ;; birds ;; insects ;; fishes ¦ b ¦ tweet মানে পাখির কিচিরমিচির। ¦ e ¦ @CU D1 24
+550 ¦ en.ows ¦ The word 'Lunar' is related to ___. ¦ sun ;; moon ;; planet ;; air ¦ b ¦ lunar মানে চাঁদ সম্পর্কিত। ¦ e ¦ @CU D1 24
+551 ¦ en.ows ¦ 'Banshee' is ___. ¦ A flute ;; A female flute piper ;; A female singer ;; A female spirit ¦ d ¦ banshee আইরিশ লোককথার এক নারী আত্মা, যার বিলাপ মৃত্যুর পূর্বাভাস দেয়। ¦ h ¦ @KU C 24
+552 ¦ en.ows ¦ A person who is 100 years old or older than that is a ___. ¦ century ;; hundredth ;; centenarian ;; quadragenarian ¦ c ¦ শতবর্ষী ব্যক্তিকে centenarian বলে। ¦ e ¦ @RU A 23
+553 ¦ en.ows ¦ "Retrieval" is the process of getting something ___. ¦ done ;; invented ;; discovered ;; restored ¦ d ¦ retrieval মানে কোনো কিছু পুনরুদ্ধার করা। ¦ m ¦ @RU A 23
+554 ¦ en.ows ¦ Giving undue favours to one's kith and kin is called ___. ¦ nepotism ;; favouritism ;; formalism ;; meritocracy ¦ a ¦ আত্মীয়স্বজনকে অন্যায় সুবিধা দেওয়া nepotism (স্বজনপ্রীতি)। ¦ e ¦ @CU B 23
+555 ¦ en.ows ¦ A book of words and their synonyms is called a ___. ¦ thesaurus ;; dictionary ;; etymology ;; collocation ¦ a ¦ সমার্থক শব্দের অভিধানকে thesaurus বলে। ¦ e ¦ @CU B 23
+556 ¦ en.ows ¦ A person who writes or edits a ___ is called a lexicographer. ¦ letter ;; book ;; dictionary ;; newspaper ¦ c ¦ lexicographer হলেন অভিধান প্রণেতা। ¦ e ¦ @CU B 23
+557 ¦ en.ows ¦ Words different in spelling but similar in sound are called ___. ¦ homophones ;; acronyms ;; synonyms ;; paronyms ¦ a ¦ উচ্চারণ এক কিন্তু বানান ও অর্থ ভিন্ন শব্দ homophones, যেমন sea/see। ¦ m ¦ @GST A 23
+558 ¦ en.ows ¦ A person who is recovering after an illness or medical treatment is known as ___. ¦ convalescent ;; faltered ;; regressed ;; patient ¦ a ¦ রোগমুক্তির পথে থাকা ব্যক্তি convalescent। ¦ m ¦ @JU B 22
+559 ¦ en.ows ¦ A community of people smaller than a village is known as ___. ¦ hamlet ;; aviary ;; apiary ;; colony ¦ a ¦ গ্রামের চেয়ে ছোট জনবসতি hamlet। ¦ m ¦ @JU B 22
+560 ¦ en.ows ¦ Commencement of words with the same letter is called ___. ¦ pun ;; alliteration ;; transferred epithet ;; oxymoron ¦ b ¦ পরপর শব্দ একই বর্ণ বা ধ্বনি দিয়ে শুরু হলে alliteration (অনুপ্রাস)। ¦ m ¦ @JU B 22
+561 ¦ en.ows ¦ One who gives public speeches is called ___. ¦ A pacaher ;; A leader ;; An orator ;; A loud speaker ¦ c ¦ জনসমক্ষে বক্তৃতা দেন orator (বাগ্মী)। ¦ e ¦ @JU E 22
+562 ¦ en.ows ¦ Someone who designs house is ___. ¦ A designer ;; An architect ;; A builder ;; A plumber ¦ b ¦ ভবনের নকশাকারী architect (স্থপতি)। ¦ e ¦ @JU E 22
+563 ¦ en.ows ¦ The word 'connotative' means ___. ¦ expressing more than the apparent meaning ;; expressing the exact meaning ;; expressing the negative meaning ;; expressing the obvious meaning ¦ a ¦ connotative মানে আক্ষরিক অর্থের বাইরে ব্যঞ্জনাময় অর্থ প্রকাশকারী। ¦ h ¦ @RU A 22
+564 ¦ en.ows ¦ Eco-tourism implies ___. ¦ visiting a place and keeping its environment safe ;; visiting a place to understand its ecosystem ;; a study tour to enhance knowledge of ecology ;; attracting tourists to save the environment ¦ a ¦ eco-tourism মানে পরিবেশের ক্ষতি না করে ভ্রমণ। ¦ m ¦ @RU A 22
+565 ¦ en.ows ¦ The single word for 'hundredth anniversary' is ___. ¦ centenary ;; jubilee ;; sesquicentennial ;; century ¦ a ¦ শতবার্ষিকী = centenary; sesquicentennial মানে ১৫০তম বার্ষিকী। ¦ m ¦ @CU B 22
+566 ¦ en.ows ¦ 'Seismology' is the study of ___. ¦ weather ;; insects ;; earthquakes ;; plants ¦ c ¦ seismology মানে ভূকম্পনবিদ্যা। ¦ e ¦ @CU B 22
+567 ¦ en.ows ¦ Something which cannot be rubbed out is ___. ¦ incredible ;; indelible ;; edible ;; divisible ¦ b ¦ যা মুছে ফেলা যায় না = indelible। ¦ m ¦ @CU B 22
+568 ¦ en.ows ¦ The gender-inclusive word for 'weatherman' is ___. ¦ meteorologist ;; oncologist ;; watcher ;; caster ¦ a ¦ লিঙ্গনিরপেক্ষ শব্দ meteorologist (আবহাওয়াবিদ)। ¦ e ¦ @CU B 22
+569 ¦ en.word ¦ The onomatopoeic word associated with frogs is ___. ¦ croak ;; neigh ;; bleat ;; scream ¦ a ¦ ব্যাঙের ডাক croak; neigh ঘোড়ার, bleat ছাগল/ভেড়ার। ¦ e ¦ @CU B 22
+570 ¦ en.ows ¦ A 'short journey to do a job' is called ___. ¦ errand ;; trip ;; voyage ;; tour ¦ a ¦ কোনো কাজে অল্প দূরত্বে যাওয়াকে errand বলে। ¦ m ¦ @CU B 22
+571 ¦ en.ows ¦ The word we use for removing the skin of a potato or an orange is ___. ¦ core ;; kernel ;; peel ;; pips ¦ c ¦ খোসা ছাড়ানো = peel। ¦ e ¦ @CU B 22
+572 ¦ en.ows ¦ If we unclip the word 'cab', we get ___. ¦ cabriolet ;; cabbage ;; cabbie ;; cabinet ¦ a ¦ cab শব্দটি cabriolet (এক ধরনের ঘোড়ার গাড়ি) এর সংক্ষিপ্ত রূপ। ¦ h ¦ @CU B 22
+573 ¦ en.ows ¦ Someone who is 'capricious' is ___. ¦ easily irritated ;; willing to cooperate ;; exceedingly conceited and arrogant ;; known for sudden changes in attitude or behavior ¦ d ¦ capricious মানে খামখেয়ালি, হঠাৎ মত বদলায় এমন। ¦ m ¦ @CU B 22
+574 ¦ en.ows ¦ An extra message added at the end of a letter after it is signed is called ___. ¦ Corrigendum ;; Postscript ;; NB ;; RSVP ¦ b ¦ স্বাক্ষরের পর যোগ করা অংশ postscript (P.S.)। ¦ e ¦ @CU B 22
+575 ¦ en.ows ¦ Philology is the ___. ¦ historical study of languages ;; scientific study of languages ;; continuous study of sounds ;; regular study of syntax ¦ a ¦ philology মানে ভাষার ঐতিহাসিক বিকাশের অধ্যয়ন। ¦ h ¦ @CU B 22
+576 ¦ en.ows ¦ A fictitious name used by an author is a ___. ¦ taciturn ;; pseudonym ;; contronym ;; taboo ¦ b ¦ লেখকের ছদ্মনাম pseudonym। ¦ e ¦ @CU B 22
+577 ¦ en.ows ¦ A man who is averse to change and progress is said to be ___. ¦ liberal ;; hypocrite ;; conservative ;; ambitious ¦ c ¦ পরিবর্তনবিমুখ ব্যক্তি conservative (রক্ষণশীল)। ¦ e ¦ @CU B 22
+578 ¦ en.ows ¦ The art of beautiful handwriting is called ___. ¦ Calligraphy ;; Calliography ;; Paleography ;; Orthography ¦ a ¦ সুন্দর হস্তলিপির শিল্প calligraphy। ¦ e ¦ @CU B 22
+579 ¦ en.ows ¦ A ___ is a person who flees from justice. ¦ fugitive ;; criminal ;; killer ;; psychopath ¦ a ¦ বিচার এড়িয়ে পালানো ব্যক্তি fugitive। ¦ e ¦ @CU B 22
+580 ¦ en.ows ¦ Something which cannot be believed is ___. ¦ incredible ;; gullible ;; inbelievable ;; indivisible ¦ a ¦ অবিশ্বাস্য = incredible; gullible মানে সহজে বিশ্বাস করে এমন। ¦ e ¦ @CU D 22
+581 ¦ en.ows ¦ The baby of a Kangaroo is known as ___. ¦ cub ;; kitten ;; puppy ;; joey ¦ d ¦ ক্যাঙারুর বাচ্চাকে joey বলে। ¦ m ¦ @CU D 22
+582 ¦ en.ows ¦ What is an 'anthology'? ¦ A novel ;; A newspaper ;; A piece of classical art ;; A collection of artistic works that have a similar form or subject ¦ d ¦ anthology মানে একই ধরনের রচনার সংকলন। ¦ m ¦ @CU D 22
+583 ¦ en.ows ¦ An anthropologist ___. ¦ tells the future ;; studies the stars ;; excavates the earth to dig out remains from the past ;; studies human race ¦ d ¦ anthropologist নৃবিজ্ঞানী, মানবজাতি নিয়ে গবেষণা করেন। ¦ m ¦ @CU D 22
+584 ¦ en.ows ¦ What do we call a group of wolves? ¦ Pack ;; Pod ;; Cattle ;; Herd ¦ a ¦ নেকড়ের দল = a pack of wolves। ¦ e ¦ @CU D 22
+585 ¦ en.ows ¦ An 'iconoclast' is a ___. ¦ criminal ;; revolutionary ;; conservative ;; believer ¦ b ¦ iconoclast প্রচলিত বিশ্বাস ও প্রথার বিরুদ্ধে আঘাত হানেন, তাই প্রদত্ত বিকল্পে revolutionary। ¦ h ¦ @CU D 22
+586 ¦ en.ows ¦ The word 'panacea' means ___. ¦ something that will solve all problems ;; something that will cause all problems ;; somebody who will stand by us ;; somebody who will save us from danger ¦ a ¦ panacea মানে সর্বরোগহর, সব সমস্যার সমাধান। ¦ m ¦ @CU D 22
+587 ¦ en.ows ¦ A person unable to pay his debts is ___. ¦ miser ;; poor ;; bankrupt ;; solvent ¦ c ¦ ঋণ পরিশোধে অক্ষম ব্যক্তি bankrupt (দেউলিয়া)। ¦ e ¦ @CU D 22
+588 ¦ en.ows ¦ A CHARLATAN is a person who ___. ¦ pretends to have skills that they don't have ;; has skills ;; works as an actor ;; helps the poor ¦ a ¦ charlatan মানে ভণ্ড, যে দক্ষতার ভান করে। ¦ m ¦ @CU D 22
+589 ¦ en.ows ¦ PROMULGATE means ___. ¦ to move something forward in time or development ;; to take a leisurely walk or drive ;; to cause or bring about ;; to promote or make widely known ¦ d ¦ promulgate মানে জারি/প্রচার করা। ¦ h ¦ @CU D 22
+590 ¦ en.ows ¦ An OMBUDSMAN is ___. ¦ an official who deals with complaints ;; a person with unrivalled powers ;; the head of any organization ;; a person who is granted political asylum ¦ a ¦ ombudsman সরকারি প্রতিষ্ঠানের বিরুদ্ধে অভিযোগ তদন্তকারী কর্মকর্তা। ¦ m ¦ @CU D 22
+591 ¦ en.ows ¦ If someone has a PREDILECTION for something, ___. ¦ they like it a lot ;; they fear it a lot ;; they hate it ;; they detest it ¦ a ¦ predilection মানে বিশেষ পছন্দ/অনুরাগ। ¦ m ¦ @CU D 22
+592 ¦ en.ows ¦ If we unclip 'fax', we get ___. ¦ facsimile ;; faximili ;; feximili ;; faxophone ¦ a ¦ fax শব্দটি facsimile এর সংক্ষিপ্ত রূপ। ¦ m ¦ @CU C 22
+593 ¦ en.ows ¦ The meat word for pigs is ___. ¦ beef ;; chevon ;; pork ;; veal ¦ c ¦ শূকরের মাংস pork; beef গরুর, chevon ছাগলের, veal বাছুরের। ¦ e ¦ @CU C 22
+594 ¦ en.ows ¦ If a part of speech or writing breaks the theme, it is called ___. ¦ pomposity ;; exaggeration ;; digression ;; anti-climax ¦ c ¦ মূল বিষয় থেকে সরে যাওয়াকে digression বলে। ¦ m ¦ @JU B 21
+595 ¦ en.ows ¦ One who abandons his religious faith is called ___. ¦ apostate ;; profane ;; prostate ;; agnostic ¦ a ¦ ধর্মত্যাগী ব্যক্তি apostate। ¦ h ¦ @JU B 21
+596 ¦ en.ows ¦ A person who draws maps is called a ___. ¦ curator ;; cartographer ;; surveyor ;; calligrapher ¦ b ¦ মানচিত্র অঙ্কনকারী cartographer। ¦ e ¦ @RU A 21
+597 ¦ en.ows ¦ The conversation between two characters in a play is called ___. ¦ prologue ;; epilogue ;; dialogue ;; chorus ¦ c ¦ নাটকে চরিত্রদের কথোপকথন dialogue। ¦ e ¦ @RU A 21
+598 ¦ en.ows ¦ 'Plot' is the series of events that form ___. ¦ a lyric ;; a plan ;; a document ;; a story ¦ d ¦ plot হলো গল্পের ঘটনাপরম্পরা। ¦ e ¦ @RU A 21
+599 ¦ en.ows ¦ Diaspora refers to people who are ___. ¦ permanent migrants ;; unskilled migrant laborers ;; foreign residents ;; political leaders ¦ a ¦ diaspora মানে নিজ দেশ ছেড়ে অন্যত্র স্থায়ীভাবে বসবাসকারী জনগোষ্ঠী। ¦ m ¦ @CU B 21
+600 ¦ en.ows ¦ The inhabitants of Dhaka are called ___. ¦ Dhakenes ;; Dhakaiyans ;; Dhakaites ;; Dhakanians ¦ c ¦ ঢাকার অধিবাসীদের Dhakaites বলা হয়। ¦ m ¦ @CU B 21
+601 ¦ en.ows ¦ An animal story with a moral is called ___. ¦ fable ;; tale ;; parable ;; allegory ¦ a ¦ পশুপাখির মুখে নীতিশিক্ষামূলক গল্প fable। ¦ m ¦ @CU B 21
+602 ¦ en.ows ¦ A/an ___ is a word formed from initial letters of another words or phrases. ¦ acronym ;; homonym ;; demonym ;; toponym ¦ a ¦ আদ্যক্ষর দিয়ে গঠিত শব্দ acronym, যেমন NASA। ¦ m ¦ @CU D 21
+603 ¦ en.word ¦ Owls ___ and elephants ___. ¦ hoot... trumpet ;; talk... coo ;; laugh... bleat ;; coo... scream ¦ a ¦ পেঁচা hoot করে, হাতি trumpet করে। ¦ m ¦ @CU D 21
+604 ¦ en.ows ¦ 'Ergophobia' is the fear of ___. ¦ work ;; anxiety ;; cats ;; marriage ¦ a ¦ ergo- মানে কাজ; ergophobia কাজের ভীতি। ¦ h ¦ @CU D 21
+605 ¦ en.ows ¦ A disease that affects a large number of people within a community is called ___. ¦ pandemic ;; paramedic ;; infection ;; epidemic ¦ d ¦ নির্দিষ্ট এলাকায় বহু মানুষের মধ্যে ছড়ানো রোগ epidemic; বহু দেশ/মহাদেশে ছড়ালে pandemic। ¦ m ¦ @GST B 21
+606 ¦ en.ows ¦ 'To scowl' is to ___. ¦ look at someone in an angry way ;; smile at someone ;; hide your disgust for something ;; express your love for someone ¦ a ¦ scowl মানে ভ্রুকুটি করে রাগান্বিতভাবে তাকানো। ¦ m ¦ @RU A 20
+607 ¦ en.ows ¦ A 'novella' is ___. ¦ a short novel ;; a long novel ;; a detective novel ;; a romantic novel ¦ a ¦ novella হলো ছোট উপন্যাস। ¦ m ¦ @RU A 20
+608 ¦ en.ows ¦ The term 'Utopia' means ___. ¦ an imagined place or state of things in which everything is perfect ;; an imagined place which is worst for human beings to live ;; an imagined place where two lovers want to go ;; an imagined place where everything is free ¦ a ¦ utopia মানে কল্পিত আদর্শ রাষ্ট্র যেখানে সব নিখুঁত। ¦ e ¦ @CU D 20
+609 ¦ en.ows ¦ 'Xenophobia' means ___. ¦ love of foreigners ;; dislike of foreigners ;; racism ;; anti-semitic feelings ¦ b ¦ xenophobia মানে বিদেশিভীতি বা বিদেশিদের প্রতি বিদ্বেষ। ¦ m ¦ @CU D 20
+610 ¦ en.ows ¦ 'Pediatric' relates to the treatment of ___. ¦ children ;; old people ;; men ;; women ¦ a ¦ pediatrics মানে শিশুচিকিৎসা। ¦ e ¦ @CU D 20
+611 ¦ en.ows ¦ "Everyone has the right to a nationality." Here nationality ___. ¦ nationalism ;; race ;; the status of belonging to a particular nation ;; diaspora ¦ c ¦ nationality মানে নির্দিষ্ট রাষ্ট্রের নাগরিকত্বের মর্যাদা। ¦ m ¦ @GST B 20
+612 ¦ en.ows ¦ Intra-personal conflict occurs ___. ¦ between colleagues ;; between friends ;; within an individual ;; between countries ¦ c ¦ intra- মানে ভেতরে; intrapersonal মানে একই ব্যক্তির মনের ভেতরে। ¦ m ¦ @GST B 20
+613 ¦ en.ows ¦ A community of living and non-living things that work together is known as ___. ¦ vegetation ;; ecosystem ;; cosmos ;; hydrology ¦ b ¦ জীব ও জড় উপাদানের সমন্বিত ব্যবস্থা ecosystem (বাস্তুতন্ত্র)। ¦ e ¦ @GST A 20
+614 ¦ en.ows ¦ Government by a small group of all powerful persons is termed as ___. ¦ democracy ;; anarchy ;; monarchy ;; oligarchy ¦ d ¦ অল্পসংখ্যক ক্ষমতাবানের শাসন oligarchy (গোষ্ঠীতন্ত্র)। ¦ m ¦ @JU H 19
+615 ¦ en.ows ¦ A person whose age is in the eighties is called a/an ___. ¦ octogenarian ;; eighth ;; 80-year-old ;; quadragenarian ¦ a ¦ ৮০–৮৯ বছর বয়সী ব্যক্তি octogenarian। ¦ m ¦ @RU C 19
+616 ¦ en.ows ¦ An unmarried woman is called ___. ¦ seamstress ;; spinster ;; nurse ;; bachelor ¦ b ¦ অবিবাহিত নারী spinster; bachelor অবিবাহিত পুরুষ। ¦ e ¦ @RU D 18
+617 ¦ en.ows ¦ 'Arsenal' means ___. ¦ A place where garments for military are stored or made ;; A place where weapons and military equipment are stored or made ;; A place where football players do practice ;; A place won by football players in a tournament ¦ b ¦ arsenal মানে অস্ত্রাগার। ¦ e ¦ @RU D 18
+618 ¦ en.ows ¦ What will you call the people who are trying to settle in foreign countries by leaving their own? ¦ immigrant ;; refugee ;; invader ;; colonist ¦ a ¦ অন্য দেশে বসতি গড়তে আসা ব্যক্তি immigrant (অভিবাসী)। ¦ e ¦ @RU E 18
+619 ¦ en.ows ¦ 'Rhetoric' is ___. ¦ a technique used for speak faster ;; the ability to lie ;; the skill of using language persuasively ;; the ability to interpret complex logical problems ¦ c ¦ rhetoric মানে প্রভাবশালী বাক্যালংকার, প্ররোচনামূলক ভাষাশৈলী। ¦ m ¦ @CU D 18
+620 ¦ en.ows ¦ One who breaks images is called ___. ¦ Imposter ;; Iconoclast ;; Cannibal ;; Aviary ¦ b ¦ প্রতিমা/প্রচলিত বিশ্বাস ভাঙে যে = iconoclast। ¦ m ¦ @JNU D 17
+621 ¦ en.ows ¦ Who is a puppeteer? One who ___. ¦ makes puppets ;; performs with puppets ;; sells puppets ;; dances with puppets ¦ b ¦ puppeteer পুতুলনাচ পরিচালনা করেন। ¦ e ¦ @RU A 17
+622 ¦ en.ows ¦ An adolescent is someone who is ___. ¦ of age between 9-18 years ;; of age between 13-18 years ;; preparing for adulthood ;; vulnerable to malnutrition and diseases ¦ b ¦ বইয়ের উত্তর অনুযায়ী adolescent (কিশোর) এর বয়স ১৩–১৮ বছর। ¦ m ¦ @RU E 17
+623 ¦ en.ows ¦ Fear of women is ___. ¦ Gynophobia ;; Eveophobia ;; Gynoophobia ;; Femophobia ¦ a ¦ gyno- মানে নারী; নারীভীতি gynophobia। ¦ h ¦ @RU F 17
+624 ¦ en.ows ¦ A disease which ends in death is called ___. ¦ cancer ;; deadly ;; fatal ;; life sucking ¦ c ¦ মৃত্যু ঘটায় এমন রোগ fatal। ¦ e ¦ @JU F 16
+625 ¦ en.ows ¦ Something which is obnoxious means ___. ¦ very offensive ;; pleasant ;; very dangerous ;; caring ¦ a ¦ obnoxious মানে অত্যন্ত আপত্তিকর/অপ্রীতিকর। ¦ m ¦ @RU E 16
+626 ¦ en.ows ¦ A person whose age is in the sixties is called a/an ___. ¦ Octogenarian ;; Sixtyish ;; 60-year-old ;; Sexagenarian ¦ d ¦ ৬০–৬৯ বছর বয়সী ব্যক্তি sexagenarian। ¦ m ¦ @RU A 15
+627 ¦ en.ows ¦ 'A state where all religions are respected in nature' is ___. ¦ democratic ;; secular ;; holy state ;; socialist ¦ b ¦ সব ধর্মের প্রতি সমান আচরণকারী রাষ্ট্র secular (ধর্মনিরপেক্ষ)। ¦ e ¦ @RU B 14
+628 ¦ en.ows ¦ What is the grammatical term of 'Dividing a sentence into parts and describing the grammar of each word or part'? ¦ Parse ;; Parsee ;; Deictic ;; Deep Structure ¦ a ¦ বাক্যের প্রতিটি অংশের ব্যাকরণগত বিশ্লেষণকে parse বলে। ¦ m ¦ @BRUR A 13
+629 ¦ en.ows ¦ A person who knows many languages is called ___. ¦ a multi-lingual ;; bilingual ;; polyglot ;; monolingual ¦ c ¦ বহু ভাষাবিদ ব্যক্তি polyglot। ¦ m ¦ @CU D 12
+630 ¦ en.ows ¦ What is the meaning of the word 'etymology'? ¦ the study of the relationship between ecology and words ;; the study of the psychological meaning of words ;; the study of the relationship between biology and words ;; the study of the origin of words ¦ d ¦ etymology মানে শব্দের উৎপত্তি-বিদ্যা। ¦ e ¦ @BRUR A 12
+631 ¦ en.ows ¦ The study of methods and style of teaching is ___. ¦ Linguistic ;; Pedagogy ;; Teacher ship ;; Methodology ¦ b ¦ শিক্ষাদান পদ্ধতির বিদ্যা pedagogy। ¦ m ¦ @PUST A 09
+632 ¦ en.ows ¦ Etymologically 'veterinary' means ___. ¦ animal ;; cattle ;; beast ;; livestock ¦ a ¦ veterinary পশুচিকিৎসা সংক্রান্ত; বইয়ের উত্তর animal। ¦ m ¦ @JU B 07
+633 ¦ en.ows ¦ A composition is a combination of ___. ¦ stanzas ;; paragraphs ;; sentences ;; punctuations ¦ b ¦ রচনা (composition) কয়েকটি অনুচ্ছেদের সমন্বয়ে গঠিত। ¦ m ¦ @JU A 03
+634 ¦ en.ows ¦ Millennium is a period of ___. ¦ 100 year ;; 1000 year ;; 1 million year ;; 1 billion year ¦ b ¦ millennium মানে সহস্রাব্দ, ১০০০ বছর। ¦ e ¦ @BCS 45
+635 ¦ en.word ¦ The correct adjective form of the word 'Mars' is ___. ¦ Marsian ;; Masean ;; Martian ;; Martean ¦ c ¦ Mars (মঙ্গল গ্রহ) এর adjective Martian। ¦ m ¦ @DU B 21
+636 ¦ en.word ¦ The verb form of the noun 'Humanity' is ___. ¦ Human ;; Humane ;; Humanitarian ;; Humanize ¦ d ¦ -ize suffix যোগে verb: humanize। ¦ e ¦ @DU B 18
+637 ¦ en.word ¦ The verb form of the noun 'Origin' is ___. ¦ Original ;; Originated ;; Origination ;; Originate ¦ d ¦ origin (noun) এর verb originate (উৎপন্ন হওয়া)। ¦ e ¦ @DU B 17
+638 ¦ en.word ¦ 'Auction' takes the suffix ___. ¦ -eer ;; -ism ;; -or ;; -ant ¦ a ¦ auction + -eer = auctioneer (নিলামকারী)। ¦ m ¦ @CU B1 24
+639 ¦ en.word ¦ He was ___ without a trial. ¦ enprisoned ;; unprisoned ;; imprisoned ;; imprisoning ¦ c ¦ সঠিক বানান ও রূপ imprisoned (passive)। ¦ e ¦ @CU B2 24
+640 ¦ en.word ¦ Which suffix can be added to the word 'parachute' to mean 'a person using a parachute in skydiving'? ¦ ist ;; or ;; eer ;; ant ¦ a ¦ parachute + -ist = parachutist। ¦ m ¦ @CU D 24
+641 ¦ en.word ¦ The verb of the word 'broad' is ___. ¦ broaden ;; breadth ;; broader ;; broadband ¦ a ¦ -en suffix যোগে verb: broaden; breadth হলো noun। ¦ e ¦ @JU C 22
+642 ¦ en.word ¦ The adjective of the word 'mother' is ___. ¦ motherly ;; motherhood ;; mothering ;; motherese ¦ a ¦ mother + -ly = motherly (adjective); motherhood noun। ¦ e ¦ @JU C 22
+643 ¦ en.word ¦ The adjective of the word 'repair' is ___. ¦ repairable ;; repairer ;; repairing ;; repaired ¦ a ¦ repair + -able = repairable। ¦ e ¦ @JU C 22
+644 ¦ en.word ¦ His excite knew no bounds. Add suffix to the underlined word. ¦ exciting ;; excitement ;; exciter ;; excited ¦ b ¦ এখানে noun দরকার: His excitement knew no bounds। ¦ e ¦ @JU E 22
+645 ¦ en.word ¦ The adjective of 'calamity' is ___. ¦ calaminous ;; calamine ;; calumny ;; calamitous ¦ d ¦ calamity এর adjective calamitous (বিপর্যয়কর)। ¦ m ¦ @RU A 22
+646 ¦ en.word ¦ What is the adjective of the word 'Money'? ¦ Monetery ;; Monetary ;; Economic ;; Financial ¦ b ¦ money এর adjective monetary (সঠিক বানান)। ¦ m ¦ @RU B 22
+647 ¦ en.word ¦ The noun form of 'causal' is ___. ¦ casualness ;; casualty ;; causality ;; casualhood ¦ c ¦ causal (কারণসংক্রান্ত) এর noun causality; casual/casualty ভিন্ন শব্দ। ¦ m ¦ @RU C 22
+648 ¦ en.word ¦ The meaning of the prefix in the word 'quadruped' is ___. ¦ six ;; four ;; two ;; eight ¦ b ¦ quadr- মানে চার; quadruped চতুষ্পদী প্রাণী। ¦ e ¦ @CU B 22
+649 ¦ en.word ¦ The prefix 'inter' in the word 'interact' means ___. ¦ before ;; inside ;; against ;; between ¦ d ¦ inter- মানে মধ্যে/পরস্পরের মধ্যে (between)। ¦ e ¦ @CU D 22
+650 ¦ en.word ¦ He has a lot of influence in the community. What is the verb form of 'influence'? ¦ influence ;; influential ;; influent ;; in flow ¦ a ¦ influence শব্দটি noun ও verb উভয় রূপে একই। ¦ m ¦ @RU A 21
+651 ¦ en.word ¦ The noun of the word 'Transcend' is ___. ¦ Transcendent ;; Transcending ;; Transcendence ;; Transcendental ¦ c ¦ transcend এর noun transcendence। ¦ m ¦ @RU B 21
+652 ¦ en.word ¦ The adjective of the word 'Mountain' is ___. ¦ Mounting ;; Mountainly ;; Mountainous ;; Mountany ¦ c ¦ mountain এর adjective mountainous (পার্বত্য)। ¦ e ¦ @GST B 21
+653 ¦ en.word ¦ The present participle form of the verb 'lie' is ___. ¦ laid ;; lain ;; lay ;; lying ¦ d ¦ lie + ing = lying (ie → y)। ¦ e ¦ @JU C 20
+654 ¦ en.word ¦ The adjective of the word 'sustain' is ___. ¦ sustainability ;; sustaining ;; sustainable ;; sustainably ¦ c ¦ sustain + -able = sustainable। ¦ e ¦ @JU C 20
+655 ¦ en.word ¦ The adjective of the word 'father' is ___. ¦ fatherhood ;; fatherly ;; father-in-law ;; father's ¦ b ¦ father + -ly = fatherly (adjective)। ¦ e ¦ @JU C 20
+656 ¦ en.word ¦ What is the verb form of the word 'able'? ¦ to able ;; abled ;; enable ;; ability ¦ c ¦ en- prefix যোগে verb: enable; ability noun। ¦ e ¦ @JU F 20
+657 ¦ en.word ¦ What is the adjective form of 'star'? ¦ Stary ;; Starry ;; Asterisk ;; Starful ¦ b ¦ star এর adjective starry (তারাভরা)। ¦ e ¦ @RU A 20
+658 ¦ en.word ¦ Which is the suffix of 'Book'? ¦ let ;; ledge ;; able ;; ish ¦ a ¦ book + -let = booklet (পুস্তিকা)। ¦ m ¦ @RU B 20
+659 ¦ en.word ¦ The noun form of the verb 'Educate' is ___. ¦ Educative ;; Educational ;; Education ;; Educates ¦ c ¦ educate এর noun education। ¦ e ¦ @RU B 20
+660 ¦ en.word ¦ The adjective form of 'confidence' is ___. ¦ confidencial ;; confidential ;; confident ;; confidant ¦ c ¦ confidence এর adjective confident; confidential মানে গোপনীয়, confidant মানে বিশ্বস্ত বন্ধু। ¦ m ¦ @RU A 19
+661 ¦ en.word ¦ Verb of 'Number' is ___. ¦ numbering ;; numeric ;; number ;; numberate ¦ c ¦ number শব্দটি noun ও verb উভয়ই। ¦ m ¦ @JU B 18
+662 ¦ en.word ¦ The noun form of 'universal' is ___. ¦ universalty ;; university ;; unversiality ;; universality ¦ d ¦ universal এর noun universality। ¦ m ¦ @RU C 18
+663 ¦ en.word ¦ The verb 'survive' can be changed into noun by adding ___. ¦ an auxiliary ;; a prefix ;; a suffix ;; a syllable ¦ c ¦ survive + -al/-or (suffix) = survival/survivor। ¦ e ¦ @RU D 18
+664 ¦ en.word ¦ Verb form of the word 'woman' is ___. ¦ womenly ;; womanish ;; womanify ;; womanize ¦ d ¦ -ize suffix যোগে verb: womanize। ¦ m ¦ @RU E 18
+665 ¦ en.word ¦ Which one of the following pairs is similar in relationship to SAW : CARPENTER? ¦ Painter : Color ;; Agon : Farmer ;; Scissors : Barber ;; Cloth : Tailor ¦ c ¦ করাত কাঠমিস্ত্রির হাতিয়ার, তেমনি কাঁচি নাপিতের হাতিয়ার (tool : user)। ¦ m ¦ @DU C 24
+666 ¦ en.word ¦ Which one of the following pairs is similar in relationship to PEN : INK? ¦ Words : Dictionary ;; Pond : Fish ;; Water : Cloud ;; Coach : Goalkeeper ¦ b ¦ কলমের ভেতরে কালি থাকে, তেমনি পুকুরের ভেতরে মাছ থাকে। ¦ m ¦ @DU C 23
+667 ¦ en.word ¦ Choose the pair that expresses a relationship similar to SCISSORS : BARBER. ¦ Wagon : Farmer ;; Color : Painter ;; Cloth : Tailor ;; Saw : Carpenter ¦ d ¦ কাঁচি নাপিতের হাতিয়ার, করাত কাঠমিস্ত্রির হাতিয়ার। ¦ m ¦ @DU C 21
+668 ¦ en.word ¦ FANS : GALLERIES :: ? ¦ Teams : Goalposts ;; Referee : Decision ;; Audience : Seats ;; Tickets : Counters ¦ c ¦ দর্শক (fans) গ্যালারিতে বসে, তেমনি audience আসনে বসে। ¦ m ¦ @DU C 20
+669 ¦ en.word ¦ Choose the parallel relationship: RACQUET : TENNIS :: ? ¦ horse : polo ;; glove : boxing ;; bat : cricket ;; driver : springboard ¦ c ¦ টেনিস খেলায় racquet দিয়ে বল মারা হয়, তেমনি ক্রিকেটে bat দিয়ে। ¦ m ¦ @JU A 24
+670 ¦ en.word ¦ Choose the parallel relationship: LAVA : ROCK :: ? ¦ biscuit : flour ;; tree : leaf ;; water : ice ;; brick : mud ¦ c ¦ তরল lava জমে কঠিন rock হয়, তেমনি তরল পানি জমে বরফ হয়। ¦ m ¦ @JU A 24
+671 ¦ en.word ¦ Choose the parallel relationship: GEOLOGY : EARTH SYSTEM :: ? ¦ solar system : physics ;; biology : life system ;; petrology : transport system ;; human history : anthropology ¦ b ¦ geology পৃথিবীর গঠন নিয়ে অধ্যয়ন করে, biology জীবনব্যবস্থা নিয়ে (বিদ্যা : বিষয়)। ¦ m ¦ @JU A 24
+672 ¦ en.word ¦ Choose the parallel relationship: BRICK : RECTANGLE :: ? ¦ book : triangle ;; rain drop : prismatic ;; egg : oval ;; earth : cubic ¦ c ¦ ইটের আকৃতি আয়তাকার, ডিমের আকৃতি ডিম্বাকার (বস্তু : আকৃতি)। ¦ m ¦ @JU A 24
+673 ¦ en.word ¦ Choose the parallel relationship: MOUNTAIN : RANGE :: ? ¦ Island : archipelago ;; glacier : snow ;; lake : ocean ;; sand : dust ¦ a ¦ অনেক পর্বত মিলে range, অনেক দ্বীপ মিলে archipelago (একক : সমষ্টি)। ¦ m ¦ @JU A 24
+674 ¦ en.word ¦ Choose the parallel relationship: CIRCUMFERENCE : CIRCLE :: ? ¦ arc : ellipse ;; degree : angle ;; perimeter : rectangle ;; radius : circle ¦ c ¦ বৃত্তের সীমারেখার দৈর্ঘ্য circumference, আয়তক্ষেত্রের perimeter। ¦ m ¦ @JU A 24
+675 ¦ en.word ¦ Choose the parallel relationship: LAVA : VOLCANO :: ? ¦ Coal : mine ;; power : generator ;; rock : quarry ;; steam : geyser ¦ d ¦ আগ্নেয়গিরি থেকে lava প্রাকৃতিকভাবে উদ্গীরিত হয়, তেমনি geyser থেকে বাষ্প/গরম পানি। ¦ h ¦ @JU A 24
+676 ¦ en.word ¦ Murder : Genocide :: ? ¦ Accident : Assault ;; Attack : War ;; Fire : Holocaust ;; Wasteland : Desert ¦ b ¦ একক হত্যার বৃহৎ রূপ genocide, একক আক্রমণের বৃহৎ রূপ war। ¦ h ¦ @JU C 24
+677 ¦ en.word ¦ Legislature : Laws :: ? ¦ Judiciary : Decisions ;; King : Justice ;; Election : Candidates ;; Democracy : Freedom ¦ a ¦ আইনসভা আইন প্রণয়ন করে, বিচার বিভাগ রায় (decision) দেয়। ¦ m ¦ @JU C 24
+678 ¦ en.word ¦ Bizarre : Exotic :: ? ¦ Stage : Dancer ;; Common place : Routine ;; Wild : Tame ;; Ordinary : Exceptional ¦ b ¦ bizarre ও exotic কাছাকাছি অর্থের (অদ্ভুত/অপরিচিত); তেমনি commonplace ও routine সমার্থক। ¦ h ¦ @JU C 24
+679 ¦ en.word ¦ Triangle : Quadrilateral :: ? ¦ Plane : Solid ;; Pentagon : Hexagon ;; Rectangle : Octagon ;; Cone : Cube ¦ b ¦ ত্রিভুজ (৩ বাহু) থেকে চতুর্ভুজ (৪), তেমনি পঞ্চভুজ (৫) থেকে ষড়ভুজ (৬) — বাহু এক করে বাড়ে। ¦ m ¦ @JU C 24
+680 ¦ en.word ¦ Analogy - Square : Cube ¦ Circle : Sphere ;; Triangle : Hexagon ;; Addition : Subtraction ;; Line : Point ¦ a ¦ বর্গের ত্রিমাত্রিক রূপ ঘনক, বৃত্তের ত্রিমাত্রিক রূপ গোলক। ¦ m ¦ @RU B 24
+681 ¦ en.word ¦ SEDATIVE : DROWSINESS :: ? ¦ epidemic : contagiousness ;; vaccine : virus ;; laxative : drug ;; anesthetic : numbness ¦ d ¦ sedative সেবনে তন্দ্রা আসে, anesthetic প্রয়োগে অসাড়তা আসে (কারণ : ফল)। ¦ m ¦ @CU B 24
+682 ¦ en.word ¦ MEDICINE : HEALTH :: ? ¦ science : experiment ;; wealth : peace ;; education : knowledge ;; money : happiness ¦ c ¦ ওষুধে স্বাস্থ্য বাড়ে, শিক্ষায় জ্ঞান বাড়ে। ¦ m ¦ @CU B 24
+683 ¦ en.word ¦ Choose the best analogy of Tree : Root. ¦ Entrance : Exit ;; Shirt : Sleeve ;; Engine : Automobile ;; Building : Foundation ¦ d ¦ মূল গাছকে ধরে রাখে, ভিত্তি ভবনকে ধরে রাখে। ¦ m ¦ @CU D1 24
+684 ¦ en.word ¦ Which pair of words is the opposite in meaning? ¦ Vivid : Vague ;; Happy : Joyful ;; Transparent : Clear ;; Frightening : Terrifying ¦ a ¦ vivid (স্পষ্ট) ও vague (অস্পষ্ট) বিপরীতার্থক; বাকিগুলো সমার্থক। ¦ e ¦ @SUST A 24
+685 ¦ en.word ¦ Which pair of words has similar meanings? ¦ Quiet : Loud ;; Honest : Deceptive ;; Generous : Selfish ;; Vicious : Cruel ¦ d ¦ vicious ও cruel উভয়ের অর্থ নিষ্ঠুর; বাকিগুলো বিপরীতার্থক। ¦ e ¦ @SUST A 24
+686 ¦ en.word ¦ Identify the correct analogy for Delay : Expedite. ¦ Block : Obstruct ;; Detain : Dispatch ;; Half : Related ;; Drag : Procrastination ¦ b ¦ delay ও expedite বিপরীতার্থক; তেমনি detain (আটকানো) ও dispatch (দ্রুত পাঠানো)। ¦ h ¦ @KU C 24
+687 ¦ en.word ¦ Baby : Adult :: Sapling : ___. ¦ Bush ;; Plant ;; Tree ;; Seed ¦ c ¦ শিশু বড় হয়ে প্রাপ্তবয়স্ক, চারাগাছ বড় হয়ে গাছ। ¦ e ¦ @RU B 23
+688 ¦ en.word ¦ 'Shrine' is to 'pilgrim' as 'peak' is to ___. ¦ contestant ;; crucial ;; climber ;; descender ¦ c ¦ তীর্থযাত্রীর লক্ষ্য তীর্থস্থান, পর্বতারোহীর লক্ষ্য চূড়া। ¦ m ¦ @CU B 23
+689 ¦ en.word ¦ Fox is related to cunning in the same way as the Taj Mahal is related to ___. ¦ colur ;; ugly ;; tactful ;; beautiful ¦ d ¦ শিয়াল ধূর্ততার প্রতীক, তাজমহল সৌন্দর্যের প্রতীক। ¦ e ¦ @CU C 23
+690 ¦ en.word ¦ Dogs bark. Horses ___. ¦ neigh ;; bleat ;; hiss ;; croak ¦ a ¦ ঘোড়ার ডাক neigh। ¦ e ¦ @CU D 21
+691 ¦ en.word ¦ MASK : DISGUISE :: ? ¦ clothes : necessity ;; make-up : beautify ;; building : offices ;; radio : news ¦ b ¦ মুখোশ ছদ্মবেশ ধারণে ব্যবহৃত, মেকআপ সুন্দর করতে (বস্তু : উদ্দেশ্য)। ¦ m ¦ @JU B 22
+692 ¦ en.word ¦ WORDS : POETRY :: ? ¦ dictionary : letters ;; wheat : food ;; notes : music ;; planet : sun ¦ c ¦ শব্দ দিয়ে কবিতা গড়ে ওঠে, সুর (notes) দিয়ে সংগীত। ¦ m ¦ @JU B 22
+693 ¦ en.word ¦ COBBLER : LEATHER :: ? ¦ shirt : boutique ;; woodcutter : furniture ;; television : engineer ;; mason : stone ¦ d ¦ মুচি চামড়া নিয়ে কাজ করে, রাজমিস্ত্রি পাথর নিয়ে। ¦ m ¦ @JU B 22
+694 ¦ en.word ¦ JOKE : LAUGHTER :: ? ¦ miracle : surprise ;; disease : medicine ;; death : life ;; cry : sorrow ¦ a ¦ কৌতুক হাসির কারণ, অলৌকিক ঘটনা বিস্ময়ের কারণ। ¦ m ¦ @JU B 22
+695 ¦ en.word ¦ Select the pair which has the same relationship to Pain : Sedative. ¦ Comfort : Stimulant ;; Trance : Narcotic ;; Ache : Extraction ;; Grief : Consolation ¦ d ¦ sedative ব্যথা প্রশমিত করে, সান্ত্বনা শোক প্রশমিত করে। ¦ h ¦ @RU A 22
+696 ¦ en.word ¦ Which of the following pairs has similar relationship to Stone : Sculpture? ¦ Sugar : Cavity ;; Flour : Bread ;; Finger : Ring ;; Cloud : Sky ¦ b ¦ পাথর থেকে ভাস্কর্য তৈরি হয়, ময়দা থেকে রুটি (কাঁচামাল : পণ্য)। ¦ m ¦ @RU A 22
+697 ¦ en.word ¦ Which of the following pairs has similar relationship to Book : Knowledge? ¦ Artist : Painting ;; Bell : Door ;; Pen : Hand ;; Medicine : Cure ¦ d ¦ বই জ্ঞান দেয়, ওষুধ নিরাময় দেয়। ¦ m ¦ @RU A 22
+698 ¦ en.word ¦ Which of the following pair is similar in relationship to INCOME : EXPENDITURE? ¦ PRODUCTION : CONSUMPTION ;; POND : FISH ;; SAVINGS : INVESTMENT ;; MONEY : RICH ¦ a ¦ আয় ও ব্যয় বিপরীতমুখী প্রবাহ; তেমনি উৎপাদন ও ভোগ। ¦ m ¦ @RU B 22
+699 ¦ en.word ¦ Which of the following pairs is similar in relationship to GOGGLES : EYES? ¦ HELMET : HEAD ;; EARRINGS : EARS ;; BRUSH : TEETH ;; LEATHER : HIDE ¦ a ¦ goggles চোখকে রক্ষা করে, helmet মাথাকে (সুরক্ষা সামগ্রী : অঙ্গ)। ¦ m ¦ @RU B 22
+700 ¦ en.word ¦ Choose the correct analogy for the pair 'Helmet : Head'. ¦ Pedal : Foot ;; Breastplate : Chest ;; Pendant : Neck ;; Gun : Hand ¦ b ¦ হেলমেট মাথা রক্ষা করে, বর্ম (breastplate) বুক রক্ষা করে। ¦ m ¦ @CU B 22
+701 ¦ en.word ¦ 'Trigger' is to 'pistol' as 'Button' is to ___. ¦ Cylinder ;; Elevator ;; Revolver ;; Musket ¦ b ¦ ট্রিগার চেপে পিস্তল চালানো হয়, বোতাম চেপে লিফট (elevator)। ¦ m ¦ @CU B 22
+702 ¦ en.word ¦ Plague is to insects as constellation is to ___. ¦ galaxies ;; planets ;; milky ways ;; stars ¦ d ¦ পোকার ঝাঁক plague, তারার সমষ্টি constellation (সমষ্টি : একক)। ¦ m ¦ @CU B 22
+703 ¦ en.word ¦ Choose the appropriate pair of words that matches the relationship between Obstinate : Stubborn. ¦ Kind : Harsh ;; Prolonged : Quick ;; Brilliant : Talented ;; Expensive : Affordable ¦ c ¦ obstinate ও stubborn সমার্থক; তেমনি brilliant ও talented। ¦ m ¦ @GST A 22
+704 ¦ en.word ¦ Select the pair matching Environment : Pollution :: ? ¦ Brilliant : Splendid ;; River : Erosion ;; Tree : Plantation ;; Song : Music ¦ b ¦ দূষণ পরিবেশের ক্ষতি করে, ভাঙন নদীর পাড়ের ক্ষতি করে (বস্তু : তার ক্ষয়)। ¦ h ¦ @AGRI 22
+705 ¦ en.word ¦ Elated is to despondent as enlightened is to ___. ¦ aware ;; miserable ;; ignorant ;; tolerant ¦ c ¦ elated ও despondent বিপরীতার্থক; enlightened এর বিপরীত ignorant। ¦ m ¦ @JU B 21
+706 ¦ en.word ¦ The analogous pair of MONK : DEVOTION is ___. ¦ maniac : pacifism ;; plan : negation ;; rover : wanderlust ;; philistine : culture ¦ c ¦ সন্ন্যাসীর মূল গুণ ভক্তি, ভ্রমণপিপাসুর মূল গুণ wanderlust। ¦ h ¦ @JU E 21
+707 ¦ en.word ¦ The analogous pair of ANARCHIST : LAWS is ___. ¦ pacifist : war ;; federalist : union ;; partisan : allegiance ;; despot : leadership ¦ a ¦ নৈরাজ্যবাদী আইন মানে না, শান্তিবাদী যুদ্ধ মানে না (ব্যক্তি : যার বিরোধী)। ¦ h ¦ @JU E 21
+708 ¦ en.word ¦ LEVEE : RIVER :: ? ¦ Cordon : Throng ;; Broker : Investment ;; Promontory : Height ;; String : Guitar ¦ a ¦ বাঁধ নদীর পানি আটকায়, পুলিশের cordon ভিড় (throng) আটকায়। ¦ h ¦ @JU E 20
+709 ¦ en.word ¦ EXCERPT : NOVEL :: ? ¦ Critique : Play ;; Review : Manuscript ;; Swatch : Cloth ;; Foreword : Preface ¦ c ¦ excerpt উপন্যাসের খণ্ডাংশ, swatch কাপড়ের নমুনা-টুকরা (অংশ : সমগ্র)। ¦ h ¦ @JU E 20
+710 ¦ en.word ¦ Fish : fin :: bird : ___. ¦ break ;; feather ;; wing ;; case ¦ c ¦ মাছ পাখনা দিয়ে চলে, পাখি ডানা দিয়ে ওড়ে। ¦ e ¦ @JU C 19
+711 ¦ en.word ¦ CYGNET : SWAN :: ? ¦ RING : JEWEL ;; GENDER : GOOSE ;; STAMP : SEAL ;; KID : GOAT ¦ d ¦ cygnet রাজহাঁসের বাচ্চা, kid ছাগলের বাচ্চা। ¦ m ¦ @JU F 18
+712 ¦ en.word ¦ Select the pair that best expresses a relationship similar to extinguish : germinate. ¦ terminate : stop ;; douse : emerge ;; grow : evolve ;; shoot : overture ¦ b ¦ extinguish (নিভিয়ে শেষ করা) ও germinate (শুরু/অঙ্কুরিত হওয়া) বিপরীতমুখী; তেমনি douse (নেভানো) ও emerge (উদ্ভূত হওয়া)। ¦ h ¦ @KU B 18
+713 ¦ en.word ¦ Judge : Gavel :: ___. ¦ orator : dais ;; teacher : black board ;; violin : music ;; conductor : baton ¦ d ¦ বিচারক gavel (হাতুড়ি) দিয়ে আদালত নিয়ন্ত্রণ করেন, কন্ডাক্টর baton দিয়ে বাদ্যদল। ¦ h ¦ @JU C 18
+714 ¦ en.word ¦ CHARITY : PHILANTHROPIST :: ___. ¦ Sofa : Furniture ;; Falsehood : Liar ;; Money : Poor ;; Ocean : Whale ¦ b ¦ দানশীল ব্যক্তির বৈশিষ্ট্য দান, মিথ্যাবাদীর বৈশিষ্ট্য মিথ্যা। ¦ m ¦ @BSMRSTU D 18
+715 ¦ en.word ¦ If book : chapter, then ___. ¦ sentence : verb ;; tree : root ;; building : storey ;; movie : scenario ¦ c ¦ বই অনেক অধ্যায় নিয়ে গঠিত, ভবন অনেক তলা নিয়ে। ¦ m ¦ @RU E 17
+716 ¦ en.word ¦ Which pair best represents the relationship EXHAUSTING : REJUVENATING :: ? ¦ Pitiful : miserable ;; cruel : ruthless ;; disturbing : soothing ;; vexing : irritating ¦ c ¦ exhausting ও rejuvenating বিপরীতার্থক; তেমনি disturbing ও soothing। ¦ m ¦ @JNU B 16
+717 ¦ en.word ¦ Choose the pair similar to Light : Blind :: ? ¦ Speech : Dumb ;; Language : Deaf ;; Tongue : Sound ;; Voice : Vibration ¦ a ¦ অন্ধ আলো দেখতে পায় না, বোবা কথা বলতে পারে না (যা থেকে বঞ্চিত)। ¦ m ¦ @JU C 16
+718 ¦ en.word ¦ Choose the correct analogy - Seer : Prophecy :: ___. ¦ Mentor : Reward ;; Sage : Wisdom ;; Pilgrim : Diligence ;; Diplomat : Flattery ¦ b ¦ দ্রষ্টার বৈশিষ্ট্য ভবিষ্যদ্বাণী, ঋষির বৈশিষ্ট্য প্রজ্ঞা। ¦ h ¦ @JNU D 15
+719 ¦ en.word ¦ 'Clay' is to 'potter' as 'stone' is to ___. ¦ ironmonger ;; tinker ;; sculptor ;; philatelist ¦ c ¦ কুমার কাদামাটি দিয়ে কাজ করে, ভাস্কর পাথর দিয়ে। ¦ e ¦ @CU C 15
+720 ¦ en.word ¦ Choose the correct analogy of MASON : WALL :: ___. ¦ Doctor : Cure ;; Magician : Magic ;; Stranger : Friendship ;; Painter : Mural ¦ d ¦ রাজমিস্ত্রি দেয়াল গড়ে, চিত্রশিল্পী ম্যুরাল আঁকে (কারিগর : সৃষ্টি)। ¦ m ¦ @BSMRSTU D 14
+721 ¦ en.word ¦ If Aesthetic = Admire, then Genius = ? ¦ Acclaim ;; Abuse ;; Incense ;; Rivalry ¦ a ¦ নান্দনিক জিনিস আমরা admire করি, প্রতিভাবানকে acclaim (প্রশংসা) করি। ¦ m ¦ @JUST C 14
+722 ¦ en.word ¦ HEART : HUMAN :: ? ¦ HAND : CHILD ;; ENGINE : CAR ;; TAIL : DOG ;; BRICK : WALL ¦ b ¦ হৃৎপিণ্ড মানুষের মূল চালিকাশক্তি, ইঞ্জিন গাড়ির। ¦ m ¦ @JU F 13
+723 ¦ en.word ¦ ANTENNA : SIGNAL :: ___. ¦ NET : FISH ;; BREAD : FOOD ;; STORY : REPORTER ;; TV : SOUND ¦ a ¦ অ্যান্টেনা সংকেত ধরে, জাল মাছ ধরে। ¦ m ¦ @BRUR E 13
+724 ¦ en.word ¦ Frightened : Scream :: Angry : ___. ¦ Cry ;; Sneer ;; Broke ;; Shout ¦ d ¦ ভয় পেলে মানুষ চিৎকার (scream) করে, রেগে গেলে shout করে। ¦ e ¦ @NSTU A 13
+725 ¦ en.word ¦ 'PROGRAMMER : SOFTWARE' is analogous to ___. ¦ Doctor : Patient ;; Singer : Song ;; Poet : Poem ;; Actor : Drama ¦ c ¦ প্রোগ্রামার সফটওয়্যার তৈরি করেন, কবি কবিতা রচনা করেন (স্রষ্টা : সৃষ্টি)। ¦ m ¦ @BRUR E 12
+726 ¦ en.word ¦ ACT : STAGE :: ___. ¦ Play : Concert ;; Lecture : Program ;; Swim : Pool ;; Watch : Solitude ¦ c ¦ অভিনয় হয় মঞ্চে, সাঁতার হয় পুলে (কাজ : স্থান)। ¦ m ¦ @JUST D 12
+727 ¦ en.word ¦ Entrepreneur : Profit :: ___. ¦ Artist : Imitation ;; Labor : Wages ;; Financer : Mortgage ;; Arbitrator : Complaints ¦ b ¦ উদ্যোক্তা পরিশ্রমের বিনিময়ে মুনাফা পান, শ্রমিক মজুরি পান। ¦ m ¦ @BSMRSTU C 11
+728 ¦ en.word ¦ DROUGHT : RAIN :: ___. ¦ Famine : Nourishment ;; Hurricane : Wind ;; Volcano : Lava ;; Desert : Sun ¦ a ¦ খরা মানে বৃষ্টির অনুপস্থিতি, দুর্ভিক্ষ মানে পুষ্টির অনুপস্থিতি। ¦ h ¦ @KU E 10
+729 ¦ en.word ¦ Select the pair similar to Meeting : Minutes :: ___. ¦ Sale : Deed ;; Television : Signal ;; Earthquake : Vibration ;; Filter : Camera ¦ a ¦ সভার লিখিত রেকর্ড minutes, বিক্রয়ের লিখিত দলিল deed। ¦ h ¦ @IU F 10
+730 ¦ en.word ¦ CURRENT : ELECTRICITY :: ___. ¦ gauge : measurement ;; forge : metal ;; beam : light ;; curve : circle ¦ c ¦ বিদ্যুতের প্রবাহ current, আলোর প্রবাহ beam। ¦ m ¦ @KU C 09
+731 ¦ en.word ¦ Botany is to plants as Zoology is to ___. ¦ Flowers ;; Rivers ;; Mountains ;; Animals ¦ d ¦ উদ্ভিদবিদ্যা গাছ নিয়ে, প্রাণিবিদ্যা প্রাণী নিয়ে। ¦ e ¦ @BCS 34
+732 ¦ en.word ¦ Vacillate : Hesitate :: ___. ¦ persevere : waiver ;; Impulsive : Deliberate ;; Obstinate : Accommodating ;; Irresolute : Indecisive ¦ d ¦ vacillate ও hesitate সমার্থক (ইতস্তত করা); তেমনি irresolute ও indecisive। ¦ m ¦ @BCS 22
+733 ¦ en.word ¦ Eager : Indifferent :: ___. ¦ concerned : careful ;; anxious : nervous ;; enthusiastic : halfhearted ;; devoted : dedicated ¦ c ¦ eager ও indifferent বিপরীতার্থক; তেমনি enthusiastic ও halfhearted। ¦ m ¦ @BCS 22
+734 ¦ en.word ¦ Delay : Retard :: ___. ¦ postpone : promote ;; adjourn : start ;; slow down : hold up ;; defer : accelerate ¦ c ¦ delay ও retard সমার্থক (বিলম্বিত করা); তেমনি slow down ও hold up। ¦ m ¦ @BCS 22
+735 ¦ en.word ¦ 'Sky' is to 'bird', 'water' is to ___. ¦ feather ;; fish ;; boat ;; lotus ¦ b ¦ পাখি আকাশে বিচরণ করে, মাছ পানিতে। ¦ e ¦ @BCS 29
+736 ¦ en.word ¦ ANARCHY : GOVERNMENT :: ___. ¦ penury : wealth ;; chaos : disorder ;; monarchy : republic ;; verbosity : words ¦ a ¦ anarchy মানে সরকারের অনুপস্থিতি, penury (দারিদ্র্য) মানে সম্পদের অনুপস্থিতি। ¦ h ¦ @BCS 20
+737 ¦ en.word ¦ Choose the correct adverb. ¦ prettily ;; pretty ;; prettify ;; prettier ¦ a ¦ adjective pretty + -ly = prettily (adverb)। ¦ e ¦ @DU B 23
+738 ¦ en.word ¦ Which of the following sentences has an interjection in it? ¦ Well, it is time to say good bye. ;; He studied hard, yet he could not pass the test. ;; This is not what I meant. ;; Do you know where the playful penguins live? ¦ a ¦ বাক্যের শুরুতে আলাদা করে বসা Well এখানে interjection। ¦ m ¦ @DU B 23
+739 ¦ en.word ¦ "Well" is usually an adverb and so describes ___, but when it refers to health it can be an adjective and describe ___. ¦ adjectives, verbs ;; nouns, pronouns ;; adjectives, nouns ;; verbs, nouns ¦ d ¦ adverb হিসেবে well verb কে, আর adjective হিসেবে noun/pronoun কে বিশেষিত করে। ¦ m ¦ @DU D 14
+740 ¦ en.word ¦ The noun form of 'repeat' is ___. ¦ repeatation ;; repeatasion ;; repetision ;; repetition ¦ d ¦ repeat এর noun repetition (বানান লক্ষ করো)। ¦ m ¦ @CU D 20
+741 ¦ en.word ¦ The verb form of 'sweet' is ___. ¦ sweetify ;; sweet ;; sweetize ;; sweeten ¦ d ¦ -en suffix যোগে verb: sweeten। ¦ e ¦ @CU D 20
+742 ¦ en.word ¦ 'He pocketed the money.' In this sentence, the word 'pocketed' has been used as a/an ___. ¦ noun ;; verb ;; adverb ;; preposition ¦ b ¦ এখানে pocket (পকেটে পোরা) কাজ বোঝাচ্ছে, তাই verb। ¦ e ¦ @CU D 20
+743 ¦ en.word ¦ The verb form of the word 'social' is ___. ¦ society ;; socialize ;; sociology ;; societal ¦ b ¦ social + -ize = socialize (verb)। ¦ e ¦ @CU D 19
+744 ¦ en.word ¦ Correct adjective of the word 'Contempt' is ___. ¦ Contemptation ;; Contemptible ;; Contemptable ;; Contemping ¦ b ¦ contempt এর adjective contemptible (বানানে -ible)। ¦ m ¦ @MAT 18
+745 ¦ en.word ¦ All spoke in his favour. Here the word 'All' is a/an ___. ¦ noun ;; adverb ;; pronoun ;; adjective ¦ c ¦ এখানে All কর্তা হিসেবে noun এর বদলে বসেছে, তাই pronoun। ¦ m ¦ @MAT 17
+746 ¦ en.word ¦ The doctor took the 'round' in the hospital. Here 'round' is a/an ___. ¦ adjective ;; noun ;; verb ;; adverb ¦ b ¦ the round (পরিদর্শন) article-এর পরে বসে noun হিসেবে কাজ করছে। ¦ m ¦ @MAT 17
+747 ¦ en.word ¦ Frailty, thy name is woman. Here 'Frailty' is ___. ¦ a noun ;; an adjective ;; an adverb ;; a verb ¦ a ¦ frailty (দুর্বলতা) একটি abstract noun। ¦ e ¦ @BCS 38
+748 ¦ en.word ¦ The day of my sister's marriage is drawing near. The word 'near' is a/an ___. ¦ adjective ;; verb ;; preposition ;; adverb ¦ d ¦ এখানে near verb (drawing) কে বিশেষিত করছে, তাই adverb। ¦ m ¦ @BCS 25
+749 ¦ en.word ¦ I shall help you provided you obey me. Here the word 'provided' is a/an ___. ¦ adverb ;; adjective ;; conjunction ;; verb ¦ c ¦ provided এখানে 'যদি' অর্থে দুটি clause যুক্ত করছে, তাই conjunction। ¦ m ¦ @BCS 41
+750 ¦ en.word ¦ What is the noun form of the word 'laugh'? ¦ laughing ;; laughable ;; laughter ;; laughingly ¦ c ¦ laugh এর noun laughter। ¦ e ¦ @BCS 43
+751 ¦ en.word ¦ The sun went down. The word 'down' is used here as a/an ___. ¦ Preposition ;; Adverb ;; Noun ;; Conjunction ¦ b ¦ down এখানে verb (went) কে বিশেষিত করছে, পরে কোনো object নেই, তাই adverb। ¦ m ¦ @BCS 38
+752 ¦ en.word ¦ The warning of the authority falls on deaf ears. Here 'warning' does the function of ___. ¦ adverb ;; adjective ;; verb ;; noun ¦ d ¦ The warning বাক্যের subject, তাই noun (verbal noun)। ¦ m ¦ @BCS 39
+753 ¦ en.spell ¦ Choose the incorrect spelling. ¦ Apprehension ;; Explaination ;; Tranquility ;; Duplicity ¦ b ¦ সঠিক বানান explanation। ¦ e ¦ @DU B 24
+754 ¦ en.spell ¦ The word with incorrect spelling is ___. ¦ intervension ;; intoxicate ;; intertwine ;; intestine ¦ a ¦ সঠিক বানান intervention। ¦ e ¦ @DU A 24
+755 ¦ en.spell ¦ The correct spelling is ___. ¦ propoganda ;; propagranda ;; propaganda ;; popaganda ¦ c ¦ সঠিক বানান propaganda। ¦ e ¦ @DU C 24
+756 ¦ en.spell ¦ Choose the correct spelling. ¦ Grafiti ;; Graffiti ;; Grafitti ;; Graffitfi ¦ b ¦ সঠিক বানান graffiti (double f, single t)। ¦ m ¦ @DU F 24
+757 ¦ en.spell ¦ Which word is misspelled? ¦ Receive ;; Reciept ;; Recess ;; Recent ¦ b ¦ সঠিক বানান receipt (রসিদ)। ¦ e ¦ @DU B 23
+758 ¦ en.spell ¦ Which one of the following words has been wrongly spelled? ¦ nauseous ;; sentimental ;; liquefy ;; meniscule ¦ d ¦ সঠিক বানান minuscule; liquefy বানানটি সঠিক। ¦ h ¦ @DU C 22
+759 ¦ en.spell ¦ Which one is the incorrect spelling? ¦ deportation ;; depriciation ;; denunciation ;; denomination ¦ b ¦ সঠিক বানান depreciation। ¦ m ¦ @DU A 19
+760 ¦ en.spell ¦ Choose the incorrectly spelled word. ¦ Conscientious ;; Preseverence ;; Committee ;; Connoisseur ¦ b ¦ সঠিক বানান perseverance। ¦ m ¦ @DU D 15
+761 ¦ en.spell ¦ Choose the correct spelling. ¦ Embarass ;; Embarrass ;; Embaras ;; Embarras ¦ b ¦ embarrass বানানে double r ও double s। ¦ m ¦ @JNU B 24
+762 ¦ en.spell ¦ Which one is correct? ¦ Receding ;; Recedeing ;; Reeceding ;; Receeding ¦ a ¦ recede + ing = receding (শেষের e বাদ)। ¦ e ¦ @JNU B 24
+763 ¦ en.spell ¦ The correct spelling is ___. ¦ Consence ;; Concience ;; Consciense ;; Conscience ¦ d ¦ সঠিক বানান conscience (বিবেক)। ¦ m ¦ @JNU B 24
+764 ¦ en.spell ¦ Choose the correct spelling. ¦ Adolesence ;; Adolesennc ;; Adollesence ;; Adolescence ¦ d ¦ সঠিক বানান adolescence। ¦ m ¦ @JNU D 24
+765 ¦ en.spell ¦ Which one is correctly spelt? ¦ repetition ;; repeatation ;; repeatition ;; repitation ¦ a ¦ সঠিক বানান repetition। ¦ e ¦ @RU A 24
+766 ¦ en.spell ¦ Choose the right spelling. ¦ recommendation ;; recomendation ;; reccommendation ;; Recommendasion ¦ a ¦ recommendation বানানে single c, double m। ¦ m ¦ @RU A 24
+767 ¦ en.spell ¦ Which word is correctly spelt? ¦ minuscule ;; liason ;; ocassion ;; narcisistic ¦ a ¦ minuscule সঠিক; বাকিগুলো liaison, occasion, narcissistic। ¦ h ¦ @RU A 24
+768 ¦ en.spell ¦ The correctly spelt word is ___. ¦ quram ;; quorum ;; quoram ;; qurum ¦ b ¦ সঠিক বানান quorum। ¦ m ¦ @CU B2 24
+769 ¦ en.spell ¦ The correct spelling is ___. ¦ Pulitzar ;; Pulitzer ;; Pulitser ;; Pulitjer ¦ b ¦ সঠিক বানান Pulitzer (পুরস্কার)। ¦ m ¦ @CU B2 24
+770 ¦ en.spell ¦ Which one shows the correct spelling? ¦ intigrety ;; integrety ;; integrity ;; intigrity ¦ c ¦ সঠিক বানান integrity। ¦ e ¦ @SUST B 24
+771 ¦ en.spell ¦ Choose the word that is correctly spelt. ¦ Remmitence ;; Remmittance ;; Remittence ;; Remittance ¦ d ¦ সঠিক বানান remittance (single m, double t)। ¦ m ¦ @RU B 24
+772 ¦ en.spell ¦ Which word is correctly spelt? ¦ renaissace ;; quotidian ;; etiqueette ;; repetation ¦ b ¦ quotidian (প্রাত্যহিক) সঠিক; বাকিগুলো renaissance, etiquette, repetition। ¦ h ¦ @RU A 23
+773 ¦ en.spell ¦ Find the incorrectly spelt word. ¦ etiquette ;; nightmare ;; questionnaire ;; menifestation ¦ d ¦ সঠিক বানান manifestation। ¦ m ¦ @GST B 23
+774 ¦ en.spell ¦ Select the correct spelling. ¦ scizophrania ;; schizophrania ;; schizophrenia ;; seizophrenia ¦ c ¦ সঠিক বানান schizophrenia। ¦ m ¦ @GST A 23
+775 ¦ en.spell ¦ Choose the correctly spelled word. ¦ enterpreneur ;; definitely ;; enviroment ;; liasion ¦ b ¦ definitely সঠিক; বাকিগুলো entrepreneur, environment, liaison। ¦ m ¦ @JU B 22
+776 ¦ en.spell ¦ Which one is spelled in a wrong way? ¦ Misspell ;; Mysterious ;; Formulii ;; Judgement ¦ c ¦ formula এর বহুবচন formulae/formulas; formulii ভুল। ¦ m ¦ @JU E 22
+777 ¦ en.spell ¦ The correct spelling is ___. ¦ megalomenia ;; onomatopoeia ;; invision ;; omlete ¦ b ¦ onomatopoeia সঠিক; বাকিগুলো megalomania, envision, omelette। ¦ h ¦ @RU A 22
+778 ¦ en.spell ¦ Choose the correct spelling. ¦ inovation ;; entreprenuership ;; commitee ;; lieutenant ¦ d ¦ lieutenant সঠিক; বাকিগুলো innovation, entrepreneurship, committee। ¦ m ¦ @RU A 22
+779 ¦ en.spell ¦ Which of the following is correctly spelled? ¦ Playwright ;; Playwrit ;; Playrite ;; Playright ¦ a ¦ সঠিক বানান playwright (নাট্যকার)। ¦ m ¦ @CU B 22
+780 ¦ en.spell ¦ Identify the word with correct spelling. ¦ surveilance ;; survellence ;; surveillance ;; surveillence ¦ c ¦ সঠিক বানান surveillance। ¦ m ¦ @CU B 22
+781 ¦ en.spell ¦ Identify the correctly spelled word. ¦ Courtius ;; Suspisious ;; Persuede ;; Descendant ¦ d ¦ descendant সঠিক; বাকিগুলো courteous, suspicious, persuade। ¦ m ¦ @CU B 22
+782 ¦ en.spell ¦ Choose the correct spelling. ¦ Etiquette ;; Etiqette ;; Etiquete ;; Etequtte ¦ a ¦ সঠিক বানান etiquette। ¦ m ¦ @AGRI 22
+783 ¦ en.spell ¦ Choose the correctly spelt word. ¦ Comunity ;; Irelevant ;; Psuednym ;; Plagiarism ¦ d ¦ plagiarism সঠিক; বাকিগুলো community, irrelevant, pseudonym। ¦ m ¦ @JU F 21
+784 ¦ en.spell ¦ Which one is correct in spelling? ¦ Personel ;; Personale ;; Personnel ;; Personnal ¦ c ¦ কর্মীবৃন্দ = personnel (double n, single l)। ¦ m ¦ @GST B 21
+785 ¦ en.spell ¦ Which pair contains a misspelled word? ¦ apprent, acknowledgement ;; ambassador, accommodation ;; announcement, assimilation ;; aggressive, authoritarian ¦ a ¦ সঠিক বানান apparent। ¦ m ¦ @JU D 20
+786 ¦ en.spell ¦ Correct spelling is ___. ¦ Milenium ;; Millennium ;; Millenium ;; Milennium ¦ b ¦ millennium বানানে double l ও double n। ¦ m ¦ @RU B 20
+787 ¦ en.spell ¦ Find out the incorrect one. ¦ Sovereignty ;; Encyclopidia ;; Jurisdiction ;; Significance ¦ b ¦ সঠিক বানান encyclopedia/encyclopaedia। ¦ m ¦ @JU B 19
+788 ¦ en.spell ¦ Find out the correct spelling from the following set of words. ¦ Contiguous, Dirrohen ;; Apropriate, Tuition ;; Cigarettes, Cholera ;; Colaborate, Committee ¦ c ¦ শুধু (গ) জোড়ার দুটি বানানই সঠিক; appropriate, collaborate ইত্যাদি ভুলভাবে লেখা আছে অন্য জোড়ায়। ¦ m ¦ @JU B 18
+789 ¦ en.spell ¦ Choose the correct spelling. ¦ Exaggerate ;; Egzagerate ;; Egzajerate ;; Exajerate ¦ a ¦ সঠিক বানান exaggerate (double g)। ¦ m ¦ @RU A 18
+790 ¦ en.spell ¦ Which one is correctly spelled? ¦ Theoritical ;; Theoriticl ;; Theoretical ;; Theoratical ¦ c ¦ সঠিক বানান theoretical। ¦ e ¦ @RU D 18
+791 ¦ en.spell ¦ Which spelling is correct? ¦ Rebellous ;; Rebellious ;; Rebilious ;; Rebelious ¦ b ¦ সঠিক বানান rebellious। ¦ m ¦ @RU E 18
+792 ¦ en.spell ¦ Find the misspelled word. ¦ Adolescence ;; Bouquets ;; Brochures ;; Etiquete ¦ d ¦ সঠিক বানান etiquette। ¦ m ¦ @RU E 18
+793 ¦ en.spell ¦ Which one is the right spelling? ¦ assasination ;; assassination ;; assasination of ;; assassinasion ¦ b ¦ সঠিক বানান assassination। ¦ m ¦ @RU A 17
+794 ¦ en.spell ¦ The correct spelling is ___. ¦ adolescence ;; adolesence ;; adoloscence ;; adolesense ¦ a ¦ সঠিক বানান adolescence। ¦ m ¦ @RU A 15
+795 ¦ en.spell ¦ Pick out the correct spelling from the following words. ¦ phoenix ;; phinics ;; phoeniks ;; phenix ¦ a ¦ সঠিক বানান phoenix। ¦ m ¦ @RU A 14
+796 ¦ en.spell ¦ Identify the correct spelling. ¦ discipline ;; disipline ;; dissipline ;; descipline ¦ a ¦ সঠিক বানান discipline। ¦ e ¦ @RU A 14
+797 ¦ en.spell ¦ Choose the correct spelling. ¦ Malicious ;; Mellicious ;; Mellcious ;; Mallicious ¦ a ¦ সঠিক বানান malicious। ¦ e ¦ @HSTU C 14
+798 ¦ en.spell ¦ Choose the correct spelling. ¦ Mataralistic ;; Materialistic ;; Metarialistic ;; Meterialistic ¦ b ¦ সঠিক বানান materialistic। ¦ e ¦ @BRUR D 13
+799 ¦ en.spell ¦ Choose the correct spelling. ¦ Convence ;; Conveyance ;; Convance ;; Conviyance ¦ b ¦ সঠিক বানান conveyance (যানবাহন/হস্তান্তর)। ¦ m ¦ @KU E 12
+800 ¦ en.spell ¦ Which of the following words is wrongly spelt? ¦ Potassium ;; Delineate ;; Anesthesia ;; Occassion ¦ d ¦ সঠিক বানান occasion (double c, single s)। ¦ m ¦ @BU A 12
+801 ¦ en.spell ¦ Choose the correct spelling. ¦ truely ;; truly ;; turely ;; trully ¦ b ¦ true থেকে truly — শেষের e বাদ যায়। ¦ e ¦ @KU A 11
+802 ¦ en.spell ¦ Choose the correct spelling. ¦ Prevelege ;; Prevelage ;; Preveleg ;; Privilege ¦ d ¦ সঠিক বানান privilege। ¦ m ¦ @HSTU A 10
+803 ¦ en.spell ¦ Choose the correct spelling. ¦ hierarchy ;; higherarchy ;; heirarchy ;; hearachy ¦ a ¦ সঠিক বানান hierarchy। ¦ m ¦ @SUST C 04
+804 ¦ en.spell ¦ Choose the correct spelling. ¦ Horroscope ;; Pneumonia ;; Occassion ;; Embarras ¦ b ¦ pneumonia সঠিক; বাকিগুলো horoscope, occasion, embarrass। ¦ m ¦ @BCS 45
+805 ¦ en.spell ¦ Choose the correct spelling. ¦ Superceed ;; Superseed ;; Supercede ;; Supersede ¦ d ¦ প্রমিত বানান supersede। ¦ h ¦ @BCS 30
+806 ¦ en.spell ¦ Choose the correct spelling. ¦ Caesarean ;; Cacsarean ;; Ciserian ;; Scissorian ¦ a ¦ সঠিক বানান caesarean। ¦ m ¦ @BCS 42
+807 ¦ en.idiom ¦ The firefighters worked for five hours to ___ the blaze. ¦ put of ;; put on ;; put out ;; put in ¦ c ¦ আগুন নেভানো অর্থে put out। ¦ e ¦ @DU B 24
+808 ¦ en.idiom ¦ In everyday life, ___ is not considered a polite expression. ¦ pardon me ;; may ;; would you mind ;; hurry up ¦ d ¦ hurry up (তাড়াতাড়ি করো) আদেশসূচক, তাই ভদ্র অভিব্যক্তি নয়। ¦ m ¦ @DU B 21
+809 ¦ en.idiom ¦ Kalam found it hard to get up from bed after the alarm clock ___ at six a.m. ¦ sent out ;; threw out ;; went off ;; took out ¦ c ¦ অ্যালার্ম বেজে ওঠা অর্থে go off। ¦ m ¦ @DU A 19
+810 ¦ en.idiom ¦ She can easily get along with others. The meaning of 'get along with' is ___. ¦ walk ;; adjust ;; accompany ;; stay ¦ b ¦ get along with মানে মানিয়ে চলা (adjust)। ¦ e ¦ @DU B 18
+811 ¦ en.idiom ¦ You can ___ Zaman to get the job done. ¦ call off ;; hold on ;; give in ;; count on ¦ d ¦ count on মানে নির্ভর করা। ¦ m ¦ @DU D 15
+812 ¦ en.idiom ¦ Abir could just ___ a figure in the darkness. ¦ make off ;; make up ;; make to ;; make out ¦ d ¦ make out মানে কষ্ট করে দেখতে বা বুঝতে পারা। ¦ m ¦ @RU A 24
+813 ¦ en.idiom ¦ "She decided to bring up the topic during the meeting." In this sentence, 'bring up' means ___. ¦ avoid ;; mention ;; reject ;; complete ¦ b ¦ bring up a topic মানে প্রসঙ্গ উত্থাপন করা (mention)। ¦ e ¦ @CU D 24
+814 ¦ en.idiom ¦ We could not make out what he said. The phrase 'make out' means ___. ¦ Describe ;; Explain ;; Understand ;; Elaborate ¦ c ¦ make out মানে বুঝতে পারা। ¦ e ¦ @CU D1 24
+815 ¦ en.idiom ¦ Which phrase best completes the sentence: "I love to ___ with my friends on weekends"? ¦ help up ;; hang out ;; look after ;; put into ¦ b ¦ hang out মানে বন্ধুদের সাথে আড্ডা দেওয়া/ঘোরা। ¦ e ¦ @SUST A 24
+816 ¦ en.idiom ¦ What does the phrase "call off" mean? ¦ To start something ;; To cancel something ;; To organize something ;; To invite someone ¦ b ¦ call off মানে বাতিল করা। ¦ e ¦ @SUST A 24
+817 ¦ en.idiom ¦ "Afterwards, the Gen Z anti-quota movement ___ the anti-fascist movement, where every citizen found themselves as a stakeholder." ¦ turned for ;; turned by ;; turned to ;; turned on ¦ c ¦ এক অবস্থা থেকে অন্য অবস্থায় রূপান্তর বোঝাতে বইয়ের উত্তর turned to। ¦ h ¦ @SUST A 24
+818 ¦ en.idiom ¦ I hope that the rain will ___ for our picnic tomorrow. ¦ keep off ;; stay out ;; stay away ;; set back ¦ a ¦ বৃষ্টি বন্ধ থাকা অর্থে keep off। ¦ m ¦ @RU B 23
+819 ¦ en.idiom ¦ They ___ my proposal. ¦ turned away ;; turned down ;; turned out ;; turned off ¦ b ¦ turn down মানে প্রত্যাখ্যান করা। ¦ e ¦ @RU B 23
+820 ¦ en.idiom ¦ The factory turns ___ fifty tons of fertilizer a day. ¦ out ;; up ;; over ;; on ¦ a ¦ turn out মানে উৎপাদন করা। ¦ m ¦ @GST B 23
+821 ¦ en.idiom ¦ He always puts ___ his assignments until the last minute. ¦ on ;; up ;; off ;; for ¦ c ¦ put off মানে পিছিয়ে দেওয়া। ¦ e ¦ @CU D 22
+822 ¦ en.idiom ¦ The students really do seem to look up to their teacher. Here, 'look up to' means ___. ¦ find ;; admire ;; relate ;; listen to ¦ b ¦ look up to মানে শ্রদ্ধা করা (admire)। ¦ e ¦ @CU A 22
+823 ¦ en.idiom ¦ I have to ___ 100 dollars a month if I want to buy the TV set. ¦ mix up ;; show off ;; put aside ;; save through ¦ c ¦ put aside মানে (টাকা) জমিয়ে রাখা। ¦ m ¦ @CU C 22
+824 ¦ en.idiom ¦ Don't worry! We'll have to wait a little longer because I'm sure he'll ___ soon. ¦ turn up ;; turn in ;; turn into ;; turn down ¦ a ¦ turn up মানে হাজির হওয়া। ¦ m ¦ @JU C 21
+825 ¦ en.idiom ¦ We're in a bit of trouble. Our profits are ___. ¦ inside out ;; stuck-up ;; falling off ;; toping it all off ¦ c ¦ fall off মানে কমে যাওয়া। ¦ m ¦ @JU C 21
+826 ¦ en.idiom ¦ The Chairman is ill and we'll have to ___ the meeting for a few days. ¦ put on ;; put of ;; put away ;; put off ¦ d ¦ put off মানে স্থগিত করা। ¦ e ¦ @RU B 21
+827 ¦ en.idiom ¦ How are you ___ with your new job? Do you like it? ¦ looking for ;; getting along ;; waiting for ;; taking over ¦ b ¦ get along (with) মানে মানিয়ে চলা, কেমন চলছে। ¦ e ¦ @CU D 21
+828 ¦ en.idiom ¦ The game was ___ on account of darkness. ¦ got over ;; finished ;; covered ;; called off ¦ d ¦ call off মানে বাতিল করা। ¦ e ¦ @CU D 21
+829 ¦ en.idiom ¦ The gun ___ while he was cleaning it. ¦ went off ;; came out ;; put up ;; ran over ¦ a ¦ বন্দুক হঠাৎ গুলি ছোড়া অর্থে go off। ¦ m ¦ @CU D 21
+830 ¦ en.idiom ¦ Susan works so hard that no one in the office can ___ her. ¦ put up ;; go without ;; get along with ;; keep up with ¦ d ¦ keep up with মানে সমান গতিতে তাল মিলিয়ে চলা। ¦ m ¦ @CU D 21
+831 ¦ en.idiom ¦ Her honesty ___. ¦ called in question ;; was called in question ;; was calling in question ;; was doubt in question ¦ b ¦ call in question মানে সন্দেহ প্রকাশ করা; এখানে passive: was called in question। ¦ m ¦ @CU D 21
+832 ¦ en.idiom ¦ She died because they did not immediately ___ a doctor. ¦ call up ;; call for ;; call at ;; call in ¦ d ¦ call in a doctor মানে ডাক্তার ডেকে আনা। ¦ m ¦ @CU D 21
+833 ¦ en.idiom ¦ She ___ her grandfather. ¦ takes in ;; takes on ;; takes to ;; takes after ¦ d ¦ take after মানে দেখতে বা স্বভাবে কারো মতো হওয়া। ¦ e ¦ @CU A 21
+834 ¦ en.idiom ¦ Bob: "Everything is in such a mess. I can't seem to get things done right." Jane: "Hang in there, Bob." Here, "hang in there" means ___. ¦ to get rid of the unwanted things ;; to seek help from a friend ;; to wait and be patient ;; to wait for a friend to come and help ¦ c ¦ hang in there মানে ধৈর্য ধরে লেগে থাকা। ¦ m ¦ @CU B 20
+835 ¦ en.idiom ¦ A number of interesting points ___ at the last meeting. Unfortunately, we didn't have time to discuss them all. ¦ came up ;; came in ;; came down ;; came off ¦ a ¦ come up মানে আলোচনায় প্রসঙ্গ ওঠা। ¦ m ¦ @CU B 20
+836 ¦ en.idiom ¦ John ___ some interesting points at the meeting. ¦ brought off ;; brought up ;; brought out ;; brought on ¦ b ¦ bring up মানে প্রসঙ্গ উত্থাপন করা। ¦ m ¦ @CU B 20
+837 ¦ en.idiom ¦ This is the last time I'm telling you to arrive on time, shape up or ship out. Here, 'shape up or ship out' means ___. ¦ either come in time or be punished ;; either build your body or leave this tough job ;; either perform better or quit ;; either ship the goods or leave ¦ c ¦ shape up or ship out মানে হয় কাজ ঠিক করো, নয়তো চলে যাও। ¦ h ¦ @CU B 20
+838 ¦ en.idiom ¦ I ___ work half an hour late and I don't think anyone saw me. ¦ sneaked into ;; sneaked for ;; sneaked onto ;; sneaked out ¦ a ¦ দেরিতে চুপিসারে কাজে ঢোকা অর্থে sneaked into work। ¦ m ¦ @CU B 20
+839 ¦ en.idiom ¦ The phrase 'to put up with' means ___. ¦ to stay together ;; to live together ;; to put something ;; to tolerate ¦ d ¦ put up with মানে সহ্য করা। ¦ e ¦ @CU D 20
+840 ¦ en.idiom ¦ The expression 'take into account' means ___. ¦ counting numbers ;; to consider ;; to access ;; to think seriously ¦ b ¦ take into account মানে বিবেচনা করা। ¦ e ¦ @CU A 20
+841 ¦ en.idiom ¦ The meaning of 'turn down' is ___. ¦ deny ;; throw away ;; refuse to consider ;; expel ¦ c ¦ turn down মানে প্রত্যাখ্যান করা। ¦ e ¦ @CU A 20
+842 ¦ en.idiom ¦ Instead of "tolerate", we can say ___. ¦ bear up ;; bear on ;; bear in ;; bear with ¦ d ¦ bear with মানে সহ্য করা। ¦ m ¦ @CU A 20
+843 ¦ en.idiom ¦ If the rain continues, we shall have to call off the game. Here "call off" means ___. ¦ enjoy ;; watch ;; cancel ;; continue ¦ c ¦ call off মানে বাতিল করা। ¦ e ¦ @CU A 20
+844 ¦ en.idiom ¦ Would you ___ my dog for me this weekend? ¦ look ;; look after ;; look for ;; look off ¦ b ¦ look after মানে দেখাশোনা করা। ¦ e ¦ @JU C 19
+845 ¦ en.idiom ¦ The student could not answer the question, so he ___. ¦ gave off ;; gave into ;; gave up ;; gave away ¦ c ¦ give up মানে হাল ছেড়ে দেওয়া। ¦ e ¦ @CU B 19
+846 ¦ en.idiom ¦ The new police chief is trying to ___ on the current drug problem in the city. ¦ crack down ;; crack over ;; crack up ;; crack out ¦ a ¦ crack down on মানে কঠোর ব্যবস্থা নেওয়া। ¦ m ¦ @CU D 19
+847 ¦ en.idiom ¦ If you are to save money, it is wise to ___ clothing rather than food. ¦ cut up ;; cut out ;; cut down ;; cut down on ¦ d ¦ cut down on মানে পরিমাণে কমানো। ¦ m ¦ @CU D 19
+848 ¦ en.idiom ¦ First impressions are important because how you ___ initially can be as important as how you do later on. ¦ come by ;; come back ;; come out ;; come across ¦ d ¦ come across মানে অন্যের কাছে কেমন মনে হওয়া। ¦ h ¦ @CU D 19
+849 ¦ en.idiom ¦ The outdoor concert was ___ due to bad weather. ¦ called off ;; called in ;; called at ;; called on ¦ a ¦ call off মানে বাতিল করা। ¦ e ¦ @CU A 19
+850 ¦ en.idiom ¦ By the time we get to the airport, the plane will have ___. ¦ taken out ;; taken off ;; taken in ;; taken of ¦ b ¦ বিমান উড্ডয়ন অর্থে take off। ¦ e ¦ @CU A 19
+851 ¦ en.idiom ¦ The government has stepped ___ measures to curb swine flu. ¦ in ;; up ;; out ;; on ¦ b ¦ step up মানে জোরদার করা। ¦ m ¦ @JU D 18
+852 ¦ en.idiom ¦ She ___ to her frustrations by yelling at the kids. ¦ gave out ;; gave in ;; gave vent ;; came out ¦ c ¦ give vent to মানে (আবেগ) প্রকাশ করে দেওয়া। ¦ m ¦ @JU I 18
+853 ¦ en.idiom ¦ The fire brigade struggled to ___ the fire. ¦ put up ;; put in ;; put out ;; put into ¦ c ¦ আগুন নেভানো অর্থে put out। ¦ e ¦ @JU I 18
+854 ¦ en.idiom ¦ "I believed his story about having lost all of his money. How stupid I was!" Choose the right option to replace 'believed'. ¦ fell for ;; fell out ;; fell to ;; fell in ¦ a ¦ fall for মানে (ধোঁকায়) বিশ্বাস করে ফেলা। ¦ m ¦ @CU B 18
+855 ¦ en.idiom ¦ A burglar ___ my house when I was away on vacation and stole some of my electronic goods. ¦ broke off ;; broke into ;; broke open ;; broke up ¦ b ¦ break into মানে জোর করে ঢোকা। ¦ e ¦ @CU B 18
+856 ¦ en.idiom ¦ I just can't seem to be able to find; they are so hard to ___. ¦ come back ;; come by ;; come out ;; come across ¦ b ¦ come by মানে জোগাড় করা, পাওয়া। ¦ h ¦ @CU B 18
+857 ¦ en.idiom ¦ As always his latest play has been a huge success and all the tickets are ___ until August. ¦ taken out ;; sold out ;; put out ;; bought out ¦ b ¦ sold out মানে সব বিক্রি হয়ে গেছে। ¦ e ¦ @CU B 18
+858 ¦ en.idiom ¦ Students were instructed to use internet ___ some information about the Chittagong Hill Tracts for the class project. ¦ to look after ;; to look over ;; to look up ;; to look into ¦ c ¦ তথ্য খুঁজে বের করা অর্থে look up। ¦ m ¦ @CU B 18
+859 ¦ en.idiom ¦ Take this medicine and you will soon ___. ¦ come down ;; come over ;; come round ;; come about ¦ c ¦ come round মানে সুস্থ হয়ে ওঠা/জ্ঞান ফেরা। ¦ m ¦ @CU B 18
+860 ¦ en.idiom ¦ 'Hang around' means ___. ¦ to lag behind ;; to go forward ;; to loiter ;; to keep aloof ¦ c ¦ hang around মানে উদ্দেশ্যহীনভাবে ঘোরাঘুরি করা (loiter)। ¦ m ¦ @CU B 18
+861 ¦ en.idiom ¦ You must ___ the plan to complete the project by December 2053. ¦ carry out ;; carry through ;; rule out ;; work out ¦ a ¦ carry out মানে বাস্তবায়ন করা। ¦ m ¦ @CU D 18
+862 ¦ en.idiom ¦ His speech ___ upon the audience. ¦ fell through ;; fell short ;; fell flat ;; fell out ¦ c ¦ fall flat মানে কোনো প্রভাব ফেলতে ব্যর্থ হওয়া। ¦ m ¦ @CU D 18
+863 ¦ en.idiom ¦ Folk music consists of songs and music of a particular community. 'Consist of' means ___. ¦ is composed of ;; be composed of ;; is made from ;; is constructed from ¦ a ¦ consist of মানে নিয়ে গঠিত (is composed of)। ¦ m ¦ @JKKNIU 18
+864 ¦ en.idiom ¦ Junior officers ___ me during their last visit of Eid-ul-Fitr. ¦ called on ;; checked on ;; count on ;; get by ¦ a ¦ call on মানে কারো সাথে দেখা করতে যাওয়া। ¦ m ¦ @JU B 17
+865 ¦ en.idiom ¦ It took quite a while to ___ all her luggage. ¦ fall out ;; bear out ;; sort out ;; keep out ¦ c ¦ sort out মানে গুছিয়ে নেওয়া। ¦ m ¦ @CU B 17
+866 ¦ en.idiom ¦ I don't know how you ___ with such noisy brother. It would drive me crazy. ¦ put up ;; put away ;; clear up ;; bring up ¦ a ¦ put up with মানে সহ্য করা। ¦ m ¦ @CU B 17
+867 ¦ en.idiom ¦ I'm broke. I have to ___ an idea for making money. ¦ get on with ;; put up with ;; run out of ;; come up with ¦ d ¦ come up with মানে কোনো ধারণা বের করা। ¦ m ¦ @CU B 17
+868 ¦ en.idiom ¦ Our teacher told us to ___ our work quietly. ¦ get on with ;; put up with ;; run out of ;; come up with ¦ a ¦ get on with মানে (কাজ) চালিয়ে যাওয়া। ¦ m ¦ @CU B 17
+869 ¦ en.idiom ¦ The writer would ___ coffee for next two weeks. ¦ cut into ;; cut out ;; cut off ;; cut short ¦ b ¦ cut out মানে (খাদ্যতালিকা থেকে) বাদ দেওয়া। ¦ m ¦ @JU H 16
+870 ¦ en.idiom ¦ I could not ___ the reason for this delay. ¦ drop out ;; figure out ;; look out ;; shake away ¦ b ¦ figure out মানে বুঝে বের করা। ¦ e ¦ @RU A 16
+871 ¦ en.idiom ¦ Please do not ___ unpleasant issues during dinner. ¦ bring up ;; give in ;; bring down ;; give up ¦ a ¦ bring up মানে প্রসঙ্গ তোলা। ¦ e ¦ @RU A 16
+872 ¦ en.idiom ¦ What is the meaning of the expression "look down upon"? ¦ to love ;; to hate ;; consider ;; to be kind ¦ b ¦ look down upon মানে হেয় বা ঘৃণা করা। ¦ e ¦ @JU A 15
+873 ¦ en.idiom ¦ Choose the option that best expresses the word "brush up". ¦ reject ;; remove by sweeping ;; improves one's previous knowledge by study ;; pay no attention to ¦ c ¦ brush up মানে আগের জ্ঞান ঝালিয়ে নেওয়া। ¦ m ¦ @RU H 15
+874 ¦ en.idiom ¦ I don't have any intention of ___ Politics. ¦ pulling up ;; giving up ;; joining up ;; winding up ¦ b ¦ give up মানে ছেড়ে দেওয়া। ¦ m ¦ @CU A 15
+875 ¦ en.idiom ¦ We requested the chairperson to ___ the meeting until tomorrow. ¦ hang up ;; do over ;; put off ;; take off ¦ c ¦ put off মানে স্থগিত করা। ¦ e ¦ @BU 14
+876 ¦ en.idiom ¦ Turn ___ the oven, I want to bake pizza. ¦ down ;; of ;; on ;; around ¦ c ¦ চালু করা অর্থে turn on। ¦ e ¦ @JNU C 11
+877 ¦ en.idiom ¦ I had no idea that he was lying to me. I was completely ___. ¦ taken over ;; taken off ;; taken in ;; taken out ¦ c ¦ be taken in মানে প্রতারিত হওয়া। ¦ m ¦ @SUST A 11
+878 ¦ en.idiom ¦ What is the meaning of the group word 'impute to'? ¦ ascribe ;; impose ;; inspire ;; implicate ¦ a ¦ impute to মানে কারো ওপর আরোপ করা (ascribe)। ¦ h ¦ @KU C 10
+879 ¦ en.idiom ¦ I don't agree with you, but your idea certainly gives me food ___. ¦ for fun ;; for thought ;; for considerate ;; for think about ¦ b ¦ food for thought মানে ভাবনার খোরাক। ¦ e ¦ @SUST A 09
+880 ¦ en.idiom ¦ When they had their first child, they put ___ a large sum for his education. ¦ aside ;; beside ;; outside ;; under ¦ a ¦ put aside মানে (টাকা) জমিয়ে রাখা। ¦ m ¦ @BCS 28
