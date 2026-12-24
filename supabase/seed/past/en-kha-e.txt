@@ -1,0 +1,138 @@
+@slug en-kha-e
+@title English: Preposition ও conjunction (বিগত প্রশ্ন, ভার্সিটি খ)
+@label ভর্তি পরীক্ষা
+@year 2020
+@access subscription
+1 ¦ en.prep ¦ ___ the hustles and bustles of the city, she has found a peaceful park to take rest. ¦ Amidst ;; Although ;; Since ;; Nevertheless ¦ a ¦ amidst মানে মাঝে; শহরের কোলাহলের মাঝে। Although একটি clause marker, এর পরে clause বসে, noun phrase নয়। ¦ e P ¦ @DU B 24
+2 ¦ en.prep ¦ Meet me ___ the Metro station by half an hour. ¦ into ;; on ;; for ;; at ¦ d ¦ নির্দিষ্ট স্থান বা বিন্দু বোঝাতে at বসে: at the Metro station। ¦ e ¦ @DU B 24
+3 ¦ en.prep ¦ I cannot be subservient ___ him. ¦ on ;; by ;; over ;; to ¦ d ¦ subservient (অধীন) এর পরে to বসে। ¦ m ¦ @DU A 24
+4 ¦ en.prep ¦ What the wise do in the beginning, fools do ___ the end. ¦ by ;; at ;; in ;; towards ¦ c ¦ প্রবাদ: What the wise do in the beginning, fools do in the end; in the end মানে শেষ পর্যন্ত। ¦ m ¦ @DU C 24
+5 ¦ en.prep ¦ Maliha is good ___ tennis. ¦ about ;; at ;; in ;; of ¦ b ¦ কোনো কাজে দক্ষ বোঝাতে good at। ¦ e ¦ @DU C 24
+6 ¦ en.prep ¦ She was selected from ___ 400 competitors. ¦ among ;; near ;; toward ;; between ¦ a ¦ দুইয়ের বেশি ব্যক্তি বা বস্তুর ক্ষেত্রে among, দুইয়ের ক্ষেত্রে between। ¦ e ¦ @DU B 23
+7 ¦ en.prep ¦ The gift was wrapped ___ blue paper. ¦ by ;; on ;; in ;; around ¦ c ¦ কোনো কিছুতে মোড়ানো বোঝাতে wrapped in। ¦ e ¦ @DU C 23
+8 ¦ en.prep ¦ My mother is indifferent ___ politics. ¦ of ;; to ;; on ;; for ¦ b ¦ indifferent to মানে উদাসীন। ¦ e ¦ @DU C 23
+9 ¦ en.prep ¦ Ruma was shocked ___ her friend's conduct. ¦ at ;; of ;; with ;; for ¦ a ¦ কোনো কিছুতে হতবাক বোঝাতে shocked at (বা by)। ¦ e ¦ @DU C 23
+10 ¦ en.prep ¦ Gopal is walking ___ the road ___ Sunday. ¦ on, on ;; across, on ;; in, in ;; on, at ¦ a ¦ রাস্তার উপর দিয়ে হাঁটা on the road; দিনের নামের আগে on বসে: on Sunday। ¦ e ¦ @DU C 22
+11 ¦ en.prep ¦ Warning! No unauthorized personnel ___ this point. ¦ about ;; beyond ;; here ;; then ¦ b ¦ সীমা অতিক্রম বোঝাতে beyond: এই জায়গার পরে অননুমোদিত কেউ যাবে না। ¦ e ¦ @DU D 19
+12 ¦ en.prep ¦ Who says that you can go ___ the world in eighty days? ¦ over ;; around ;; across ;; beyond ¦ b ¦ বিশ্ব ভ্রমণ বোঝাতে go around the world। ¦ e ¦ @DU D 19
+13 ¦ en.prep ¦ She went ___ the big gate ___ the prison ___ the road. ¦ through, of, onto ;; into, by, to ;; across, inside, over ;; by, to, on ¦ a ¦ gate এর ভেতর দিয়ে যাওয়া through; the big gate of the prison; রাস্তার উপরে চলে আসা onto the road। ¦ m ¦ @DU B 13
+14 ¦ en.prep ¦ Find out the correct sentence. ¦ He agreed at my proposal. ;; He agreed for my proposal. ;; He agreed to my proposal. ;; He agreed with my proposal. ¦ c ¦ প্রস্তাবে রাজি হওয়া agree to (a proposal); কোনো ব্যক্তির সাথে একমত হওয়া agree with (a person)। ¦ m ¦ @DU C 09
+15 ¦ en.prep ¦ Choose the correct sentence: ¦ This alludes to the Quran. ;; This is alluded to the Quran. ;; This is alluded the Quran. ;; This alludes the Quran. ¦ a ¦ allude intransitive verb, এর পরে to বসে: allude to (ইঙ্গিত করা)। ¦ m ¦ @DU C 05
+16 ¦ en.prep ¦ Choose the appropriate preposition for the gap: He has a great apathy ___ his studies. ¦ to ;; towards ;; for ;; of ¦ b ¦ কোনো কিছুর প্রতি অনীহা বোঝাতে apathy towards। ¦ m ¦ @JNU D 24
+17 ¦ en.prep ¦ Choose appropriate preposition for the gap: I bumped ___ one of my school friends at old town yesterday. ¦ to ;; with ;; at ;; into ¦ d ¦ bump into মানে হঠাৎ কারো সাথে দেখা হওয়া। ¦ e ¦ @JNU D 24
+18 ¦ en.prep ¦ Robin travelled ___ train yesterday. ¦ with ;; over ;; by ;; into ¦ c ¦ যানবাহনের মাধ্যম বোঝাতে by: by train, by bus। ¦ e ¦ @JNU E 24
+19 ¦ en.prep ¦ She got ___ her car and drove off. ¦ at ;; into ;; across ;; with ¦ b ¦ গাড়িতে ওঠা get into a car। ¦ e ¦ @JNU E 24
+20 ¦ en.prep ¦ Fill in the blank: The climate of new place is congenial ___ my health. ¦ of ;; to ;; for ;; in ¦ b ¦ congenial to মানে উপযোগী। ¦ m ¦ @JU A 24
+21 ¦ en.prep ¦ Fill in the blank: Nazrul can be compared ___ Shelly. ¦ with ;; to ;; by ;; at ¦ a ¦ একই শ্রেণির দুজনের তুলনায় compare with বসে (নজরুল ও শেলি দুজনই কবি)। ¦ m ¦ @JU A 24
+22 ¦ en.prep ¦ Fill in the blank: Life may be compared ___ flowers. ¦ with ;; to ;; by ;; at ¦ b ¦ ভিন্ন শ্রেণির বস্তুর মধ্যে সাদৃশ্য দেখাতে compare to বসে (জীবনকে ফুলের সাথে উপমা)। ¦ m ¦ @JU A 24
+23 ¦ en.prep ¦ Fill in the blank: Begum Rokeya had a great zeal ___ education. ¦ of ;; with ;; in ;; for ¦ d ¦ কোনো কিছুর প্রতি উৎসাহ বোঝাতে zeal for। ¦ m ¦ @JU A 24
+24 ¦ en.prep ¦ Fill in the blank: Jerry was prompt ___ doing his duties. ¦ of ;; to ;; by ;; in ¦ d ¦ কোনো কাজে তৎপর বোঝাতে prompt in (doing something)। ¦ m ¦ @JU A 24
+25 ¦ en.prep ¦ Fill in the blank: I have no prejudice ___ any religion. ¦ upon ;; in ;; against ;; with ¦ c ¦ কারো বিরুদ্ধে কুসংস্কার/বিদ্বেষ: prejudice against। ¦ e ¦ @JU A 24
+26 ¦ en.prep ¦ He has no appetite ___ food. ¦ to ;; for ;; of ;; against ¦ b ¦ কোনো কিছুর প্রতি রুচি বা ক্ষুধা: appetite for। ¦ e ¦ @JU D 24
+27 ¦ en.prep ¦ He said ___ Napoleon died ___ St. Helena. ¦ that, at ;; on, with ;; Mr., in ;; to, at ¦ a ¦ reported speech এ that বসে; ছোট স্থান বা দ্বীপের আগে at: at St. Helena। ¦ m ¦ @JU D 24
+28 ¦ en.prep ¦ I am not envious ___ her fame. ¦ with ;; of ;; in ;; for ¦ b ¦ কারো কোনো কিছুতে ঈর্ষান্বিত: envious of। ¦ e ¦ @JU D 24
+29 ¦ en.prep ¦ The Earth revolves round the Sun. Here 'round' is a/an— ¦ verb ;; adverb ;; preposition ;; adjective ¦ c ¦ round এর পরে object (the Sun) আছে এবং এটি সম্পর্ক বোঝাচ্ছে, তাই preposition। ¦ e ¦ @JU A 24
+30 ¦ en.prep ¦ I was late ___ class yesterday. ¦ to ;; for ;; in ;; until ¦ b ¦ late এর সাথে for বসে: late for class। ¦ e ¦ @CU B 24
+31 ¦ en.prep ¦ Man aspires ___ riches. ¦ for ;; about ;; after ;; at ¦ c ¦ কোনো কিছু পাওয়ার আকাঙ্ক্ষা: aspire after/to; অপশনের মধ্যে after সঠিক। ¦ m ¦ @CU B2 24
+32 ¦ en.prep ¦ We need to purge our country ___ nepotism. ¦ of ;; with ;; to ;; into ¦ a ¦ কোনো কিছু থেকে মুক্ত করা: purge something of। ¦ m ¦ @CU D 24
+33 ¦ en.prep ¦ I won't tolerate any encroachment ___ my own rights. ¦ against ;; to ;; up to ;; on ¦ d ¦ অধিকারে হস্তক্ষেপ: encroachment on/upon। ¦ m ¦ @CU D 24
+34 ¦ en.prep ¦ Sometimes I can't ___ the professor. ¦ keep at ;; keep up to ;; keep up with ;; keep ¦ c ¦ keep up with মানে তাল মিলিয়ে চলা। ¦ e ¦ @CU D1 24
+35 ¦ en.prep ¦ My flat is ___ the second floor of the building. ¦ on ;; at ;; in ;; of ¦ a ¦ ভবনের তলা বোঝাতে on: on the second floor। ¦ e ¦ @CU D1 24
+36 ¦ en.prep ¦ Your opinion is identical ___ mine. ¦ to ;; for ;; by ;; in ¦ a ¦ identical to (বা with) মানে অভিন্ন। ¦ e ¦ @CU D1 24
+37 ¦ en.prep ¦ Scientists estimate that the wildlife will be ___ danger of extinction within forty years as long as numbers diminish ___ this rate. ¦ by/on ;; under/from ;; over/from ;; in/at ¦ d ¦ বিপদে থাকা in danger; হার বোঝাতে at this rate। ¦ m ¦ @CU A 24
+38 ¦ en.prep ¦ Fill in the blank with the correct preposition: "Education ___ definition is progressive and liberal, teaching us to respect human diversity." ¦ since ;; off ;; during ;; by ¦ d ¦ by definition মানে সংজ্ঞা অনুযায়ী। ¦ m ¦ @SUST A 24
+39 ¦ en.prep ¦ ___ a mayor, many city governments employ a city manager. ¦ Beside ;; Besides ;; And ;; Also ¦ b ¦ besides মানে 'এছাড়াও/পাশাপাশি'; beside মানে 'পাশে'। ¦ m P ¦ @KU B 24
+40 ¦ en.prep ¦ "Did they come ___ bus?" "No, they came ___ foot." ¦ on/on ;; on/by ;; by/on ;; by/with ¦ c ¦ যানবাহনে by bus, কিন্তু হেঁটে আসা on foot। ¦ e ¦ @COU B 24
+41 ¦ en.prep ¦ She plants vegetable seeds ___ April. ¦ at ;; in ;; on ;; to ¦ b ¦ মাসের নামের আগে in বসে: in April। ¦ e ¦ @BUP 24
+42 ¦ en.prep ¦ The man was accustomed ___ smoking. ¦ with ;; to ;; towards ;; within ¦ b ¦ accustomed to + verb+ing মানে অভ্যস্ত। ¦ e ¦ @BUP 24
+43 ¦ en.prep ¦ Smoking is detrimental ___ health. ¦ to ;; for ;; of ;; in ¦ a ¦ detrimental to মানে ক্ষতিকর। ¦ e ¦ @RU A 24
+44 ¦ en.prep ¦ AI has brought ___ a revolution ___ modern technology. ¦ about, in ;; of, to ;; upon, in ;; in, for ¦ a ¦ bring about মানে ঘটানো; কোনো ক্ষেত্রে বিপ্লব: revolution in। ¦ m ¦ @JU D 23
+45 ¦ en.prep ¦ I cannot part ___ my books. ¦ with ;; between ;; by ;; for ¦ a ¦ কোনো বস্তুর মালিকানা ছেড়ে দেওয়া: part with; ব্যক্তির কাছ থেকে বিচ্ছিন্ন হওয়া part from। ¦ m P ¦ @RU A 23
+46 ¦ en.prep ¦ Javed was leaning ___ a lamp post. ¦ against ;; for ;; before ;; by ¦ a ¦ কোনো কিছুতে হেলান দেওয়া lean against। ¦ e ¦ @RU B 23
+47 ¦ en.prep ¦ When she parted ___ her parents, her eyes were full of tears. ¦ with ;; to ;; from ;; off ¦ c ¦ ব্যক্তির কাছ থেকে বিচ্ছিন্ন হওয়া part from; বস্তু ছেড়ে দেওয়া part with। ¦ m ¦ @CU B 23
+48 ¦ en.prep ¦ Recourse ___ arms is not the best solution to hostility between countries. ¦ of ;; for ;; to ;; in ¦ c ¦ recourse to মানে কোনো কিছুর আশ্রয় নেওয়া। ¦ m ¦ @GST B 23
+49 ¦ en.prep ¦ Education enriches us ___ knowledge and skills. ¦ in ;; with ;; by ;; at ¦ b ¦ কোনো কিছু দিয়ে সমৃদ্ধ করা: enrich with। ¦ e ¦ @GST B 23
+50 ¦ en.prep ¦ Central ___ Nazrul's rebellion was his rejection of social hierarchy. ¦ of ;; in ;; to ;; about ¦ c ¦ central to মানে কোনো কিছুর মূল/কেন্দ্রীয়। ¦ m ¦ @GST B 23
+51 ¦ en.prep ¦ I am waiting for Shreya who should have arrived at the station ___ now. ¦ at ;; in ;; by ;; over ¦ c ¦ by now মানে এতক্ষণে। ¦ e ¦ @GST A 23
+52 ¦ en.prep ¦ She slaves ___ in the kitchen every day. ¦ off ;; out ;; from ;; away ¦ d ¦ slave away একটি phrasal verb, অর্থ কঠোর পরিশ্রম করা। ¦ m ¦ @GST A 23
+53 ¦ en.prep ¦ He has a good command ___ English. ¦ over ;; of ;; off ;; in ¦ b ¦ কোনো বিষয়ে দক্ষতা বোঝাতে command of; কর্তৃত্ব বোঝাতে command over। ¦ m ¦ @GST A 23
+54 ¦ en.prep ¦ As a peacemaker, he always heads ___ quarrels. ¦ into ;; over ;; off ;; out ¦ c ¦ head off মানে কোনো কিছু ঘটার আগেই আটকানো। ¦ m ¦ @GST A 23
+55 ¦ en.prep ¦ This car was going ___ the shop yesterday when I was coming home from office. ¦ past ;; across ;; in ;; on ¦ a ¦ কোনো কিছুর পাশ দিয়ে অতিক্রম করে যাওয়া: go past। ¦ e ¦ @GST C 23
+56 ¦ en.prep ¦ Tell me all about it. The word 'about' is used here as— ¦ Adjective ;; Preposition ;; Adverb ;; Pronoun ¦ b ¦ about এর পরে object (it) আছে এবং এটি সম্পর্ক বোঝাচ্ছে, তাই preposition। ¦ e ¦ @JU A 22
+57 ¦ en.prep ¦ I have no need ___ more money. I am in need ___ more money. ¦ of, to ;; of, up ;; for, of ;; up, of ¦ c ¦ need for মানে কোনো কিছুর প্রয়োজন; in need of একটি prepositional phrase। ¦ m ¦ @JU D 22
+58 ¦ en.prep ¦ Do not tyrannize ___ the poor. ¦ upon ;; on ;; over ;; of ¦ c ¦ tyrannize over মানে কারো উপর অত্যাচার করা। ¦ m ¦ @JU D 22
+59 ¦ en.prep ¦ Which sentence contains a preposition? ¦ The book is on the shelf. ;; I like to read books. ;; The store is closed. ;; She is a good singer. ¦ a ¦ on এখানে the book ও the shelf এর অবস্থানগত সম্পর্ক বোঝাচ্ছে, তাই preposition। ¦ e ¦ @RU B 22
+60 ¦ en.prep ¦ The boy was acquitted of all complicity ___ the theft. ¦ in ;; for ;; against ;; into ¦ a ¦ কোনো অপরাধে জড়িত থাকা: complicity in। ¦ m ¦ @CU B 22
+61 ¦ en.prep ¦ He could not get the job ___ his qualifications. ¦ though ;; moreover ;; even though ;; despite ¦ d ¦ noun phrase (his qualifications) এর আগে বিপরীত অর্থে preposition despite বসে; though এর পরে clause বসে। ¦ e ¦ @CU D 22
+62 ¦ en.prep ¦ I am not good ___ translation. ¦ in ;; with ;; at ;; for ¦ c ¦ কোনো কিছুতে দক্ষ বোঝাতে good at। ¦ e ¦ @CU D 22
+63 ¦ en.prep ¦ There is a very clear relationship ___ education and social success. ¦ about ;; in ;; between ;; of ¦ c ¦ দুটি বিষয়ের মধ্যে সম্পর্ক: relationship between ... and। ¦ e ¦ @CU A 22
+64 ¦ en.prep ¦ Quite a few learners are not interested ___ and devoted ___ English. ¦ in, to learn ;; to, in learning ;; in, for learning ;; in, to learning ¦ d ¦ interested in এবং devoted to; devoted to এর to preposition, তাই পরে gerund: to learning। ¦ m ¦ @CU C 22
+65 ¦ en.prep ¦ Adherence ___ good habits yields better output. ¦ to ;; into ;; from ;; by ¦ a ¦ adherence to মানে কোনো কিছু মেনে চলা। ¦ e ¦ @CU C 22
+66 ¦ en.prep ¦ This beautiful dress comes ___ four colors. ¦ at ;; over ;; by ;; in ¦ d ¦ রং বা আকারে পাওয়া যায় বোঝাতে comes in। ¦ e ¦ @GST B 22
+67 ¦ en.prep ¦ We marveled ___ the beauty of the monument. ¦ up ;; to ;; of ;; at ¦ d ¦ কোনো কিছুতে বিস্মিত হওয়া: marvel at। ¦ e ¦ @GST B 22
+68 ¦ en.prep ¦ It's too late to go shopping. The shops are only open ___ 9:30 pm. They'll be closed ___ now. ¦ by, until ;; until, until ;; until, by ;; by, by ¦ c ¦ until 9:30 মানে ৯:৩০ পর্যন্ত; by now মানে এতক্ষণে (এখনের মধ্যে)। ¦ m P ¦ @JU B 21
+69 ¦ en.prep ¦ Find out the incorrect part: Average world temperatures have risen on half of a degree Celsius since the mid-nineteenth century. ¦ word temperatures ;; on half ;; a degree ;; since ¦ b ¦ পরিমাণে বৃদ্ধি বোঝাতে by বসে: risen by half a degree। তাই on half অংশটি ভুল। ¦ m ¦ @JU F 21
+70 ¦ en.prep ¦ My wife reminded me ___. ¦ with my appointment ;; of my appointment ;; to my appointment ;; for my appointment ¦ b ¦ কাউকে কোনো কিছু মনে করিয়ে দেওয়া: remind someone of something। ¦ e ¦ @RU A 21
+71 ¦ en.prep ¦ He stood before me. Here 'before' is a/an— ¦ Adverb ;; Noun ;; Preposition ;; Adjective ¦ c ¦ before এর পরে object (me) আছে এবং অবস্থান বোঝাচ্ছে, তাই preposition। ¦ e ¦ @RU B 21
+72 ¦ en.prep ¦ She has been given a topic to write ___. ¦ about ;; over ;; on ;; upon ¦ a ¦ কোনো বিষয় সম্পর্কে লেখা: write about; বাক্যের শেষে topic এর সাথে about বসেছে। ¦ m ¦ @CU B 21
+73 ¦ en.prep ¦ The man died ___ hunger. ¦ of ;; to ;; about ;; by ¦ a ¦ ক্ষুধা বা রোগে মারা যাওয়া বোঝাতে died of। ¦ e ¦ @GST B 21
+74 ¦ en.prep ¦ The student minutely went ___ the book last evening. ¦ by ;; to ;; through ;; on ¦ c ¦ go through মানে খুঁটিয়ে পড়া বা পরীক্ষা করা। ¦ e ¦ @JU C 20
+75 ¦ en.prep ¦ Religious leaders should not delve ___ politics. ¦ at ;; it ;; into ;; with ¦ c ¦ delve into মানে গভীরভাবে প্রবেশ করা বা অনুসন্ধান করা। ¦ e ¦ @RU B 20
+76 ¦ en.prep ¦ Many aid organizations ___ the world are gearing up to help the people affected ___ the earthquake. ¦ across, on ;; around, by ;; off, from ;; of, with ¦ b ¦ বিশ্বজুড়ে around the world; ভূমিকম্পে ক্ষতিগ্রস্ত affected by। ¦ m ¦ @CU B 20
+77 ¦ en.prep ¦ A good number of students are always ___ about ___ discipline. ¦ harping on, lack of ;; harping on, lack in ;; harping about, lack of ;; harping at, lack of ¦ a ¦ harp on মানে একই বিষয়ে বারবার বলা; কোনো কিছুর অভাব lack of। ¦ m ¦ @CU B 20
+78 ¦ en.prep ¦ Depression could be one of the fastest growing ailments of the 21st century, ___ aged and married people most ___ risk. ¦ about, in ;; with, at ;; of, on ;; for, from ¦ b ¦ with দিয়ে অতিরিক্ত অবস্থা যুক্ত হয়েছে; ঝুঁকিতে থাকা at risk। ¦ m ¦ @CU B 20
+79 ¦ en.prep ¦ The inquisitive girl is ___ and ___ music. ¦ interested in ... devoted to ;; interested for ... devoted at ;; interested at ... devoted to ;; interested about ... devoted for ¦ a ¦ interested in এবং devoted to সঠিক preposition। ¦ e ¦ @CU D 20
+80 ¦ en.prep ¦ Green tea is a good alternative ___ coffee. ¦ for ;; to ;; then ;; of ¦ b ¦ বিকল্প বোঝাতে alternative to। ¦ e ¦ @GST B 20
+81 ¦ en.prep ¦ All the neighbours were there including the new one. Here 'including' is an example of— ¦ Phrase Preposition ;; Compound Preposition ;; Double Preposition ;; Participle Preposition ¦ d ¦ যে শব্দ participle (verb+ing) রূপে থেকে preposition এর কাজ করে তাকে participle preposition বলে, যেমন including, concerning। ¦ m ¦ @JU B 19
+82 ¦ en.prep ¦ The Pakistani rulers used weapons ___ us instead of defending us from external enemies. ¦ with ;; on ;; towards ;; for ¦ b ¦ কারো উপর অস্ত্র ব্যবহার করা: use weapons on someone। ¦ m ¦ @GST B 23
+83 ¦ en.prep ¦ ___ the in-laws' house, an adolescent newly married bride is marginalized. ¦ From ;; Off ;; Of ;; In ¦ d ¦ স্থানের ভেতরে অবস্থান বোঝাতে in: শ্বশুরবাড়িতে নববিবাহিত কিশোরী বধূ প্রান্তিক হয়ে পড়ে। ¦ e ¦ @RU A 22
+84 ¦ en.prep ¦ Credit tk 5000 ___ my account. ¦ in ;; with ;; against ;; to ¦ d ¦ কোনো অ্যাকাউন্টে জমা করা: credit an amount to an account। ¦ m ¦ @BCS 36
+85 ¦ en.prep ¦ Which one is a correct sentence? ¦ Paper is made of wood ;; Paper is made from wood ;; Paper is made by wood ;; Paper is made on wood ¦ b ¦ কাঁচামাল রূপান্তরিত হয়ে নতুন বস্তু হলে made from (কাগজ কাঠ থেকে); কাঁচামাল অপরিবর্তিত থাকলে made of (টেবিল কাঠের তৈরি)। ¦ m P ¦ @BCS 27
+86 ¦ en.gram ¦ Certain serious diseases can be successfully treated ___ detected in an initial stage. ¦ if ;; lest ;; whether ;; unless ¦ a ¦ শর্ত বোঝাতে if: প্রাথমিক পর্যায়ে শনাক্ত হলে চিকিৎসা সম্ভব। unless বিপরীত অর্থ দেয়। ¦ e ¦ @DU B 24
+87 ¦ en.gram ¦ ___ I am minor, I cannot drive yet. ¦ Being ;; Due ;; Evidently ;; Since ¦ d ¦ কারণ বোঝাতে conjunction since (যেহেতু) বসে। ¦ e ¦ @DU B 24
+88 ¦ en.gram ¦ We didn't win the match, we were happy with our team's performance ___. ¦ although ;; though ;; also ;; despite ¦ b ¦ though বাক্যের শেষে বসে 'তবুও' অর্থ দিতে পারে; although বাক্যের শেষে বসে না, despite এর পরে noun লাগে। ¦ m P ¦ @DU A 24
+89 ¦ en.gram ¦ We kept in touch with the authorities, ___ some of the street lights were broken in our neighborhood. ¦ therefore ;; for ;; in case of ;; because of ¦ b ¦ for এখানে 'কারণ' অর্থে conjunction; পরে clause থাকায় because of বসবে না। ¦ m ¦ @DU A 23
+90 ¦ en.gram ¦ You have to take the full course of your antibiotics ___ you feel better, ___ your illness will simply return. ¦ although, so that ;; even if, otherwise ;; so that, or ;; unless, and ¦ b ¦ even if মানে 'এমনকি যদি'; আর 'অন্যথায়' ফলাফল বোঝাতে otherwise। ¦ m ¦ @DU A 17
+91 ¦ en.gram ¦ They like to keep their old houses rather than build new ones ___ it is very difficult and expensive to maintain them. ¦ because ;; even though ;; on the contrary ;; for example ¦ b ¦ পুরনো বাড়ি রক্ষণাবেক্ষণ কঠিন হওয়া সত্ত্বেও তারা রাখতে চায়; বিপরীত তথ্য যোগে even though (এমনকি যদিও)। ¦ m ¦ @DU A 16
+92 ¦ en.gram ¦ Dr. Mary Edwards Walker was a surgeon, soldier, ___ fighter for women's rights. ¦ with ;; and ;; of ;; also ¦ b ¦ একই ধরনের একাধিক পরিচয় তালিকাভুক্ত করতে শেষটির আগে and বসে। ¦ e ¦ @DU A 14
+93 ¦ en.gram ¦ He is ___ punctual ___ efficient. ¦ neither, but ;; very, but ;; either, or ;; neither, nor ¦ d ¦ correlative conjunction: neither ... nor (এটাও নয়, ওটাও নয়)। neither এর সাথে but বসে না। ¦ e ¦ @DU B 10
+94 ¦ en.gram ¦ It looks easy ___ is hard to deal with. ¦ and ;; but ;; so ;; yet to ¦ b ¦ দুটি বিপরীত ধারণা (সহজ দেখায় কিন্তু কঠিন) যুক্ত করতে but। ¦ e ¦ @CU D1 24
+95 ¦ en.gram ¦ ___ the field was flooded heavily, the farmer ploughed the land. ¦ Therefore ;; Though ;; Dummy ;; Prime ¦ b ¦ বিপরীত অবস্থা বোঝাতে though: মাঠ প্লাবিত হলেও কৃষক জমি চাষ করল। ¦ e ¦ @CU D 24
+96 ¦ en.gram ¦ ___ you have a driving license and a credit card, the company will not accept your application. ¦ Because ;; Unless ;; Until ;; If ¦ b ¦ unless মানে if not; এর clause এ আর negative বসে না। লাইসেন্স ও কার্ড না থাকলে আবেদন গ্রহণ হবে না। ¦ e P ¦ @GST A 23
+97 ¦ en.gram ¦ Which type of conjunction joins two parts of a sentence that are grammatically equal? ¦ balancing ;; coordinating ;; correlative ;; subordinating ¦ b ¦ সমমর্যাদার দুটি অংশ যুক্ত করে coordinating conjunction (and, but, or)। ¦ e ¦ @JU B 22
+98 ¦ en.gram ¦ She burst into tears ___ she saw him. ¦ the soonest ;; the sooner ;; all too soon ;; as soon as ¦ d ¦ একটি কাজের সাথে সাথে আরেকটি ঘটলে as soon as ব্যবহৃত হয়। ¦ e ¦ @JU C 22
+99 ¦ en.gram ¦ The patient died ___ the doctor had come. ¦ while ;; when ;; before ;; after ¦ d ¦ ডাক্তার আগে এসেছিলেন (past perfect), রোগী তার পরে মারা যান; তাই after। before এর ক্ষেত্রে before এর অংশে past perfect বসে না। ¦ m ¦ @JU C 22
+100 ¦ en.gram ¦ He had scarcely shaken our hands ___ the phone rang. ¦ before ;; after ;; than ;; when ¦ d ¦ scarcely ... when (বা before) গঠন; than বসে no sooner এর সাথে। বইয়ের উত্তর when। ¦ m ¦ @JU C 22
+101 ¦ en.gram ¦ You didn't cooperate ___ me ___. ¦ with.... and you should do it ;; with....but you should do it ;; at.....but you ought to ;; with.... but you should've done it ¦ d ¦ cooperate with; অতীতের অসম্পন্ন কর্তব্য বোঝাতে should have + V3: but you should've done it। ¦ m ¦ @CU B 22
+102 ¦ en.gram ¦ He speaks German well ___ he has never been to Germany. ¦ even though ;; however ;; if even ;; even ¦ a ¦ বিপরীত তথ্য যুক্ত করতে even though: কখনো জার্মানি না গেলেও ভালো জার্মান বলে। ¦ e ¦ @CU C 22
+103 ¦ en.gram ¦ Good health refers to the physical and mental soundness. It makes one fit and active. ___, it keeps one free from diseases. ¦ However ;; But ;; Besides ;; Hence ¦ c ¦ অতিরিক্ত সুবিধা যোগ করতে besides (তাছাড়া)। However ও But বিপরীতার্থক, Hence ফলাফল বোঝায়। ¦ m ¦ @CKRUET 22
+104 ¦ en.gram ¦ ___ you need any further information, please contact the help desk. ¦ Should ;; However ;; Although ;; Why ¦ a ¦ formal conditional এ If এর বদলে Should দিয়ে inversion হয়: Should you need = If you need। ¦ m P ¦ @GST A 21
+105 ¦ en.gram ¦ I telephoned him ___ he was taking supper last night. ¦ why ;; while ;; how ;; where ¦ b ¦ চলমান কাজের সময়ে আরেকটি কাজ ঘটলে while বসে। ¦ e ¦ @RU C 20
+106 ¦ en.gram ¦ His reply was not only prompt ___ complete. ¦ but ;; as well as ;; but also ;; neighter ¦ c ¦ correlative conjunction: not only ... but also। ¦ e ¦ @CU A 20
+107 ¦ en.gram ¦ Blind fishes that spend their entire life in caves have ___ eyes nor ears. ¦ either ;; neither ;; nor ;; nor any ¦ b ¦ nor এর সাথে জোড়া হিসেবে neither বসে: neither eyes nor ears। ¦ e ¦ @JU E 19
+108 ¦ en.gram ¦ I couldn't sleep last night ___ very tired. ¦ because of ;; despite of ;; despite ;; because I was ¦ d ¦ শূন্যস্থানের পরে adjective (very tired) থাকায় clause দরকার: because I was very tired। despite of ভুল গঠন। ¦ m ¦ @CU B 19
+109 ¦ en.gram ¦ Choose the correct combination of the sentence: I fell last winter. I am afraid of icy sidewalks. ¦ Since I fell last winter, I am afraid of icy sidewalks. ;; Since I am afraid of icy sidewalks, I fell last winter. ;; I fell last winter, I am afraid of icy sidewalks. ;; I fell last winter for icy sidewalks, I am afraid. ¦ a ¦ কারণ (গত শীতে পড়ে যাওয়া) since দিয়ে এবং ফলাফল (ভয়) মূল clause এ। ¦ e ¦ @KU B 19
+110 ¦ en.gram ¦ ___ some employers oppose the very existence of unions, many theorists stress the necessity of unions. ¦ Because ;; Due to ;; However ;; Although ¦ d ¦ দুটি বিপরীত বক্তব্য complex sentence এ যুক্ত করতে although। ¦ e ¦ @JU A 18
+111 ¦ en.gram ¦ Jamil is reading Shakespeare closely ___ he can get better marks in that course. ¦ so that ;; for ;; because ;; while ¦ a ¦ উদ্দেশ্য বোঝাতে so that + subject + can/may। ¦ e ¦ @RU C 18
+112 ¦ en.gram ¦ I shall cook supper ___ I come home. ¦ until ;; as soon as ;; before ;; while ¦ b ¦ বাড়ি ফেরার সাথে সাথে রান্না করব: as soon as। ¦ e ¦ @CU B 18
+113 ¦ en.gram ¦ Corruption in institutions will continue to happen ___ administration continues to deny that the problem exists. ¦ as good as ;; as soon as ;; as long as ;; as much as ¦ c ¦ যতক্ষণ পর্যন্ত বোঝাতে as long as (শর্তমূলক সময়সীমা)। ¦ m ¦ @CU B 18
+114 ¦ en.gram ¦ We'll find a hotel ___ we arrive in Jakarta. ¦ while ;; when ;; until ;; as long as ¦ b ¦ জাকার্তা পৌঁছানোর সময় হোটেল খুঁজব: when। ¦ e ¦ @CU B 18
+115 ¦ en.gram ¦ I will not sing the song ___ you sing it with me. ¦ unless ;; because ;; lest ;; for ¦ a ¦ unless মানে 'যদি না': তুমি আমার সাথে না গাইলে আমি গাইব না। ¦ e ¦ @CU A 18
+116 ¦ en.gram ¦ Twenty years ago fixed phones were not easily available in Bangladesh, ___ mobile phones. ¦ until ;; however ;; although ;; let alone ¦ d ¦ let alone মানে 'তো দূরের কথা'; নেতিবাচক বাক্যের পরে ব্যবহৃত হয়। ¦ m P ¦ @JKKNIU D 18
+117 ¦ en.gram ¦ Fungi do not absorb sunlight but use animals and plants, ___ living and dead, as their source of food. ¦ besides ;; both ;; together ;; beside ¦ b ¦ correlative conjunction: both ... and। ¦ e ¦ @CU B 17
+118 ¦ en.gram ¦ "Don't exhaust yourself. Sit down ___ you're tired." ¦ otherwise ;; until ;; when ;; unless ¦ c ¦ ক্লান্ত হলে বসে পড়ো: সময়/অবস্থা বোঝাতে when। ¦ e ¦ @JKKNIU 17
+119 ¦ en.gram ¦ Which one is the correct sentence? ¦ Although he is poor, he is honest. ;; Although he is poor, so he is honest. ;; Although he is poor, but he is honest. ;; Although he is poor and he is honest. ¦ a ¦ although এর সাথে but বা so আলাদাভাবে বসে না। ¦ e ¦ @JNU D 16
+120 ¦ en.gram ¦ Smaller companies were merged into the parent company ___ creating a single organization. ¦ despite ;; though ;; in order to ;; thereby ¦ d ¦ thereby + verb+ing মানে 'এর মাধ্যমে'; ফলাফল বোঝায়। in order to এর পরে base form বসে। ¦ m ¦ @SUST A 16
+121 ¦ en.gram ¦ You will miss the train ___ you go to the railway station in time. ¦ because ;; till ;; unless ;; as long ¦ c ¦ unless মানে 'যদি না': সময়মতো না গেলে ট্রেন ধরতে পারবে না। ¦ e ¦ @SUST B 16
+122 ¦ en.gram ¦ Identify the parts of speech of the word 'unless': 'You will not achieve your aim in life unless you work hard for it.' ¦ Adverb ;; Adjective ;; Preposition ;; Conjunction ¦ d ¦ unless দুটি clause যুক্ত করছে, তাই conjunction। ¦ e ¦ @KU 16
+123 ¦ en.gram ¦ Though they travel ___ Central America, the swallows always make a punctual return to the mission in Capistrano. ¦ far away as ;; far as away ;; as far away as ;; away as far ¦ c ¦ দূরত্ব বোঝাতে as far away as (এতদূর পর্যন্ত)। ¦ m ¦ @JNU D 15
+124 ¦ en.gram ¦ Which one is conjunction? ¦ very ;; run ;; or ;; why ¦ c ¦ or দুটি শব্দ বা clause যুক্ত করে, তাই conjunction। ¦ e ¦ @RU I 15
+125 ¦ en.gram ¦ The following two sentences can best be joined in this way: (i) The sailor's throat was very dry. (ii) He could not speak. ¦ The sailor's throat was so dry that he could not speak. ;; The sailor's throat was dry that he could not speak. ;; The sailor's throat was very dry and so he could not speak. ;; The sailor's throat was a dry for him to speak. ¦ a ¦ তীব্রতা ও ফলাফল বোঝাতে so ... that গঠন সবচেয়ে উপযুক্ত। ¦ m ¦ @BSMRSTU D 15
+126 ¦ en.gram ¦ Choose the correct sentence. ¦ Fame as well as fortune were his goals. ;; Fame as well as fortune was his goals. ;; Fame as well fortune were his goals. ;; Fame and fortune were his goals. ¦ d ¦ and দিয়ে যুক্ত plural subject এর সাথে were এবং goals মিলে যায়। as well as এর ক্ষেত্রে singular verb হতো, কিন্তু goals এর সাথে was মেলে না। ¦ m ¦ @JNU A 14
+127 ¦ en.gram ¦ ___ his merit, he was given a prize. ¦ In spite of ;; In view of ;; In point of ;; In the event of ¦ b ¦ in view of মানে 'বিবেচনা করে/কারণে': যোগ্যতার কারণে পুরস্কার পেল। ¦ m ¦ @BSMRSTU B 12
+128 ¦ en.gram ¦ ___ pollution control measures are expensive, many industries hesitate to adopt them. ¦ Although ;; However ;; Because ;; On account of ¦ c ¦ কারণ বোঝাতে because এবং পরে clause; on account of এর পরে noun বসে। ¦ e ¦ @JNU D 10
+129 ¦ en.gram ¦ If you drop your comb ___ you are combing your hair, you will have a future disappointment. ¦ if ;; before ;; while ;; after ¦ c ¦ চলমান কাজের সময় বোঝাতে while (চুল আঁচড়ানোর সময়)। ¦ e ¦ @JU B 10
+130 ¦ en.gram ¦ Complete the sentence: ___ went there. ¦ Not only I went but also my brother ;; I not only but also my brother ;; Not only I but also my brother ;; I only but not my brother ¦ c ¦ not only ... but also দিয়ে দুই subject যুক্ত হয়: Not only I but also my brother went there। ¦ e ¦ @KU A 10
+131 ¦ en.gram ¦ Complete the sentence with one of the words given below: You may accept the gift ___ you may refuse it. ¦ or ;; and ;; but ;; as ¦ a ¦ বিকল্প বোঝাতে or: গ্রহণ করো অথবা প্রত্যাখ্যান করো। ¦ e ¦ @MAT 24
+132 ¦ en.gram ¦ We waited until the plane ___. ¦ did not take off ;; took off ;; had not taken off ;; had taken off ¦ b ¦ until নিজেই সময়সীমা বোঝায়, তাই পরে negative বসে না; অতীতের ঘটনা, তাই took off। ¦ m ¦ @BCS 23
+133 ¦ en.gram ¦ 'I shall help you provided you obey me.' Here the word 'provided' is a/an— ¦ adverb ;; adjective ;; conjunction ;; verb ¦ c ¦ provided (যদি/এই শর্তে) দুটি clause যুক্ত করছে, তাই conjunction। ¦ m P ¦ @BCS 41
