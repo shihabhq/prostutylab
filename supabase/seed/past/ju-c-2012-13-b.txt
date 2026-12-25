@@ -1,0 +1,27 @@
+@slug ju-c-2012-13-b
+@title জাবি C ইউনিট ২০১২-১৩ (সেট ২)
+@label জাবি C ইউনিট ২০১২-১৩
+@year 2012
+@batch ju-c-unit-prep
+1 ¦ bn.gram ¦ 'আমাকে সাহায্য করুন'- কী অর্থে অনুজ্ঞা ব্যবহার করা হয়েছে? ¦ অনুরোধ ;; আদেশ ;; প্রার্থনা ;; উপদেশ ¦ c ¦ সাহায্য চাওয়া বা মিনতি অর্থে অনুজ্ঞা = প্রার্থনা। ¦ m
+2 ¦ bn.usage ¦ কোন বানানটি সঠিক? ¦ শিরচ্ছেদ ;; শিরশ্ছেদ ;; শিরঃচ্ছেদ ;; শিরছেদ ¦ b ¦ শিরঃ + ছেদ = শিরশ্ছেদ (বিসর্গ সন্ধি)। ¦ m
+3 ¦ bn.voc ¦ 'দা-কুমড়া' বাগধারাটির একই অর্থ প্রকাশ করে- ¦ চোখের বালি ;; নয়ছয় ;; লেফাফা দুরস্ত ;; অহিনকুল ¦ d ¦ দা-কুমড়া ও অহিনকুল (সাপ-নেউল) দুটোরই অর্থ চরম শত্রুতা। ¦ e
+4 ¦ mn.anal ¦ আগামী পরশু সাত্তারের জন্মদিন। পরের সপ্তাহের সেই দিনে একটি উৎসব হচ্ছে। আজ রবিবার হলে উৎসবের পরদিন কী বার হবে? ¦ মঙ্গলবার ;; রবিবার ;; বুধবার ;; শুক্রবার ¦ c ¦ আজ রবিবার → পরশু মঙ্গলবার; পরের সপ্তাহের মঙ্গলবার উৎসব; তার পরদিন বুধবার। ¦ m
+5 ¦ ict.web ¦ Which of the following is a web browser? ¦ YouTube ;; Al Jazeer ;; Microsoft ;; Firefox ¦ d ¦ Mozilla Firefox একটি ওয়েব ব্রাউজার; YouTube ওয়েবসাইট, Microsoft প্রতিষ্ঠান। ¦ e
+6 ¦ gki.civ ¦ Which of the Bronte sisters wrote 'Jane Eyre'? ¦ Anne ;; Charlotte ;; Emily ;; Louise ¦ b ¦ শার্লট ব্রন্টি (১৮৪৭); এমিলি লিখেছেন Wuthering Heights। ¦ e
+7 ¦ gki.civ ¦ Which of the following is the odd man? ¦ Hamlet ;; King Lear ;; Doctor Faustus ;; Julius Caesar ¦ c ¦ বাকি তিনটি শেক্সপিয়রের নাটক; Doctor Faustus ক্রিস্টোফার মার্লোর। ¦ m
+8 ¦ en.word ¦ IELTS stands for- ¦ International English Language Teaching Society ;; International English Learning and Teaching System ;; International English Language Testing System ;; Institute of English Language Testing System ¦ c ¦ IELTS = International English Language Testing System। ¦ e
+9 ¦ en.word ¦ Register early if you would like to attend next Tuesday's ---- on project management. ¦ policy ;; reason ;; seminar ;; office ¦ c ¦ কোনো বিষয়ে আলোচনা-অনুষ্ঠানে 'attend' করা হয় → seminar। ¦ e
+10 ¦ en.word ¦ Choose the correct spelling: ¦ commitee ;; accommodation ;; scenary ;; procastination ¦ b ¦ শুদ্ধ: accommodation; অন্যগুলো committee, scenery, procrastination। ¦ m
+11 ¦ en.gram ¦ Which of these sentences is correct? ¦ You wouldn't be so tired if you weren't going to bed so late ;; You wouldn't have been so tired if you weren't gone to bed so late ;; You won't be so tired if you didn't gone to bed so late ;; You wouldn't be so tired if you didn't go to bed so late ¦ d ¦ Second conditional: If + past simple, would + base form → "if you didn't go … wouldn't be"। ¦ h
+12 ¦ en.gram ¦ Which of these sentences is correct? ¦ He found it difficult to mount the horse wearing tight jeans. ;; He found it difficult wearing tight jeans to mount the horse. ;; He wearing tight jeans, found it difficult to mount the horse. ;; He found to mount the horse difficult wearing tight jeans. ¦ a ¦ গঠন: find it + adjective + to-infinitive; participle phrase (wearing tight jeans) শেষে বসে কর্তাকে বর্ণনা করছে। ¦ h
+13 ¦ en.gram ¦ Could you tell me- ¦ where did she went? ;; where she did go? ;; where she went. ;; where did she go? ¦ c ¦ Indirect/embedded question-এ subject + verb ক্রম থাকে, auxiliary did বসে না: where she went। ¦ m
+14 ¦ en.gram ¦ "I am a student." The expected response would be: ¦ Me neither ;; So am I ;; Neither am I ;; What me you? ¦ b ¦ ইতিবাচক বাক্যে সম্মতি: So + auxiliary + subject → So am I। Neither নেতিবাচক বাক্যের জন্য। ¦ e
+15 ¦ en.gram ¦ If the answer is "I don't mind," what was the question? ¦ What about a cup of coffee? ;; Did he scold you last night? ;; How was your exam? ;; How long have you been here? ¦ a ¦ প্রস্তাবের জবাবে "I don't mind" (আপত্তি নেই) বলা হয়। ¦ e
+16 ¦ en.word ¦ In a report or textbook, 'e.g.' or 'eg' means- ¦ extra ;; not equal to ;; etcetera ;; for example ¦ d ¦ e.g. = exempli gratia = for example। ¦ e
+17 ¦ en.gram ¦ To achieve independence ---- the goal of many nations since the World War II. ¦ it has been ;; which has been ;; has been ;; is ¦ c ¦ Infinitive phrase subject; since থাকায় present perfect: has been। ¦ m
+18 ¦ en.ows ¦ The custom of having many wives is called: ¦ polygamy ;; bigamy ;; matrimony ;; pigmy ¦ a ¦ polygamy = বহুবিবাহ; bigamy = দুই বিয়ে। ¦ e
+19 ¦ en.ows ¦ One who hates mankind is a/an: ¦ misanthrope ;; sadist ;; philanthropist ;; atheist ¦ a ¦ misanthrope = মানববিদ্বেষী; philanthropist = মানবহিতৈষী। ¦ e
+20 ¦ en.syn ¦ The opposite meaning of 'good will' is- ¦ corruption ;; hostility ;; hospitality ;; conspiracy ¦ b ¦ good will = সদিচ্ছা, বন্ধুভাব; বিপরীত hostility (শত্রুতা)। ¦ e
+21 ¦ mn.anal ¦ If LEARNING is written as MGDVSOUO, then SURPRISE would be written as: ¦ TWUTWOAL ;; TWUSVNZK ;; TWVUXPAN ;; TWUTWOZM ¦ d ¦ ক্রমে +১, +২, …, +৮: L→M, E→G, A→D, R→V, N→S, I→O, N→U, G→O। একইভাবে S→T, U→W, R→U, P→T, R→W, I→O, S→Z, E→M = TWUTWOZM। ¦ h
+22 ¦ en.gram ¦ What would you say when you are introduced to Mr. Reza? ¦ How do you do, Mr. Reza ;; Nice meeting you ;; Mr. Reza, may I introduce myself? ;; Hi, Mr. Reza. How are you? ¦ a ¦ আনুষ্ঠানিক পরিচয়ের সময় "How do you do?" বলা হয়। ¦ m
