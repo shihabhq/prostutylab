@@ -2,6 +2,7 @@
 @title English: বিভিন্ন বিশ্ববিদ্যালয়ের বিগত প্রশ্ন (বিচিত্রা)
 @label ভর্তি পরীক্ষা
 @year 2022
+@access subscription
 1 ¦ en.prep ¦ It is okay to have your eggs ___ one basket as long as you control what happens ___ that basket. ¦ under, in ;; in, to ;; inside, at ;; on, into ¦ b ¦ eggs in one basket (একই জায়গায় সব বিনিয়োগ); happen to something = কোনো কিছুর ক্ষেত্রে ঘটা। ¦ m ¦ @DU C 22
 2 ¦ en.idiom ¦ What is the meaning of the idiom 'storm in a teacup'? ¦ A burning issue about the country ;; Great excitement about something trivial ;; A topical issue of immense significance ;; Lack of excitement about something non-controversial ¦ b ¦ storm in a teacup = তুচ্ছ বিষয় নিয়ে অযথা হৈচৈ। ¦ e ¦ @DU C 22
 3 ¦ en.art ¦ Where is ___ source of ___ Nile? ¦ the, the ;; a, a ;; a, the ;; the, a ¦ a ¦ নির্দিষ্ট উৎস → the source; নদীর নামের আগে the → the Nile। ¦ e ¦ @DU C 22
