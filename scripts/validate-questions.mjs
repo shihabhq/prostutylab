@@ -34,6 +34,8 @@ for (const q of allQuestions) {
   const html = markupToRich(q.stem + "\n\n" + q.options.join("\n\n") + "\n\n" + q.explanation).html;
   if (/katex-error/.test(html)) errors.push(`${where}: LaTeX failed to render`);
 }
+// the seed needs either a batch or an access level for every paper's practice set
+for (const p of papers) if (!p.batch && !p.access) errors.push(`${p.slug}: header needs @batch or @access`);
 const positions = [0, 0, 0, 0, 0, 0];
 allQuestions.forEach((q) => positions[q.correct]++);
 console.log(`questions: ${n} | public samples: ${pub} (${Math.round((pub / n) * 100)}%) | correct-option spread:`, positions.slice(0, 4).join("/"));
