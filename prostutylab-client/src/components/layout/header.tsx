@@ -10,6 +10,7 @@ export const NAV_LINKS = [
   { href: "/quiz", label: bn.nav.quiz },
   { href: "/question-bank", label: bn.nav.questionBank },
   { href: "/leaderboard", label: bn.nav.leaderboard },
+  { href: "/pricing", label: bn.nav.pricing },
   { href: "/blog", label: bn.nav.blog },
 ] as const;
 

@@ -43,7 +43,7 @@ export const bn = {
     questionBank: "প্রশ্নব্যাংক",
     leaderboard: "লিডারবোর্ড",
     blog: "ব্লগ",
-    pricing: "মূল্য ও পেমেন্ট",
+    pricing: "Pricing",
     menu: "মেনু",
     openMenu: "মেনু খোলো",
     closeMenu: "মেনু বন্ধ করো",

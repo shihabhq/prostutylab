@@ -34,7 +34,6 @@ export function MobileMenu({ links }: { links: { href: string; label: string }[]
               {links.map((l) => (
                 <Link key={l.href} href={l.href} className="rounded-xl px-3 py-3 text-lg font-medium text-ink-900 hover:bg-brand-50">{l.label}</Link>
               ))}
-              <Link href="/pricing" className="rounded-xl px-3 py-3 text-lg font-medium text-ink-900 hover:bg-brand-50">{bn.nav.pricing}</Link>
               <Link href="/login" className="mt-2 rounded-xl bg-brand-50 px-3 py-3 text-lg font-semibold text-brand-800">{bn.common.login}</Link>
             </nav>
           </div>
