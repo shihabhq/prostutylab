@@ -6,7 +6,6 @@ import { Breadcrumbs, Container, Section } from "@/components/ui/primitives";
 import { SubjectIcon } from "@/components/subject-icon";
 import { JsonLd } from "@/components/json-ld";
 import { LinkButton } from "@/components/ui/button";
-import { formatNumber } from "@/shared/format";
 
 export const revalidate = 3600;
 export const metadata = buildMetadata({
@@ -39,7 +38,7 @@ export default async function QuizIndex() {
                   <span className={`grid size-12 shrink-0 place-items-center rounded-xl ${soon ? "bg-ink-100 text-ink-600" : "bg-brand-100 text-brand-800"}`}><SubjectIcon name={s.icon} className="size-6" /></span>
                   <span>
                     <span className="block font-heading text-lg font-semibold">{s.name_bn}</span>
-                    <span className="block text-sm text-ink-600">{soon ? bn.common.comingSoon : n ? `${formatNumber(n)}টি প্রশ্ন` : "প্রস্তুত হচ্ছে"}</span>
+                    <span className="block text-sm text-ink-600">{soon ? bn.common.comingSoon : n ? "অনুশীলন করো" : "প্রস্তুত হচ্ছে"}</span>
                     {s.description_bn ? <span className="mt-1 line-clamp-2 block text-ink-600">{s.description_bn}</span> : null}
                   </span>
                 </Link>

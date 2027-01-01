@@ -7,7 +7,6 @@ import { SampleQuestionCard } from "@/components/question-card";
 import { RichHtml } from "@/components/rich";
 import { JsonLd } from "@/components/json-ld";
 import { WaitlistButton } from "@/components/waitlist-button";
-import { formatNumber } from "@/shared/format";
 import { quizLd, breadcrumbLd } from "@/lib/seo";
 import type { PracticeSet, SampleOption, SampleQuestion } from "@/lib/types";
 import type { PricingContext } from "@/components/purchase/pricing-modal";
@@ -21,7 +20,6 @@ export function QuizHub(props: {
   childrenTitle: string;
   childList: HubChild[];
   sets: PracticeSet[];
-  setCounts: Record<string, number>;
   pricing: PricingContext;
   samples: { questions: SampleQuestion[]; options: Record<string, SampleOption[]>; total: number };
   bankHref: string;
@@ -30,7 +28,7 @@ export function QuizHub(props: {
   status: "active" | "coming_soon" | "hidden";
   selfWaitlist?: { type: "subject" | "chapter" | "topic"; id: string };
 }) {
-  const { crumbs, title, intro, childList, sets, setCounts, pricing, samples, bankHref, path } = props;
+  const { crumbs, title, intro, childList, sets, pricing, samples, bankHref, path } = props;
   const ldCrumbs = crumbs.map((c, i) => ({ name: c.name, path: c.href ?? path })).slice(0, crumbs.length);
   return (
     <Section>
@@ -53,7 +51,7 @@ export function QuizHub(props: {
                 <li key={c.id}>
                   <Link href={c.href} className={`flex h-full items-center justify-between gap-3 rounded-card border p-4 transition-shadow hover:shadow-lift ${c.soon ? "border-ink-100 bg-ink-100/60 text-ink-600" : "border-brand-100 bg-white"}`}>
                     <span className="font-semibold leading-snug">{c.name}</span>
-                    <span className="shrink-0 text-sm">{c.soon ? bn.common.comingSoon : c.count ? `${formatNumber(c.count)}টি প্রশ্ন` : "প্রস্তুত হচ্ছে"}</span>
+                    <span className="shrink-0 text-sm">{c.soon ? bn.common.comingSoon : c.count ? "অনুশীলন করো" : "প্রস্তুত হচ্ছে"}</span>
                   </Link>
                 </li>
               ))}
@@ -65,7 +63,7 @@ export function QuizHub(props: {
           <section aria-labelledby="sets">
             <h2 id="sets" className="mb-3 text-2xl">{bn.quiz.practiceSets}</h2>
             <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {sets.map((s) => <li key={s.id}><PracticeSetCard set={s} count={setCounts[s.id]} pricing={pricing} /></li>)}
+              {sets.map((s) => <li key={s.id}><PracticeSetCard set={s} pricing={pricing} /></li>)}
             </ul>
           </section>
         ) : null}

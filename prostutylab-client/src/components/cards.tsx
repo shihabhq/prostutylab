@@ -6,18 +6,13 @@ import { Badge, Card } from "@/components/ui/primitives";
 import { formatDate, formatDateTime, formatDuration, formatNumber, formatPrice, toBn } from "@/shared/format";
 import { EXAM_STATE_LABEL } from "@/shared/constants";
 import type { ExamWithState, PracticeSet, PublicBatch } from "@/lib/types";
+import { BatchCover } from "@/components/batch-cover";
 import { WaitlistButton } from "@/components/waitlist-button";
 import { StartButton } from "@/components/purchase/start-button";
 import type { PricingContext } from "@/components/purchase/pricing-modal";
 
-export function BannerImage({ src, alt, priority = false, sizes }: { src: string | null; alt: string; priority?: boolean; sizes: string }) {
-  if (!src) {
-    return (
-      <div className="brand-pattern grid aspect-video w-full place-items-center bg-gradient-to-br from-brand-700 to-brand-500" aria-hidden>
-        <Image src="/brand/logo-mark.svg" alt="" width={56} height={56} className="opacity-90" />
-      </div>
-    );
-  }
+export function BannerImage({ src, alt, priority = false, sizes, title, slug }: { src: string | null; alt: string; priority?: boolean; sizes: string; title: string; slug: string }) {
+  if (!src) return <BatchCover title={title} slug={slug} className="transition-transform duration-500 group-hover:scale-[1.02]" />;
   return (
     <div className="relative aspect-video w-full overflow-hidden bg-brand-50">
       <Image src={src} alt={alt} fill sizes={sizes} priority={priority} className="object-cover" />
@@ -36,7 +31,7 @@ export function BatchCard({ batch, categoryName, priority = false }: { batch: Pu
   return (
     <Card className="group flex flex-col overflow-hidden transition-shadow hover:shadow-lift">
       <Link href={`/batches/${batch.slug}`} className="block" aria-label={batch.title_bn}>
-        <BannerImage src={batch.banner_url} alt="" priority={priority} sizes="(min-width:1024px) 384px, (min-width:640px) 50vw, 100vw" />
+        <BannerImage src={batch.banner_url} alt="" priority={priority} sizes="(min-width:1024px) 384px, (min-width:640px) 50vw, 100vw" title={batch.title_bn} slug={batch.slug} />
       </Link>
       <div className="flex flex-1 flex-col gap-3 p-4">
         <div className="flex flex-wrap items-center gap-2">
@@ -97,7 +92,7 @@ export function ExamRow({ exam, href }: { exam: ExamWithState; href: string }) {
 
 const accessLabel = (a: string) => (a === "free" ? bn.quiz.freeBadge : a === "batch" ? bn.quiz.batchBadge : bn.quiz.subscriptionBadge);
 
-export function PracticeSetCard({ set, count, pricing }: { set: PracticeSet; count?: number; pricing?: PricingContext }) {
+export function PracticeSetCard({ set, pricing }: { set: PracticeSet; pricing?: PricingContext }) {
   const soon = set.status === "coming_soon";
   return (
     <Card className="flex flex-col gap-3 p-4">
@@ -107,7 +102,7 @@ export function PracticeSetCard({ set, count, pricing }: { set: PracticeSet; cou
       </div>
       <h3 className="text-lg leading-snug">{set.title}</h3>
       <p className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-ink-600">
-        <span className="inline-flex items-center gap-1.5"><ListChecks className="size-4" aria-hidden />{count ? `${formatNumber(count)}টি ${bn.quiz.questionCount}` : "—"}</span>
+        <span className="inline-flex items-center gap-1.5"><ListChecks className="size-4" aria-hidden />সমাধানসহ</span>
         <span className="inline-flex items-center gap-1.5"><Clock className="size-4" aria-hidden />{set.duration_minutes ? formatDuration(set.duration_minutes) : "সময়সীমা নেই"}</span>
       </p>
       {soon ? <WaitlistButton targetType="practice_set" targetId={set.id} size="sm" /> : <StartButton kind="practice" id={set.id} label={bn.quiz.startPractice} size="sm" pricing={pricing} />}

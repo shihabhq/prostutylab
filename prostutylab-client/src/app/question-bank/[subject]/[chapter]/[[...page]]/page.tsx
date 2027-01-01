@@ -45,7 +45,7 @@ export default async function QuestionBankChapter({ params }: Props) {
         <header>
           <h1 className="text-3xl sm:text-4xl">{c.name_bn} — {s.name_bn} MCQ</h1>
           {c.description_bn ? <p className="mt-2 text-lg text-ink-600">{c.description_bn}</p> : null}
-          <p className="mt-2 text-ink-600">{formatNumber(data.total)}টি নমুনা প্রশ্ন ও সমাধান</p>
+          <p className="mt-2 text-ink-600">নমুনা প্রশ্ন, সঠিক উত্তর ও ব্যাখ্যাসহ</p>
         </header>
         {data.questions.length ? (
           <div className="space-y-4">{data.questions.map((q, i) => <SampleQuestionCard key={q.id} q={q} options={data.options[q.id] ?? []} index={(n - 1) * PAGE_SIZE + i + 1} />)}</div>

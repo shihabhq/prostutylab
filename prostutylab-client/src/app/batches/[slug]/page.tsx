@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { bn } from "@/i18n/bn";
-import { getBatchDetail, getPracticeSetCounts } from "@/lib/data";
+import { getBatchDetail } from "@/lib/data";
 import { notFoundOrMoved } from "@/lib/moved";
 import { getPricingContext } from "@/lib/pricing";
 import { buildMetadata, breadcrumbLd, courseLd, faqLd, stripHtml } from "@/lib/seo";
@@ -37,14 +37,14 @@ export default async function BatchPage({ params }: Props) {
   const d = await getBatchDetail(slug);
   if (!d) await notFoundOrMoved(`/batches/${slug}`);
   const { batch: b, category, instructors, curriculum, exams, practiceSets, related } = d!;
-  const [counts, pricing] = await Promise.all([getPracticeSetCounts(), getPricingContext({ id: b.id, title: b.title_bn, price: b.price_bdt })]);
+  const pricing = await getPricingContext({ id: b.id, title: b.title_bn, price: b.price_bdt });
   const description = b.seo_description || b.subtitle || stripHtml(b.description_html);
 
   const panelExams = exams.map((e) => ({
     id: e.id, slug: e.slug, title: e.title, starts_at: e.starts_at, ends_at: e.ends_at, duration_minutes: e.duration_minutes,
     state: e.state, results_published_at: e.results_published_at, available_as_practice_after_results: e.available_as_practice_after_results,
   }));
-  const panelSets = practiceSets.map((s) => ({ id: s.id, title: s.title, access: s.access, status: s.status, count: counts[s.id] ?? 0, duration_minutes: s.duration_minutes }));
+  const panelSets = practiceSets.map((s) => ({ id: s.id, title: s.title, access: s.access, status: s.status, duration_minutes: s.duration_minutes }));
   const examById = new Map(exams.map((e) => [e.id, e]));
 
   return (
@@ -55,7 +55,7 @@ export default async function BatchPage({ params }: Props) {
 
       <Container className="grid gap-6 pb-8 lg:grid-cols-[1.2fr_0.8fr]">
         <div className="overflow-hidden rounded-card shadow-soft">
-          <BannerImage src={b.banner_url} alt={b.title_bn} priority sizes="(min-width:1024px) 640px, 100vw" />
+          <BannerImage src={b.banner_url} alt={b.title_bn} priority sizes="(min-width:1024px) 640px, 100vw" title={b.title_bn} slug={b.slug} />
         </div>
         <div className="flex flex-col justify-center gap-3">
           <div className="flex flex-wrap items-center gap-2"><BatchStatusBadge status={b.status} />{category ? <Badge>{category.name_bn}</Badge> : null}</div>

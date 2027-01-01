@@ -50,9 +50,8 @@ export default async function HomePage() {
               <LinkButton href="/quiz" size="lg" variant="outline">{bn.hero.ctaFree}</LinkButton>
             </div>
             <div className="mt-6 max-w-xl"><SearchBox /></div>
-            {stats.questions > 0 ? (
+            {stats.subjects > 0 || stats.batches > 0 ? (
               <dl className="mt-6 flex flex-wrap gap-x-8 gap-y-2 text-ink-600">
-                <div><dt className="sr-only">প্রশ্ন</dt><dd><span className="font-heading text-2xl font-bold text-brand-800">{formatNumber(stats.questions)}</span> টি প্রশ্ন</dd></div>
                 {stats.subjects > 0 ? <div><dt className="sr-only">বিষয়</dt><dd><span className="font-heading text-2xl font-bold text-brand-800">{formatNumber(stats.subjects)}</span> টি বিষয়</dd></div> : null}
                 {stats.batches > 0 ? <div><dt className="sr-only">ব্যাচ</dt><dd><span className="font-heading text-2xl font-bold text-brand-800">{formatNumber(stats.batches)}</span> টি ব্যাচ</dd></div> : null}
               </dl>
@@ -116,7 +115,7 @@ export default async function HomePage() {
                     </span>
                     <span className="min-w-0">
                       <span className="block font-semibold leading-snug">{s.name_bn}</span>
-                      <span className="block text-sm">{soon ? bn.common.comingSoon : n ? `${formatNumber(n)}টি প্রশ্ন` : "প্রস্তুত হচ্ছে"}</span>
+                      <span className="block text-sm">{soon ? bn.common.comingSoon : n ? "অনুশীলন করো" : "প্রস্তুত হচ্ছে"}</span>
                     </span>
                   </Link>
                 </li>

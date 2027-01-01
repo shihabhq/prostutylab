@@ -11,14 +11,14 @@ import { StartButton } from "@/components/purchase/start-button";
 import { BuyButton } from "@/components/purchase/buy-button";
 import { WaitlistButton } from "@/components/waitlist-button";
 import type { PricingContext } from "@/components/purchase/pricing-modal";
-import { formatDateTime, formatDuration, formatNumber, formatPrice, toBn } from "@/shared/format";
+import { formatDateTime, formatDuration, formatPrice, toBn } from "@/shared/format";
 import { cn } from "@/lib/cn";
 
 export interface PanelExam {
   id: string; slug: string; title: string; starts_at: string; ends_at: string; duration_minutes: number;
   state: string; results_published_at: string | null; available_as_practice_after_results: boolean;
 }
-export interface PanelSet { id: string; title: string; access: string; status: string; count: number; duration_minutes: number | null }
+export interface PanelSet { id: string; title: string; access: string; status: string; duration_minutes: number | null }
 type AttemptInfo = { exam_id: string; attempt_id: string; status: string; score: number | null; total_marks: number | null; rank: number | null };
 type Announcement = { id: string; title: string; body: string | null; link: string | null };
 
@@ -128,7 +128,7 @@ export function MemberPanel({ batch, exams, sets, pricing }: Props) {
               <li key={s.id} className="flex items-center justify-between gap-3 rounded-xl border border-ink-100 bg-white p-3">
                 <div className="min-w-0">
                   <p className="font-semibold leading-snug">{s.title}</p>
-                  <p className="text-sm text-ink-600">{s.count ? `${formatNumber(s.count)}টি প্রশ্ন` : ""}{s.duration_minutes ? ` · ${formatDuration(s.duration_minutes)}` : ""}</p>
+                  <p className="text-sm text-ink-600">{s.duration_minutes ? formatDuration(s.duration_minutes) : "সময়সীমা নেই"} · সমাধানসহ</p>
                 </div>
                 <StartButton kind="practice" id={s.id} label="শুরু" size="sm" />
               </li>

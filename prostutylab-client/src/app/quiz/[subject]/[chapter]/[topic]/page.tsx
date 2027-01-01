@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { bn } from "@/i18n/bn";
-import { getPracticeSetCounts, getQuestionCounts, getSampleQuestions, getTopicPage } from "@/lib/data";
+import { getQuestionCounts, getSampleQuestions, getTopicPage } from "@/lib/data";
 import { notFoundOrMoved } from "@/lib/moved";
 import { getPricingContext } from "@/lib/pricing";
 import { buildMetadata } from "@/lib/seo";
@@ -28,7 +28,7 @@ export default async function TopicHub({ params }: Props) {
   const d = await getTopicPage(subject, chapter, topic);
   if (!d) await notFoundOrMoved(`/quiz/${subject}/${chapter}/${topic}`);
   const { subject: s, chapter: c, topic: t, siblings, practiceSets } = d!;
-  const [setCounts, samples, pricing] = await Promise.all([getPracticeSetCounts(), getSampleQuestions({ topicId: t.id }, 1, 5), getPricingContext()]);
+  const [samples, pricing] = await Promise.all([getSampleQuestions({ topicId: t.id }, 1, 5), getPricingContext()]);
   return (
     <QuizHub
       crumbs={[{ name: bn.common.home, href: "/" }, { name: bn.nav.quiz, href: "/quiz" }, { name: s.name_bn, href: `/quiz/${s.slug}` }, { name: c.name_bn, href: `/quiz/${s.slug}/${c.slug}` }, { name: t.name_bn }]}
@@ -36,7 +36,7 @@ export default async function TopicHub({ params }: Props) {
       intro={t.description_bn}
       childrenTitle=""
       childList={[]}
-      sets={practiceSets} setCounts={setCounts} pricing={pricing} samples={samples}
+      sets={practiceSets} pricing={pricing} samples={samples}
       bankHref={`/question-bank/${s.slug}/${c.slug}`} path={`/quiz/${s.slug}/${c.slug}/${t.slug}`} status={t.status}
       selfWaitlist={{ type: "topic", id: t.id }}
       related={siblings.filter((x) => x.id !== t.id).slice(0, 8).map((x) => ({ href: `/quiz/${s.slug}/${c.slug}/${x.slug}`, name: x.name_bn }))}

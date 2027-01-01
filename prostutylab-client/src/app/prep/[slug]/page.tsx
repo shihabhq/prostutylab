@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { bn } from "@/i18n/bn";
-import { getPracticeSetCounts, getPrepHub } from "@/lib/data";
+import { getPrepHub } from "@/lib/data";
 import { notFoundOrMoved } from "@/lib/moved";
 import { getPricingContext } from "@/lib/pricing";
 import { buildMetadata, breadcrumbLd, faqLd, stripHtml } from "@/lib/seo";
@@ -31,7 +31,7 @@ export default async function PrepHubPage({ params }: Props) {
   const d = await getPrepHub(slug);
   if (!d) await notFoundOrMoved(`/prep/${slug}`);
   const { hub, batches, sets, posts } = d!;
-  const [counts, pricing] = await Promise.all([getPracticeSetCounts(), getPricingContext()]);
+  const pricing = await getPricingContext();
   const pattern = hub.exam_pattern as Pattern;
   const faq = (hub.faq as { q: string; a: string }[]) ?? [];
   return (
@@ -64,7 +64,7 @@ export default async function PrepHubPage({ params }: Props) {
         ) : null}
         {sets.length ? (
           <section aria-labelledby="s"><h2 id="s" className="mb-3 text-2xl">{bn.quiz.practiceSets}</h2>
-            <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{sets.map((s) => <li key={s.id}><PracticeSetCard set={s} count={counts[s.id]} pricing={pricing} /></li>)}</ul></section>
+            <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{sets.map((s) => <li key={s.id}><PracticeSetCard set={s} pricing={pricing} /></li>)}</ul></section>
         ) : null}
         {posts.length ? (
           <section aria-labelledby="p"><h2 id="p" className="mb-3 text-2xl">গাইড ও টিপস</h2>

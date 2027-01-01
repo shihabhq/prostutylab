@@ -7,7 +7,6 @@ import { unstable_cache } from "next/cache";
 import { TAGS } from "@/shared/cache-tags";
 import { Breadcrumbs, Card, Container, EmptyState, Section } from "@/components/ui/primitives";
 import { JsonLd } from "@/components/json-ld";
-import { formatNumber } from "@/shared/format";
 
 export const revalidate = 3600;
 export const metadata = buildMetadata({
@@ -39,7 +38,7 @@ export default async function QuestionBankIndex() {
                 <h2 className="mb-3 text-xl"><Link href={`/quiz/${s.slug}`} className="hover:text-brand-700">{s.name_bn}</Link></h2>
                 <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
                   {chs.map((c) => (
-                    <li key={c.id}><Link href={`/question-bank/${s.slug}/${c.slug}`} className="flex justify-between gap-2 rounded-xl border border-ink-100 px-3 py-2 hover:bg-brand-50"><span>{c.name_bn}</span><span className="text-sm text-ink-600">{formatNumber(samplesByChapter.get(c.id) ?? 0)}টি</span></Link></li>
+                    <li key={c.id}><Link href={`/question-bank/${s.slug}/${c.slug}`} className="flex justify-between gap-2 rounded-xl border border-ink-100 px-3 py-2 hover:bg-brand-50"><span>{c.name_bn}</span><span className="text-sm text-brand-700" aria-hidden>→</span></Link></li>
                   ))}
                 </ul>
               </Card>

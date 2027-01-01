@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { bn } from "@/i18n/bn";
-import { getChapterPage, getPracticeSetCounts, getQuestionCounts, getSampleQuestions } from "@/lib/data";
+import { getChapterPage, getQuestionCounts, getSampleQuestions } from "@/lib/data";
 import { notFoundOrMoved } from "@/lib/moved";
 import { getPricingContext } from "@/lib/pricing";
 import { buildMetadata } from "@/lib/seo";
@@ -28,8 +28,8 @@ export default async function ChapterHub({ params }: Props) {
   const d = await getChapterPage(subject, chapter);
   if (!d) await notFoundOrMoved(`/quiz/${subject}/${chapter}`);
   const { subject: s, chapter: c, topics, practiceSets } = d!;
-  const [counts, setCounts, samples, pricing] = await Promise.all([
-    getQuestionCounts(), getPracticeSetCounts(), getSampleQuestions({ chapterId: c.id }, 1, 5), getPricingContext(),
+  const [counts, samples, pricing] = await Promise.all([
+    getQuestionCounts(), getSampleQuestions({ chapterId: c.id }, 1, 5), getPricingContext(),
   ]);
   const byTopic = new Map(counts.filter((x) => x.level === "topic").map((x) => [x.id, x.total]));
   return (
@@ -39,7 +39,7 @@ export default async function ChapterHub({ params }: Props) {
       intro={c.description_bn}
       childrenTitle={bn.quiz.topics}
       childList={topics.map((t) => ({ id: t.id, type: "topic", href: `/quiz/${s.slug}/${c.slug}/${t.slug}`, name: t.name_bn, count: byTopic.get(t.id) ?? 0, soon: t.status === "coming_soon" }))}
-      sets={practiceSets} setCounts={setCounts} pricing={pricing} samples={samples}
+      sets={practiceSets} pricing={pricing} samples={samples}
       bankHref={`/question-bank/${s.slug}/${c.slug}`} path={`/quiz/${s.slug}/${c.slug}`} status={c.status}
       selfWaitlist={{ type: "chapter", id: c.id }}
       related={[{ href: `/quiz/${s.slug}`, name: `${s.name_bn} — সব অধ্যায়` }]}
